@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-11-28T17:05:03.416Z",
+ "actualizado": "2026-11-28T17:20:03.906Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -519,6 +519,18 @@
    "disponible": true
   },
   {
+   "codigo": "ARE-00085",
+   "nombre": "Aretes Corazon con Moño",
+   "categoria": "ARE",
+   "material": "acer",
+   "precio": 35,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/aeba3752d5389413558d608b62627df8.jpg",
+   "creado": "2026-11-07T21:17:52.684Z",
+   "disponible": true
+  },
+  {
    "codigo": "ARE-00086",
    "nombre": "Aretes Moño",
    "categoria": "ARE",
@@ -663,6 +675,18 @@
    "disponible": true
   },
   {
+   "codigo": "ARE-00100",
+   "nombre": "Huggies Corazones",
+   "categoria": "ARE",
+   "material": "Chapa de oRO",
+   "precio": 40,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/242d0a2ba8b21b81161c3465978a2c9d.jpg",
+   "creado": "2026-11-17T20:23:48.666Z",
+   "disponible": true
+  },
+  {
    "codigo": "ARE-00102",
    "nombre": "Anillo Cartie plata Talla7",
    "categoria": "ANI",
@@ -728,7 +752,7 @@
    "categoria": "ARE",
    "material": "Chapa De Oro",
    "precio": 135,
-   "etiqueta": "Últimas piezas",
+   "etiqueta": "",
    "notas": "Cada par te sale en $22.50",
    "foto": "fotos/ec0a4f5cb083f67dab238613054d5383.jpg",
    "creado": "2026-11-21T23:47:35.424Z",
@@ -1218,18 +1242,6 @@
    "notas": "",
    "foto": "fotos/19c5f9d076202ef50c28aebb4e48c068.jpg",
    "creado": "2026-11-07T21:52:46.750Z",
-   "disponible": true
-  },
-  {
-   "codigo": "COL-00060",
-   "nombre": "Cadena Piedras de colores",
-   "categoria": "COL",
-   "material": "Acero Inoxidable",
-   "precio": 100,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/bf011aa2bda51441af33149d4a097684.jpg",
-   "creado": "2026-11-17T20:03:04.206Z",
    "disponible": true
   },
   {
@@ -1769,6 +1781,18 @@
    "disponible": true
   },
   {
+   "codigo": "PUL-00047",
+   "nombre": "Pulsera Rigida Oro Florentino",
+   "categoria": "PUL",
+   "material": "Oro Laminado",
+   "precio": 75,
+   "etiqueta": "New in",
+   "notas": "",
+   "foto": "fotos/25957caa0773ea114908fde3253ff26d.jpg",
+   "creado": "2026-11-17T19:58:22.171Z",
+   "disponible": true
+  },
+  {
    "codigo": "PUL-00048",
    "nombre": "Pulsera Planchada 3 oros",
    "categoria": "PUL",
@@ -1934,19 +1958,6 @@
    "notas": "",
    "foto": "fotos/0dfe552cb26104cd3ab0d1e3faa0740a.jpg",
    "creado": "2026-11-21T20:23:35.486Z",
-   "disponible": true
-  },
-  {
-   "codigo": "PUL-00069",
-   "nombre": "Pulsera Diamantes Rosa",
-   "categoria": "PUL",
-   "material": "Oro Laminado",
-   "precio": 50,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/2338ad216398bafcdf6806998895a98c.jpg",
-   "foto2": "fotos/e7fc5f2d936c0f5179c2deac0286ac7a.jpg",
-   "creado": "2026-11-21T20:33:19.675Z",
    "disponible": true
   },
   {
