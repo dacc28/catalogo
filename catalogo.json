@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-11-28T17:35:03.019Z",
+ "actualizado": "2026-11-28T17:50:04.110Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -1257,6 +1257,18 @@
    "disponible": true
   },
   {
+   "codigo": "COL-00060",
+   "nombre": "Cadena Piedras de colores",
+   "categoria": "COL",
+   "material": "Acero Inoxidable",
+   "precio": 100,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/bf011aa2bda51441af33149d4a097684.jpg",
+   "creado": "2026-11-17T20:03:04.206Z",
+   "disponible": true
+  },
+  {
    "codigo": "COL-00061",
    "nombre": "Collar Tou Rosa",
    "categoria": "COL",
@@ -1970,6 +1982,19 @@
    "notas": "",
    "foto": "fotos/0dfe552cb26104cd3ab0d1e3faa0740a.jpg",
    "creado": "2026-11-21T20:23:35.486Z",
+   "disponible": true
+  },
+  {
+   "codigo": "PUL-00069",
+   "nombre": "Pulsera Diamantes Rosa",
+   "categoria": "PUL",
+   "material": "Oro Laminado",
+   "precio": 50,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/2338ad216398bafcdf6806998895a98c.jpg",
+   "foto2": "fotos/e7fc5f2d936c0f5179c2deac0286ac7a.jpg",
+   "creado": "2026-11-21T20:33:19.675Z",
    "disponible": true
   },
   {
