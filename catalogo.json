@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-11-28T15:05:04.501Z",
+ "actualizado": "2026-11-28T15:30:04.357Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -188,7 +188,7 @@
    "categoria": "ARE",
    "material": "Acero Inoxidable",
    "precio": 35,
-   "etiqueta": "En Tendencia",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/5fd8dbbbc4f34a1ef0209b8ca511ae76.jpg",
    "creado": "2026-10-19T02:09:50.151Z",
@@ -228,18 +228,6 @@
    "notas": "",
    "foto": "fotos/2efc4e38768544719976c06b59927940.jpg",
    "creado": "2026-10-20T23:08:48.845Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ARE-00027",
-   "nombre": "Aretes Xuping Café",
-   "categoria": "ARE",
-   "material": "Acero Inoxidable",
-   "precio": 35,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/85bd536aa161445d5c5caa4ae22d6b8d.jpg",
-   "creado": "2026-10-20T23:09:32.970Z",
    "disponible": true
   },
   {
@@ -332,7 +320,7 @@
    "categoria": "ARE",
    "material": "Acero Inoxidable",
    "precio": 25,
-   "etiqueta": "",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/3381139ec490a66319471e67b736bc37.jpg",
    "creado": "2026-10-20T23:34:00.795Z",
@@ -488,7 +476,7 @@
    "categoria": "ARE",
    "material": "cero",
    "precio": 35,
-   "etiqueta": "",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/10471cdc49b5e2380b46b3706fe7be98.jpg",
    "creado": "2026-11-07T21:13:21.343Z",
@@ -656,7 +644,7 @@
    "categoria": "ARE",
    "material": "Acero Inoxidable",
    "precio": 35,
-   "etiqueta": "Dupe Alert",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/b89334e15ce3f3ba67bb195bccf35827.jpg",
    "creado": "2026-11-07T21:46:00.691Z",
@@ -1077,18 +1065,6 @@
    "disponible": true
   },
   {
-   "codigo": "COL-00002",
-   "nombre": "Collar de Piedra Natural Clara",
-   "categoria": "COL",
-   "material": "Acero Inoxidable",
-   "precio": 35,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/4f6a1fe22fe13f1e6b63f38d7effb3b8.jpg",
-   "creado": "2026-10-19T00:55:53.709Z",
-   "disponible": true
-  },
-  {
    "codigo": "COL-00003",
    "nombre": "Collar de Piedra Natural Oscura",
    "categoria": "COL",
@@ -1142,7 +1118,7 @@
    "categoria": "COL",
    "material": "Yakli",
    "precio": 60,
-   "etiqueta": "Más Vendido",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/18177cbdd1e1807fde3e8028d590f257.jpg",
    "creado": "2026-10-20T16:31:38.009Z",
@@ -1226,7 +1202,7 @@
    "categoria": "COL",
    "material": "Yakli",
    "precio": 80,
-   "etiqueta": "",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/976803b49b730e6e78910e0a8b98c89b.jpg",
    "creado": "2026-10-20T18:59:12.568Z",
@@ -1925,18 +1901,6 @@
    "disponible": true
   },
   {
-   "codigo": "PUL-00058",
-   "nombre": "Brazalete Cartier con Rayas y Brillo Plateado",
-   "categoria": "PUL",
-   "material": "Acero Inoxidable",
-   "precio": 50,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/a1d0ed08814058e0051c5d6bc8ef9f73.jpg",
-   "creado": "2026-11-17T23:54:00.408Z",
-   "disponible": true
-  },
-  {
    "codigo": "PUL-00059",
    "nombre": "Trio de pulseras Tou",
    "categoria": "PUL",
@@ -1961,18 +1925,6 @@
    "disponible": true
   },
   {
-   "codigo": "PUL-00067",
-   "nombre": "Trio de brazaletes Cartie",
-   "categoria": "PUL",
-   "material": "Acero Inoxidable",
-   "precio": 95,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/35e0636cc92258b35ee5e1206ac0e031.jpg",
-   "creado": "2026-11-18T00:15:46.189Z",
-   "disponible": true
-  },
-  {
    "codigo": "PUL-00068",
    "nombre": "Pulsera Diamantes con Esmeralda",
    "categoria": "PUL",
@@ -1982,19 +1934,6 @@
    "notas": "",
    "foto": "fotos/0dfe552cb26104cd3ab0d1e3faa0740a.jpg",
    "creado": "2026-11-21T20:23:35.486Z",
-   "disponible": true
-  },
-  {
-   "codigo": "PUL-00069",
-   "nombre": "Pulsera Diamantes Rosa",
-   "categoria": "PUL",
-   "material": "Oro Laminado",
-   "precio": 50,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/2338ad216398bafcdf6806998895a98c.jpg",
-   "foto2": "fotos/e7fc5f2d936c0f5179c2deac0286ac7a.jpg",
-   "creado": "2026-11-21T20:33:19.675Z",
    "disponible": true
   },
   {
