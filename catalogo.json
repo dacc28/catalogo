@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-11-28T14:50:03.905Z",
+ "actualizado": "2026-11-28T15:05:04.501Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -176,7 +176,7 @@
    "categoria": "ARE",
    "material": "Acero Inoxidable",
    "precio": 55,
-   "etiqueta": "Últimas piezas",
+   "etiqueta": "En Tendencia",
    "notas": "",
    "foto": "fotos/a5debac664f188ea1a64b42f06beb857.jpg",
    "creado": "2026-10-19T01:50:35.213Z",
@@ -188,7 +188,7 @@
    "categoria": "ARE",
    "material": "Acero Inoxidable",
    "precio": 35,
-   "etiqueta": "Últimas piezas",
+   "etiqueta": "En Tendencia",
    "notas": "",
    "foto": "fotos/5fd8dbbbc4f34a1ef0209b8ca511ae76.jpg",
    "creado": "2026-10-19T02:09:50.151Z",
@@ -212,7 +212,7 @@
    "categoria": "ARE",
    "material": "Acero Inoxidable",
    "precio": 25,
-   "etiqueta": "Últimas piezas",
+   "etiqueta": "",
    "notas": "",
    "foto": "fotos/d0f74768f08a10e1721efd0f75841208.jpg",
    "creado": "2026-10-20T23:05:34.760Z",
@@ -276,6 +276,18 @@
    "notas": "",
    "foto": "fotos/94d3d63f4edd45d5ab77226af5667dc1.jpg",
    "creado": "2026-10-20T23:11:59.577Z",
+   "disponible": true
+  },
+  {
+   "codigo": "ARE-00031",
+   "nombre": "Aretes Xuping  Elegante Negro",
+   "categoria": "ARE",
+   "material": "Acero Inoxidable",
+   "precio": 25,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/29d8cbc772da1facb51475fced7c262e.jpg",
+   "creado": "2026-10-20T23:12:55.345Z",
    "disponible": true
   },
   {
@@ -1949,6 +1961,18 @@
    "disponible": true
   },
   {
+   "codigo": "PUL-00067",
+   "nombre": "Trio de brazaletes Cartie",
+   "categoria": "PUL",
+   "material": "Acero Inoxidable",
+   "precio": 95,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/35e0636cc92258b35ee5e1206ac0e031.jpg",
+   "creado": "2026-11-18T00:15:46.189Z",
+   "disponible": true
+  },
+  {
    "codigo": "PUL-00068",
    "nombre": "Pulsera Diamantes con Esmeralda",
    "categoria": "PUL",
@@ -2005,7 +2029,7 @@
    "categoria": "PUL",
    "material": "Acero Inoxidable",
    "precio": 50,
-   "etiqueta": "Últimas piezas",
+   "etiqueta": "",
    "notas": "",
    "foto": "fotos/eae0cdc782f79ad67d6372bb77446402.jpg",
    "creado": "2026-11-21T23:16:21.133Z",
