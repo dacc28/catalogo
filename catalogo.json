@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-11-29T21:05:03.209Z",
+ "actualizado": "2026-11-29T21:55:02.291Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -513,7 +513,7 @@
    "categoria": "ARE",
    "material": "Acero Inoxidable",
    "precio": 35,
-   "etiqueta": "",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/949f76ea748996695f32dfc75c9ecaac.jpg",
    "creado": "2026-11-07T20:56:49.776Z",
@@ -604,18 +604,6 @@
    "disponible": true
   },
   {
-   "codigo": "ARE-00079",
-   "nombre": "Aretes mano de fatima",
-   "categoria": "ARE",
-   "material": "Acero Inoxidable",
-   "precio": 35,
-   "etiqueta": "",
-   "notas": "",
-   "foto": "fotos/c18dff5fbd2048f35e297f54337cb8c7.jpg",
-   "creado": "2026-11-07T21:11:38.121Z",
-   "disponible": true
-  },
-  {
    "codigo": "ARE-00080",
    "nombre": "Arracadas Hexágono Rosa",
    "categoria": "ARE",
@@ -700,18 +688,6 @@
    "disponible": true
   },
   {
-   "codigo": "ARE-00089",
-   "nombre": "Aretes Ovalados con Brillo",
-   "categoria": "ARE",
-   "material": "Acero Inoxidable",
-   "precio": 35,
-   "etiqueta": "",
-   "notas": "",
-   "foto": "fotos/32f6c9b7a4232aaedccf51e6a7d4edb8.jpg",
-   "creado": "2026-11-07T21:31:11.009Z",
-   "disponible": true
-  },
-  {
    "codigo": "ARE-00090",
    "nombre": "Aretes Brillitos",
    "categoria": "ARE",
@@ -733,30 +709,6 @@
    "notas": "",
    "foto": "fotos/b314fce6e9cbb187ad84487e72c7b3de.jpg",
    "creado": "2026-11-07T21:36:19.972Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ARE-00092",
-   "nombre": "Huggies colores",
-   "categoria": "ARE",
-   "material": "Acero Inoxidable",
-   "precio": 35,
-   "etiqueta": "",
-   "notas": "",
-   "foto": "fotos/7ae5622a6d06510f553e057a4eea15fc.jpg",
-   "creado": "2026-11-07T21:38:20.759Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ARE-00093",
-   "nombre": "Aretes con Piedra",
-   "categoria": "ARE",
-   "material": "Acero Inoxidable",
-   "precio": 35,
-   "etiqueta": "",
-   "notas": "",
-   "foto": "fotos/6f6da1486e517d9eaae752131b29dc10.jpg",
-   "creado": "2026-11-07T21:39:43.453Z",
    "disponible": true
   },
   {
@@ -805,18 +757,6 @@
    "notas": "",
    "foto": "fotos/d872c201e14c5d3e1d58524aa80cdf5e.jpg",
    "creado": "2026-11-17T20:21:41.345Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ARE-00100",
-   "nombre": "Huggies Corazones",
-   "categoria": "ARE",
-   "material": "Chapa de oRO",
-   "precio": 40,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/242d0a2ba8b21b81161c3465978a2c9d.jpg",
-   "creado": "2026-11-17T20:23:48.666Z",
    "disponible": true
   },
   {
@@ -889,18 +829,6 @@
    "notas": "Cada par te sale en $22.50",
    "foto": "fotos/ec0a4f5cb083f67dab238613054d5383.jpg",
    "creado": "2026-11-21T23:47:35.424Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ARE-00111",
-   "nombre": "Paquete con 6 pares surtidos",
-   "categoria": "ARE",
-   "material": "Chapa De Oro",
-   "precio": 135,
-   "etiqueta": "Últimas piezas",
-   "notas": "Cada par te sale en $22.50!",
-   "foto": "fotos/68be626568f6b1aabff600c285a71977.jpg",
-   "creado": "2026-11-21T23:50:03.003Z",
    "disponible": true
   },
   {
