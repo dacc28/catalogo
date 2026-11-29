@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-11-29T20:35:03.309Z",
+ "actualizado": "2026-11-29T21:05:03.209Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -1548,6 +1548,18 @@
    "notas": "",
    "foto": "fotos/bf011aa2bda51441af33149d4a097684.jpg",
    "creado": "2026-11-17T20:03:04.206Z",
+   "disponible": true
+  },
+  {
+   "codigo": "COL-00061",
+   "nombre": "Collar Tou Rosa",
+   "categoria": "COL",
+   "material": "Acero Inoxidable",
+   "precio": 100,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/346c39e325be4f1b5d738781ad973efc.jpg",
+   "creado": "2026-11-17T20:03:44.344Z",
    "disponible": true
   },
   {
