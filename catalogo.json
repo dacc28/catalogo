@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-11-29T14:00:04.204Z",
+ "actualizado": "2026-11-29T14:15:03.939Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -1936,7 +1936,7 @@
    "categoria": "PUL",
    "material": "Acero Inoxidable",
    "precio": 30,
-   "etiqueta": "Últimas piezas",
+   "etiqueta": "",
    "notas": "",
    "foto": "fotos/7ca344bd66848e1d9392f2013221f5ba.jpg",
    "creado": "2026-10-19T02:12:52.203Z",
@@ -1964,6 +1964,18 @@
    "notas": "",
    "foto": "fotos/fa87673bce4b44879affc2bc8a68a737.jpg",
    "creado": "2026-10-20T18:05:28.659Z",
+   "disponible": true
+  },
+  {
+   "codigo": "PUL-00024",
+   "nombre": "Pulsera Vanc Lila",
+   "categoria": "PUL",
+   "material": "Oro Laminado",
+   "precio": 45,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/b05b838863e4d7590a1649abb7eba6f0.jpg",
+   "creado": "2026-11-01T20:27:54.737Z",
    "disponible": true
   },
   {
@@ -2036,6 +2048,18 @@
    "notas": "",
    "foto": "fotos/163887e8877875adbbde9ef557d323cf.jpg",
    "creado": "2026-11-17T20:01:06.620Z",
+   "disponible": true
+  },
+  {
+   "codigo": "PUL-00049",
+   "nombre": "Pulsera VanC negra",
+   "categoria": "PUL",
+   "material": "Chapa de oRO",
+   "precio": 35,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/549e11630b17060a81c1db76ddb0ce9f.jpg",
+   "creado": "2026-11-17T20:08:33.734Z",
    "disponible": true
   },
   {
