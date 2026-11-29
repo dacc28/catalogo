@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-11-29T06:50:04.057Z",
+ "actualizado": "2026-11-29T13:45:03.434Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -1936,7 +1936,7 @@
    "categoria": "PUL",
    "material": "Acero Inoxidable",
    "precio": 30,
-   "etiqueta": "",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/7ca344bd66848e1d9392f2013221f5ba.jpg",
    "creado": "2026-10-19T02:12:52.203Z",
@@ -1964,18 +1964,6 @@
    "notas": "",
    "foto": "fotos/fa87673bce4b44879affc2bc8a68a737.jpg",
    "creado": "2026-10-20T18:05:28.659Z",
-   "disponible": true
-  },
-  {
-   "codigo": "PUL-00024",
-   "nombre": "Pulsera Vanc Lila",
-   "categoria": "PUL",
-   "material": "Oro Laminado",
-   "precio": 45,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/b05b838863e4d7590a1649abb7eba6f0.jpg",
-   "creado": "2026-11-01T20:27:54.737Z",
    "disponible": true
   },
   {
