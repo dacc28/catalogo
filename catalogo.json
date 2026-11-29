@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-11-28T17:50:04.110Z",
+ "actualizado": "2026-11-29T05:05:07.556Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -998,7 +998,7 @@
    "categoria": "CAD",
    "material": "Oro Laminado",
    "precio": 45,
-   "etiqueta": "",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/df79b1b461917085b407d23480c204f2.jpg",
    "creado": "2026-11-07T20:34:40.117Z",
@@ -1432,18 +1432,6 @@
    "disponible": true
   },
   {
-   "codigo": "DIJ-00014",
-   "nombre": "Dije Flor",
-   "categoria": "DIJ",
-   "material": "Chapa de oro",
-   "precio": 48,
-   "etiqueta": "",
-   "notas": "",
-   "foto": "fotos/2f7dff00f1592ac04da0e9919a1ee4b7.jpg",
-   "creado": "2026-11-17T19:27:48.407Z",
-   "disponible": true
-  },
-  {
    "codigo": "DIJ-00015",
    "nombre": "Dije Virgencita",
    "categoria": "DIJ",
@@ -1465,18 +1453,6 @@
    "notas": "",
    "foto": "fotos/c572af3b2a56f6b79e1f64da4bb02faf.jpg",
    "creado": "2026-11-17T19:50:44.335Z",
-   "disponible": true
-  },
-  {
-   "codigo": "DIJ-00017",
-   "nombre": "Dije Mariposa",
-   "categoria": "DIJ",
-   "material": "Chapa de oro",
-   "precio": 35,
-   "etiqueta": "",
-   "notas": "",
-   "foto": "fotos/4277bfbc5be6c37976eddd47b30173d2.jpg",
-   "creado": "2026-11-17T19:51:51.627Z",
    "disponible": true
   },
   {
@@ -1576,18 +1552,6 @@
    "disponible": true
   },
   {
-   "codigo": "DIJ-00026",
-   "nombre": "Dije flor con verde",
-   "categoria": "DIJ",
-   "material": "Oro Laminado",
-   "precio": 48,
-   "etiqueta": "",
-   "notas": "",
-   "foto": "fotos/a099bd0936d4b98659fde17bdf9248ce.jpg",
-   "creado": "2026-11-18T16:17:06.712Z",
-   "disponible": true
-  },
-  {
    "codigo": "JUE-00001",
    "nombre": "Juego Xuping Flor Naranja",
    "categoria": "JUE",
@@ -1665,7 +1629,7 @@
    "categoria": "JUE",
    "material": "Oro Laminado",
    "precio": 55,
-   "etiqueta": "New in",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/135d4c7e6fabb58aaa67562e7266c98a.jpg",
    "foto2": "fotos/19a6a2facdfc7d9e080dc38e393cdb58.jpg",
@@ -1786,22 +1750,10 @@
    "categoria": "PUL",
    "material": "Chapa de oro",
    "precio": 70,
-   "etiqueta": "Dupe Alert",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/127b8655607b796301e7f8b7d409f72f.jpg",
    "creado": "2026-11-17T18:51:04.356Z",
-   "disponible": true
-  },
-  {
-   "codigo": "PUL-00046",
-   "nombre": "Pulsera Monaco Brillo",
-   "categoria": "PUL",
-   "material": "Chapa de Oro",
-   "precio": 70,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/fc1a5d4c3abde386c557e9826043933a.jpg",
-   "creado": "2026-11-17T18:52:07.933Z",
    "disponible": true
   },
   {
@@ -2245,18 +2197,6 @@
    "notas": "",
    "foto": "fotos/e6ae4c4914250564dbde2c11aea5cfd0.jpg",
    "creado": "2026-11-07T20:58:53.976Z",
-   "disponible": true
-  },
-  {
-   "codigo": "SIM-00002",
-   "nombre": "Simuladores Dobles",
-   "categoria": "SIM",
-   "material": "Acero Inoxidable",
-   "precio": 35,
-   "etiqueta": "",
-   "notas": "",
-   "foto": "fotos/d4aca2005a08e859d1be0ff1845ae4e4.jpg",
-   "creado": "2026-11-07T21:34:39.631Z",
    "disponible": true
   }
  ],
