@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-11-29T21:55:02.291Z",
+ "actualizado": "2026-11-29T22:10:04.282Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -505,18 +505,6 @@
    "notas": "",
    "foto": "fotos/aa12c681bfc9f643b6d69614b3d7bdea.jpg",
    "creado": "2026-11-07T20:55:14.182Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ARE-00069",
-   "nombre": "Aretes Corazón",
-   "categoria": "ARE",
-   "material": "Acero Inoxidable",
-   "precio": 35,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/949f76ea748996695f32dfc75c9ecaac.jpg",
-   "creado": "2026-11-07T20:56:49.776Z",
    "disponible": true
   },
   {
