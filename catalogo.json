@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-11-29T05:05:07.556Z",
+ "actualizado": "2026-11-29T05:20:03.665Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -188,7 +188,7 @@
    "categoria": "ARE",
    "material": "Acero Inoxidable",
    "precio": 35,
-   "etiqueta": "En Tendencia",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/5fd8dbbbc4f34a1ef0209b8ca511ae76.jpg",
    "creado": "2026-10-19T02:09:50.151Z",
@@ -814,7 +814,7 @@
    "categoria": "ARE",
    "material": "Acero Inoxidable",
    "precio": 45,
-   "etiqueta": "Dupe Alert",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/8c8b355566d9a6378846e172d346480e.jpg",
    "foto2": "fotos/9a41407ed6e912f790e82c977e175315.jpg",
@@ -914,7 +914,7 @@
    "categoria": "CAD",
    "material": "Oro laminado",
    "precio": 55,
-   "etiqueta": "",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/35420d576c46aa9fa7def06819d2ff30.jpg",
    "creado": "2026-11-07T20:06:10.353Z",
@@ -962,7 +962,7 @@
    "categoria": "CAD",
    "material": "Oro Laminado",
    "precio": 45,
-   "etiqueta": "",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/8372c67ecd569a63ce367a8462df1bce.jpg",
    "creado": "2026-11-07T20:26:02.349Z",
@@ -986,7 +986,7 @@
    "categoria": "CAD",
    "material": "Oro Laminado",
    "precio": 45,
-   "etiqueta": "",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/d7717972eca12dfd873984ba82b99014.jpg",
    "creado": "2026-11-07T20:28:26.089Z",
@@ -1242,18 +1242,6 @@
    "notas": "",
    "foto": "fotos/08e27f249b39f543211f068bae6a8e10.jpg",
    "creado": "2026-10-21T22:43:28.806Z",
-   "disponible": true
-  },
-  {
-   "codigo": "COL-00059",
-   "nombre": "Collar il",
-   "categoria": "COL",
-   "material": "Acero Inoxidable",
-   "precio": 45,
-   "etiqueta": "Más Vendido",
-   "notas": "",
-   "foto": "fotos/19c5f9d076202ef50c28aebb4e48c068.jpg",
-   "creado": "2026-11-07T21:52:46.750Z",
    "disponible": true
   },
   {
@@ -1609,18 +1597,6 @@
    "notas": "",
    "foto": "fotos/a6786ccd4f2b82597d71774a4345a4e2.jpg",
    "creado": "2026-11-17T19:54:05.562Z",
-   "disponible": true
-  },
-  {
-   "codigo": "JUE-00015",
-   "nombre": "Juego VanC blanca aperlada",
-   "categoria": "JUE",
-   "material": "Acero Inoxidable",
-   "precio": 35,
-   "etiqueta": "Dupe Alert",
-   "notas": "",
-   "foto": "fotos/36ccd1586c030883f59c136f5a3ad729.jpg",
-   "creado": "2026-11-17T19:55:18.796Z",
    "disponible": true
   },
   {
@@ -2010,18 +1986,6 @@
    "notas": "",
    "foto": "fotos/9b2939695dbc33a58fc838a136297cf2.jpg",
    "creado": "2026-11-21T23:18:36.853Z",
-   "disponible": true
-  },
-  {
-   "codigo": "PUL-00080",
-   "nombre": "Esclava Caballero Grecas",
-   "categoria": "PUL",
-   "material": "Acero Inoxidable",
-   "precio": 30,
-   "etiqueta": "",
-   "notas": "",
-   "foto": "fotos/5afb8c2b62c9097823acdecf31717c58.jpg",
-   "creado": "2026-11-21T23:19:53.472Z",
    "disponible": true
   },
   {
