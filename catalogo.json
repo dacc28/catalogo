@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-11-29T05:28:52.946Z",
+ "actualizado": "2026-11-29T05:38:08.888Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -47,7 +47,7 @@
    "p": "ROS"
   }
  ],
- "piezas": 1025,
+ "piezas": 1020,
  "productos": [
   {
    "codigo": "ANI-00002",
@@ -276,18 +276,6 @@
    "notas": "",
    "foto": "fotos/f402e2c9bc25abcd218346c13792b9fd.jpg",
    "creado": "2026-11-27T21:12:18.637Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ANI-00076",
-   "nombre": "Anillo Pera Con Central Rosa Ajustable",
-   "categoria": "ANI",
-   "material": "Oro Laminado",
-   "precio": 40,
-   "etiqueta": "",
-   "notas": "",
-   "foto": "fotos/dce712380d5edcbf75104d8d5cf948fb.jpg",
-   "creado": "2026-11-27T21:15:12.860Z",
    "disponible": true
   },
   {
@@ -2192,18 +2180,6 @@
    "notas": "",
    "foto": "fotos/7e9d61a99614719e0ada6c5b785ebfe9.jpg",
    "creado": "2026-11-18T00:10:45.164Z",
-   "disponible": true
-  },
-  {
-   "codigo": "PUL-00067",
-   "nombre": "Trio de brazaletes Cartie",
-   "categoria": "PUL",
-   "material": "Acero Inoxidable",
-   "precio": 95,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/35e0636cc92258b35ee5e1206ac0e031.jpg",
-   "creado": "2026-11-18T00:15:46.189Z",
    "disponible": true
   },
   {
