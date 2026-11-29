@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-11-29T13:45:03.434Z",
+ "actualizado": "2026-11-29T14:00:04.204Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -2036,18 +2036,6 @@
    "notas": "",
    "foto": "fotos/163887e8877875adbbde9ef557d323cf.jpg",
    "creado": "2026-11-17T20:01:06.620Z",
-   "disponible": true
-  },
-  {
-   "codigo": "PUL-00049",
-   "nombre": "Pulsera VanC negra",
-   "categoria": "PUL",
-   "material": "Chapa de oRO",
-   "precio": 35,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/549e11630b17060a81c1db76ddb0ce9f.jpg",
-   "creado": "2026-11-17T20:08:33.734Z",
    "disponible": true
   },
   {
