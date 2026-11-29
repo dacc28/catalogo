@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-11-29T05:20:13.529Z",
+ "actualizado": "2026-11-29T05:28:52.946Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -47,7 +47,7 @@
    "p": "ROS"
   }
  ],
- "piezas": 1039,
+ "piezas": 1025,
  "productos": [
   {
    "codigo": "ANI-00002",
@@ -316,30 +316,6 @@
    "disponible": true
   },
   {
-   "codigo": "ANI-00080",
-   "nombre": "Anillo Ajustable Plata Aro",
-   "categoria": "ANI",
-   "material": "Chapa De Oro",
-   "precio": 30,
-   "etiqueta": "",
-   "notas": "",
-   "foto": "fotos/03b1765261a804b3d0f76cf88417e584.jpg",
-   "creado": "2026-11-28T21:18:19.003Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ANI-00081",
-   "nombre": "Anillo Ajustable Dorado Aro",
-   "categoria": "ANI",
-   "material": "Chapa De Oro",
-   "precio": 30,
-   "etiqueta": "",
-   "notas": "",
-   "foto": "fotos/b83520a11c51123838adeda3a5bfcf10.jpg",
-   "creado": "2026-11-28T21:19:16.264Z",
-   "disponible": true
-  },
-  {
    "codigo": "ANI-00083",
    "nombre": "Anillos Corazon de colores Ajustables",
    "categoria": "ANI",
@@ -373,18 +349,6 @@
    "notas": "",
    "foto": "fotos/5fd8dbbbc4f34a1ef0209b8ca511ae76.jpg",
    "creado": "2026-10-19T02:09:50.151Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ARE-00021",
-   "nombre": "Aretes Cuadrado",
-   "categoria": "ARE",
-   "material": "Acero Inoxidable",
-   "precio": 25,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/7c9f9c33ff98277287b2b407e8e1ebc4.jpg",
-   "creado": "2026-10-20T17:21:24.337Z",
    "disponible": true
   },
   {
@@ -1015,27 +979,28 @@
    "disponible": true
   },
   {
-   "codigo": "ARE-00122",
-   "nombre": "Arracada mediana con diseño",
-   "categoria": "ARE",
-   "material": "Acero Inoxidable",
-   "precio": 15,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/350e1c7994a79f33b7b56cb4d1be738e.jpg",
-   "creado": "2026-11-24T19:28:06.831Z",
-   "disponible": true
-  },
-  {
    "codigo": "ARE-00123",
    "nombre": "Arracadas con diseño grandes",
    "categoria": "ARE",
    "material": "Acero Inoxidable",
    "precio": 15,
-   "etiqueta": "Últimas piezas",
+   "etiqueta": "",
    "notas": "",
    "foto": "fotos/014c0009feb657410feb3730f0261a9a.jpg",
    "creado": "2026-11-24T19:28:47.262Z",
+   "disponible": true
+  },
+  {
+   "codigo": "ARE-00124",
+   "nombre": "Arracadas con lineas medianas",
+   "categoria": "ARE",
+   "material": "Oro Laminado",
+   "precio": 45,
+   "etiqueta": "",
+   "notas": "",
+   "foto": "fotos/244d7758230333348fd4bd27e3ff4c55.jpg",
+   "foto2": "fotos/1a1a63e5b2fc9347913e9c3d10196b33.jpg",
+   "creado": "2026-11-24T21:03:13.268Z",
    "disponible": true
   },
   {
@@ -1420,7 +1385,7 @@
   {
    "codigo": "CAD-00028",
    "nombre": "Arete Tou Plateado",
-   "categoria": "CAD",
+   "categoria": "ARE",
    "material": "Acero Inoxidable",
    "precio": 50,
    "etiqueta": "",
@@ -1559,18 +1524,6 @@
    "notas": "",
    "foto": "fotos/e520723526255e45d383115a128c0a80.jpg",
    "creado": "2026-10-20T18:55:48.308Z",
-   "disponible": true
-  },
-  {
-   "codigo": "COL-00051",
-   "nombre": "Collar de Chicle Negro Doble",
-   "categoria": "COL",
-   "material": "Yakli",
-   "precio": 80,
-   "etiqueta": "",
-   "notas": "",
-   "foto": "fotos/68b89202ce19c55bfaabb1695fd4ca7c.jpg",
-   "creado": "2026-10-20T18:57:03.088Z",
    "disponible": true
   },
   {
