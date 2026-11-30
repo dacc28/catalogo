@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-11-30T18:20:04.497Z",
+ "actualizado": "2026-11-30T18:35:03.540Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -1843,18 +1843,6 @@
    "notas": "",
    "foto": "fotos/2816ce06ccfb90d85eaa143061ce501c.jpg",
    "creado": "2026-10-20T23:45:49.520Z",
-   "disponible": true
-  },
-  {
-   "codigo": "JUE-00012",
-   "nombre": "Juego Perlas",
-   "categoria": "JUE",
-   "material": "Laminado",
-   "precio": 90,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/4134a8db329b146e555e99c23a8a140b.jpg",
-   "creado": "2026-11-03T20:23:09.385Z",
    "disponible": true
   },
   {
