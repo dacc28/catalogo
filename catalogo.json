@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-11-30T23:40:03.002Z",
+ "actualizado": "2026-11-30T23:55:02.829Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -1129,18 +1129,6 @@
    "disponible": true
   },
   {
-   "codigo": "ARE-00140",
-   "nombre": "Broquel Corazon",
-   "categoria": "ARE",
-   "material": "Acero Inoxidable",
-   "precio": 35,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/13b43464c9a4c8f388a0864e9766c666.jpg",
-   "creado": "2026-11-28T22:13:32.197Z",
-   "disponible": true
-  },
-  {
    "codigo": "ARE-00141",
    "nombre": "Aretes Turquesa",
    "categoria": "ARE",
@@ -1171,7 +1159,7 @@
    "categoria": "ARE",
    "material": "Acero Inoxidable",
    "precio": 35,
-   "etiqueta": "Más Vendido",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/7cb87382c2ba28e07090bbc9e7e86cf9.jpg",
    "foto2": "fotos/81c0ab92a084f76efc9a5f336da1ff9b.jpg",
