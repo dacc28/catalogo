@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-11-30T20:25:03.590Z",
+ "actualizado": "2026-11-30T20:40:03.018Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -2195,18 +2195,6 @@
    "notas": "",
    "foto": "fotos/9b2939695dbc33a58fc838a136297cf2.jpg",
    "creado": "2026-11-21T23:18:36.853Z",
-   "disponible": true
-  },
-  {
-   "codigo": "PUL-00081",
-   "nombre": "Pulsera caballero de caucho",
-   "categoria": "PUL",
-   "material": "Acero Inoxidable",
-   "precio": 25,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/3f0828abbec6e3f289e69ca446669f84.jpg",
-   "creado": "2026-11-21T23:21:39.919Z",
    "disponible": true
   },
   {
