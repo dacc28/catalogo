@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-11-30T14:45:05.219Z",
+ "actualizado": "2026-11-30T16:30:03.673Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -657,7 +657,7 @@
    "categoria": "ARE",
    "material": "acer",
    "precio": 35,
-   "etiqueta": "",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/aeba3752d5389413558d608b62627df8.jpg",
    "creado": "2026-11-07T21:17:52.684Z",
@@ -1272,18 +1272,6 @@
    "notas": "",
    "foto": "fotos/cbb13247c0a53f341d38b6b0d4cec126.jpg",
    "creado": "2026-11-07T20:27:31.336Z",
-   "disponible": true
-  },
-  {
-   "codigo": "CAD-00016",
-   "nombre": "Cadena Barbada 45cm",
-   "categoria": "CAD",
-   "material": "Oro Laminado",
-   "precio": 45,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/d7717972eca12dfd873984ba82b99014.jpg",
-   "creado": "2026-11-07T20:28:26.089Z",
    "disponible": true
   },
   {
@@ -2546,7 +2534,7 @@
    "categoria": "PUL",
    "material": "Acero Inoxidable",
    "precio": 90,
-   "etiqueta": "",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/cae510c86dadbe2645bf5cfe09cb7450.jpg",
    "creado": "2026-11-27T21:52:36.708Z",
