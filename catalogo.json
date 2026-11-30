@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-11-30T17:50:03.625Z",
+ "actualizado": "2026-11-30T18:05:03.868Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -1371,18 +1371,6 @@
    "disponible": true
   },
   {
-   "codigo": "COL-00002",
-   "nombre": "Collar de Piedra Natural Clara",
-   "categoria": "COL",
-   "material": "Acero Inoxidable",
-   "precio": 35,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/4f6a1fe22fe13f1e6b63f38d7effb3b8.jpg",
-   "creado": "2026-10-19T00:55:53.709Z",
-   "disponible": true
-  },
-  {
    "codigo": "COL-00003",
    "nombre": "Collar de Piedra Natural Oscura",
    "categoria": "COL",
@@ -1726,6 +1714,18 @@
    "disponible": true
   },
   {
+   "codigo": "DIJ-00018",
+   "nombre": "Dije Corazon con Virgen",
+   "categoria": "DIJ",
+   "material": "oro laminado",
+   "precio": 30,
+   "etiqueta": "",
+   "notas": "",
+   "foto": "fotos/be87e1b2a91c3309451cc8ccf114619f.jpg",
+   "creado": "2026-11-17T23:37:53.898Z",
+   "disponible": true
+  },
+  {
    "codigo": "DIJ-00019",
    "nombre": "Dije Virgen Ovalado",
    "categoria": "DIJ",
@@ -1936,7 +1936,7 @@
    "categoria": "PUL",
    "material": "Acero Inoxidable",
    "precio": 30,
-   "etiqueta": "",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/fa87673bce4b44879affc2bc8a68a737.jpg",
    "creado": "2026-10-20T18:05:28.659Z",
@@ -2024,18 +2024,6 @@
    "notas": "",
    "foto": "fotos/163887e8877875adbbde9ef557d323cf.jpg",
    "creado": "2026-11-17T20:01:06.620Z",
-   "disponible": true
-  },
-  {
-   "codigo": "PUL-00049",
-   "nombre": "Pulsera VanC negra",
-   "categoria": "PUL",
-   "material": "Chapa de oRO",
-   "precio": 35,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/549e11630b17060a81c1db76ddb0ce9f.jpg",
-   "creado": "2026-11-17T20:08:33.734Z",
    "disponible": true
   },
   {
@@ -2144,19 +2132,6 @@
    "notas": "",
    "foto": "fotos/0dfe552cb26104cd3ab0d1e3faa0740a.jpg",
    "creado": "2026-11-21T20:23:35.486Z",
-   "disponible": true
-  },
-  {
-   "codigo": "PUL-00069",
-   "nombre": "Pulsera Diamantes Rosa",
-   "categoria": "PUL",
-   "material": "Oro Laminado",
-   "precio": 50,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/2338ad216398bafcdf6806998895a98c.jpg",
-   "foto2": "fotos/e7fc5f2d936c0f5179c2deac0286ac7a.jpg",
-   "creado": "2026-11-21T20:33:19.675Z",
    "disponible": true
   },
   {
