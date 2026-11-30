@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-11-30T04:45:03.485Z",
+ "actualizado": "2026-11-30T05:00:03.747Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -1687,18 +1687,6 @@
    "notas": "",
    "foto": "fotos/72e1d37213ea81fbf7e417ea53e654c7.jpg",
    "creado": "2026-11-17T19:16:49.068Z",
-   "disponible": true
-  },
-  {
-   "codigo": "DIJ-00010",
-   "nombre": "relicario cruz",
-   "categoria": "DIJ",
-   "material": "Chapa de oro",
-   "precio": 35,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/b32e4aec2e61714505e2c01a8775cec2.jpg",
-   "creado": "2026-11-17T19:17:39.879Z",
    "disponible": true
   },
   {
