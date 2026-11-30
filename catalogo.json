@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-11-30T16:30:03.673Z",
+ "actualizado": "2026-11-30T16:45:03.671Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -224,7 +224,7 @@
    "categoria": "ANI",
    "material": "Oro Laminado",
    "precio": 35,
-   "etiqueta": "",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/a2452db38a6b13fabe62406b49d71215.jpg",
    "creado": "2026-11-27T21:06:59.126Z",
@@ -2144,18 +2144,6 @@
    "notas": "",
    "foto": "fotos/a1d0ed08814058e0051c5d6bc8ef9f73.jpg",
    "creado": "2026-11-17T23:54:00.408Z",
-   "disponible": true
-  },
-  {
-   "codigo": "PUL-00059",
-   "nombre": "Trio de pulseras Tou",
-   "categoria": "PUL",
-   "material": "Acero Inoxidable",
-   "precio": 95,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/29484e188f3851c0c0c2efe184c0fbf8.jpg",
-   "creado": "2026-11-17T23:59:31.676Z",
    "disponible": true
   },
   {
