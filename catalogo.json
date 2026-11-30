@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-11-30T19:55:05.055Z",
+ "actualizado": "2026-11-30T20:10:04.047Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -176,7 +176,7 @@
    "categoria": "ANI",
    "material": "Oro Laminado",
    "precio": 35,
-   "etiqueta": "",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/ae983ea86b16bddcfa06284edeba6799.jpg",
    "creado": "2026-11-27T20:57:32.726Z",
@@ -200,7 +200,7 @@
    "categoria": "ANI",
    "material": "Oro Laminado",
    "precio": 40,
-   "etiqueta": "",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/532f9370bfc2b7dd3a4c374ad4b629e6.jpg",
    "creado": "2026-11-27T21:02:48.257Z",
@@ -2020,7 +2020,7 @@
    "categoria": "PUL",
    "material": "",
    "precio": 35,
-   "etiqueta": "Dupe Alert",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/148243256640db80b114e7f73e5e9b2f.jpg",
    "creado": "2026-11-17T20:10:35.492Z",
@@ -2195,19 +2195,6 @@
    "notas": "",
    "foto": "fotos/e989ff65498ffc433573b07676a35cc9.jpg",
    "creado": "2026-11-21T23:24:31.112Z",
-   "disponible": true
-  },
-  {
-   "codigo": "PUL-00083",
-   "nombre": "Pulsera de Caucho con cruz",
-   "categoria": "PUL",
-   "material": "Acero Inoxidable",
-   "precio": 25,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/ec66c41d8364dd6120b2232d34c8ec2f.jpg",
-   "foto2": "fotos/ad08ace82451575d7e0221c42657a990.jpg",
-   "creado": "2026-11-21T23:25:59.322Z",
    "disponible": true
   },
   {
