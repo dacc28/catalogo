@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-11-30T20:10:04.047Z",
+ "actualizado": "2026-11-30T20:25:03.590Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -176,7 +176,7 @@
    "categoria": "ANI",
    "material": "Oro Laminado",
    "precio": 35,
-   "etiqueta": "Últimas piezas",
+   "etiqueta": "",
    "notas": "",
    "foto": "fotos/ae983ea86b16bddcfa06284edeba6799.jpg",
    "creado": "2026-11-27T20:57:32.726Z",
@@ -200,7 +200,7 @@
    "categoria": "ANI",
    "material": "Oro Laminado",
    "precio": 40,
-   "etiqueta": "Últimas piezas",
+   "etiqueta": "",
    "notas": "",
    "foto": "fotos/532f9370bfc2b7dd3a4c374ad4b629e6.jpg",
    "creado": "2026-11-27T21:02:48.257Z",
@@ -1991,6 +1991,18 @@
    "disponible": true
   },
   {
+   "codigo": "PUL-00045",
+   "nombre": "Pulsera Monaco Lisadu",
+   "categoria": "PUL",
+   "material": "Chapa de oro",
+   "precio": 70,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/127b8655607b796301e7f8b7d409f72f.jpg",
+   "creado": "2026-11-17T18:51:04.356Z",
+   "disponible": true
+  },
+  {
    "codigo": "PUL-00047",
    "nombre": "Pulsera Rigida Oro Florentino",
    "categoria": "PUL",
@@ -2096,6 +2108,18 @@
    "notas": "",
    "foto": "fotos/3292f4e86620647a30767a4e5215b025.jpg",
    "creado": "2026-11-17T23:47:17.305Z",
+   "disponible": true
+  },
+  {
+   "codigo": "PUL-00058",
+   "nombre": "Brazalete Cartier con Rayas y Brillo Plateado",
+   "categoria": "PUL",
+   "material": "Acero Inoxidable",
+   "precio": 50,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/a1d0ed08814058e0051c5d6bc8ef9f73.jpg",
+   "creado": "2026-11-17T23:54:00.408Z",
    "disponible": true
   },
   {
