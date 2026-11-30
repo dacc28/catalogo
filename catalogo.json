@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-11-30T23:10:03.229Z",
+ "actualizado": "2026-11-30T23:25:03.147Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -1097,7 +1097,7 @@
    "categoria": "ARE",
    "material": "Acero Inoxidable",
    "precio": 35,
-   "etiqueta": "",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/428e3d520f44ec2c4fd4362f71a0ed58.jpg",
    "creado": "2026-11-28T22:11:56.995Z",
