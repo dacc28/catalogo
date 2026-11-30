@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-11-30T05:00:03.747Z",
+ "actualizado": "2026-11-30T05:15:02.401Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -1448,7 +1448,7 @@
    "categoria": "COL",
    "material": "Yakli",
    "precio": 60,
-   "etiqueta": "Últimas piezas",
+   "etiqueta": "Más Vendido",
    "notas": "",
    "foto": "fotos/18177cbdd1e1807fde3e8028d590f257.jpg",
    "creado": "2026-10-20T16:31:38.009Z",
@@ -1488,6 +1488,18 @@
    "notas": "",
    "foto": "fotos/e621b2c4dfcc2e386ed18fe6423408f6.jpg",
    "creado": "2026-10-20T18:53:46.055Z",
+   "disponible": true
+  },
+  {
+   "codigo": "COL-00049",
+   "nombre": "Collar de Chicle Bicolor blanco con azul",
+   "categoria": "COL",
+   "material": "Yakli",
+   "precio": 45,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/1b64aa612442fcca56d89b8b027ecbe2.jpg",
+   "creado": "2026-10-20T18:55:11.991Z",
    "disponible": true
   },
   {
@@ -1687,6 +1699,18 @@
    "notas": "",
    "foto": "fotos/72e1d37213ea81fbf7e417ea53e654c7.jpg",
    "creado": "2026-11-17T19:16:49.068Z",
+   "disponible": true
+  },
+  {
+   "codigo": "DIJ-00010",
+   "nombre": "relicario cruz",
+   "categoria": "DIJ",
+   "material": "Chapa de oro",
+   "precio": 35,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/b32e4aec2e61714505e2c01a8775cec2.jpg",
+   "creado": "2026-11-17T19:17:39.879Z",
    "disponible": true
   },
   {
@@ -1943,6 +1967,18 @@
    "disponible": true
   },
   {
+   "codigo": "PUL-00024",
+   "nombre": "Pulsera Vanc Lila",
+   "categoria": "PUL",
+   "material": "Oro Laminado",
+   "precio": 45,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/b05b838863e4d7590a1649abb7eba6f0.jpg",
+   "creado": "2026-11-01T20:27:54.737Z",
+   "disponible": true
+  },
+  {
    "codigo": "PUL-00029",
    "nombre": "Brazalete Ajustable Craqueleado",
    "categoria": "PUL",
@@ -2012,6 +2048,18 @@
    "notas": "",
    "foto": "fotos/163887e8877875adbbde9ef557d323cf.jpg",
    "creado": "2026-11-17T20:01:06.620Z",
+   "disponible": true
+  },
+  {
+   "codigo": "PUL-00049",
+   "nombre": "Pulsera VanC negra",
+   "categoria": "PUL",
+   "material": "Chapa de oRO",
+   "precio": 35,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/549e11630b17060a81c1db76ddb0ce9f.jpg",
+   "creado": "2026-11-17T20:08:33.734Z",
    "disponible": true
   },
   {
