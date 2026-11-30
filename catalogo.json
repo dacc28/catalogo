@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-11-30T22:05:02.711Z",
+ "actualizado": "2026-11-30T22:35:02.970Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -2108,6 +2108,18 @@
    "notas": "",
    "foto": "fotos/3292f4e86620647a30767a4e5215b025.jpg",
    "creado": "2026-11-17T23:47:17.305Z",
+   "disponible": true
+  },
+  {
+   "codigo": "PUL-00058",
+   "nombre": "Brazalete Cartier con Rayas y Brillo Plateado",
+   "categoria": "PUL",
+   "material": "Acero Inoxidable",
+   "precio": 50,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/a1d0ed08814058e0051c5d6bc8ef9f73.jpg",
+   "creado": "2026-11-17T23:54:00.408Z",
    "disponible": true
   },
   {
