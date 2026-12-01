@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-01T18:40:04.347Z",
+ "actualizado": "2026-12-01T18:55:03.959Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -370,7 +370,7 @@
    "categoria": "ARE",
    "material": "Acero Inoxidable",
    "precio": 25,
-   "etiqueta": "Últimas piezas",
+   "etiqueta": "",
    "notas": "",
    "foto": "fotos/d0f74768f08a10e1721efd0f75841208.jpg",
    "creado": "2026-10-20T23:05:34.760Z",
@@ -490,7 +490,7 @@
    "categoria": "ARE",
    "material": "Acero Inoxidable",
    "precio": 25,
-   "etiqueta": "Últimas piezas",
+   "etiqueta": "",
    "notas": "",
    "foto": "fotos/3381139ec490a66319471e67b736bc37.jpg",
    "creado": "2026-10-20T23:34:00.795Z",
@@ -598,7 +598,7 @@
    "categoria": "ARE",
    "material": "Acero Inoxidable",
    "precio": 35,
-   "etiqueta": "Últimas piezas",
+   "etiqueta": "",
    "notas": "",
    "foto": "fotos/a27f24ebc077f44e7ee24db996fd91b0.jpg",
    "creado": "2026-11-07T21:07:16.006Z",
@@ -646,7 +646,7 @@
    "categoria": "ARE",
    "material": "cero",
    "precio": 35,
-   "etiqueta": "Últimas piezas",
+   "etiqueta": "",
    "notas": "",
    "foto": "fotos/10471cdc49b5e2380b46b3706fe7be98.jpg",
    "creado": "2026-11-07T21:13:21.343Z",
@@ -814,7 +814,7 @@
    "categoria": "ARE",
    "material": "Acero Inoxidable",
    "precio": 35,
-   "etiqueta": "Últimas piezas",
+   "etiqueta": "Dupe Alert",
    "notas": "",
    "foto": "fotos/b89334e15ce3f3ba67bb195bccf35827.jpg",
    "creado": "2026-11-07T21:46:00.691Z",
@@ -1847,6 +1847,18 @@
    "disponible": true
   },
   {
+   "codigo": "JUE-00004",
+   "nombre": "Juego Xuping Flor Negra",
+   "categoria": "JUE",
+   "material": "Acero Inoxidable",
+   "precio": 40,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/1b3aae853f9cbd3bcb6b295e165a19a7.jpg",
+   "creado": "2026-10-20T23:45:10.703Z",
+   "disponible": true
+  },
+  {
    "codigo": "JUE-00005",
    "nombre": "Juego Xuping Flor Blanca",
    "categoria": "JUE",
@@ -1883,12 +1895,24 @@
    "disponible": true
   },
   {
+   "codigo": "PUL-00003",
+   "nombre": "Pulsera de Ojitos de Colores",
+   "categoria": "PUL",
+   "material": "Acero Inoxidable",
+   "precio": 30,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/3132e4ab1cb208237724fa73ea06a177.jpg",
+   "creado": "2026-10-19T01:49:15.049Z",
+   "disponible": true
+  },
+  {
    "codigo": "PUL-00005",
    "nombre": "Pulsera de Ojitos Rojos",
    "categoria": "PUL",
    "material": "Acero Inoxidable",
    "precio": 30,
-   "etiqueta": "Últimas piezas",
+   "etiqueta": "",
    "notas": "",
    "foto": "fotos/7ca344bd66848e1d9392f2013221f5ba.jpg",
    "creado": "2026-10-19T02:12:52.203Z",
