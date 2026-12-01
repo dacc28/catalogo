@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-01T18:25:03.194Z",
+ "actualizado": "2026-12-01T18:40:04.347Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -134,6 +134,19 @@
    "disponible": true
   },
   {
+   "codigo": "ANI-00047",
+   "nombre": "Anillo Pera Acostado Dorado Ajustable",
+   "categoria": "ANI",
+   "material": "Oro Laminado",
+   "precio": 40,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/2fabd4769560ba479cedfc80d75dcbf1.jpg",
+   "foto2": "fotos/18fd708736d033aa31c6c37708ffecce.jpg",
+   "creado": "2026-11-21T22:01:39.239Z",
+   "disponible": true
+  },
+  {
    "codigo": "ANI-00053",
    "nombre": "Anillo Doble con Pera Ajustable",
    "categoria": "ANI",
@@ -143,6 +156,18 @@
    "notas": "",
    "foto": "fotos/ef3a67ca92dbe969f5281a2194df3bdf.jpg",
    "creado": "2026-11-21T22:10:23.355Z",
+   "disponible": true
+  },
+  {
+   "codigo": "ANI-00057",
+   "nombre": "Anillo Piedras Ajustable",
+   "categoria": "ANI",
+   "material": "Oro Laminado",
+   "precio": 35,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/943cbdac858a21919634890e1148b4a4.jpg",
+   "creado": "2026-11-21T22:17:54.357Z",
    "disponible": true
   },
   {
@@ -681,7 +706,7 @@
    "categoria": "ARE",
    "material": "Acero Inoxidable",
    "precio": 35,
-   "etiqueta": "Últimas piezas",
+   "etiqueta": "En Tendencia",
    "notas": "",
    "foto": "fotos/dc5b9637b2a393f35f6f44c166c4faea.jpg",
    "creado": "2026-11-07T21:22:26.865Z",
@@ -1121,7 +1146,7 @@
    "categoria": "ARE",
    "material": "Acero Inoxidable",
    "precio": 35,
-   "etiqueta": "Últimas piezas",
+   "etiqueta": "Dupe Alert",
    "notas": "",
    "foto": "fotos/048c650f0b9d19a15832f284840edfff.jpg",
    "foto2": "fotos/5492481109f87e24ae2de8c6e183cfaa.jpg",
@@ -1743,7 +1768,7 @@
    "categoria": "DIJ",
    "material": "Oro Laminado",
    "precio": 30,
-   "etiqueta": "Últimas piezas",
+   "etiqueta": "En Tendencia",
    "notas": "",
    "foto": "fotos/cf68fe9bb3d55697c658d235e6dddaf1.jpg",
    "creado": "2026-11-17T23:40:24.976Z",
@@ -2158,6 +2183,18 @@
    "notas": "",
    "foto": "fotos/e989ff65498ffc433573b07676a35cc9.jpg",
    "creado": "2026-11-21T23:24:31.112Z",
+   "disponible": true
+  },
+  {
+   "codigo": "PUL-00086",
+   "nombre": "Pulsera Fancy Diamonds",
+   "categoria": "PUL",
+   "material": "",
+   "precio": 70,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/dae96b2ebaf38c69b409501754cec7bb.jpg",
+   "creado": "2026-11-24T18:50:55.767Z",
    "disponible": true
   },
   {
