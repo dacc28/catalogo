@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-01T23:05:03.085Z",
+ "actualizado": "2026-12-01T23:20:05.952Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -159,18 +159,6 @@
    "disponible": true
   },
   {
-   "codigo": "ANI-00057",
-   "nombre": "Anillo Piedras Ajustable",
-   "categoria": "ANI",
-   "material": "Oro Laminado",
-   "precio": 35,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/943cbdac858a21919634890e1148b4a4.jpg",
-   "creado": "2026-11-21T22:17:54.357Z",
-   "disponible": true
-  },
-  {
    "codigo": "ANI-00059",
    "nombre": "Anillo Giratorio Mariposa Ajustable",
    "categoria": "ANI",
@@ -273,7 +261,7 @@
    "categoria": "ANI",
    "material": "Oro Laminado",
    "precio": 35,
-   "etiqueta": "",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/368b33905174c156a84532547f0e5fe3.jpg",
    "creado": "2026-11-27T21:10:22.917Z",
@@ -422,18 +410,6 @@
    "notas": "",
    "foto": "fotos/94d3d63f4edd45d5ab77226af5667dc1.jpg",
    "creado": "2026-10-20T23:11:59.577Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ARE-00031",
-   "nombre": "Aretes Xuping  Elegante Negro",
-   "categoria": "ARE",
-   "material": "Acero Inoxidable",
-   "precio": 25,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/29d8cbc772da1facb51475fced7c262e.jpg",
-   "creado": "2026-10-20T23:12:55.345Z",
    "disponible": true
   },
   {
