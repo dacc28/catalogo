@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-11-30T23:55:02.829Z",
+ "actualizado": "2026-12-01T00:20:03.180Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -849,7 +849,7 @@
    "categoria": "ARE",
    "material": "Oro Laminado",
    "precio": 45,
-   "etiqueta": "",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/0bd00a0abbf880b01d3ad3ede940df27.jpg",
    "creado": "2026-11-21T21:50:47.883Z",
@@ -939,18 +939,6 @@
    "foto": "fotos/2e3fa8b9b21c667b87fdd0c4a407a8e1.jpg",
    "foto2": "fotos/ceab2112819b2a780b7ab8db7827175d.jpg",
    "creado": "2026-11-24T18:34:22.135Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ARE-00118",
-   "nombre": "Broqueles Swaro Diamante",
-   "categoria": "ARE",
-   "material": "Oro Laminado",
-   "precio": 35,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/44c4feb94c0d47bf30f4cf40d9c068a2.jpg",
-   "creado": "2026-11-24T18:47:21.555Z",
    "disponible": true
   },
   {
@@ -1939,18 +1927,6 @@
    "notas": "",
    "foto": "fotos/4fdf1902b77d64794e90065717cc685d.jpg",
    "creado": "2026-11-01T20:57:30.191Z",
-   "disponible": true
-  },
-  {
-   "codigo": "PUL-00032",
-   "nombre": "Brazalete 3 Hilos",
-   "categoria": "PUL",
-   "material": "Oro Laminado",
-   "precio": 70,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/e7354c88519a669d52b6b178469b1f4e.jpg",
-   "creado": "2026-11-01T21:06:01.761Z",
    "disponible": true
   },
   {
