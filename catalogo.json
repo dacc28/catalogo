@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-02T20:25:03.496Z",
+ "actualizado": "2026-12-02T20:40:03.269Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -443,7 +443,7 @@
    "categoria": "ARE",
    "material": "Acero Inoxidable",
    "precio": 55,
-   "etiqueta": "En Tendencia",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/a5debac664f188ea1a64b42f06beb857.jpg",
    "creado": "2026-10-19T01:50:35.213Z",
@@ -587,7 +587,7 @@
    "categoria": "ARE",
    "material": "Acero Inoxidable",
    "precio": 25,
-   "etiqueta": "",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/3381139ec490a66319471e67b736bc37.jpg",
    "creado": "2026-10-20T23:34:00.795Z",
@@ -743,7 +743,7 @@
    "categoria": "ARE",
    "material": "cero",
    "precio": 35,
-   "etiqueta": "",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/10471cdc49b5e2380b46b3706fe7be98.jpg",
    "creado": "2026-11-07T21:13:21.343Z",
@@ -1182,7 +1182,7 @@
    "categoria": "ARE",
    "material": "Acero Inoxidable",
    "precio": 40,
-   "etiqueta": "",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/4db7997fca77a3e1739ff373cca23482.jpg",
    "creado": "2026-11-27T22:33:49.297Z",
@@ -1249,19 +1249,6 @@
    "foto": "fotos/49b348d9364129aba56a524ea1094dcc.jpg",
    "foto2": "fotos/c95ed99aa16eeffdfcea7f2bf53477a5.jpg",
    "creado": "2026-11-28T22:14:59.205Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ARE-00143",
-   "nombre": "Aretes Chunky Perla",
-   "categoria": "ARE",
-   "material": "Acero Inoxidable",
-   "precio": 35,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/7cb87382c2ba28e07090bbc9e7e86cf9.jpg",
-   "foto2": "fotos/81c0ab92a084f76efc9a5f336da1ff9b.jpg",
-   "creado": "2026-11-28T22:15:33.872Z",
    "disponible": true
   },
   {
