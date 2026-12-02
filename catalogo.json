@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-02T20:10:04.407Z",
+ "actualizado": "2026-12-02T20:25:03.496Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -930,18 +930,6 @@
    "disponible": true
   },
   {
-   "codigo": "ARE-00100",
-   "nombre": "Huggies Corazones",
-   "categoria": "ARE",
-   "material": "Chapa de oRO",
-   "precio": 40,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/242d0a2ba8b21b81161c3465978a2c9d.jpg",
-   "creado": "2026-11-17T20:23:48.666Z",
-   "disponible": true
-  },
-  {
    "codigo": "ARE-00102",
    "nombre": "Anillo Cartie plata Talla7",
    "categoria": "ANI",
@@ -1664,6 +1652,18 @@
    "disponible": true
   },
   {
+   "codigo": "CAD-00017",
+   "nombre": "Cadena espejo punto y coma 60cm",
+   "categoria": "CAD",
+   "material": "Oro Laminado",
+   "precio": 45,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/df79b1b461917085b407d23480c204f2.jpg",
+   "creado": "2026-11-07T20:34:40.117Z",
+   "disponible": true
+  },
+  {
    "codigo": "CAD-00019",
    "nombre": "Cadena Brillosa 45cm",
    "categoria": "CAD",
@@ -1673,6 +1673,18 @@
    "notas": "",
    "foto": "fotos/8ae10d1dc231a454531c8d914a6d1b82.jpg",
    "creado": "2026-11-07T20:37:01.164Z",
+   "disponible": true
+  },
+  {
+   "codigo": "CAD-00020",
+   "nombre": "Cadena Barbada Mini 45cm",
+   "categoria": "CAD",
+   "material": "Oro Laminado",
+   "precio": 40,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/054361c2c5e97d2c21d8b4a675e14573.jpg",
+   "creado": "2026-11-07T20:38:34.240Z",
    "disponible": true
   },
   {
@@ -2579,7 +2591,7 @@
    "categoria": "PUL",
    "material": "Oro Laminado",
    "precio": 75,
-   "etiqueta": "Últimas piezas",
+   "etiqueta": "New in",
    "notas": "",
    "foto": "fotos/25957caa0773ea114908fde3253ff26d.jpg",
    "creado": "2026-11-17T19:58:22.171Z",
