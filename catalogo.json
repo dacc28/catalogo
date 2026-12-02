@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-02T02:00:05.198Z",
+ "actualizado": "2026-12-02T02:15:02.966Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -581,6 +581,18 @@
    "disponible": true
   },
   {
+   "codigo": "ARE-00073",
+   "nombre": "Arete Espiral",
+   "categoria": "ARE",
+   "material": "Acero Inoxidable",
+   "precio": 35,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/607445a6c6b9e74e4120c0911ea4009b.jpg",
+   "creado": "2026-11-07T21:06:19.973Z",
+   "disponible": true
+  },
+  {
    "codigo": "ARE-00074",
    "nombre": "Arracadas Con Zirconia",
    "categoria": "ARE",
@@ -818,6 +830,18 @@
    "notas": "",
    "foto": "fotos/d872c201e14c5d3e1d58524aa80cdf5e.jpg",
    "creado": "2026-11-17T20:21:41.345Z",
+   "disponible": true
+  },
+  {
+   "codigo": "ARE-00100",
+   "nombre": "Huggies Corazones",
+   "categoria": "ARE",
+   "material": "Chapa de oRO",
+   "precio": 40,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/242d0a2ba8b21b81161c3465978a2c9d.jpg",
+   "creado": "2026-11-17T20:23:48.666Z",
    "disponible": true
   },
   {
