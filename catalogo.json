@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-02T19:55:03.033Z",
+ "actualizado": "2026-12-02T20:10:04.407Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -467,7 +467,7 @@
    "categoria": "ARE",
    "material": "Acero Inoxidable",
    "precio": 25,
-   "etiqueta": "Últimas piezas",
+   "etiqueta": "",
    "notas": "",
    "foto": "fotos/d0f74768f08a10e1721efd0f75841208.jpg",
    "creado": "2026-10-20T23:05:34.760Z",
@@ -1664,18 +1664,6 @@
    "disponible": true
   },
   {
-   "codigo": "CAD-00017",
-   "nombre": "Cadena espejo punto y coma 60cm",
-   "categoria": "CAD",
-   "material": "Oro Laminado",
-   "precio": 45,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/df79b1b461917085b407d23480c204f2.jpg",
-   "creado": "2026-11-07T20:34:40.117Z",
-   "disponible": true
-  },
-  {
    "codigo": "CAD-00019",
    "nombre": "Cadena Brillosa 45cm",
    "categoria": "CAD",
@@ -1685,18 +1673,6 @@
    "notas": "",
    "foto": "fotos/8ae10d1dc231a454531c8d914a6d1b82.jpg",
    "creado": "2026-11-07T20:37:01.164Z",
-   "disponible": true
-  },
-  {
-   "codigo": "CAD-00020",
-   "nombre": "Cadena Barbada Mini 45cm",
-   "categoria": "CAD",
-   "material": "Oro Laminado",
-   "precio": 40,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/054361c2c5e97d2c21d8b4a675e14573.jpg",
-   "creado": "2026-11-07T20:38:34.240Z",
    "disponible": true
   },
   {
@@ -2603,7 +2579,7 @@
    "categoria": "PUL",
    "material": "Oro Laminado",
    "precio": 75,
-   "etiqueta": "New in",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/25957caa0773ea114908fde3253ff26d.jpg",
    "creado": "2026-11-17T19:58:22.171Z",
