@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-02T18:10:04.241Z",
+ "actualizado": "2026-12-02T18:45:04.297Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -2222,6 +2222,18 @@
    "notas": "",
    "foto": "fotos/070f58e8e7ead1ef6d4eda55b71ca3c8.jpg",
    "creado": "2026-11-21T20:05:42.578Z",
+   "disponible": true
+  },
+  {
+   "codigo": "DIJ-00028",
+   "nombre": "Dije Brillante Plateado Xuping",
+   "categoria": "DIJ",
+   "material": "Oro Laminado",
+   "precio": 45,
+   "etiqueta": "",
+   "notas": "",
+   "foto": "fotos/fe25fd0b253406280a91aa569c67fdbd.jpg",
+   "creado": "2026-11-21T20:07:26.204Z",
    "disponible": true
   },
   {
