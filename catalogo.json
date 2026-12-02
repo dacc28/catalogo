@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-02T17:55:03.494Z",
+ "actualizado": "2026-12-02T18:10:04.241Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -774,6 +774,18 @@
    "disponible": true
   },
   {
+   "codigo": "ARE-00085",
+   "nombre": "Aretes Corazon con Moño",
+   "categoria": "ARE",
+   "material": "acer",
+   "precio": 35,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/aeba3752d5389413558d608b62627df8.jpg",
+   "creado": "2026-11-07T21:17:52.684Z",
+   "disponible": true
+  },
+  {
    "codigo": "ARE-00086",
    "nombre": "Aretes Moño",
    "categoria": "ARE",
@@ -1182,7 +1194,7 @@
    "categoria": "ARE",
    "material": "Acero Inoxidable",
    "precio": 40,
-   "etiqueta": "Últimas piezas",
+   "etiqueta": "",
    "notas": "",
    "foto": "fotos/4db7997fca77a3e1739ff373cca23482.jpg",
    "creado": "2026-11-27T22:33:49.297Z",
