@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-02T16:25:02.837Z",
+ "actualizado": "2026-12-02T16:40:03.645Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -443,10 +443,22 @@
    "categoria": "ARE",
    "material": "Acero Inoxidable",
    "precio": 55,
-   "etiqueta": "Últimas piezas",
+   "etiqueta": "En Tendencia",
    "notas": "",
    "foto": "fotos/a5debac664f188ea1a64b42f06beb857.jpg",
    "creado": "2026-10-19T01:50:35.213Z",
+   "disponible": true
+  },
+  {
+   "codigo": "ARE-00013",
+   "nombre": "Arracadas Bicolor",
+   "categoria": "ARE",
+   "material": "Acero Inoxidable",
+   "precio": 35,
+   "etiqueta": "En Tendencia",
+   "notas": "",
+   "foto": "fotos/5fd8dbbbc4f34a1ef0209b8ca511ae76.jpg",
+   "creado": "2026-10-19T02:09:50.151Z",
    "disponible": true
   },
   {
@@ -519,6 +531,18 @@
    "notas": "",
    "foto": "fotos/94d3d63f4edd45d5ab77226af5667dc1.jpg",
    "creado": "2026-10-20T23:11:59.577Z",
+   "disponible": true
+  },
+  {
+   "codigo": "ARE-00031",
+   "nombre": "Aretes Xuping  Elegante Negro",
+   "categoria": "ARE",
+   "material": "Acero Inoxidable",
+   "precio": 25,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/29d8cbc772da1facb51475fced7c262e.jpg",
+   "creado": "2026-10-20T23:12:55.345Z",
    "disponible": true
   },
   {
@@ -651,6 +675,18 @@
    "notas": "",
    "foto": "fotos/9a4bf4a6aebc5191c7c57df2a79acfa1.jpg",
    "creado": "2026-11-07T21:05:28.204Z",
+   "disponible": true
+  },
+  {
+   "codigo": "ARE-00073",
+   "nombre": "Arete Espiral",
+   "categoria": "ARE",
+   "material": "Acero Inoxidable",
+   "precio": 35,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/607445a6c6b9e74e4120c0911ea4009b.jpg",
+   "creado": "2026-11-07T21:06:19.973Z",
    "disponible": true
   },
   {
@@ -851,7 +887,7 @@
    "categoria": "ARE",
    "material": "Acero Inoxidable",
    "precio": 35,
-   "etiqueta": "Últimas piezas",
+   "etiqueta": "",
    "notas": "",
    "foto": "fotos/70d30cbc064b5a2e2cbb1562fe64b3cc.jpg",
    "creado": "2026-11-07T21:41:09.711Z",
@@ -1225,6 +1261,19 @@
    "foto": "fotos/49b348d9364129aba56a524ea1094dcc.jpg",
    "foto2": "fotos/c95ed99aa16eeffdfcea7f2bf53477a5.jpg",
    "creado": "2026-11-28T22:14:59.205Z",
+   "disponible": true
+  },
+  {
+   "codigo": "ARE-00143",
+   "nombre": "Aretes Chunky Perla",
+   "categoria": "ARE",
+   "material": "Acero Inoxidable",
+   "precio": 35,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/7cb87382c2ba28e07090bbc9e7e86cf9.jpg",
+   "foto2": "fotos/81c0ab92a084f76efc9a5f336da1ff9b.jpg",
+   "creado": "2026-11-28T22:15:33.872Z",
    "disponible": true
   },
   {
@@ -2501,6 +2550,30 @@
    "disponible": true
   },
   {
+   "codigo": "PUL-00032",
+   "nombre": "Brazalete 3 Hilos",
+   "categoria": "PUL",
+   "material": "Oro Laminado",
+   "precio": 70,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/e7354c88519a669d52b6b178469b1f4e.jpg",
+   "creado": "2026-11-01T21:06:01.761Z",
+   "disponible": true
+  },
+  {
+   "codigo": "PUL-00044",
+   "nombre": "Brazalete Liso",
+   "categoria": "PUL",
+   "material": "Oro Laminado",
+   "precio": 45,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/32e70fdbc1d022eeae8eb1bd1fa2c997.jpg",
+   "creado": "2026-11-01T21:26:29.927Z",
+   "disponible": true
+  },
+  {
    "codigo": "PUL-00045",
    "nombre": "Pulsera Monaco Lisadu",
    "categoria": "PUL",
@@ -2926,6 +2999,18 @@
    "notas": "",
    "foto": "fotos/c977fb5619dade99643a464de01e146f.jpg",
    "creado": "2026-11-27T21:31:04.828Z",
+   "disponible": true
+  },
+  {
+   "codigo": "PUL-00107",
+   "nombre": "Semanario Bolitas",
+   "categoria": "PUL",
+   "material": "Acero Inoxidable",
+   "precio": 90,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/beb2becdbb1577d481710b9160a591d4.jpg",
+   "creado": "2026-11-27T21:48:36.293Z",
    "disponible": true
   },
   {
