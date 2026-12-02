@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-02T16:10:04.459Z",
+ "actualizado": "2026-12-02T16:25:02.837Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -2501,30 +2501,6 @@
    "disponible": true
   },
   {
-   "codigo": "PUL-00032",
-   "nombre": "Brazalete 3 Hilos",
-   "categoria": "PUL",
-   "material": "Oro Laminado",
-   "precio": 70,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/e7354c88519a669d52b6b178469b1f4e.jpg",
-   "creado": "2026-11-01T21:06:01.761Z",
-   "disponible": true
-  },
-  {
-   "codigo": "PUL-00044",
-   "nombre": "Brazalete Liso",
-   "categoria": "PUL",
-   "material": "Oro Laminado",
-   "precio": 45,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/32e70fdbc1d022eeae8eb1bd1fa2c997.jpg",
-   "creado": "2026-11-01T21:26:29.927Z",
-   "disponible": true
-  },
-  {
    "codigo": "PUL-00045",
    "nombre": "Pulsera Monaco Lisadu",
    "categoria": "PUL",
@@ -2950,18 +2926,6 @@
    "notas": "",
    "foto": "fotos/c977fb5619dade99643a464de01e146f.jpg",
    "creado": "2026-11-27T21:31:04.828Z",
-   "disponible": true
-  },
-  {
-   "codigo": "PUL-00107",
-   "nombre": "Semanario Bolitas",
-   "categoria": "PUL",
-   "material": "Acero Inoxidable",
-   "precio": 90,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/beb2becdbb1577d481710b9160a591d4.jpg",
-   "creado": "2026-11-27T21:48:36.293Z",
    "disponible": true
   },
   {
