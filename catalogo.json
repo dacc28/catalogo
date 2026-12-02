@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-02T22:25:03.219Z",
+ "actualizado": "2026-12-02T22:40:04.144Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -131,19 +131,6 @@
    "notas": "",
    "foto": "fotos/04ec6feb2cf2bfbfcf1f7abb5779cf92.jpg",
    "creado": "2026-11-18T20:57:07.772Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ANI-00047",
-   "nombre": "Anillo Pera Acostado Dorado Ajustable",
-   "categoria": "ANI",
-   "material": "Oro Laminado",
-   "precio": 40,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/2fabd4769560ba479cedfc80d75dcbf1.jpg",
-   "foto2": "fotos/18fd708736d033aa31c6c37708ffecce.jpg",
-   "creado": "2026-11-21T22:01:39.239Z",
    "disponible": true
   },
   {
@@ -455,7 +442,7 @@
    "categoria": "ARE",
    "material": "Acero Inoxidable",
    "precio": 35,
-   "etiqueta": "En Tendencia",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/5fd8dbbbc4f34a1ef0209b8ca511ae76.jpg",
    "creado": "2026-10-19T02:09:50.151Z",
@@ -774,18 +761,6 @@
    "disponible": true
   },
   {
-   "codigo": "ARE-00085",
-   "nombre": "Aretes Corazon con Moño",
-   "categoria": "ARE",
-   "material": "acer",
-   "precio": 35,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/aeba3752d5389413558d608b62627df8.jpg",
-   "creado": "2026-11-07T21:17:52.684Z",
-   "disponible": true
-  },
-  {
    "codigo": "ARE-00086",
    "nombre": "Aretes Moño",
    "categoria": "ARE",
@@ -927,18 +902,6 @@
    "notas": "",
    "foto": "fotos/d872c201e14c5d3e1d58524aa80cdf5e.jpg",
    "creado": "2026-11-17T20:21:41.345Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ARE-00100",
-   "nombre": "Huggies Corazones",
-   "categoria": "ARE",
-   "material": "Chapa de oRO",
-   "precio": 40,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/242d0a2ba8b21b81161c3465978a2c9d.jpg",
-   "creado": "2026-11-17T20:23:48.666Z",
    "disponible": true
   },
   {
@@ -1930,18 +1893,6 @@
    "disponible": true
   },
   {
-   "codigo": "COL-00060",
-   "nombre": "Cadena Piedras de colores",
-   "categoria": "COL",
-   "material": "Acero Inoxidable",
-   "precio": 100,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/bf011aa2bda51441af33149d4a097684.jpg",
-   "creado": "2026-11-17T20:03:04.206Z",
-   "disponible": true
-  },
-  {
    "codigo": "COL-00063",
    "nombre": "Collar colgante piedras pasteles",
    "categoria": "COL",
@@ -2538,18 +2489,6 @@
    "disponible": true
   },
   {
-   "codigo": "PUL-00024",
-   "nombre": "Pulsera Vanc Lila",
-   "categoria": "PUL",
-   "material": "Oro Laminado",
-   "precio": 45,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/b05b838863e4d7590a1649abb7eba6f0.jpg",
-   "creado": "2026-11-01T20:27:54.737Z",
-   "disponible": true
-  },
-  {
    "codigo": "PUL-00029",
    "nombre": "Brazalete Ajustable Craqueleado",
    "categoria": "PUL",
@@ -2761,7 +2700,7 @@
    "categoria": "PUL",
    "material": "Acero Inoxidable",
    "precio": 50,
-   "etiqueta": "",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/eae0cdc782f79ad67d6372bb77446402.jpg",
    "creado": "2026-11-21T23:16:21.133Z",
