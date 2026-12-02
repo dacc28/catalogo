@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-02T17:10:04.546Z",
+ "actualizado": "2026-12-02T17:25:03.481Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -131,19 +131,6 @@
    "notas": "",
    "foto": "fotos/04ec6feb2cf2bfbfcf1f7abb5779cf92.jpg",
    "creado": "2026-11-18T20:57:07.772Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ANI-00047",
-   "nombre": "Anillo Pera Acostado Dorado Ajustable",
-   "categoria": "ANI",
-   "material": "Oro Laminado",
-   "precio": 40,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/2fabd4769560ba479cedfc80d75dcbf1.jpg",
-   "foto2": "fotos/18fd708736d033aa31c6c37708ffecce.jpg",
-   "creado": "2026-11-21T22:01:39.239Z",
    "disponible": true
   },
   {
@@ -450,18 +437,6 @@
    "disponible": true
   },
   {
-   "codigo": "ARE-00013",
-   "nombre": "Arracadas Bicolor",
-   "categoria": "ARE",
-   "material": "Acero Inoxidable",
-   "precio": 35,
-   "etiqueta": "En Tendencia",
-   "notas": "",
-   "foto": "fotos/5fd8dbbbc4f34a1ef0209b8ca511ae76.jpg",
-   "creado": "2026-10-19T02:09:50.151Z",
-   "disponible": true
-  },
-  {
    "codigo": "ARE-00022",
    "nombre": "Aretes Xuping  triangulo blanco",
    "categoria": "ARE",
@@ -483,18 +458,6 @@
    "notas": "",
    "foto": "fotos/2efc4e38768544719976c06b59927940.jpg",
    "creado": "2026-10-20T23:08:48.845Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ARE-00027",
-   "nombre": "Aretes Xuping Café",
-   "categoria": "ARE",
-   "material": "Acero Inoxidable",
-   "precio": 35,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/85bd536aa161445d5c5caa4ae22d6b8d.jpg",
-   "creado": "2026-10-20T23:09:32.970Z",
    "disponible": true
   },
   {
@@ -527,22 +490,10 @@
    "categoria": "ARE",
    "material": "Acero Inoxidable",
    "precio": 35,
-   "etiqueta": "",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/94d3d63f4edd45d5ab77226af5667dc1.jpg",
    "creado": "2026-10-20T23:11:59.577Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ARE-00031",
-   "nombre": "Aretes Xuping  Elegante Negro",
-   "categoria": "ARE",
-   "material": "Acero Inoxidable",
-   "precio": 25,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/29d8cbc772da1facb51475fced7c262e.jpg",
-   "creado": "2026-10-20T23:12:55.345Z",
    "disponible": true
   },
   {
@@ -675,18 +626,6 @@
    "notas": "",
    "foto": "fotos/9a4bf4a6aebc5191c7c57df2a79acfa1.jpg",
    "creado": "2026-11-07T21:05:28.204Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ARE-00073",
-   "nombre": "Arete Espiral",
-   "categoria": "ARE",
-   "material": "Acero Inoxidable",
-   "precio": 35,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/607445a6c6b9e74e4120c0911ea4009b.jpg",
-   "creado": "2026-11-07T21:06:19.973Z",
    "disponible": true
   },
   {
@@ -927,18 +866,6 @@
    "notas": "",
    "foto": "fotos/d872c201e14c5d3e1d58524aa80cdf5e.jpg",
    "creado": "2026-11-17T20:21:41.345Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ARE-00100",
-   "nombre": "Huggies Corazones",
-   "categoria": "ARE",
-   "material": "Chapa de oRO",
-   "precio": 40,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/242d0a2ba8b21b81161c3465978a2c9d.jpg",
-   "creado": "2026-11-17T20:23:48.666Z",
    "disponible": true
   },
   {
@@ -1261,19 +1188,6 @@
    "foto": "fotos/49b348d9364129aba56a524ea1094dcc.jpg",
    "foto2": "fotos/c95ed99aa16eeffdfcea7f2bf53477a5.jpg",
    "creado": "2026-11-28T22:14:59.205Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ARE-00143",
-   "nombre": "Aretes Chunky Perla",
-   "categoria": "ARE",
-   "material": "Acero Inoxidable",
-   "precio": 35,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/7cb87382c2ba28e07090bbc9e7e86cf9.jpg",
-   "foto2": "fotos/81c0ab92a084f76efc9a5f336da1ff9b.jpg",
-   "creado": "2026-11-28T22:15:33.872Z",
    "disponible": true
   },
   {
@@ -2547,30 +2461,6 @@
    "notas": "",
    "foto": "fotos/4fdf1902b77d64794e90065717cc685d.jpg",
    "creado": "2026-11-01T20:57:30.191Z",
-   "disponible": true
-  },
-  {
-   "codigo": "PUL-00032",
-   "nombre": "Brazalete 3 Hilos",
-   "categoria": "PUL",
-   "material": "Oro Laminado",
-   "precio": 70,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/e7354c88519a669d52b6b178469b1f4e.jpg",
-   "creado": "2026-11-01T21:06:01.761Z",
-   "disponible": true
-  },
-  {
-   "codigo": "PUL-00044",
-   "nombre": "Brazalete Liso",
-   "categoria": "PUL",
-   "material": "Oro Laminado",
-   "precio": 45,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/32e70fdbc1d022eeae8eb1bd1fa2c997.jpg",
-   "creado": "2026-11-01T21:26:29.927Z",
    "disponible": true
   },
   {
