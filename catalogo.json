@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-02T01:45:03.169Z",
+ "actualizado": "2026-12-02T02:00:05.198Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -943,18 +943,6 @@
    "disponible": true
   },
   {
-   "codigo": "ARE-00118",
-   "nombre": "Broqueles Swaro Diamante",
-   "categoria": "ARE",
-   "material": "Oro Laminado",
-   "precio": 35,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/44c4feb94c0d47bf30f4cf40d9c068a2.jpg",
-   "creado": "2026-11-24T18:47:21.555Z",
-   "disponible": true
-  },
-  {
    "codigo": "ARE-00119",
    "nombre": "Paquete Duo Bvlgari - Dos pares (dorado y plateado)",
    "categoria": "ARE",
@@ -1551,18 +1539,6 @@
    "notas": "",
    "foto": "fotos/bf011aa2bda51441af33149d4a097684.jpg",
    "creado": "2026-11-17T20:03:04.206Z",
-   "disponible": true
-  },
-  {
-   "codigo": "COL-00061",
-   "nombre": "Collar Tou Rosa",
-   "categoria": "COL",
-   "material": "Acero Inoxidable",
-   "precio": 100,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/346c39e325be4f1b5d738781ad973efc.jpg",
-   "creado": "2026-11-17T20:03:44.344Z",
    "disponible": true
   },
   {
