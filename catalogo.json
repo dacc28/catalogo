@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-02T20:40:03.269Z",
+ "actualizado": "2026-12-02T20:55:03.459Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -486,18 +486,6 @@
    "disponible": true
   },
   {
-   "codigo": "ARE-00027",
-   "nombre": "Aretes Xuping Café",
-   "categoria": "ARE",
-   "material": "Acero Inoxidable",
-   "precio": 35,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/85bd536aa161445d5c5caa4ae22d6b8d.jpg",
-   "creado": "2026-10-20T23:09:32.970Z",
-   "disponible": true
-  },
-  {
    "codigo": "ARE-00028",
    "nombre": "Aretes Xuping Marmoleados",
    "categoria": "ARE",
@@ -599,7 +587,7 @@
    "categoria": "ARE",
    "material": "Acero Inoxidable",
    "precio": 25,
-   "etiqueta": "",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/69ef185dce151cb9e3596ac3a7b4c7a3.jpg",
    "creado": "2026-10-20T23:34:37.725Z",
@@ -743,7 +731,7 @@
    "categoria": "ARE",
    "material": "cero",
    "precio": 35,
-   "etiqueta": "Últimas piezas",
+   "etiqueta": "",
    "notas": "",
    "foto": "fotos/10471cdc49b5e2380b46b3706fe7be98.jpg",
    "creado": "2026-11-07T21:13:21.343Z",
@@ -927,6 +915,18 @@
    "notas": "",
    "foto": "fotos/d872c201e14c5d3e1d58524aa80cdf5e.jpg",
    "creado": "2026-11-17T20:21:41.345Z",
+   "disponible": true
+  },
+  {
+   "codigo": "ARE-00100",
+   "nombre": "Huggies Corazones",
+   "categoria": "ARE",
+   "material": "Chapa de oRO",
+   "precio": 40,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/242d0a2ba8b21b81161c3465978a2c9d.jpg",
+   "creado": "2026-11-17T20:23:48.666Z",
    "disponible": true
   },
   {
@@ -1182,7 +1182,7 @@
    "categoria": "ARE",
    "material": "Acero Inoxidable",
    "precio": 40,
-   "etiqueta": "Últimas piezas",
+   "etiqueta": "",
    "notas": "",
    "foto": "fotos/4db7997fca77a3e1739ff373cca23482.jpg",
    "creado": "2026-11-27T22:33:49.297Z",
@@ -1249,6 +1249,19 @@
    "foto": "fotos/49b348d9364129aba56a524ea1094dcc.jpg",
    "foto2": "fotos/c95ed99aa16eeffdfcea7f2bf53477a5.jpg",
    "creado": "2026-11-28T22:14:59.205Z",
+   "disponible": true
+  },
+  {
+   "codigo": "ARE-00143",
+   "nombre": "Aretes Chunky Perla",
+   "categoria": "ARE",
+   "material": "Acero Inoxidable",
+   "precio": 35,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/7cb87382c2ba28e07090bbc9e7e86cf9.jpg",
+   "foto2": "fotos/81c0ab92a084f76efc9a5f336da1ff9b.jpg",
+   "creado": "2026-11-28T22:15:33.872Z",
    "disponible": true
   },
   {
@@ -2482,7 +2495,7 @@
    "categoria": "PUL",
    "material": "Acero Inoxidable",
    "precio": 30,
-   "etiqueta": "",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/7ca344bd66848e1d9392f2013221f5ba.jpg",
    "creado": "2026-10-19T02:12:52.203Z",
@@ -2578,7 +2591,7 @@
    "categoria": "PUL",
    "material": "Oro Laminado",
    "precio": 75,
-   "etiqueta": "New in",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/25957caa0773ea114908fde3253ff26d.jpg",
    "creado": "2026-11-17T19:58:22.171Z",
@@ -2590,7 +2603,7 @@
    "categoria": "PUL",
    "material": "Oro Laminado",
    "precio": 100,
-   "etiqueta": "En Tendencia",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/163887e8877875adbbde9ef557d323cf.jpg",
    "creado": "2026-11-17T20:01:06.620Z",
@@ -2736,7 +2749,7 @@
    "categoria": "PUL",
    "material": "Acero Inoxidable",
    "precio": 50,
-   "etiqueta": "",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/eae0cdc782f79ad67d6372bb77446402.jpg",
    "creado": "2026-11-21T23:16:21.133Z",
@@ -2958,7 +2971,7 @@
    "categoria": "PUL",
    "material": "",
    "precio": 45,
-   "etiqueta": "",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/313c87b6e9cfc5a6e03117220849119a.jpg",
    "creado": "2026-11-27T21:29:00.997Z",
