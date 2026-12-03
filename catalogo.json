@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-03T19:25:05.134Z",
+ "actualizado": "2026-12-03T20:25:03.564Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -1587,18 +1587,6 @@
    "notas": "",
    "foto": "fotos/cbb13247c0a53f341d38b6b0d4cec126.jpg",
    "creado": "2026-11-07T20:27:31.336Z",
-   "disponible": true
-  },
-  {
-   "codigo": "CAD-00017",
-   "nombre": "Cadena espejo punto y coma 60cm",
-   "categoria": "CAD",
-   "material": "Oro Laminado",
-   "precio": 45,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/df79b1b461917085b407d23480c204f2.jpg",
-   "creado": "2026-11-07T20:34:40.117Z",
    "disponible": true
   },
   {
