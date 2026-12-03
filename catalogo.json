@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-03T18:45:04.994Z",
+ "actualizado": "2026-12-03T19:10:03.544Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -831,18 +831,6 @@
    "notas": "",
    "foto": "fotos/fe2d664c7e8521f46978b91a6ee496f4.jpg",
    "creado": "2026-11-07T21:33:01.553Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ARE-00091",
-   "nombre": "Aretes Cherry",
-   "categoria": "ARE",
-   "material": "Acero Inoxidable",
-   "precio": 35,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/b314fce6e9cbb187ad84487e72c7b3de.jpg",
-   "creado": "2026-11-07T21:36:19.972Z",
    "disponible": true
   },
   {
