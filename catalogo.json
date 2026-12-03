@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-03T15:45:03.829Z",
+ "actualizado": "2026-12-03T16:10:04.900Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -443,7 +443,7 @@
    "categoria": "ARE",
    "material": "Acero Inoxidable",
    "precio": 55,
-   "etiqueta": "En Tendencia",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/a5debac664f188ea1a64b42f06beb857.jpg",
    "creado": "2026-10-19T01:50:35.213Z",
@@ -455,7 +455,7 @@
    "categoria": "ARE",
    "material": "Acero Inoxidable",
    "precio": 35,
-   "etiqueta": "En Tendencia",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/5fd8dbbbc4f34a1ef0209b8ca511ae76.jpg",
    "creado": "2026-10-19T02:09:50.151Z",
@@ -1491,18 +1491,6 @@
    "notas": "",
    "foto": "fotos/63df1b80d974f36d4ae0954090a07340.jpg",
    "creado": "2026-12-02T00:26:33.570Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ARE-00169",
-   "nombre": "Aretes de Fiesta Tornasol",
-   "categoria": "ARE",
-   "material": "Acero Inoxidable",
-   "precio": 35,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/fee6a22fdd6343a666af727703dbeec6.jpg",
-   "creado": "2026-12-02T00:27:16.165Z",
    "disponible": true
   },
   {
@@ -2592,18 +2580,6 @@
    "notas": "",
    "foto": "fotos/3292f4e86620647a30767a4e5215b025.jpg",
    "creado": "2026-11-17T23:47:17.305Z",
-   "disponible": true
-  },
-  {
-   "codigo": "PUL-00058",
-   "nombre": "Brazalete Cartier con Rayas y Brillo Plateado",
-   "categoria": "PUL",
-   "material": "Acero Inoxidable",
-   "precio": 50,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/a1d0ed08814058e0051c5d6bc8ef9f73.jpg",
-   "creado": "2026-11-17T23:54:00.408Z",
    "disponible": true
   },
   {
