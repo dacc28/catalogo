@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-03T17:25:03.852Z",
+ "actualizado": "2026-12-03T17:40:04.640Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -292,18 +292,6 @@
    "disponible": true
   },
   {
-   "codigo": "ANI-00073",
-   "nombre": "Churumbela Completa Dorada Ajustable",
-   "categoria": "ANI",
-   "material": "Oro Laminado",
-   "precio": 35,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/f402e2c9bc25abcd218346c13792b9fd.jpg",
-   "creado": "2026-11-27T21:12:18.637Z",
-   "disponible": true
-  },
-  {
    "codigo": "ANI-00078",
    "nombre": "Anillo Doble Dorado Ajustable",
    "categoria": "ANI",
@@ -455,7 +443,7 @@
    "categoria": "ARE",
    "material": "Acero Inoxidable",
    "precio": 35,
-   "etiqueta": "En Tendencia",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/5fd8dbbbc4f34a1ef0209b8ca511ae76.jpg",
    "creado": "2026-10-19T02:09:50.151Z",
@@ -587,7 +575,7 @@
    "categoria": "ARE",
    "material": "Acero Inoxidable",
    "precio": 25,
-   "etiqueta": "",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/69ef185dce151cb9e3596ac3a7b4c7a3.jpg",
    "creado": "2026-10-20T23:34:37.725Z",
@@ -1398,18 +1386,6 @@
    "disponible": true
   },
   {
-   "codigo": "ARE-00161",
-   "nombre": "Aretes Canasta Plata Lisa",
-   "categoria": "ARE",
-   "material": "Acero Inoxidable",
-   "precio": 35,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/2fc19343b868d077d88bbd407712b60c.jpg",
-   "creado": "2026-12-02T00:19:41.040Z",
-   "disponible": true
-  },
-  {
    "codigo": "ARE-00162",
    "nombre": "Huggies Corazon Azul",
    "categoria": "ARE",
@@ -1491,18 +1467,6 @@
    "notas": "",
    "foto": "fotos/63df1b80d974f36d4ae0954090a07340.jpg",
    "creado": "2026-12-02T00:26:33.570Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ARE-00169",
-   "nombre": "Aretes de Fiesta Tornasol",
-   "categoria": "ARE",
-   "material": "Acero Inoxidable",
-   "precio": 35,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/fee6a22fdd6343a666af727703dbeec6.jpg",
-   "creado": "2026-12-02T00:27:16.165Z",
    "disponible": true
   },
   {
@@ -2484,18 +2448,6 @@
    "notas": "",
    "foto": "fotos/163887e8877875adbbde9ef557d323cf.jpg",
    "creado": "2026-11-17T20:01:06.620Z",
-   "disponible": true
-  },
-  {
-   "codigo": "PUL-00050",
-   "nombre": "Pulsera VanC Blanca",
-   "categoria": "PUL",
-   "material": "",
-   "precio": 35,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/148243256640db80b114e7f73e5e9b2f.jpg",
-   "creado": "2026-11-17T20:10:35.492Z",
    "disponible": true
   },
   {
