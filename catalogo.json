@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-03T18:25:03.954Z",
+ "actualizado": "2026-12-03T18:45:04.994Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -731,7 +731,7 @@
    "categoria": "ARE",
    "material": "cero",
    "precio": 35,
-   "etiqueta": "Últimas piezas",
+   "etiqueta": "",
    "notas": "",
    "foto": "fotos/10471cdc49b5e2380b46b3706fe7be98.jpg",
    "creado": "2026-11-07T21:13:21.343Z",
@@ -891,6 +891,18 @@
    "notas": "",
    "foto": "fotos/db00969dca4979a4371ccc2acc536be3.jpg",
    "creado": "2026-11-07T21:43:50.581Z",
+   "disponible": true
+  },
+  {
+   "codigo": "ARE-00096",
+   "nombre": "Trio de Arracadas Tiff",
+   "categoria": "ARE",
+   "material": "Acero Inoxidable",
+   "precio": 35,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/b89334e15ce3f3ba67bb195bccf35827.jpg",
+   "creado": "2026-11-07T21:46:00.691Z",
    "disponible": true
   },
   {
@@ -1827,18 +1839,6 @@
    "notas": "",
    "foto": "fotos/08e27f249b39f543211f068bae6a8e10.jpg",
    "creado": "2026-10-21T22:43:28.806Z",
-   "disponible": true
-  },
-  {
-   "codigo": "COL-00060",
-   "nombre": "Cadena Piedras de colores",
-   "categoria": "COL",
-   "material": "Acero Inoxidable",
-   "precio": 100,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/bf011aa2bda51441af33149d4a097684.jpg",
-   "creado": "2026-11-17T20:03:04.206Z",
    "disponible": true
   },
   {
@@ -2823,7 +2823,7 @@
    "categoria": "PUL",
    "material": "",
    "precio": 45,
-   "etiqueta": "Últimas piezas",
+   "etiqueta": "",
    "notas": "",
    "foto": "fotos/313c87b6e9cfc5a6e03117220849119a.jpg",
    "creado": "2026-11-27T21:29:00.997Z",
