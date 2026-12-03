@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-03T20:25:03.564Z",
+ "actualizado": "2026-12-03T20:40:04.624Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -1602,18 +1602,6 @@
    "disponible": true
   },
   {
-   "codigo": "CAD-00020",
-   "nombre": "Cadena Barbada Mini 45cm",
-   "categoria": "CAD",
-   "material": "Oro Laminado",
-   "precio": 40,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/054361c2c5e97d2c21d8b4a675e14573.jpg",
-   "creado": "2026-11-07T20:38:34.240Z",
-   "disponible": true
-  },
-  {
    "codigo": "CAD-00021",
    "nombre": "Cadena Torzal Brillosa 45cm",
    "categoria": "CAD",
@@ -2443,7 +2431,7 @@
    "categoria": "PUL",
    "material": "Oro Laminado",
    "precio": 100,
-   "etiqueta": "En Tendencia",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/163887e8877875adbbde9ef557d323cf.jpg",
    "creado": "2026-11-17T20:01:06.620Z",
