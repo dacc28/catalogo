@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-02T23:10:04.023Z",
+ "actualizado": "2026-12-03T03:55:03.612Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -2030,6 +2030,18 @@
    "foto": "fotos/3af04be0fcfcce71e55e8f54f3b7e0c4.jpg",
    "foto2": "fotos/b890a482f621e02e1dc68228dc4704f9.jpg",
    "creado": "2026-11-24T18:49:13.889Z",
+   "disponible": true
+  },
+  {
+   "codigo": "COL-00082",
+   "nombre": "Corbatin perla",
+   "categoria": "COL",
+   "material": "Acero Inoxidable",
+   "precio": 45,
+   "etiqueta": "New in",
+   "notas": "",
+   "foto": "fotos/7927922c0d7fad4e8152e4910088446a.jpg",
+   "creado": "2026-11-25T19:07:58.454Z",
    "disponible": true
   },
   {
