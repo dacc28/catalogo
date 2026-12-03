@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-03T21:15:03.107Z",
+ "actualizado": "2026-12-03T21:30:05.047Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -273,7 +273,7 @@
    "categoria": "ANI",
    "material": "Oro Laminado",
    "precio": 35,
-   "etiqueta": "",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/368b33905174c156a84532547f0e5fe3.jpg",
    "creado": "2026-11-27T21:10:22.917Z",
@@ -666,18 +666,6 @@
    "disponible": true
   },
   {
-   "codigo": "ARE-00073",
-   "nombre": "Arete Espiral",
-   "categoria": "ARE",
-   "material": "Acero Inoxidable",
-   "precio": 35,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/607445a6c6b9e74e4120c0911ea4009b.jpg",
-   "creado": "2026-11-07T21:06:19.973Z",
-   "disponible": true
-  },
-  {
    "codigo": "ARE-00074",
    "nombre": "Arracadas Con Zirconia",
    "categoria": "ARE",
@@ -1037,19 +1025,6 @@
    "foto": "fotos/2e3fa8b9b21c667b87fdd0c4a407a8e1.jpg",
    "foto2": "fotos/ceab2112819b2a780b7ab8db7827175d.jpg",
    "creado": "2026-11-24T18:34:22.135Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ARE-00119",
-   "nombre": "Paquete Duo Bvlgari - Dos pares (dorado y plateado)",
-   "categoria": "ARE",
-   "material": "Acero Inoxidable",
-   "precio": 45,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/8c8b355566d9a6378846e172d346480e.jpg",
-   "foto2": "fotos/9a41407ed6e912f790e82c977e175315.jpg",
-   "creado": "2026-11-24T19:08:59.729Z",
    "disponible": true
   },
   {
@@ -2414,18 +2389,6 @@
    "disponible": true
   },
   {
-   "codigo": "PUL-00032",
-   "nombre": "Brazalete 3 Hilos",
-   "categoria": "PUL",
-   "material": "Oro Laminado",
-   "precio": 70,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/e7354c88519a669d52b6b178469b1f4e.jpg",
-   "creado": "2026-11-01T21:06:01.761Z",
-   "disponible": true
-  },
-  {
    "codigo": "PUL-00045",
    "nombre": "Pulsera Monaco Lisadu",
    "categoria": "PUL",
@@ -3044,18 +3007,6 @@
    "notas": "",
    "foto": "fotos/88d24f042972ddb131f20a9614905e4b.jpg",
    "creado": "2026-12-02T01:09:53.461Z",
-   "disponible": true
-  },
-  {
-   "codigo": "PUL-00124",
-   "nombre": "Pulsera Bolitas Virgencita",
-   "categoria": "PUL",
-   "material": "Oro Laminado",
-   "precio": 60,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/3efa9d9d07b29a276c84c8311e61bb44.jpg",
-   "creado": "2026-12-02T01:10:29.605Z",
    "disponible": true
   },
   {
