@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-03T20:40:04.624Z",
+ "actualizado": "2026-12-03T20:55:03.570Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -906,18 +906,6 @@
    "disponible": true
   },
   {
-   "codigo": "ARE-00100",
-   "nombre": "Huggies Corazones",
-   "categoria": "ARE",
-   "material": "Chapa de oRO",
-   "precio": 40,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/242d0a2ba8b21b81161c3465978a2c9d.jpg",
-   "creado": "2026-11-17T20:23:48.666Z",
-   "disponible": true
-  },
-  {
    "codigo": "ARE-00102",
    "nombre": "Anillo Cartie plata Talla7",
    "categoria": "ANI",
@@ -1040,19 +1028,6 @@
    "disponible": true
   },
   {
-   "codigo": "ARE-00119",
-   "nombre": "Paquete Duo Bvlgari - Dos pares (dorado y plateado)",
-   "categoria": "ARE",
-   "material": "Acero Inoxidable",
-   "precio": 45,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/8c8b355566d9a6378846e172d346480e.jpg",
-   "foto2": "fotos/9a41407ed6e912f790e82c977e175315.jpg",
-   "creado": "2026-11-24T19:08:59.729Z",
-   "disponible": true
-  },
-  {
    "codigo": "ARE-00121",
    "nombre": "Arracadas lisas medianas",
    "categoria": "ARE",
@@ -1162,18 +1137,6 @@
    "notas": "",
    "foto": "fotos/547a82e007eb0eaf106b03d98029b02c.jpg",
    "creado": "2026-11-27T21:42:31.627Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ARE-00136",
-   "nombre": "Arete Tou Dorado",
-   "categoria": "ARE",
-   "material": "Acero Inoxidable",
-   "precio": 40,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/4db7997fca77a3e1739ff373cca23482.jpg",
-   "creado": "2026-11-27T22:33:49.297Z",
    "disponible": true
   },
   {
@@ -1414,7 +1377,7 @@
    "categoria": "ARE",
    "material": "Oro Laminado",
    "precio": 35,
-   "etiqueta": "",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/005195765d8c0c6d5bad4673fb34e717.jpg",
    "creado": "2026-12-02T00:22:51.630Z",
@@ -1462,7 +1425,7 @@
    "categoria": "ARE",
    "material": "Acero Inoxidable",
    "precio": 35,
-   "etiqueta": "",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/63df1b80d974f36d4ae0954090a07340.jpg",
    "creado": "2026-12-02T00:26:33.570Z",
@@ -1590,6 +1553,18 @@
    "disponible": true
   },
   {
+   "codigo": "CAD-00017",
+   "nombre": "Cadena espejo punto y coma 60cm",
+   "categoria": "CAD",
+   "material": "Oro Laminado",
+   "precio": 45,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/df79b1b461917085b407d23480c204f2.jpg",
+   "creado": "2026-11-07T20:34:40.117Z",
+   "disponible": true
+  },
+  {
    "codigo": "CAD-00019",
    "nombre": "Cadena Brillosa 45cm",
    "categoria": "CAD",
@@ -1599,6 +1574,18 @@
    "notas": "",
    "foto": "fotos/8ae10d1dc231a454531c8d914a6d1b82.jpg",
    "creado": "2026-11-07T20:37:01.164Z",
+   "disponible": true
+  },
+  {
+   "codigo": "CAD-00020",
+   "nombre": "Cadena Barbada Mini 45cm",
+   "categoria": "CAD",
+   "material": "Oro Laminado",
+   "precio": 40,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/054361c2c5e97d2c21d8b4a675e14573.jpg",
+   "creado": "2026-11-07T20:38:34.240Z",
    "disponible": true
   },
   {
@@ -2431,7 +2418,7 @@
    "categoria": "PUL",
    "material": "Oro Laminado",
    "precio": 100,
-   "etiqueta": "Últimas piezas",
+   "etiqueta": "En Tendencia",
    "notas": "",
    "foto": "fotos/163887e8877875adbbde9ef557d323cf.jpg",
    "creado": "2026-11-17T20:01:06.620Z",
@@ -3028,7 +3015,7 @@
    "categoria": "PUL",
    "material": "Oro Laminado",
    "precio": 60,
-   "etiqueta": "",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/3efa9d9d07b29a276c84c8311e61bb44.jpg",
    "creado": "2026-12-02T01:10:29.605Z",
