@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-03T15:15:03.252Z",
+ "actualizado": "2026-12-03T15:29:57.594Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -47,7 +47,7 @@
    "p": "ROS"
   }
  ],
- "piezas": 1821,
+ "piezas": 1467,
  "productos": [
   {
    "codigo": "ANI-00002",
@@ -1699,32 +1699,6 @@
    "disponible": true
   },
   {
-   "codigo": "CAD-00025",
-   "nombre": "Gargantilla omega Brillante Dorada Xuping",
-   "categoria": "CAD",
-   "material": "Oro laminado",
-   "precio": 75,
-   "etiqueta": "Favoritos del Live",
-   "notas": "",
-   "foto": "fotos/9745a9abbf5426b98b8c323d69da8ce8.jpg",
-   "foto2": "fotos/aeab99af349e9695c700dd9da8f72d27.jpg",
-   "creado": "2026-11-21T19:55:16.699Z",
-   "disponible": true
-  },
-  {
-   "codigo": "CAD-00026",
-   "nombre": "Gargantilla omega Brillante Plateada Xuping",
-   "categoria": "CAD",
-   "material": "Oro Laminado",
-   "precio": 75,
-   "etiqueta": "Favoritos del Live",
-   "notas": "",
-   "foto": "fotos/bed1b4fbd7b5a81c60a7f12e03fde609.jpg",
-   "foto2": "fotos/8894f333bb5129372ccc046919430133.jpg",
-   "creado": "2026-11-21T19:56:04.817Z",
-   "disponible": true
-  },
-  {
    "codigo": "CAD-00028",
    "nombre": "Arete Tou Plateado",
    "categoria": "ARE",
@@ -2176,18 +2150,6 @@
    "disponible": true
   },
   {
-   "codigo": "DIJ-00027",
-   "nombre": "Dije Brillante Dorado Xuping",
-   "categoria": "DIJ",
-   "material": "Oro Laminado",
-   "precio": 25,
-   "etiqueta": "",
-   "notas": "",
-   "foto": "fotos/070f58e8e7ead1ef6d4eda55b71ca3c8.jpg",
-   "creado": "2026-11-21T20:05:42.578Z",
-   "disponible": true
-  },
-  {
    "codigo": "DIJ-00028",
    "nombre": "Dije Brillante Plateado Xuping",
    "categoria": "DIJ",
@@ -2209,18 +2171,6 @@
    "notas": "",
    "foto": "fotos/cdbed66447481a0c20765ce784a9bdcc.jpg",
    "creado": "2026-12-01T22:21:58.537Z",
-   "disponible": true
-  },
-  {
-   "codigo": "DIJ-00032",
-   "nombre": "Dije Gota Doble",
-   "categoria": "DIJ",
-   "material": "Oro Laminado",
-   "precio": 45,
-   "etiqueta": "",
-   "notas": "",
-   "foto": "fotos/ce6842f656776f0601282494db189905.jpg",
-   "creado": "2026-12-01T22:24:37.782Z",
    "disponible": true
   },
   {
