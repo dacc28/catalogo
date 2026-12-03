@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-03T16:25:03.152Z",
+ "actualizado": "2026-12-03T16:40:04.412Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -443,7 +443,7 @@
    "categoria": "ARE",
    "material": "Acero Inoxidable",
    "precio": 55,
-   "etiqueta": "Últimas piezas",
+   "etiqueta": "En Tendencia",
    "notas": "",
    "foto": "fotos/a5debac664f188ea1a64b42f06beb857.jpg",
    "creado": "2026-10-19T01:50:35.213Z",
@@ -455,7 +455,7 @@
    "categoria": "ARE",
    "material": "Acero Inoxidable",
    "precio": 35,
-   "etiqueta": "Últimas piezas",
+   "etiqueta": "En Tendencia",
    "notas": "",
    "foto": "fotos/5fd8dbbbc4f34a1ef0209b8ca511ae76.jpg",
    "creado": "2026-10-19T02:09:50.151Z",
@@ -683,7 +683,7 @@
    "categoria": "ARE",
    "material": "Acero Inoxidable",
    "precio": 35,
-   "etiqueta": "",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/a27f24ebc077f44e7ee24db996fd91b0.jpg",
    "creado": "2026-11-07T21:07:16.006Z",
@@ -1494,6 +1494,18 @@
    "disponible": true
   },
   {
+   "codigo": "ARE-00169",
+   "nombre": "Aretes de Fiesta Tornasol",
+   "categoria": "ARE",
+   "material": "Acero Inoxidable",
+   "precio": 35,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/fee6a22fdd6343a666af727703dbeec6.jpg",
+   "creado": "2026-12-02T00:27:16.165Z",
+   "disponible": true
+  },
+  {
    "codigo": "ARE-00170",
    "nombre": "Huggies lisas con Piedras",
    "categoria": "ARE",
@@ -1955,18 +1967,6 @@
    "foto": "fotos/3af04be0fcfcce71e55e8f54f3b7e0c4.jpg",
    "foto2": "fotos/b890a482f621e02e1dc68228dc4704f9.jpg",
    "creado": "2026-11-24T18:49:13.889Z",
-   "disponible": true
-  },
-  {
-   "codigo": "COL-00082",
-   "nombre": "Corbatin perla",
-   "categoria": "COL",
-   "material": "Acero Inoxidable",
-   "precio": 45,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/7927922c0d7fad4e8152e4910088446a.jpg",
-   "creado": "2026-11-25T19:07:58.454Z",
    "disponible": true
   },
   {
@@ -2568,6 +2568,18 @@
    "notas": "",
    "foto": "fotos/3292f4e86620647a30767a4e5215b025.jpg",
    "creado": "2026-11-17T23:47:17.305Z",
+   "disponible": true
+  },
+  {
+   "codigo": "PUL-00058",
+   "nombre": "Brazalete Cartier con Rayas y Brillo Plateado",
+   "categoria": "PUL",
+   "material": "Acero Inoxidable",
+   "precio": 50,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/a1d0ed08814058e0051c5d6bc8ef9f73.jpg",
+   "creado": "2026-11-17T23:54:00.408Z",
    "disponible": true
   },
   {
