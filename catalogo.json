@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-03T16:10:04.900Z",
+ "actualizado": "2026-12-03T16:25:03.152Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -2451,18 +2451,6 @@
    "disponible": true
   },
   {
-   "codigo": "PUL-00044",
-   "nombre": "Brazalete Liso",
-   "categoria": "PUL",
-   "material": "Oro Laminado",
-   "precio": 45,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/32e70fdbc1d022eeae8eb1bd1fa2c997.jpg",
-   "creado": "2026-11-01T21:26:29.927Z",
-   "disponible": true
-  },
-  {
    "codigo": "PUL-00045",
    "nombre": "Pulsera Monaco Lisadu",
    "categoria": "PUL",
@@ -2480,7 +2468,7 @@
    "categoria": "PUL",
    "material": "Oro Laminado",
    "precio": 75,
-   "etiqueta": "Últimas piezas",
+   "etiqueta": "New in",
    "notas": "",
    "foto": "fotos/25957caa0773ea114908fde3253ff26d.jpg",
    "creado": "2026-11-17T19:58:22.171Z",
