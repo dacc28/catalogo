@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-03T22:15:03.307Z",
+ "actualizado": "2026-12-03T23:00:03.960Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -256,18 +256,6 @@
    "disponible": true
   },
   {
-   "codigo": "ANI-00070",
-   "nombre": "Media Churumbela Fina Ajustable",
-   "categoria": "ANI",
-   "material": "Oro Laminado",
-   "precio": 30,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/639a53e772b94ac6bb263790d8c04c73.jpg",
-   "creado": "2026-11-27T21:09:22.378Z",
-   "disponible": true
-  },
-  {
    "codigo": "ANI-00071",
    "nombre": "Anillo Marquesa Ajustable",
    "categoria": "ANI",
@@ -289,18 +277,6 @@
    "notas": "",
    "foto": "fotos/cd08be813b6ccca01251a88f892ec2aa.jpg",
    "creado": "2026-11-27T21:11:36.727Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ANI-00073",
-   "nombre": "Churumbela Completa Dorada Ajustable",
-   "categoria": "ANI",
-   "material": "Oro Laminado",
-   "precio": 35,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/f402e2c9bc25abcd218346c13792b9fd.jpg",
-   "creado": "2026-11-27T21:12:18.637Z",
    "disponible": true
   },
   {
@@ -1240,18 +1216,6 @@
    "disponible": true
   },
   {
-   "codigo": "ARE-00150",
-   "nombre": "Aretes largos V",
-   "categoria": "ARE",
-   "material": "Acero Inoxidable",
-   "precio": 35,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/a73515ff68709726849436a8df6072e8.jpg",
-   "creado": "2026-12-02T00:07:52.748Z",
-   "disponible": true
-  },
-  {
    "codigo": "ARE-00151",
    "nombre": "Aretes fiesta Espacial",
    "categoria": "ARE",
@@ -1349,18 +1313,6 @@
    "disponible": true
   },
   {
-   "codigo": "ARE-00161",
-   "nombre": "Aretes Canasta Plata Lisa",
-   "categoria": "ARE",
-   "material": "Acero Inoxidable",
-   "precio": 35,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/2fc19343b868d077d88bbd407712b60c.jpg",
-   "creado": "2026-12-02T00:19:41.040Z",
-   "disponible": true
-  },
-  {
    "codigo": "ARE-00162",
    "nombre": "Huggies Corazon Azul",
    "categoria": "ARE",
@@ -1382,18 +1334,6 @@
    "notas": "",
    "foto": "fotos/b0304ccda011c2bc631dd8fadf0ddc05.jpg",
    "creado": "2026-12-02T00:21:17.657Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ARE-00164",
-   "nombre": "Trio Arracadas Brillantes",
-   "categoria": "ARE",
-   "material": "Oro Laminado",
-   "precio": 35,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/005195765d8c0c6d5bad4673fb34e717.jpg",
-   "creado": "2026-12-02T00:22:51.630Z",
    "disponible": true
   },
   {
@@ -2022,7 +1962,7 @@
    "categoria": "DIJ",
    "material": "Oro Laminado",
    "precio": 30,
-   "etiqueta": "",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/5e4f080c9f6f98d9f417d0e67ef9b702.jpg",
    "creado": "2026-11-17T23:41:21.402Z",
@@ -2823,7 +2763,7 @@
    "categoria": "PUL",
    "material": "Acero Inoxidable",
    "precio": 90,
-   "etiqueta": "",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/e52a1109147cebd633bbc71f0635dce2.jpg",
    "creado": "2026-11-27T21:49:39.444Z",
