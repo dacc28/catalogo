@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-03T03:55:03.612Z",
+ "actualizado": "2026-12-03T15:15:03.252Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -383,7 +383,7 @@
    "categoria": "ANI",
    "material": "Chapa De Oro",
    "precio": 30,
-   "etiqueta": "",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/f550aff6a2b14436eac6f958187430cd.jpg",
    "creado": "2026-12-01T23:49:00.806Z",
@@ -1202,18 +1202,6 @@
    "disponible": true
   },
   {
-   "codigo": "ARE-00138",
-   "nombre": "Aretes Triangulo Azul Marino",
-   "categoria": "ARE",
-   "material": "Acero Inoxidable",
-   "precio": 35,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/428e3d520f44ec2c4fd4362f71a0ed58.jpg",
-   "creado": "2026-11-28T22:11:56.995Z",
-   "disponible": true
-  },
-  {
    "codigo": "ARE-00139",
    "nombre": "Aretes trebol vino",
    "categoria": "ARE",
@@ -1301,19 +1289,6 @@
    "disponible": true
   },
   {
-   "codigo": "ARE-00149",
-   "nombre": "Arracadas Canasta con Pedreria",
-   "categoria": "ARE",
-   "material": "Acero Inoxidable",
-   "precio": 35,
-   "etiqueta": "",
-   "notas": "",
-   "foto": "fotos/79455f1b3b8289785de0e0cf458dfe09.jpg",
-   "foto2": "fotos/73b71f521815f8e3707a5ddddbc30044.jpg",
-   "creado": "2026-12-02T00:05:32.463Z",
-   "disponible": true
-  },
-  {
    "codigo": "ARE-00150",
    "nombre": "Aretes largos V",
    "categoria": "ARE",
@@ -1363,18 +1338,6 @@
    "disponible": true
   },
   {
-   "codigo": "ARE-00154",
-   "nombre": "Aretes Brillos Noche",
-   "categoria": "ARE",
-   "material": "Acero Inoxidable",
-   "precio": 35,
-   "etiqueta": "",
-   "notas": "",
-   "foto": "fotos/a403cace675e764692da612a9ed9ba9b.jpg",
-   "creado": "2026-12-02T00:13:20.577Z",
-   "disponible": true
-  },
-  {
    "codigo": "ARE-00155",
    "nombre": "Huggies Placa",
    "categoria": "ARE",
@@ -1392,7 +1355,7 @@
    "categoria": "ARE",
    "material": "Oro Laminado",
    "precio": 35,
-   "etiqueta": "",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/0ba0be660361198ecdd0f659550c4314.jpg",
    "creado": "2026-12-02T00:15:00.476Z",
@@ -1440,7 +1403,7 @@
    "categoria": "ARE",
    "material": "Acero Inoxidable",
    "precio": 35,
-   "etiqueta": "",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/2fc19343b868d077d88bbd407712b60c.jpg",
    "creado": "2026-12-02T00:19:41.040Z",
@@ -1536,7 +1499,7 @@
    "categoria": "ARE",
    "material": "Acero Inoxidable",
    "precio": 35,
-   "etiqueta": "",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/fee6a22fdd6343a666af727703dbeec6.jpg",
    "creado": "2026-12-02T00:27:16.165Z",
@@ -1767,7 +1730,7 @@
    "categoria": "ARE",
    "material": "Acero Inoxidable",
    "precio": 50,
-   "etiqueta": "",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/f9d2900ccd389d6dc1302621700e98e8.jpg",
    "creado": "2026-11-27T22:34:47.277Z",
@@ -2038,7 +2001,7 @@
    "categoria": "COL",
    "material": "Acero Inoxidable",
    "precio": 45,
-   "etiqueta": "New in",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/7927922c0d7fad4e8152e4910088446a.jpg",
    "creado": "2026-11-25T19:07:58.454Z",
@@ -2237,18 +2200,6 @@
    "disponible": true
   },
   {
-   "codigo": "DIJ-00029",
-   "nombre": "Dije Brillante",
-   "categoria": "DIJ",
-   "material": "Oro Laminado",
-   "precio": 35,
-   "etiqueta": "",
-   "notas": "",
-   "foto": "fotos/dd0018dfda07291687383457b28b0f87.jpg",
-   "creado": "2026-12-01T22:20:03.706Z",
-   "disponible": true
-  },
-  {
    "codigo": "DIJ-00030",
    "nombre": "Dije Gota con Halo Dorado",
    "categoria": "DIJ",
@@ -2258,18 +2209,6 @@
    "notas": "",
    "foto": "fotos/cdbed66447481a0c20765ce784a9bdcc.jpg",
    "creado": "2026-12-01T22:21:58.537Z",
-   "disponible": true
-  },
-  {
-   "codigo": "DIJ-00031",
-   "nombre": "Dije Perla",
-   "categoria": "DIJ",
-   "material": "Oro Laminado",
-   "precio": 35,
-   "etiqueta": "",
-   "notas": "",
-   "foto": "fotos/d011eb827134f8bdea5a47ad1f27ab76.jpg",
-   "creado": "2026-12-01T22:23:39.416Z",
    "disponible": true
   },
   {
@@ -2290,7 +2229,7 @@
    "categoria": "DIJ",
    "material": "Oro Laminado",
    "precio": 40,
-   "etiqueta": "",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/722b2bc0ff0e16b09bd2a6d3373bbad2.jpg",
    "creado": "2026-12-01T22:27:01.348Z",
@@ -2314,7 +2253,7 @@
    "categoria": "DIJ",
    "material": "Oro Laminado",
    "precio": 35,
-   "etiqueta": "",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/b314f1696887ae62b3116ef43198eed7.jpg",
    "creado": "2026-12-01T22:32:34.220Z",
@@ -2362,7 +2301,7 @@
    "categoria": "DIJ",
    "material": "",
    "precio": 25,
-   "etiqueta": "",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/04b5ff72a0db916b31e2aaa16cce1585.jpg",
    "creado": "2026-12-01T22:43:44.440Z",
