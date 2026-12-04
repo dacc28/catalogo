@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-04T08:15:05.693Z",
+ "actualizado": "2026-12-04T08:30:05.682Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -1309,6 +1309,18 @@
    "notas": "",
    "foto": "fotos/a9ccd0b8d1a8d0fea181f9a857093185.jpg",
    "creado": "2026-12-02T00:19:00.701Z",
+   "disponible": true
+  },
+  {
+   "codigo": "ARE-00161",
+   "nombre": "Aretes Canasta Plata Lisa",
+   "categoria": "ARE",
+   "material": "Acero Inoxidable",
+   "precio": 35,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/2fc19343b868d077d88bbd407712b60c.jpg",
+   "creado": "2026-12-02T00:19:41.040Z",
    "disponible": true
   },
   {
