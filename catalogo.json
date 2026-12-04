@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-04T18:15:02.801Z",
+ "actualizado": "2026-12-04T18:30:02.567Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -2025,18 +2025,6 @@
    "notas": "",
    "foto": "fotos/cdbed66447481a0c20765ce784a9bdcc.jpg",
    "creado": "2026-12-01T22:21:58.537Z",
-   "disponible": true
-  },
-  {
-   "codigo": "DIJ-00033",
-   "nombre": "Dije Cuadrado",
-   "categoria": "DIJ",
-   "material": "Oro Laminado",
-   "precio": 40,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/722b2bc0ff0e16b09bd2a6d3373bbad2.jpg",
-   "creado": "2026-12-01T22:27:01.348Z",
    "disponible": true
   },
   {
