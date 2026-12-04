@@ -8987,6 +8987,18 @@ try{ window.__marveaApi={ get state(){ return state; }, get addToCart(){ return 
 .vx-pg-in{width:100%;box-sizing:border-box;height:42px;border:1px solid #E5E5EA;border-radius:12px;padding:0 12px;font:inherit;font-size:15px;background:#fff}
 .vx-pg-okt{color:#1E8E3E!important;font-weight:600}
 .vx-modal-bot .btn{justify-content:center!important;text-align:center!important}
+
+/* mvF1B (4-dic-2026): columna Pedido, «Seleccionando Piezas», estatus Pendiente, candado de Stripe */
+.vx .vx-tabla .vx-tr{grid-template-columns:minmax(140px,1fr) 80px 72px 44px 86px 86px 86px 150px 112px 152px!important;gap:8px!important}
+.vx .vx-tabla{overflow-x:auto}
+.vx-pedb{font:inherit;font-size:12.5px;font-weight:800;border:1.5px solid #E2D6DD;background:#fff;color:#5A2748;border-radius:999px;padding:4px 10px;cursor:pointer;white-space:nowrap}
+.vx-pedb:hover{border-color:#5A2748;background:#FAF6F8}
+.vx-ped{display:flex;align-items:center}
+.vx-st2.pen{background:#F1EEF0;color:#6B5664}
+.vx-pg-candado{font-size:13.5px;font-weight:700;color:#5A2748;background:#F3E8EF;border-radius:12px;padding:10px 12px}
+@media (max-width:1380px){ .vx .vx-tabla .vx-tr{grid-template-columns:minmax(130px,1fr) 76px 70px 40px 80px 80px 80px 100px 106px 136px!important;gap:6px!important;padding:12px!important;font-size:13.5px} .vx .vx-tabla .vx-pill.arm{white-space:normal;text-align:center;line-height:1.15;font-size:11.5px} }
+@media (max-width:1100px){ .vx .vx-tabla .vx-tr{grid-template-columns:minmax(120px,1fr) 72px 66px 36px 74px 74px 74px 92px 100px 128px!important;min-width:900px} }
+@media (max-width:820px){ .vx .vx-tabla .vx-tr{grid-template-columns:1fr 1fr 1fr!important;min-width:0} .vx-ped{justify-self:start} }
 </style>
 <script id="mv-ventas-js">
 /* ===== mvVX · VENTAS rediseñada (16-nov-2026) =====
@@ -9028,8 +9040,9 @@ try{ window.__marveaApi={ get state(){ return state; }, get addToCart(){ return 
     return { k: "ok", t: saldo < -0.005 ? "Pagado · a favor " + dinero(-saldo) : "Pagado" };
   }
   window.mvxEtapa = etapa; window.mvxPago = pago;
-  const ETAPAS = [["armando", "Armando"], ["cobrar", "Por cobrar"], ["pagada", "Pagadas"], ["cancel", "Canceladas"]];
-  const ETQ = { armando: "Armando", cobrar: "Por cobrar", pagada: "Pagada", cancel: "Cancelada" };
+  /* mvF1B (4-dic-2026): «Armando» ahora se llama «Seleccionando Piezas» */
+  const ETAPAS = [["armando", "Seleccionando Piezas"], ["cobrar", "Por cobrar"], ["pagada", "Pagadas"], ["cancel", "Canceladas"]];
+  const ETQ = { armando: "Seleccionando Piezas", cobrar: "Por cobrar", pagada: "Pagada", cancel: "Cancelada" };
 
   /* ---------- todas las ventas cerradas (cualquier día) ---------- */
   function asegurarCerradas() {
@@ -9069,7 +9082,13 @@ try{ window.__marveaApi={ get state(){ return state; }, get addToCart(){ return 
             x.origen === "web" ? h("span", { class: "vx-tag tweb" }, "Pedido de la página") : null].filter(Boolean);
   }
   /* estatus elegido a mano: se respeta y queda fijo (ni el sistema ni nadie lo cambia) hasta que la venta esté pagada */
-  const FIJOS = [["Por enviar", "por"], ["Por entregar", "por"], ["En resguardo", "res"], ["Enviado", "env"], ["Entregado", "ok"]];
+  const FIJOS = [["Pendiente", "pen"], ["Por enviar", "por"], ["Por entregar", "por"], ["En resguardo", "res"], ["Enviado", "env"], ["Entregado", "ok"]];
+  /* mvF1B: lo que se puede elegir a mano. «Enviado» sale solo al capturar la guía y «Entregado» al marcarlo en Logística › Enviados */
+  const ELEGIBLES = ["Pendiente", "Por enviar", "Por entregar", "En resguardo"];
+  /* mvF1B: pago con tarjeta (Stripe) = con candado */
+  const esStripe = c => !!c && [].concat(c.pago && typeof c.pago === "object" ? [c.pago] : [], c.anticipos || []).some(p => p && /stripe/i.test(String(p.medio || "") + " " + String(p.nota || "")));
+  window.mvPagoStripe = esStripe;
+  const avisoStripe = c => { toast("🔒 " + nombreDe(c) + " pagó con tarjeta (Stripe): ese pago ya quedó registrado y no se puede quitar", true); };
   const fijoBloqueado = x => !!(x.estatusFijo && etapa(x) !== "pagada");
   function estatus(x) {
     const e = etapa(x);
@@ -9077,17 +9096,17 @@ try{ window.__marveaApi={ get state(){ return state; }, get addToCart(){ return 
     if (x.estatusFijo && x.estatusFijo.t) { const f = FIJOS.find(z => z[0] === x.estatusFijo.t); return { t: x.estatusFijo.t, k: f ? f[1] : "nada", s: (fijoBloqueado(x) ? "fijo hasta que pague" : "elegido a mano"), fijo: true }; }
     if (x.entregado) return { t: "Entregado", k: "ok", s: fechaLarga(x.entregado) };
     if (x.enviado) return { t: "Enviado", k: "env", s: x.guia ? (x.paqueteria ? x.paqueteria + " " : "") + x.guia : (typeof x.enviado === "string" ? fechaLarga(x.enviado) : "") };
-    if (e === "armando") return x.resguardo ? { t: "En resguardo", k: "res", s: "armándose" } : (x.items.length ? { t: "Armándose", k: "nada" } : { t: "Sin piezas", k: "nada" });
+    /* mvF1B: nada se da por hecho. Solo lo que de verdad se eligió en la venta; si no, PENDIENTE */
     if (x.resguardo) return { t: "En resguardo", k: "res", s: e === "cobrar" ? "espera pago" : "" };
-    if (e === "cobrar") return x.entregaMty ? { t: "Por entregar", k: "por", s: "recoge en Mty · al pagar" } : { t: "Por enviar", k: "por", s: "al pagar" + (x.envio ? " · " + x.envio.nombre : "") };
     if (x.entregaMty) return { t: "Por entregar", k: "por", s: "recoge en Monterrey" };
-    return { t: "Por enviar", k: "por", s: x.envio ? x.envio.nombre : "" };
+    if (x.envio && !x.envioAuto && x.envio.id !== "dif-resguardo") return { t: "Por enviar", k: "por", s: x.envio.nombre || "" };
+    return { t: "Pendiente", k: "pen", s: "sin definir" };
   }
-  const ESTADO = { armando: ["Armando", "arm"], cobrar: ["Por cobrar", "debe"], pagada: ["Pagado", "ok"], cancel: ["Cancelado", "can"] };
+  const ESTADO = { armando: ["Seleccionando Piezas", "arm"], cobrar: ["Por cobrar", "debe"], pagada: ["Pagado", "ok"], cancel: ["Cancelado", "can"] };
   const pill = x => { const [t, k] = ESTADO[etapa(x)]; return h("span", { class: "vx-pill " + k }, t); };
-  const TABS = [["todos", "Todas"], ["armando", "Armando"], ["cobrar", "Por cobrar"], ["pagada", "Pagadas"], ["cancel", "Canceladas"]];
+  const TABS = [["todos", "Todas"], ["armando", "Seleccionando Piezas"], ["cobrar", "Por cobrar"], ["pagada", "Pagadas"], ["cancel", "Canceladas"]];
   const FECHAS = [["todo", "Todas las fechas"], ["hoy", "Hoy"], ["ayer", "Ayer"], ["7", "Últimos 7 días"], ["30", "Últimos 30 días"]];
-  const fechaDe = x => etapa(x) === "armando" ? x.creado : fechaCierre(x);
+  const fechaDe = x => x.creado || fechaCierre(x); /* mvF1B: siempre la fecha en que se inició el pedido */
   const fechaLarga = iso => { const d = new Date(iso), t = diaCorto(iso); return (t !== "Hoy" && t !== "Ayer" && d.getFullYear() !== new Date().getFullYear()) ? t + " " + d.getFullYear() : t; };
   /* número de venta dentro de su día (mismo orden que el ticket) */
   let numCache = null;
@@ -9136,8 +9155,8 @@ try{ window.__marveaApi={ get state(){ return state; }, get addToCart(){ return 
       if (r !== "corregir") return;
     }
     const actual = c.estatusFijo && c.estatusFijo.t;
-    const r = await dialogo("Estatus de " + nombreDe(c), "Elige el estatus. " + (etapa(c) === "pagada" ? "" : "Quedará fijo hasta que la venta esté pagada."),
-      [...FIJOS.map(([t]) => [t, (t === actual ? "✓ " : "") + t, t === actual ? "primary" : "vx-b2"]), ...(actual ? [["auto", "Que lo calcule el sistema", "vx-b2"]] : []), [null, "Cancelar", "vx-b2"]]);
+    const r = await dialogo("Estatus de " + nombreDe(c), "Elige el estatus. " + (etapa(c) === "pagada" ? "" : "Quedará fijo hasta que la venta esté pagada. ") + "«Enviado» se pone solo cuando capturas la guía y «Entregado» cuando lo marcas en Logística › Enviados.",
+      [...ELEGIBLES.map(t => [t, (t === actual ? "✓ " : "") + t, t === actual ? "primary" : "vx-b2"]), ...(actual ? [["auto", "Que lo calcule el sistema", "vx-b2"]] : []), [null, "Cancelar", "vx-b2"]]);
     if (r === null || r === actual) return;
     if (r === "auto") delete c.estatusFijo; else c.estatusFijo = { t: r, fecha: new Date().toISOString() };
     try { await saveCart(c); toast(r === "auto" ? "Estatus automático" : "Estatus: " + r); } catch (e) { toast("No se pudo guardar", true); return; } /* mvSE 23-nov */ if (r !== "auto" && typeof window.mvSyncEstatus === "function") { try { await window.mvSyncEstatus(c, r); } catch (e) { console.warn("mvSE", e); } }
@@ -9194,7 +9213,7 @@ try{ window.__marveaApi={ get state(){ return state; }, get addToCart(){ return 
     monto.addEventListener("keydown", ev => { if (ev.key === "Enter") guardar.click(); });
     const lista = pagos.length ? h("div", { class: "vx-pg-lista" }, h("div", { class: "vx-pg-lt" }, "Pagos registrados"),
       ...pagos.map(p => h("div", { class: "vx-pg-li" }, h("b", null, dinero(Number(p.monto) || 0)), h("span", null, [p.medio, fecha(p.fecha)].filter(Boolean).join(" · "))))) : null;
-    const quitar = (c.pago || (c.anticipos || []).length)
+    const quitar = esStripe(c) ? h("div", { class: "vx-pg-candado" }, "🔒 Pagó con tarjeta (Stripe). El pago quedó registrado solo y no se puede quitar.") : (c.pago || (c.anticipos || []).length)
       ? h("button", { type: "button", class: "btn vx-b2 vx-pg-quitar", onclick: async () => { cerrar(); await window.mvxMarcarPendiente(c); } }, "Quitar pagos (dejar pendiente)") : null;
     fondo.append(h("div", { class: "vx-modal vx-pg", role: "dialog", "aria-modal": "true" },
       h("h3", null, "Pago de " + nombreDe(c)),
@@ -9276,7 +9295,8 @@ try{ window.__marveaApi={ get state(){ return state; }, get addToCart(){ return 
         liveDia ? h("span", { class: "vx-rep" }, "Reporte del día: ",
           h("a", { href: "#", onclick: ev => { ev.preventDefault(); liveExcel(liveDia, mapaDelDia(liveDia.id)); } }, "Excel"), " · ",
           h("a", { href: "#", onclick: ev => { ev.preventDefault(); livePdf(liveDia, mapaDelDia(liveDia.id)); } }, "PDF")) : null);
-      const cab = h("div", { class: "vx-tr vx-th" }, ...["Clienta", "Fecha", "Piezas", "Total", "Pagado", "Falta", "Estado", "Estatus", "Ticket"].map(t => h("span", null, t)));
+      const npCache = new Map(); const numPed = x => { if (npCache.has(x.id)) return npCache.get(x.id); let n = 0; try { n = window.mvPedidoNumEn ? (window.mvPedidoNumEn(x, todas) || 0) : 0; } catch (e) {} npCache.set(x.id, n); return n; }; /* mvF1B: número de pedido de la clienta (el mismo de la etiqueta) */
+      const cab = h("div", { class: "vx-tr vx-th" }, ...["Clienta", "Pedido", "Fecha", "Piezas", "Total", "Pagado", "Falta", "Estado", "Estatus", "Ticket"].map(t => h("span", null, t)));
       const filas = lista.map(x => {
         const e = etapa(x), saldo = cartSaldo(x), pagado = cartPagado(x);
         const k = x.clienteId || sinAcentos(nombreDe(x)), varios = e === "armando" && (abiertosPor.get(k) || 0) > 1;
@@ -9286,6 +9306,7 @@ try{ window.__marveaApi={ get state(){ return state; }, get addToCart(){ return 
             h("b", null, nombreDe(x)),
             h("small", null, "Venta #" + numero(x) + (x.referencia ? " · Ref. " + x.referencia : "") + (varios ? " · " : ""), varios ? h("em", null, abiertosPor.get(k) + " carritos abiertos") : null),
             (() => { const t = etiquetas(x).filter(z => /4x3|página/i.test(z.textContent)); if (!x.items.length && etapa(x) === "armando") t.push(h("span", { class: "vx-tag" }, "Sin piezas")); return t.length ? h("span", { class: "vx-tags" }, ...t) : null; })()),
+          (() => { const n = e === "cancel" || !x.items.length ? 0 : numPed(x); return h("span", { class: "vx-ped", "data-l": "Pedido" }, n ? h("button", { type: "button", class: "vx-pedb", title: "Pedido " + n + " de " + nombreDe(x) + " · abrir la ficha del pedido (piezas, pago, envío y etiqueta)", onclick: ev => { ev.stopPropagation(); if (window.mvTBAbrirPedido) window.mvTBAbrirPedido(fresca(x)); else o.abrir(x); } }, "Pedido " + n) : h("span", { class: "vx-num cero" }, "—")); })(),
           h("span", { class: "vx-fecha", "data-l": "Fecha" }, fechaLarga(fechaDe(x)), h("small", null, hora(fechaDe(x)))),
           h("span", { class: "vx-num", "data-l": "Piezas" }, String(cartPieces(x))),
           h("span", { class: "vx-num fuerte", "data-l": "Total" }, dinero(cartGrand(x))),
@@ -9293,7 +9314,7 @@ try{ window.__marveaApi={ get state(){ return state; }, get addToCart(){ return 
           h("span", { class: "vx-num" + (saldo > 0.005 && e !== "cancel" ? " debe" : " cero"), "data-l": "Falta" }, saldo > 0.005 && e !== "cancel" ? dinero(saldo) : "—"),
           h("span", { class: "vx-est" }, pill(x)),
           (() => { const z = estatus(x); return h("span", { class: "vx-sts" }, botonEstatus(x, z), z.s ? h("small", null, z.s) : null); })(),
-          h("span", { class: "vx-tk" }, botonTicket(x), (window.mvTBFila ? window.mvTBFila(x) : null)));
+          h("span", { class: "vx-tk" }, botonTicket(x), (() => { const f = window.mvTBFila ? window.mvTBFila(x) : null; try { const q2 = f && f.querySelector && f.querySelector(".mvtb-fic"); if (q2) q2.remove(); } catch (e2) {} return f; })())); /* mvF1B: el cuadrito ▦ pasó a la columna Pedido */
       });
       const vacio = q() ? "Ninguna venta coincide con «" + (st.mvxQ || "") + "»" + (st.mvxTab !== "todos" || st.mvxRango !== "todo" ? " en esta pestaña y fechas. Prueba en «Todas» y «Todas las fechas»." : ".") : "No hay ventas aquí.";
       poner(tablaHost, cab, ...(filas.length ? filas : [h("div", { class: "vx-vacio" }, vacio)]));
@@ -9388,6 +9409,7 @@ try{ window.__marveaApi={ get state(){ return state; }, get addToCart(){ return 
     });
   }
   function quitarPagos(c) {
+    if (esStripe(c)) { avisoStripe(c); return ""; } /* mvF1B */
     const lista = [].concat(c.pago ? [{ monto: c.pago.monto, medio: c.pago.medio, fecha: c.pago.fecha }] : [], (c.anticipos || []).map(a => ({ monto: a.monto, medio: a.medio, fecha: a.fecha })));
     if (!lista.length) return "";
     const txt = lista.map(p => dinero(p.monto) + " " + (p.medio || "") + (p.fecha ? " (" + new Date(p.fecha).toLocaleDateString("es-MX", { day: "numeric", month: "short" }) + ")" : "")).join(", ");
@@ -9405,7 +9427,7 @@ try{ window.__marveaApi={ get state(){ return state; }, get addToCart(){ return 
       "Elegiste «Pendiente de pago», pero esta venta ya tiene registrado " + lista + ", que cubre el total de " + dinero(cartGrand(c)) + ".",
       [["cobrar", "Cerrar POR COBRAR (quitar ese pago)", "vx-b3o"], ["pagada", "Sí pagó · cerrar PAGADA", "primary"], [null, "Cancelar", "vx-b2"]]);
     if (r === null) return false;
-    if (r === "cobrar") { quitarPagos(c); try { await saveCart(c); } catch (e) { toast("No se pudo guardar", true); return false; } }
+    if (r === "cobrar") { if (esStripe(c)) { avisoStripe(c); return false; } quitarPagos(c); try { await saveCart(c); } catch (e) { toast("No se pudo guardar", true); return false; } }
     return true;
   };
 
@@ -9425,6 +9447,7 @@ try{ window.__marveaApi={ get state(){ return state; }, get addToCart(){ return 
   /* ---------- Marcar una venta como PENDIENTE DE PAGO: quita el pago Y los anticipos (antes solo quitaba el pago) ---------- */
   window.mvxMarcarPendiente = async function (c) {
     const st = S(); if (!c || !st.db || st.busy) return;
+    if (esStripe(c)) { avisoStripe(c); return; } /* mvF1B: lo pagado con tarjeta ya no se mueve */
     const lista = [].concat(c.pago ? [{ monto: c.pago.monto, medio: c.pago.medio, fecha: c.pago.fecha }] : [], (c.anticipos || []).map(a => ({ monto: a.monto, medio: a.medio, fecha: a.fecha })));
     if (!lista.length) { toast("Esta venta no tiene pagos registrados"); return; }
     const txt = lista.map(p => dinero(p.monto) + " " + (p.medio || "") + (p.fecha ? " (" + new Date(p.fecha).toLocaleDateString("es-MX", { day: "numeric", month: "short" }) + ")" : "")).join(", ");
@@ -9497,7 +9520,7 @@ try{ window.__marveaApi={ get state(){ return state; }, get addToCart(){ return 
     const guias = host.querySelector(".section.guias"); if (guias && guias.parentNode === sec.parentNode) sec.parentNode.insertBefore(sec, guias);
     poner(sec, h("h4", null, "Sus ventas"),
       h("div", { class: "mvx-kpis" }, kpi(String(arm.length), "armando"), kpi(String(cob.length), "por cobrar"), kpi(redondo(pag.concat(cob).reduce((s, x) => s + cartGrand(x), 0)), "comprado"), kpi(redondo(debe), "debe", debe > 0.005 ? "debe" : "")),
-      ...[["Armando", arm], ["Por cobrar", cob], ["Pagadas", pag], ["Canceladas", can]].flatMap(([t, l]) => l.length ? [h("div", { class: "mvx-sub" }, t), ...l.map(filaCliente)] : []),
+      ...[["Seleccionando Piezas", arm], ["Por cobrar", cob], ["Pagadas", pag], ["Canceladas", can]].flatMap(([t, l]) => l.length ? [h("div", { class: "mvx-sub" }, t), ...l.map(filaCliente)] : []),
       rows.length ? null : h("div", { class: "mvx-vacio" }, "Todavía no tiene ventas."));
   }
   if (typeof abrirCarritoDe === "function" && !abrirCarritoDe.__mvx) {
@@ -11799,6 +11822,8 @@ body.vx-on .vx-topr>*{flex:none}
 .mvrp-aviso{background:#fff;border-radius:18px;max-width:520px;width:100%;max-height:86vh;overflow:auto;padding:22px;box-shadow:0 20px 60px rgba(0,0,0,.25)}
 .mvrp-aviso h3{margin:0 0 8px;font-size:20px}.mvrp-aviso p{margin:0 0 10px;line-height:1.45}.mvrp-aviso ol{margin:0 0 12px;padding-left:22px;line-height:1.6}
 .mvrp-aviso-nota{color:var(--muted,#6B5664);font-size:13px}.mvrp-aviso-pie{display:flex;gap:8px;justify-content:flex-end}
+/* mvF1B */
+.mvrp-todo.on{background:#5A2748!important;border-color:#5A2748!important;color:#fff!important}
 </style>
 <script id="mv-rp-js">
 /* ===== mvRP · Registro de productos: Nuevo producto · Reservas · Por etiquetar (21-nov-2026) =====
@@ -11974,6 +11999,8 @@ body.vx-on .vx-topr>*{flex:none}
     const sel=h("select",{class:"mvrp-sel","aria-label":"Categoría"},h("option",{value:""},"Todas las categorías"),...cats.map(c=>h("option",{value:c},catN(c)))); sel.value=R.cat; sel.addEventListener("change",()=>{ R.cat=sel.value; pintarRes(); });
     const nSel=[...R.sel].length;
     const barra=h("div",{class:"mvrp-barra"},buscar,sel,
+      esAdmin()&&vis.length?(()=>{ const todosSel=R.sel.size>0; /* mvF1B: seleccionar todo (lo que se ve con la búsqueda); se pueden desmarcar uno por uno; con algo marcado, el botón quita TODA la selección */
+        return h("button",{type:"button",class:"btn mvrp-todo"+(todosSel?" on":""),title:todosSel?"Quitar la selección de todos":"Seleccionar los "+vis.length+" productos"+(q||R.cat?" de esta búsqueda":""),onclick:()=>{ if(todosSel) R.sel.clear(); else for(const p of vis) R.sel.add(p.codigo); R.conf=null; pintarRes(); }},todosSel?"Quitar selección":"Seleccionar todo"); })():null,
       esAdmin()?h("button",{type:"button",class:"btn",onclick:abrirMandar},"＋ Mandar del inventario"):null,
       esAdmin()&&nSel?h("button",{type:"button",class:"btn primary",onclick:()=>{ R.conf={tipo:"varios"}; pintarRes(); }},"Integrar seleccionados ("+nSel+")"):null);
     let confBox=null;
@@ -12940,6 +12967,76 @@ html.mvn-quieto,html.mvn-quieto body{overflow:hidden}
     if(n&&!n.parentNode.querySelector(".mvtb-pcbtn")) n.parentNode.insertBefore(h("button",{type:"button",class:"btn vx-b2 mvtb-pcbtn",title:"Imprime una etiqueta 40 × 30 con código por cada venta «Por cobrar»",onclick:etiquetasPorCobrar},"🏷️ Etiquetas por cobrar"),n);
     if(n&&!n.parentNode.querySelector(".mvtb-rgbtn")) n.parentNode.insertBefore(h("button",{type:"button",class:"btn vx-b2 mvtb-rgbtn",title:"Imprime una etiqueta 40 × 30 con QR por cada carrito en resguardo",onclick:etiquetasResguardo},"🏷️ Etiquetas resguardo"),n); }catch(e){} });
   try{ obs2.observe(document.body,{childList:true,subtree:true}); }catch(e){}
+})();
+</script>
+<style id="mv-pg-css">
+/* mvPG · listas de 10 en 10 */
+.mvpg-oc{display:none!important}
+.mvpg-pie{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;padding:12px 4px 4px;margin-top:6px;grid-column:1/-1}
+.mvpg-info{font-size:13px;color:var(--muted,#6B5664);font-variant-numeric:tabular-nums;text-align:center;flex:1;min-width:160px}
+.mvpg-b{font:inherit;font-size:14px;font-weight:700;border:1.5px solid var(--line,#E2D6DD);background:var(--surface,#fff);color:var(--fg,#2B1A26);border-radius:999px;padding:9px 16px;cursor:pointer;white-space:nowrap;min-height:40px}
+.mvpg-b.sig{background:#5A2748;border-color:#5A2748;color:#fff}
+.mvpg-b:hover:not(:disabled){border-color:#5A2748}
+.mvpg-b:disabled{opacity:.35;cursor:default}
+@media (max-width:900px){ .mvpg-pie{margin-bottom:calc(104px + env(safe-area-inset-bottom))} } /* en el celular la barra de abajo y «Notas» no deben tapar los botones */
+@media (max-width:720px){ .mvpg-pie{justify-content:center} .mvpg-info{order:-1;flex-basis:100%} .mvpg-b{flex:1;padding:10px 8px;font-size:13.5px} }
+</style>
+<script id="mv-pg-js">
+/* ===== mvPG · Listas de 10 en 10 (4-dic-2026) =====
+   Todas las listas largas del sistema se muestran por páginas de 10, con «Ver siguiente página» abajo. No cambia cómo se
+   arma cada lista: solo esconde los renglones que no tocan en la página. Los buscadores y filtros de cada pantalla siguen
+   buscando en TODO (la lista se vuelve a armar con lo que coincide y las páginas se recalculan desde la 1). */
+(function(){
+  if(window.__mvPG) return; window.__mvPG=true;
+  const POR=10;
+  // [contenedor, renglones (hijos directos), nombre en plural]
+  const LISTAS=[
+    [".vx-tabla",".vx-tr:not(.vx-th)","ventas"],
+    [".mvl-tabla.cli",".mvl-fila","clientas"],
+    [".mvl-tabla.lg",".mvl-lg","pedidos"],
+    ["#enviosHost .lg-tabla tbody","tr","envíos"],
+    ["#grid.grid",".card","productos"],
+    [".mvrp-grid",".mvrp-card","productos"],
+    [".mvrp-mlista","*","productos"],
+    [".web-grid",".mvwl-row","productos"],
+    [".reponer-lista",".tr","productos"],
+    [".mvlv-llista",".mvlv-lrow","lives"],
+    [".mvlv-lista",".mvlv-row","productos"],
+    [".lr-plist",".prow","productos"],
+    [".lr-dlist",".lr-d","movimientos"]
+  ];
+  const pag=new Map();   // lista → página en la que va
+  const firmas=new Map(); // lista → filtros con los que se armó
+  const vistaDe=el=>el.closest("section.view,.mvpq-caja,dialog,[role=dialog]")||document.body;
+  // lo que el usuario tiene escrito / elegido en los buscadores y filtros de esa pantalla: si cambia, se regresa a la página 1
+  function filtros(el){ const v=vistaDe(el); let s="";
+    try{ v.querySelectorAll("input[type=search],input[type=text],select,[role=tab][aria-selected=true],.on[role=tab]").forEach(i=>{ if(i.closest(".mvpg-pie")||i.id==="mvlvIn") return; s+="|"+(i.tagName==="INPUT"||i.tagName==="SELECT"?i.value:i.textContent.replace(/\d+/g,"")); }); }catch(e){}
+    return s; }
+  function pie(el){ const ref=el.tagName==="TBODY"?el.closest("table"):el; let p=ref.nextElementSibling; if(p&&p.classList.contains("mvpg-pie")) return p;
+    p=document.createElement("div"); p.className="mvpg-pie"; ref.insertAdjacentElement("afterend",p); return p; }
+  function aplica(el,sel,nombre,clave){
+    const filas=[...el.children].filter(c=>sel==="*"||c.matches(sel)); const n=filas.length; const pags=Math.max(1,Math.ceil(n/POR));
+    const f=filtros(el); if(firmas.get(clave)!==f){ firmas.set(clave,f); pag.set(clave,1); }
+    let p=Math.min(pags,Math.max(1,pag.get(clave)||1)); pag.set(clave,p);
+    filas.forEach((r,i)=>{ const fuera=n>POR&&(i<(p-1)*POR||i>=p*POR); if(r.classList.contains("mvpg-oc")!==fuera) r.classList.toggle("mvpg-oc",fuera); });
+    const ref=el.tagName==="TBODY"?el.closest("table"):el; const viejo=ref.nextElementSibling&&ref.nextElementSibling.classList.contains("mvpg-pie")?ref.nextElementSibling:null;
+    if(n<=POR){ if(viejo) viejo.remove(); return; }
+    const marca=p+"/"+pags+"/"+n; const caja=pie(el); if(caja.dataset.m===marca) return; caja.dataset.m=marca;
+    const ir=k=>{ pag.set(clave,k); caja.dataset.m=""; aplica(el,sel,nombre,clave); try{ const y=ref.getBoundingClientRect().top; if(y<0||y>window.innerHeight*0.6) ref.scrollIntoView({block:"start",behavior:"smooth"}); }catch(e){} };
+    const b=(txt,k,cls,dis)=>{ const x=document.createElement("button"); x.type="button"; x.className="mvpg-b "+(cls||""); x.textContent=txt; if(dis) x.disabled=true; else x.addEventListener("click",e=>{ e.preventDefault(); e.stopPropagation(); ir(k); }); return x; };
+    const info=document.createElement("span"); info.className="mvpg-info"; info.textContent="Página "+p+" de "+pags+" · "+((p-1)*POR+1)+"–"+Math.min(n,p*POR)+" de "+n+" "+nombre;
+    caja.replaceChildren(b("‹ Página anterior",p-1,"",p<=1),info,b("Ver siguiente página ›",p+1,"sig",p>=pags));
+  }
+  let ocupado=false, t=0, falta=false;
+  function repasa(){ if(ocupado) return; ocupado=true;
+    try{ for(const [c,sel,nombre] of LISTAS){ document.querySelectorAll(c).forEach((el,i)=>{ if(el.closest(".mvpg-no")) return; try{ aplica(el,sel,nombre,c+"#"+i); }catch(e){ console.warn("mvPG",e); } }); }
+      document.querySelectorAll(".mvpg-pie").forEach(p=>{ const a=p.previousElementSibling; if(!a) p.remove(); }); }
+    finally{ setTimeout(()=>{ ocupado=false; if(falta){ falta=false; pide(); } },0); } } /* si algo se pintó mientras tanto, se repasa otra vez (cuando ya no hay cambios, se detiene sola) */
+  const pide=()=>{ clearTimeout(t); t=setTimeout(repasa,40); };
+  function arranca(){ try{ new MutationObserver(m=>{ if(ocupado){ falta=true; return; } for(const x of m){ if(x.type==="childList"&&!(x.target.classList&&x.target.classList.contains("mvpg-pie"))){ pide(); return; } } }).observe(document.body,{childList:true,subtree:true}); }catch(e){}
+    document.addEventListener("input",pide,true); document.addEventListener("change",pide,true); pide(); }
+  if(document.body) arranca(); else document.addEventListener("DOMContentLoaded",arranca);
+  window.mvPG={repasa,ir:(clave,k)=>{ pag.set(clave,k); repasa(); },por:POR};
 })();
 </script>
 </body></html>
