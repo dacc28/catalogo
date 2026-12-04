@@ -7306,7 +7306,7 @@ body:has(.mvwl-back) .toast{z-index:96}
   document.addEventListener("click",e=>{ const b=e.target&&e.target.closest&&e.target.closest("nav.tabs [data-view=web]"); if(b) setTimeout(()=>{ try{ setView("web"); }catch(x){} },0); },true);
 })();
 </script>
-<script id="catAssets" type="application/json">null</script><script id="mv-cat-js">/* mvLigero: los recursos del catálogo PDF se bajan aparte, en segundo plano */(function(){var V="7a17d5503c",p=null;function carga(){if(p)return p;p=fetch("cat-recursos.json?v="+V).then(function(r){if(!r.ok)throw new Error("HTTP "+r.status);return r.text()}).then(function(t){if(!t||t.charAt(0)!=="{"||t.length<1000)throw new Error("incompleto");document.getElementById("catAssets").textContent=t;return true}).catch(function(e){p=null;try{console.warn("recursos del catalogo",e)}catch(x){}return false});return p}window.mvCatRecursos=carga;function pronto(){setTimeout(carga,2500)}if(document.readyState==="complete")pronto();else window.addEventListener("load",pronto);/* si alguien pide el catálogo antes de que lleguen, se piden en ese momento */var k=0,t=setInterval(function(){if(typeof window.catAssets==="function"&&!window.catAssets.__mv){var o=window.catAssets;var n=function(){var r=o();if(!r){carga();try{if(typeof toast==="function")toast("Preparando los recursos del catálogo… vuelve a intentar en unos segundos",true)}catch(e){}}return r};n.__mv=true;window.catAssets=n;clearInterval(t)}else if(++k>200)clearInterval(t)},250)})();</script><script id="mv-ver-js">window.__mvVer="20261204k";</script>
+<script id="catAssets" type="application/json">null</script><script id="mv-cat-js">/* mvLigero: los recursos del catálogo PDF se bajan aparte, en segundo plano */(function(){var V="7a17d5503c",p=null;function carga(){if(p)return p;p=fetch("cat-recursos.json?v="+V).then(function(r){if(!r.ok)throw new Error("HTTP "+r.status);return r.text()}).then(function(t){if(!t||t.charAt(0)!=="{"||t.length<1000)throw new Error("incompleto");document.getElementById("catAssets").textContent=t;return true}).catch(function(e){p=null;try{console.warn("recursos del catalogo",e)}catch(x){}return false});return p}window.mvCatRecursos=carga;function pronto(){setTimeout(carga,2500)}if(document.readyState==="complete")pronto();else window.addEventListener("load",pronto);/* si alguien pide el catálogo antes de que lleguen, se piden en ese momento */var k=0,t=setInterval(function(){if(typeof window.catAssets==="function"&&!window.catAssets.__mv){var o=window.catAssets;var n=function(){var r=o();if(!r){carga();try{if(typeof toast==="function")toast("Preparando los recursos del catálogo… vuelve a intentar en unos segundos",true)}catch(e){}}return r};n.__mv=true;window.catAssets=n;clearInterval(t)}else if(++k>200)clearInterval(t)},250)})();</script><script id="mv-ver-js">window.__mvVer="20261204l";</script>
 <script src="jspdf.umd.min.js" defer></script>
 <script src="xlsx.full.min.js" defer></script>
 <style id="mv0711lista">
@@ -13414,7 +13414,7 @@ html body .vx-cardcli .vx-sug{background:#fff!important;-webkit-backdrop-filter:
     }catch(e){} }
   window.addEventListener("scroll",pintaCli,{passive:true}); window.addEventListener("resize",pintaCli); document.addEventListener("input",pintaCli,true); document.addEventListener("focusin",pintaCli); document.addEventListener("focusout",()=>setTimeout(pintaCli,60)); setInterval(pintaCli,600);
   /* ----- botones agrupados: varios botones parecidos se juntan en uno que abre un menú (no se quita ninguna función) ----- */
-  const GRUPOS=[{ caja:".vx .vx-top", titulo:"Etiquetas", ico:"🏷️", es:t=>/^\W*Etiquetas /i.test(t) }];
+  const GRUPOS=[{ caja:".vx .vx-top, #vx .vx-top, #vx .vx-acc", titulo:"Etiquetas", ico:"🏷️", es:t=>/^\W*Etiquetas /i.test(t) }];
   let menuAb=null; const cierraMenu=()=>{ if(menuAb){ menuAb.remove(); menuAb=null; } };
   document.addEventListener("click",e=>{ if(menuAb&&!e.target.closest(".mvux-menu,.mvux-agrb")) cierraMenu(); },true);
   window.addEventListener("scroll",cierraMenu,{passive:true});
@@ -13469,6 +13469,20 @@ html body .vx-cardcli .vx-sug{background:#fff!important;-webkit-backdrop-filter:
   .mvf3-ops .mvpq-b{font-size:12.5px;padding:7px 8px;min-height:36px}
   .mvf3-caja .mvpq-b{min-height:44px}
 }
+
+/* mvVF3 · alta de productos en la app del celular: Editar sobre la foto, fotos 2 y 3, y menús visibles dentro de la app */
+.vx-alta-foto img{cursor:pointer}
+.vx-alta-fed{position:absolute;top:10px;right:10px;z-index:3;border:0;border-radius:999px;background:#5A2748;color:#fff;font:inherit;font-size:13px;font-weight:700;padding:7px 12px;box-shadow:0 4px 12px rgba(42,18,36,.28)}
+.vx-alta-fbtns button{padding:9px 8px!important;font-size:13.5px!important;border-radius:12px!important}
+.vx-alta-fbtns button:first-child{background:#5A2748!important}
+button.vx-alta-f2img{border:0;padding:0;cursor:pointer;box-shadow:0 0 0 2px #5A2748}
+.vx-alta-f2btns{display:flex;gap:6px;flex-wrap:wrap;margin-top:6px}
+.vx-alta-f2btns button{font-size:12.5px!important;padding:6px 10px!important;border-radius:999px!important;min-height:0!important}
+.vx-alta-f2btns button.prim{background:#5A2748!important;color:#fff!important;border-color:#5A2748!important}
+body.vx-on>#ctxmenu:not(#_n0):not(#_n1):not(#_n2):not(#_n3):not(#_n4):not(#_n5):not(#_n6):not(#_n7):not(#_n8):not(#_n9):not(#_n10){display:flex!important}
+body.vx-on>.mvux-menu:not(#_n0):not(#_n1):not(#_n2):not(#_n3):not(#_n4):not(#_n5):not(#_n6):not(#_n7):not(#_n8):not(#_n9):not(#_n10):not(#_n11){display:grid!important}
+.vx-alta-rfoto{position:relative}
+.vx-alta-rfoto::after{content:"✎ Fotos";position:absolute;left:50%;bottom:6px;transform:translateX(-50%);background:#5A2748;color:#fff;font-size:11px;font-weight:700;border-radius:999px;padding:3px 9px;white-space:nowrap;box-shadow:0 2px 8px rgba(42,18,36,.3)}
 
 /* mvGestos · ventanas emergentes en celular: se deslizan por dentro y no arrastran la página de atrás */
 .mvpq-fondo,.mvtb-fondo,.mvrp-fondo,.mvrp-aviso-velo,.mvdlg-fondo,.mvu-fondo,.mvwl-back,.vx-modal-fondo,.vx-sheetbg,.lightbox,.mvfg,.gsearch{overscroll-behavior:contain;touch-action:pan-x pan-y}

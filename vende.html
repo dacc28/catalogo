@@ -7306,7 +7306,7 @@ body:has(.mvwl-back) .toast{z-index:96}
   document.addEventListener("click",e=>{ const b=e.target&&e.target.closest&&e.target.closest("nav.tabs [data-view=web]"); if(b) setTimeout(()=>{ try{ setView("web"); }catch(x){} },0); },true);
 })();
 </script>
-<script id="catAssets" type="application/json">null</script><script id="mv-cat-js">/* mvLigero: los recursos del catálogo PDF se bajan aparte, en segundo plano */(function(){var V="7a17d5503c",p=null;function carga(){if(p)return p;p=fetch("cat-recursos.json?v="+V).then(function(r){if(!r.ok)throw new Error("HTTP "+r.status);return r.text()}).then(function(t){if(!t||t.charAt(0)!=="{"||t.length<1000)throw new Error("incompleto");document.getElementById("catAssets").textContent=t;return true}).catch(function(e){p=null;try{console.warn("recursos del catalogo",e)}catch(x){}return false});return p}window.mvCatRecursos=carga;function pronto(){setTimeout(carga,2500)}if(document.readyState==="complete")pronto();else window.addEventListener("load",pronto);/* si alguien pide el catálogo antes de que lleguen, se piden en ese momento */var k=0,t=setInterval(function(){if(typeof window.catAssets==="function"&&!window.catAssets.__mv){var o=window.catAssets;var n=function(){var r=o();if(!r){carga();try{if(typeof toast==="function")toast("Preparando los recursos del catálogo… vuelve a intentar en unos segundos",true)}catch(e){}}return r};n.__mv=true;window.catAssets=n;clearInterval(t)}else if(++k>200)clearInterval(t)},250)})();</script><script id="mv-ver-js">window.__mvVer="20261204k";</script>
+<script id="catAssets" type="application/json">null</script><script id="mv-cat-js">/* mvLigero: los recursos del catálogo PDF se bajan aparte, en segundo plano */(function(){var V="7a17d5503c",p=null;function carga(){if(p)return p;p=fetch("cat-recursos.json?v="+V).then(function(r){if(!r.ok)throw new Error("HTTP "+r.status);return r.text()}).then(function(t){if(!t||t.charAt(0)!=="{"||t.length<1000)throw new Error("incompleto");document.getElementById("catAssets").textContent=t;return true}).catch(function(e){p=null;try{console.warn("recursos del catalogo",e)}catch(x){}return false});return p}window.mvCatRecursos=carga;function pronto(){setTimeout(carga,2500)}if(document.readyState==="complete")pronto();else window.addEventListener("load",pronto);/* si alguien pide el catálogo antes de que lleguen, se piden en ese momento */var k=0,t=setInterval(function(){if(typeof window.catAssets==="function"&&!window.catAssets.__mv){var o=window.catAssets;var n=function(){var r=o();if(!r){carga();try{if(typeof toast==="function")toast("Preparando los recursos del catálogo… vuelve a intentar en unos segundos",true)}catch(e){}}return r};n.__mv=true;window.catAssets=n;clearInterval(t)}else if(++k>200)clearInterval(t)},250)})();</script><script id="mv-ver-js">window.__mvVer="20261204l";</script>
 <script src="jspdf.umd.min.js" defer></script>
 <script src="xlsx.full.min.js" defer></script>
 <style id="mv0711lista">
@@ -13414,7 +13414,7 @@ html body .vx-cardcli .vx-sug{background:#fff!important;-webkit-backdrop-filter:
     }catch(e){} }
   window.addEventListener("scroll",pintaCli,{passive:true}); window.addEventListener("resize",pintaCli); document.addEventListener("input",pintaCli,true); document.addEventListener("focusin",pintaCli); document.addEventListener("focusout",()=>setTimeout(pintaCli,60)); setInterval(pintaCli,600);
   /* ----- botones agrupados: varios botones parecidos se juntan en uno que abre un menú (no se quita ninguna función) ----- */
-  const GRUPOS=[{ caja:".vx .vx-top", titulo:"Etiquetas", ico:"🏷️", es:t=>/^\W*Etiquetas /i.test(t) }];
+  const GRUPOS=[{ caja:".vx .vx-top, #vx .vx-top, #vx .vx-acc", titulo:"Etiquetas", ico:"🏷️", es:t=>/^\W*Etiquetas /i.test(t) }];
   let menuAb=null; const cierraMenu=()=>{ if(menuAb){ menuAb.remove(); menuAb=null; } };
   document.addEventListener("click",e=>{ if(menuAb&&!e.target.closest(".mvux-menu,.mvux-agrb")) cierraMenu(); },true);
   window.addEventListener("scroll",cierraMenu,{passive:true});
@@ -13469,6 +13469,20 @@ html body .vx-cardcli .vx-sug{background:#fff!important;-webkit-backdrop-filter:
   .mvf3-ops .mvpq-b{font-size:12.5px;padding:7px 8px;min-height:36px}
   .mvf3-caja .mvpq-b{min-height:44px}
 }
+
+/* mvVF3 · alta de productos en la app del celular: Editar sobre la foto, fotos 2 y 3, y menús visibles dentro de la app */
+.vx-alta-foto img{cursor:pointer}
+.vx-alta-fed{position:absolute;top:10px;right:10px;z-index:3;border:0;border-radius:999px;background:#5A2748;color:#fff;font:inherit;font-size:13px;font-weight:700;padding:7px 12px;box-shadow:0 4px 12px rgba(42,18,36,.28)}
+.vx-alta-fbtns button{padding:9px 8px!important;font-size:13.5px!important;border-radius:12px!important}
+.vx-alta-fbtns button:first-child{background:#5A2748!important}
+button.vx-alta-f2img{border:0;padding:0;cursor:pointer;box-shadow:0 0 0 2px #5A2748}
+.vx-alta-f2btns{display:flex;gap:6px;flex-wrap:wrap;margin-top:6px}
+.vx-alta-f2btns button{font-size:12.5px!important;padding:6px 10px!important;border-radius:999px!important;min-height:0!important}
+.vx-alta-f2btns button.prim{background:#5A2748!important;color:#fff!important;border-color:#5A2748!important}
+body.vx-on>#ctxmenu:not(#_n0):not(#_n1):not(#_n2):not(#_n3):not(#_n4):not(#_n5):not(#_n6):not(#_n7):not(#_n8):not(#_n9):not(#_n10){display:flex!important}
+body.vx-on>.mvux-menu:not(#_n0):not(#_n1):not(#_n2):not(#_n3):not(#_n4):not(#_n5):not(#_n6):not(#_n7):not(#_n8):not(#_n9):not(#_n10):not(#_n11){display:grid!important}
+.vx-alta-rfoto{position:relative}
+.vx-alta-rfoto::after{content:"✎ Fotos";position:absolute;left:50%;bottom:6px;transform:translateX(-50%);background:#5A2748;color:#fff;font-size:11px;font-weight:700;border-radius:999px;padding:3px 9px;white-space:nowrap;box-shadow:0 2px 8px rgba(42,18,36,.3)}
 
 /* mvGestos · ventanas emergentes en celular: se deslizan por dentro y no arrastran la página de atrás */
 .mvpq-fondo,.mvtb-fondo,.mvrp-fondo,.mvrp-aviso-velo,.mvdlg-fondo,.mvu-fondo,.mvwl-back,.vx-modal-fondo,.vx-sheetbg,.lightbox,.mvfg,.gsearch{overscroll-behavior:contain;touch-action:pan-x pan-y}
@@ -14267,8 +14281,8 @@ body.vx-on #vxCamWrap{display:block!important}
     if (ok) tono(1760, 0, 0.11); else { tono(330, 0, 0.14); tono(330, 0.2, 0.14); } } catch (e) {} };
   const precio = n => "$" + fmtMoney(n);
   const hoyCarts = () => [...(state.ventaCarts || new Map()).values()].filter(c => c.estado !== "abierto").sort((a, b) => String(b.creado).localeCompare(String(a.creado)));
-  const fotoGrande = (p) => { const big = foto(p, "vx-bigfoto"); if (!p || !p.fotoId || !p.fotoId2) return big; // con dos fotos: miniaturas para cambiar
-    const ths = [p.fotoId, p.fotoId2].map((id, i) => el("button", { type: "button", class: "vx-f2th" + (i ? "" : " on"), "aria-label": "Foto " + (i + 1), onclick: () => { const im = big.querySelector("img"); const u = blobUrl(id); if (im && u) im.src = u; ths.forEach((t, j) => t.classList.toggle("on", j === i)); } }, el("img", { src: blobUrl(id) || "", alt: "", loading: "lazy" }), el("span", null, i ? "Foto 2" : "Foto 1 · catálogo")));
+  const fotoGrande = (p) => { const big = foto(p, "vx-bigfoto"); if (!p || !p.fotoId || !p.fotoId2) return big; // con dos o tres fotos: miniaturas para cambiar
+    const ths = [p.fotoId, p.fotoId2, p.fotoId3].filter(Boolean).map((id, i) => el("button", { type: "button", class: "vx-f2th" + (i ? "" : " on"), "aria-label": "Foto " + (i + 1), onclick: () => { const im = big.querySelector("img"); const u = blobUrl(id); if (im && u) im.src = u; ths.forEach((t, j) => t.classList.toggle("on", j === i)); } }, el("img", { src: blobUrl(id) || "", alt: "", loading: "lazy" }), el("span", null, i ? "Foto " + (i + 1) : "Foto 1 · catálogo")));
     return el("div", { class: "vx-f2" }, big, el("div", { class: "vx-f2ths" }, ...ths)); };
   const foto = (p, cls) => { const d = el("div", { class: cls || "vx-foto" }); /* mvFG */ if (p && p.codigo) d.dataset.cod = p.codigo; if (p && p.fotoId) { const u = blobUrl(p.fotoId); if (u) { const i = el("img", { src: u, alt: "", loading: "lazy" }); i.onerror = () => { d.textContent = (p.nombre || "?").charAt(0); i.remove(); }; d.append(i); return d; } } d.textContent = ((p && p.nombre) || "?").charAt(0).toUpperCase(); return d; };
 
@@ -14801,7 +14815,7 @@ body.vx-on #vxCamWrap{display:block!important}
     try { add(nPend()); add(state.reservas ? state.reservas.size + ":" + [...state.reservas.values()].map(p => p.codigo + p.existencia + p.fotoId).join() : 0); } catch (e) {} /* mvMN */
     for (const c of (state.ventaCarts || new Map()).values()) add(c.id + c.actualizado + c.estado + c.items.length);
     add(state.ventaCartId); add(state.ventaLiveId);
-    let fotosListas = 0; for (const p of state.products.values()) { add(p.codigo + "|" + p.existencia + "|" + p.precio + "|" + p.nombre + "|" + p.fotoId + "|" + (p.fotoId2 || "")); if (p.fotoId && blobUrl(p.fotoId)) fotosListas++; }
+    let fotosListas = 0; for (const p of state.products.values()) { add(p.codigo + "|" + p.existencia + "|" + p.precio + "|" + p.nombre + "|" + p.fotoId + "|" + (p.fotoId2 || "") + "|" + (p.fotoId3 || "")); if (p.fotoId && blobUrl(p.fotoId)) fotosListas++; }
     add(fotosListas); for (const k of state.clientas.values()) add(k.id + k.nombre + k.whatsapp + k.ciudad + k.facebook + k.direccion + k.notas);
     add((state.cats || []).length); add(!!state.db); add(localStorage.getItem("marvea.perfil") || "");
     return String(h);
@@ -14845,8 +14859,8 @@ body.vx-on #vxCamWrap{display:block!important}
   function abrirAlta(codigo, enReserva) {
     const p = codigo ? (enReserva ? (window.mvRPCrudo && window.mvRPCrudo(codigo)) : state.products.get(codigo)) : null; /* mvRPE */
     const ult = (() => { try { return JSON.parse(localStorage.getItem("marvea.vx.alta") || "{}"); } catch (e) { return {}; } })();
-    V.alta = p ? { codigo: p.codigo, nombre: p.nombre || "", cat: p.categoria || "", material: p.material || "", precio: p.precio != null ? String(p.precio) : "", costo: p.costo ? String(p.costo) : "", piezas: Math.max(0, Number(p.existencia) || 0), ex0: Math.max(0, Number(p.existencia) || 0), minimo: p.minimo == null ? 5 : Number(p.minimo) || 0, palabra: p.palabra || "", etiqueta: p.etiquetaCat || "", notas: p.notas || "", fotoId: p.fotoId || null, fotoId2: p.fotoId2 || null, mas: !!(p.notas || p.etiquetaCat) }
-      : { codigo: null, nombre: "", cat: ult.cat || "", material: ult.material || "", precio: "", costo: "", piezas: 1, ex0: 0, minimo: 5, palabra: "", palabraAuto: true, etiqueta: "", notas: "", fotoId: null, fotoId2: null, mas: false };
+    V.alta = p ? { codigo: p.codigo, nombre: p.nombre || "", cat: p.categoria || "", material: p.material || "", precio: p.precio != null ? String(p.precio) : "", costo: p.costo ? String(p.costo) : "", piezas: Math.max(0, Number(p.existencia) || 0), ex0: Math.max(0, Number(p.existencia) || 0), minimo: p.minimo == null ? 5 : Number(p.minimo) || 0, palabra: p.palabra || "", etiqueta: p.etiquetaCat || "", notas: p.notas || "", fotoId: p.fotoId || null, fotoId2: p.fotoId2 || null, fotoId3: p.fotoId3 || null, mas: !!(p.notas || p.etiquetaCat) }
+      : { codigo: null, nombre: "", cat: ult.cat || "", material: ult.material || "", precio: "", costo: "", piezas: 1, ex0: 0, minimo: 5, palabra: "", palabraAuto: true, etiqueta: "", notas: "", fotoId: null, fotoId2: null, fotoId3: null, mas: false };
     if (p && enReserva) { V.alta.reserva = true; V.alta.volver = "reservas"; V.reservas = false; } /* mvRPE */
     V.prod = null; render(); setTimeout(() => { const s = $$(".vx-alta"); if (s) s.scrollTop = 0; }, 30);
   }
@@ -14874,22 +14888,42 @@ body.vx-on #vxCamWrap{display:block!important}
     inp.addEventListener("input", () => { f[k] = ent(inp.value); pistas(); });
     const mv = d => { f[k] = Math.max(min || 0, (Number(f[k]) || 0) + d); inp.value = String(f[k]); vibra(8); pistas(); };
     return el("div", { class: "vx-alta-step" }, el("button", { type: "button", "aria-label": "Menos", onclick: () => mv(-1) }, "−"), inp, el("button", { type: "button", "aria-label": "Más", onclick: () => mv(1) }, "+")); }
-  function fotoAlta() { const f = V.alta;
-    const elegir = (cam) => { const i = el("input", { type: "file", accept: "image/*", ...(cam ? { capture: "environment" } : {}) }); i.style.display = "none"; document.body.append(i);
-      i.addEventListener("change", () => { const fl = i.files && i.files[0]; i.remove(); if (!fl) return; if (f.fotoUrl) { try { URL.revokeObjectURL(f.fotoUrl); } catch (e) {} } f.file = fl; f.fotoUrl = URL.createObjectURL(fl); f.quitarFoto = false; render(); }); i.click(); };
-    const url = f.fotoUrl || (!f.quitarFoto && f.fotoId ? blobUrl(f.fotoId) : "");
-    return el("div", { class: "vx-alta-foto" + (url ? " con" : "") },
-      url ? el("img", { src: url, alt: "" }) : el("div", { class: "vx-alta-fph" }, el("b", null, "📷"), el("span", null, "Foto del producto")),
-      el("div", { class: "vx-alta-fbtns" }, el("button", { type: "button", onclick: () => elegir(true) }, url ? "Tomar otra" : "Tomar foto"), el("button", { type: "button", onclick: () => elegir(false) }, "Elegir de Fotos"),
-        url ? el("button", { type: "button", class: "rojo", onclick: () => { f.file = null; if (f.fotoUrl) { try { URL.revokeObjectURL(f.fotoUrl); } catch (e) {} } f.fotoUrl = null; f.quitarFoto = true; render(); } }, "Quitar") : null)); }
-  function fotoAlta2() { const f = V.alta; // foto 2 (extra): la principal, la del catálogo, siempre es la 1
-    const elegir = (cam) => { const i = el("input", { type: "file", accept: "image/*", ...(cam ? { capture: "environment" } : {}) }); i.style.display = "none"; document.body.append(i);
-      i.addEventListener("change", () => { const fl = i.files && i.files[0]; i.remove(); if (!fl) return; if (f.fotoUrl2) { try { URL.revokeObjectURL(f.fotoUrl2); } catch (e) {} } f.file2 = fl; f.fotoUrl2 = URL.createObjectURL(fl); f.quitarFoto2 = false; render(); }); i.click(); };
-    const url = f.fotoUrl2 || (!f.quitarFoto2 && f.fotoId2 ? blobUrl(f.fotoId2) : "");
-    return el("div", { class: "vx-alta-f2" }, el("div", { class: "vx-alta-f2img" }, url ? el("img", { src: url, alt: "" }) : el("span", null, "+")),
-      el("div", { class: "vx-alta-f2txt" }, el("b", null, "Foto 2"), el("small", null, url ? "Extra · la del catálogo es la foto 1" : "Opcional · otra vista de la pieza"),
-        el("div", { class: "vx-alta-f2btns" }, el("button", { type: "button", onclick: () => elegir(true) }, url ? "Tomar otra" : "Tomar foto"), el("button", { type: "button", onclick: () => elegir(false) }, "Elegir de Fotos"),
-          url ? el("button", { type: "button", class: "rojo", onclick: () => { f.file2 = null; if (f.fotoUrl2) { try { URL.revokeObjectURL(f.fotoUrl2); } catch (e) {} } f.fotoUrl2 = null; f.quitarFoto2 = true; render(); } }, "Quitar") : null))); }
+  /* mvVF3 · fotos del alta: hasta 3, con «Editar» (acercar / mover), menú al tocar la foto y «Hacer principal» */
+  const fk = n => { const x = n === 1 ? "" : String(n); return { file: "file" + x, url: "fotoUrl" + x, id: "fotoId" + x, quita: "quitarFoto" + x }; };
+  const fotoUrlAlta = (f, n) => { const k = fk(n); return f[k.url] || (!f[k.quita] && f[k.id] ? blobUrl(f[k.id]) : ""); };
+  const hayFotoAlta = (f, n) => { const k = fk(n); return !!(f[k.file] || (!f[k.quita] && f[k.id])); };
+  function ponFotoAlta(n, fl) { const f = V.alta, k = fk(n); if (!f || !fl) return; if (f[k.url]) { try { URL.revokeObjectURL(f[k.url]); } catch (e) {} } f[k.file] = fl; f[k.url] = URL.createObjectURL(fl); f[k.quita] = false; render(); }
+  function quitaFotoAlta(n) { const f = V.alta, k = fk(n); f[k.file] = null; if (f[k.url]) { try { URL.revokeObjectURL(f[k.url]); } catch (e) {} } f[k.url] = null; f[k.quita] = true; render(); }
+  function elegirFotoAlta(n, cam) { const i = el("input", { type: "file", accept: "image/*", ...(cam ? { capture: "environment" } : {}) }); i.style.display = "none"; document.body.append(i);
+    i.addEventListener("change", async () => { const fl = i.files && i.files[0]; i.remove(); if (!fl) return; let usar = fl;
+      if (typeof window.mvFotoAjustar === "function") { try { const r = await window.mvFotoAjustar(fl, "Foto " + n + (n === 1 ? " · principal" : "")); if (r) usar = r; } catch (e) { console.warn("ajustar", e); } }
+      ponFotoAlta(n, usar); }); i.click(); }
+  let editandoFoto = false;
+  async function editarFotoAlta(n) { const f = V.alta, k = fk(n); if (!f || editandoFoto) return; if (typeof window.mvFotoAjustar !== "function") { toast("El editor de fotos no cargó; cierra y abre la app", true); return; }
+    editandoFoto = true; try { let fl = f[k.file];
+      if (!fl) { let src = ""; for (let t = 0; t < 12 && !src; t++) { src = fotoUrlAlta(f, n); if (!src) await new Promise(r => setTimeout(r, 500)); }
+        if (!src) { toast("La foto todavía se está cargando. Intenta de nuevo en unos segundos.", true); return; }
+        try { const r = await fetch(src, { mode: "cors", cache: "no-store" }); if (!r.ok) throw new Error("HTTP " + r.status); const b = await r.blob(); if (!b.size) throw new Error("vacía"); fl = new File([b], "foto-" + n + ".jpg", { type: b.type || "image/jpeg" }); }
+        catch (e) { console.warn("foto", e); toast("No se pudo abrir la foto guardada (revisa el internet). Puedes tomar otra.", true); return; } }
+      const r = await window.mvFotoAjustar(fl, "Foto " + n + (n === 1 ? " · principal" : "")); if (r && V.alta === f) ponFotoAlta(n, r);
+    } finally { editandoFoto = false; } }
+  function principalFotoAlta(n) { const f = V.alta, a = fk(1), b = fk(n); for (const c of ["file", "url", "id", "quita"]) { const t = f[a[c]]; f[a[c]] = f[b[c]]; f[b[c]] = t; } vibra(8); toast("Ahora es la foto principal (la del catálogo)"); render(); }
+  function menuFotoAlta(n, e) { if (typeof showMenu !== "function") return; const r = e.currentTarget.getBoundingClientRect(); const x = e.clientX || r.left + r.width / 2, y = e.clientY || r.top + r.height / 2;
+    showMenu(x, y, "Foto " + n + (n === 1 ? " · principal" : ""), [{ label: "✎  Editar · acercar, alejar o mover", run: () => editarFotoAlta(n) }, "-", { label: "📷  Tomar otra con la cámara", run: () => elegirFotoAlta(n, true) }, { label: "🖼  Elegir de Fotos", run: () => elegirFotoAlta(n, false) },
+      n > 1 ? { label: "★  Hacer principal", run: () => principalFotoAlta(n) } : null, "-", { label: "Quitar esta foto", danger: true, run: () => quitaFotoAlta(n) }].filter(Boolean)); }
+  function fotoAlta() { const f = V.alta; const url = fotoUrlAlta(f, 1), hay = hayFotoAlta(f, 1);
+    return el("div", { class: "vx-alta-foto" + (hay ? " con" : "") },
+      hay ? el("img", { src: url || "", alt: "", onclick: e => menuFotoAlta(1, e), oncontextmenu: e => { e.preventDefault(); menuFotoAlta(1, e); } }) : el("div", { class: "vx-alta-fph" }, el("b", null, "📷"), el("span", null, "Foto del producto")),
+      hay ? el("button", { type: "button", class: "vx-alta-fed", "aria-label": "Editar la foto", onclick: () => editarFotoAlta(1) }, "✎ Editar") : null,
+      el("div", { class: "vx-alta-fbtns" }, el("button", { type: "button", onclick: () => elegirFotoAlta(1, true) }, hay ? "Tomar otra" : "Tomar foto"), el("button", { type: "button", onclick: () => elegirFotoAlta(1, false) }, "Elegir de Fotos"),
+        hay ? el("button", { type: "button", class: "rojo", onclick: () => quitaFotoAlta(1) }, "Quitar") : null)); }
+  function fotoAltaN(n) { const f = V.alta; const url = fotoUrlAlta(f, n), hay = hayFotoAlta(f, n); // fotos extra: la principal, la del catálogo, siempre es la 1
+    return el("div", { class: "vx-alta-f2", "data-n": String(n) }, el(hay ? "button" : "div", hay ? { type: "button", class: "vx-alta-f2img", "aria-label": "Opciones de la foto " + n, onclick: e => menuFotoAlta(n, e) } : { class: "vx-alta-f2img" }, hay ? el("img", { src: url || "", alt: "" }) : el("span", null, "+")),
+      el("div", { class: "vx-alta-f2txt" }, el("b", null, "Foto " + n), el("small", null, hay ? "Extra · toca la foto para más opciones" : "Opcional · otra vista de la pieza"),
+        el("div", { class: "vx-alta-f2btns" }, hay ? el("button", { type: "button", class: "prim", onclick: () => editarFotoAlta(n) }, "✎ Editar") : null, el("button", { type: "button", onclick: () => elegirFotoAlta(n, true) }, hay ? "Tomar otra" : "Tomar foto"), el("button", { type: "button", onclick: () => elegirFotoAlta(n, false) }, hay ? "Elegir" : "Elegir de Fotos"),
+          hay ? el("button", { type: "button", class: "rojo", onclick: () => quitaFotoAlta(n) }, "Quitar") : null))); }
+  function fotoAlta2() { return fotoAltaN(2); }
+  function fotoAlta3() { const f = V.alta; return (hayFotoAlta(f, 2) || hayFotoAlta(f, 3)) ? fotoAltaN(3) : null; }
   async function enNube(codigo) { try { const sb = window.MarveaNube && window.MarveaNube.sb; if (!sb) return false; const { data } = await sb.from("marvea_docs").select("id").in("col", ["productos", "reservas"]).eq("id", codigo).limit(1); return !!(data && data.length); } catch (e) { return false; } } /* mvRP: también Reservas */
   async function guardarAlta() {
     const f = V.alta; if (!f || f.guardando) return;
@@ -14899,13 +14933,15 @@ body.vx-on #vxCamWrap{display:block!important}
     if (!(pr > 0)) { toast("Escribe el precio de mayoreo", true); const i = $$("#vxAlta_precio"); if (i) i.focus(); return; }
     if (!(co >= 0)) { toast("El costo no es un número", true); return; }
     if (!state.db) { toast("Sin conexión con el sistema", true); return; }
-    f.guardando = true; f.msg = (f.file || f.file2) ? "Subiendo foto…" : "Guardando…"; render();
+    f.guardando = true; f.msg = (f.file || f.file2 || f.file3) ? "Subiendo foto…" : "Guardando…"; render();
     try {
       let fotoId = f.quitarFoto ? null : (f.fotoId || null);
       if (f.file) { if (!state.assets) throw Object.assign(new Error("Tu usuario no puede subir fotos"), { shown: true }); const blob = await compressImage(f.file, 1800); const up = await state.assets.upload(blob, { type: "image/jpeg" }); fotoId = up.id; }
       let fotoId2 = f.quitarFoto2 ? null : (f.fotoId2 || null); // foto 2 (extra)
       if (f.file2) { if (!state.assets) throw Object.assign(new Error("Tu usuario no puede subir fotos"), { shown: true }); const up2 = await state.assets.upload(await compressImage(f.file2, 1800), { type: "image/jpeg" }); fotoId2 = up2.id; }
-      if (!fotoId && fotoId2) { fotoId = fotoId2; fotoId2 = null; } // si solo hay una foto, esa es la principal
+      let fotoId3 = f.quitarFoto3 ? null : (f.fotoId3 || null); // foto 3 (extra) · mvVF3
+      if (f.file3) { if (!state.assets) throw Object.assign(new Error("Tu usuario no puede subir fotos"), { shown: true }); const up3 = await state.assets.upload(await compressImage(f.file3, 1800), { type: "image/jpeg" }); fotoId3 = up3.id; }
+      { const ids = [fotoId, fotoId2, fotoId3].filter(Boolean); fotoId = ids[0] || null; fotoId2 = ids[1] || null; fotoId3 = ids[2] || null; } // sin huecos: la primera que haya es la principal
       f.msg = "Guardando…"; render();
       const edit = !!f.codigo; let codigo = f.codigo || nextCode(f.cat);
       if (!edit) for (let i = 0; i < 25 && (state.products.has(codigo) || (state.reservas && state.reservas.has(codigo)) || await enNube(codigo)); i++) codigo = f.cat + "-" + pad5((parseInt(String(codigo).split("-")[1], 10) || 0) + 1); // otro equipo pudo registrar ese mismo número
@@ -14916,13 +14952,14 @@ body.vx-on #vxCamWrap{display:block!important}
       const vivo = prev && !f.reserva ? Math.max(0, Number(prev.existencia) || 0) : ent(f.piezas); /* en Reservas las piezas se guardan tal cual */
       const data = Object.assign({}, prev || {}, { codigo, nombre, palabra, categoria: f.cat, material: materialNormalizado(f.material), costo: r2(co), precio: r2(pr), existencia: vivo, minimo: ent(f.minimo), notas: String(f.notas || "").trim(), etiquetaCat: String(f.etiqueta || "").trim().slice(0, 24), fotoId, creado: prev ? prev.creado || now : now, actualizado: now });
       if (fotoId2) data.fotoId2 = fotoId2; else delete data.fotoId2;
+      if (fotoId3) data.fotoId3 = fotoId3; else delete data.fotoId3;
       const aRes = (!edit && f.destino === "reserva") || (edit && f.reserva); if (aRes) data.reservado = (prev && prev.reservado) || now; /* mvRP / mvRPE */
       await state.db.doc((aRes ? "reservas/" : "productos/") + codigo).set(data);
       let ex = vivo; const dif = edit && !f.reserva ? ent(f.piezas) - f.ex0 : 0;
       if (dif) { const pv = window.__mvMov; window.__mvMov = { motivo: "ajuste", ref: "app celular · ficha" }; try { const r = await state.db.stock(codigo, dif); ex = Number(r.existencia) || 0; if (Number(r.aplicado) !== dif) toast("Pediste " + (dif > 0 ? "+" : "") + dif + " piezas y solo se pudo " + r.aplicado + "; ahora hay " + ex, true); } finally { window.__mvMov = pv || null; } }
       if (data.reservado) { if (state.reservas) state.reservas.set(codigo, Object.assign({}, data, { existencia: ex, reserva: true })); } else state.products.set(codigo, Object.assign({}, data, { existencia: ex }));
       try { localStorage.setItem("marvea.vx.alta", JSON.stringify({ cat: f.cat, material: f.material })); } catch (e) {}
-      if (f.fotoUrl) { try { URL.revokeObjectURL(f.fotoUrl); } catch (e) {} } if (f.fotoUrl2) { try { URL.revokeObjectURL(f.fotoUrl2); } catch (e) {} }
+      if (f.fotoUrl) { try { URL.revokeObjectURL(f.fotoUrl); } catch (e) {} } if (f.fotoUrl2) { try { URL.revokeObjectURL(f.fotoUrl2); } catch (e) {} } if (f.fotoUrl3) { try { URL.revokeObjectURL(f.fotoUrl3); } catch (e) {} }
       vibra(30); V.alta = { hecho: { codigo, palabra, nombre, edit, piezas: ex, nube: null, reserva: !!data.reservado }, volver: f.volver }; if (data.reservado && window.mvRPGuardada) { try { window.mvRPGuardada(data); } catch (e) {} } render();
       // confirmar que ya está en la nube (la Mac y el sistema lo reciben de ahí)
       for (let i = 0; i < 10; i++) { if (await enNube(codigo)) { if (V.alta && V.alta.hecho && V.alta.hecho.codigo === codigo) { V.alta.hecho.nube = true; render(); } return; } await new Promise(r => setTimeout(r, 700)); }
@@ -14970,7 +15007,7 @@ body.vx-on #vxCamWrap{display:block!important}
     const codigoTxt = f.codigo || (f.cat ? nextCode(f.cat) : "");
     let cuerpo;
     if (!edit && !f.destino) { try { f.destino = localStorage.getItem("marvea.rp.destino") === "reserva" ? "reserva" : "inventario"; } catch (e) { f.destino = "inventario"; } } /* mvMN */
-    if (f.paso === 0) cuerpo = [!edit ? destinoAlta(f) : null, fotoAlta(), fotoAlta2(), !(f.file || (!f.quitarFoto && f.fotoId) || f.file2 || (!f.quitarFoto2 && f.fotoId2)) ? el("p", { class: "vx-nota" }, "Si ahorita no tienes la foto, sigue: la puedes agregar después desde su ficha.") : null];
+    if (f.paso === 0) cuerpo = [!edit ? destinoAlta(f) : null, fotoAlta(), fotoAlta2(), fotoAlta3(), !(f.file || (!f.quitarFoto && f.fotoId) || f.file2 || (!f.quitarFoto2 && f.fotoId2) || f.file3 || (!f.quitarFoto3 && f.fotoId3)) ? el("p", { class: "vx-nota" }, "Si ahorita no tienes la foto, sigue: la puedes agregar después desde su ficha.") : null];
     else if (f.paso === 1) cuerpo = [conEnter(campo("nombre", "Nombre del producto", { placeholder: "Ej. Collar cadena cubana dorada 45 cm", autocapitalize: "sentences", enterkeyhint: "next" })),
       el("div", { class: "vx-alta-dup", id: "vxAltaDup", hidden: true }),
       el("div", { class: "vx-field" }, el("span", null, "Categoría"), el("div", { class: "vx-alta-cats" }, ...cats.map(c => el("button", { type: "button", class: f.cat === c.p ? "on" : "", onclick: () => { if (edit) { toast("La categoría define el código; para cambiarla usa la Mac", true); return; } f.cat = c.p; render(); } }, c.n)))),
@@ -15030,7 +15067,7 @@ body.vx-on #vxCamWrap{display:block!important}
 
 
   /* ===== mvMN · menú ☰, Reservas, Página y catálogo, deslizar para actualizar (20-nov-2026) ===== */
-  const VX_VER = "20261204k";
+  const VX_VER = "20261204l";
   const nPend = () => { try { return esAdmin() && window.mvNotas ? window.mvNotas.pendientes() : 0; } catch (e) { return 0; } };
   if (window.mvNotas) window.mvNotas.alCambiar(() => render());
   function irA(tab) { V.tab = tab; V.prod = null; V.clienta = null; V.cliForm = null; V.menu = false; V.menuU = false; if (tab === "vender") V.pantalla = "inicio"; window.scrollTo(0, 0); render(); }
