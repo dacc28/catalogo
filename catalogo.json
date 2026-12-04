@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-04T18:45:05.335Z",
+ "actualizado": "2026-12-04T19:00:04.825Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -1341,7 +1341,7 @@
    "categoria": "ARE",
    "material": "Acero Inoxidable",
    "precio": 35,
-   "etiqueta": "",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/db4f0aab250590ef4bb7954e4f8ecd72.jpg",
    "creado": "2026-12-02T00:25:55.538Z",
@@ -1824,24 +1824,12 @@
    "disponible": true
   },
   {
-   "codigo": "DIJ-00007",
-   "nombre": "Relicario corazon blanco",
-   "categoria": "DIJ",
-   "material": "Chapa de oro",
-   "precio": 35,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/179e93258f5139984a3d2aed078a151a.jpg",
-   "creado": "2026-11-17T19:15:00.773Z",
-   "disponible": true
-  },
-  {
    "codigo": "DIJ-00008",
    "nombre": "Relicario Rosa",
    "categoria": "DIJ",
    "material": "Chapa de oro",
    "precio": 35,
-   "etiqueta": "",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/121e1865c279e4dbe3a343eb22e0f25f.jpg",
    "creado": "2026-11-17T19:16:11.934Z",
@@ -2690,7 +2678,7 @@
    "categoria": "PUL",
    "material": "Acero Inoxidable",
    "precio": 90,
-   "etiqueta": "",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/e52a1109147cebd633bbc71f0635dce2.jpg",
    "creado": "2026-11-27T21:49:39.444Z",
@@ -2706,18 +2694,6 @@
    "notas": "",
    "foto": "fotos/0c40dde8cc790a0ef1f643b9bd9efb4e.jpg",
    "creado": "2026-11-27T21:50:28.184Z",
-   "disponible": true
-  },
-  {
-   "codigo": "PUL-00110",
-   "nombre": "Semanario Cartie",
-   "categoria": "PUL",
-   "material": "Acero Inoxidable",
-   "precio": 90,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/cae510c86dadbe2645bf5cfe09cb7450.jpg",
-   "creado": "2026-11-27T21:52:36.708Z",
    "disponible": true
   },
   {
