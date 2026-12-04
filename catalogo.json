@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-04T19:30:05.099Z",
+ "actualizado": "2026-12-04T19:45:04.596Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -1833,6 +1833,18 @@
    "foto": "fotos/3af04be0fcfcce71e55e8f54f3b7e0c4.jpg",
    "foto2": "fotos/b890a482f621e02e1dc68228dc4704f9.jpg",
    "creado": "2026-11-24T18:49:13.889Z",
+   "disponible": true
+  },
+  {
+   "codigo": "DIJ-00007",
+   "nombre": "Relicario corazon blanco",
+   "categoria": "DIJ",
+   "material": "Chapa de oro",
+   "precio": 35,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/179e93258f5139984a3d2aed078a151a.jpg",
+   "creado": "2026-11-17T19:15:00.773Z",
    "disponible": true
   },
   {
