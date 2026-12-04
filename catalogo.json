@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-04T20:00:04.707Z",
+ "actualizado": "2026-12-04T20:52:06.742Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -47,7 +47,7 @@
    "p": "ROS"
   }
  ],
- "piezas": 1220,
+ "piezas": 1193,
  "productos": [
   {
    "codigo": "ANI-00002",
@@ -2035,7 +2035,7 @@
    "precio": 45,
    "etiqueta": "Últimas piezas",
    "notas": "",
-   "foto": "fotos/fe25fd0b253406280a91aa569c67fdbd.jpg",
+   "foto": "fotos/eb0ab25a619981eadaf6536ede0c54ab.jpg",
    "creado": "2026-11-21T20:07:26.204Z",
    "disponible": true
   },
@@ -2047,7 +2047,7 @@
    "precio": 45,
    "etiqueta": "",
    "notas": "",
-   "foto": "fotos/cdbed66447481a0c20765ce784a9bdcc.jpg",
+   "foto": "fotos/1102c4d944397af54859683f710d4120.jpg",
    "creado": "2026-12-01T22:21:58.537Z",
    "disponible": true
   },
@@ -2059,7 +2059,7 @@
    "precio": 45,
    "etiqueta": "",
    "notas": "",
-   "foto": "fotos/52e73d86b5d39b97afe5561fbb64e8cc.jpg",
+   "foto": "fotos/59b6f30cb7330c4383d57ba8383db5ca.jpg",
    "creado": "2026-12-01T22:28:30.326Z",
    "disponible": true
   },
@@ -2071,7 +2071,7 @@
    "precio": 35,
    "etiqueta": "Últimas piezas",
    "notas": "",
-   "foto": "fotos/b314f1696887ae62b3116ef43198eed7.jpg",
+   "foto": "fotos/ac4b5f486479670696569360f9dc9961.jpg",
    "creado": "2026-12-01T22:32:34.220Z",
    "disponible": true
   },
@@ -2083,7 +2083,7 @@
    "precio": 40,
    "etiqueta": "",
    "notas": "",
-   "foto": "fotos/963bf4667c5c2c8fd1528e0134a12ac9.jpg",
+   "foto": "fotos/128a23f1d825943f0fd2c38f800ea4d0.jpg",
    "creado": "2026-12-01T22:35:34.689Z",
    "disponible": true
   },
@@ -2095,7 +2095,7 @@
    "precio": 35,
    "etiqueta": "",
    "notas": "",
-   "foto": "fotos/d9becd839ebff49251162b488bf564a0.jpg",
+   "foto": "fotos/292b72ef3d08133a2579d8f89e67389a.jpg",
    "creado": "2026-12-01T22:37:51.183Z",
    "disponible": true
   },
@@ -2107,7 +2107,7 @@
    "precio": 45,
    "etiqueta": "",
    "notas": "",
-   "foto": "fotos/d273eb078225359b08d82a2f57a3b981.jpg",
+   "foto": "fotos/ae83f1be03d9cca30297547a3bd793e1.jpg",
    "creado": "2026-12-01T22:41:05.540Z",
    "disponible": true
   },
@@ -2119,7 +2119,7 @@
    "precio": 25,
    "etiqueta": "Últimas piezas",
    "notas": "",
-   "foto": "fotos/04b5ff72a0db916b31e2aaa16cce1585.jpg",
+   "foto": "fotos/9cb78c333652dfb45b4548b2194123f7.jpg",
    "creado": "2026-12-01T22:43:44.440Z",
    "disponible": true
   },
@@ -2131,7 +2131,7 @@
    "precio": 40,
    "etiqueta": "",
    "notas": "",
-   "foto": "fotos/977fea7492cec5ee7f0dd8a79afe9c14.jpg",
+   "foto": "fotos/c1a5df3263ce83b70b6c321cce41f9b0.jpg",
    "creado": "2026-12-01T22:45:18.504Z",
    "disponible": true
   },
@@ -2143,7 +2143,7 @@
    "precio": 35,
    "etiqueta": "",
    "notas": "",
-   "foto": "fotos/9e17d061c6d499aa0b3130dacbb2fead.jpg",
+   "foto": "fotos/21e05ae14ded17741bdc6e855a7a4a16.jpg",
    "creado": "2026-12-01T22:47:41.417Z",
    "disponible": true
   },
@@ -2155,7 +2155,7 @@
    "precio": 40,
    "etiqueta": "",
    "notas": "",
-   "foto": "fotos/9e25ac05c1ed48f310cea7a82dfe5190.jpg",
+   "foto": "fotos/252c3fe6367684d0f505109256aed8a5.jpg",
    "creado": "2026-12-01T22:48:26.163Z",
    "disponible": true
   },
@@ -2167,7 +2167,7 @@
    "precio": 40,
    "etiqueta": "",
    "notas": "",
-   "foto": "fotos/09a9c2ae7cc8ceb8121fcda45617ea5e.jpg",
+   "foto": "fotos/cff5fcafc5919df0667d8d34338be23d.jpg",
    "creado": "2026-12-01T22:49:13.689Z",
    "disponible": true
   },
@@ -2179,7 +2179,7 @@
    "precio": 45,
    "etiqueta": "",
    "notas": "",
-   "foto": "fotos/f6568a6c0a8b5a5948ce0aa69f5dd560.jpg",
+   "foto": "fotos/b1ff83becc1b6bf943b1dc63c5d692d7.jpg",
    "foto2": "fotos/088bda485435bf61459b2f3c9c46c9cd.jpg",
    "creado": "2026-12-01T22:49:51.220Z",
    "disponible": true
