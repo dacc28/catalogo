@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-04T07:30:03.840Z",
+ "actualizado": "2026-12-04T07:45:03.253Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -1167,18 +1167,6 @@
    "disponible": true
   },
   {
-   "codigo": "ARE-00145",
-   "nombre": "Aretes Corazones Bitono",
-   "categoria": "ARE",
-   "material": "Acero Inoxidable",
-   "precio": 35,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/64b3bc5f80d5b8d6017d102dcdce589c.jpg",
-   "creado": "2026-11-28T22:17:10.723Z",
-   "disponible": true
-  },
-  {
    "codigo": "ARE-00147",
    "nombre": "Aretes Gota Colores",
    "categoria": "ARE",
@@ -1654,7 +1642,7 @@
    "categoria": "COL",
    "material": "Yakli",
    "precio": 60,
-   "etiqueta": "Más Vendido",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/18177cbdd1e1807fde3e8028d590f257.jpg",
    "creado": "2026-10-20T16:31:38.009Z",
@@ -1678,7 +1666,7 @@
    "categoria": "COL",
    "material": "Yakli",
    "precio": 60,
-   "etiqueta": "Más Vendido",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/67e9cfb8071fcbdab64cd4180946deb6.jpg",
    "creado": "2026-10-20T16:33:54.094Z",
