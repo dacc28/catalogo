@@ -7306,7 +7306,7 @@ body:has(.mvwl-back) .toast{z-index:96}
   document.addEventListener("click",e=>{ const b=e.target&&e.target.closest&&e.target.closest("nav.tabs [data-view=web]"); if(b) setTimeout(()=>{ try{ setView("web"); }catch(x){} },0); },true);
 })();
 </script>
-<script id="catAssets" type="application/json">null</script><script id="mv-cat-js">/* mvLigero: los recursos del catálogo PDF se bajan aparte, en segundo plano */(function(){var V="7a17d5503c",p=null;function carga(){if(p)return p;p=fetch("cat-recursos.json?v="+V).then(function(r){if(!r.ok)throw new Error("HTTP "+r.status);return r.text()}).then(function(t){if(!t||t.charAt(0)!=="{"||t.length<1000)throw new Error("incompleto");document.getElementById("catAssets").textContent=t;return true}).catch(function(e){p=null;try{console.warn("recursos del catalogo",e)}catch(x){}return false});return p}window.mvCatRecursos=carga;function pronto(){setTimeout(carga,2500)}if(document.readyState==="complete")pronto();else window.addEventListener("load",pronto);/* si alguien pide el catálogo antes de que lleguen, se piden en ese momento */var k=0,t=setInterval(function(){if(typeof window.catAssets==="function"&&!window.catAssets.__mv){var o=window.catAssets;var n=function(){var r=o();if(!r){carga();try{if(typeof toast==="function")toast("Preparando los recursos del catálogo… vuelve a intentar en unos segundos",true)}catch(e){}}return r};n.__mv=true;window.catAssets=n;clearInterval(t)}else if(++k>200)clearInterval(t)},250)})();</script><script id="mv-ver-js">window.__mvVer="20261204j";</script>
+<script id="catAssets" type="application/json">null</script><script id="mv-cat-js">/* mvLigero: los recursos del catálogo PDF se bajan aparte, en segundo plano */(function(){var V="7a17d5503c",p=null;function carga(){if(p)return p;p=fetch("cat-recursos.json?v="+V).then(function(r){if(!r.ok)throw new Error("HTTP "+r.status);return r.text()}).then(function(t){if(!t||t.charAt(0)!=="{"||t.length<1000)throw new Error("incompleto");document.getElementById("catAssets").textContent=t;return true}).catch(function(e){p=null;try{console.warn("recursos del catalogo",e)}catch(x){}return false});return p}window.mvCatRecursos=carga;function pronto(){setTimeout(carga,2500)}if(document.readyState==="complete")pronto();else window.addEventListener("load",pronto);/* si alguien pide el catálogo antes de que lleguen, se piden en ese momento */var k=0,t=setInterval(function(){if(typeof window.catAssets==="function"&&!window.catAssets.__mv){var o=window.catAssets;var n=function(){var r=o();if(!r){carga();try{if(typeof toast==="function")toast("Preparando los recursos del catálogo… vuelve a intentar en unos segundos",true)}catch(e){}}return r};n.__mv=true;window.catAssets=n;clearInterval(t)}else if(++k>200)clearInterval(t)},250)})();</script><script id="mv-ver-js">window.__mvVer="20261204k";</script>
 <script src="jspdf.umd.min.js" defer></script>
 <script src="xlsx.full.min.js" defer></script>
 <style id="mv0711lista">
@@ -13456,6 +13456,39 @@ html body .vx-cardcli .vx-sug{background:#fff!important;-webkit-backdrop-filter:
 .photo .mvf3-ed[hidden]{display:none}.photo .mvf3-ed:hover{background:#451c37}
 #photoBox2 .mvf3-ed,#photoBox3 .mvf3-ed{top:4px;right:4px;padding:6px 8px;font-size:11px}#photoBox2 .mvf3-ed span,#photoBox3 .mvf3-ed span{display:none}
 .mvf3-ficha{display:flex;flex-direction:column;gap:8px}.mvf3-fbs{display:flex;gap:8px;flex-wrap:wrap;justify-content:center;margin-top:8px}
+
+/* mvF3chico · botones de foto más discretos (sobre todo en el iPhone) */
+.photo .mvf3-ed{padding:6px 10px;font-size:12px;gap:4px;box-shadow:0 3px 10px rgba(42,18,36,.25)}
+.mvf3-fbs{gap:6px;margin-top:6px}
+.mvf3-fbs .mvf3-fb{font-size:12.5px!important;padding:6px 12px!important;min-height:0!important;border-radius:999px!important;font-weight:700!important}
+@media (max-width:820px){
+  .photo .mvf3-ed{width:34px;height:34px;padding:0;justify-content:center;top:6px;right:6px}.photo .mvf3-ed span{display:none}
+  #photoBox2 .mvf3-ed,#photoBox3 .mvf3-ed{width:28px;height:28px}
+  #photoCam,#photoFile,#photoAdj1,#photoAdj2,#photoAdj3,#photoClear,#photoClear2,#photoClear3,#photoCam2,#photoCam3,#photoFile2,#photoFile3,#photoSwap,#photoSwap3{font-size:12.5px!important;padding:7px 11px!important;min-height:34px!important;height:auto!important;border-radius:999px!important}
+  .mvf3-fbs .mvf3-fb{font-size:12px!important;padding:5px 11px!important}
+  .mvf3-ops .mvpq-b{font-size:12.5px;padding:7px 8px;min-height:36px}
+  .mvf3-caja .mvpq-b{min-height:44px}
+}
+
+/* mvGestos · ventanas emergentes en celular: se deslizan por dentro y no arrastran la página de atrás */
+.mvpq-fondo,.mvtb-fondo,.mvrp-fondo,.mvrp-aviso-velo,.mvdlg-fondo,.mvu-fondo,.mvwl-back,.vx-modal-fondo,.vx-sheetbg,.lightbox,.mvfg,.gsearch{overscroll-behavior:contain;touch-action:pan-x pan-y}
+.mvpq-fondo *,.mvtb-fondo *,.mvrp-fondo *,.mvdlg-fondo *,.mvu-fondo *,.mvwl-back *,.vx-modal-fondo *,.vx-sheetbg *,#drawerHost .drawer,#drawerHost .drawer *,.vx-drawer,.vx-drawer *{overscroll-behavior:contain}
+@media (max-width:820px){
+  /* la ventana nunca queda más alta que la pantalla: lo que no cabe se desliza dentro de ella */
+  .mvpq-fondo,.mvtb-fondo,.mvrp-fondo,.mvdlg-fondo,.mvu-fondo,.mvwl-back,.vx-modal-fondo{overflow-y:auto!important;-webkit-overflow-scrolling:touch;align-items:flex-start!important;align-content:start!important;padding-top:max(12px,env(safe-area-inset-top))!important;padding-bottom:max(12px,env(safe-area-inset-bottom))!important}
+  .mvpq-fondo>*,.mvtb-fondo>*,.mvrp-fondo>*,.mvdlg-fondo>*,.mvu-fondo>*,.mvwl-back>*,.vx-modal-fondo>*{margin-top:auto!important;margin-bottom:auto!important;max-width:100%}
+  .vx-sheet{max-height:calc(100dvh - 28px - env(safe-area-inset-top))!important;overflow-y:auto!important;-webkit-overflow-scrolling:touch}
+  #drawerHost .drawer{overflow-y:auto!important;-webkit-overflow-scrolling:touch;max-height:calc(100dvh - 20px)!important}
+  /* agarradera: se ve que la ventana se puede deslizar para cerrarla */
+  #drawerHost .drawer::before{content:"";display:block;width:42px;height:5px;border-radius:99px;background:#D9CBD3;margin:2px auto 8px;flex:none}
+  /* menús (clic derecho / dedo sostenido) cómodos para el dedo */
+  .ctxmenu{min-width:240px!important;max-width:min(330px,calc(100vw - 16px))!important;border-radius:18px!important;padding:8px!important;z-index:2147483200!important;max-height:calc(100dvh - 24px);overflow-y:auto}
+  .ctxmenu button{min-height:46px;font-size:15.5px!important;padding:10px 14px!important}
+  .ctxmenu .hd{font-size:12.5px!important;padding:8px 12px 6px!important}
+}
+/* dedo sostenido: que el iPhone no saque su propio menú ni seleccione texto en tarjetas y fotos */
+.card,.card *,.photo,.photo img,#drawerHost .hero,#drawerHost .hero img,.f2th,.f2th img,.vx-fila,.vx-tr{-webkit-touch-callout:none}
+@media (pointer:coarse){ .card,.photo,#drawerHost .hero,.f2th,.vx-fila{-webkit-user-select:none;user-select:none} }
 </style>
 <script id="mv-f3-js">
 /* ===== mvF3 (4-dic-2026) · hasta 3 fotos por producto + ajustar la foto (acercar, alejar, mover) antes de guardarla =====
@@ -13565,13 +13598,129 @@ html body .vx-cardcli .vx-sug{background:#fff!important;-webkit-backdrop-filter:
     const mk=(id,n)=>{ const im=h("img",{src:miniUrl(id),alt:"",loading:"lazy",decoding:"async"}); im.addEventListener("error",()=>{ const full=blobUrl(id); if(full&&im.getAttribute("src")!==full) im.src=full; });
       return h("button",{type:"button",class:"f2th",title:"Ver en grande",onclick:()=>openLightbox(p,n)},im,h("span",null,n?"Foto "+(n+1):"Foto 1 · principal")); };
     return h("div",{class:"f2strip"},...ids.map(mk)); };
+  /* ---------- menú de la foto: tocarla (en el registro), clic derecho o dedo sostenido (en cualquier lado) ---------- */
+  const vis=id=>{ const e=document.getElementById(id); return !!e&&!e.hidden&&!e.disabled&&e.offsetParent!==null; };
+  const clic=id=>{ const e=document.getElementById(id); if(e) e.click(); };
+  function fotoMenu(n,x,y){ const pref=n===1?"":String(n); const ed=state.editing&&typeof state.editing==="object"?state.editing:(state.products&&state.products.get(state.editing))||null;
+    const pend=state[n===1?"pendingPhoto":"pendingPhoto"+n]; const items=[
+      {label:"✎  Editar · acercar, alejar o mover",run:()=>clic("photoAdj"+n)},
+      (ed&&!pend&&idDe(n)&&typeof openLightbox==="function")?{label:"⤢  Ver en grande",run:()=>{ try{ openLightbox(ed,n-1); }catch(e){} }}:null,
+      "-",
+      {label:"🖼  Cambiar por otra foto (archivo)",run:()=>{ const i=document.getElementById("photo"+pref); if(i){ i.__mvPasa=true; i.click(); } }},
+      document.getElementById("photoCam"+pref)?{label:"📷  Tomar una nueva con la cámara",run:()=>clic("photoCam"+pref)}:null,
+      (n===2&&vis("photoSwap"))?{label:"★  Hacer principal",run:()=>clic("photoSwap")}:null,
+      (n===3&&vis("photoSwap3"))?{label:"★  Hacer principal",run:()=>clic("photoSwap3")}:null,
+      vis("photoClear"+pref)?"-":null,
+      vis("photoClear"+pref)?{label:"Quitar esta foto",danger:true,run:()=>clic("photoClear"+pref)}:null ].filter(Boolean);
+    showMenu(x,y,"Foto "+n+(n===1?" · principal":""),items); }
+  function conFoto(n){ const im=document.getElementById(CAJAS[n-1][2]); return !!(im&&!im.hidden&&(im.getAttribute("src")||state[n===1?"pendingPhoto":"pendingPhoto"+n]||idDe(n))); }
+  CAJAS.forEach(([n,box])=>{ const caja=document.getElementById(box); if(!caja) return;
+    // con foto puesta, tocar el recuadro abre el menú (antes abría directo el selector de archivos); sin foto sigue igual
+    caja.addEventListener("click",e=>{ const i=e.target.closest("input[type=file]"); if(i&&i.__mvPasa){ i.__mvPasa=false; return; } if(e.target.closest(".mvf3-ed")) return; if(!conFoto(n)) return;
+      e.preventDefault(); e.stopPropagation(); const r=caja.getBoundingClientRect(); fotoMenu(n,e.clientX||r.left+r.width/2,e.clientY||r.top+r.height/2); },true);
+    caja.addEventListener("contextmenu",e=>{ if(!conFoto(n)) return; e.preventDefault(); e.stopPropagation(); fotoMenu(n,e.clientX,e.clientY); },true); });
+  // en el menú de cada producto (clic derecho o dedo sostenido sobre su tarjeta): editar o cambiar su foto de una vez
+  const editarFotoDe=p=>{ startEdit(state.products.get(p.codigo)||p); setTimeout(()=>{ pintaAjustar(); const a=document.getElementById("photoAdj1"); if(a&&!a.hidden) a.click(); },250); };
+  const cambiarFotoDe=p=>{ startEdit(state.products.get(p.codigo)||p); const i=document.getElementById("photo"); if(i){ i.__mvPasa=true; try{ i.click(); }catch(e){} } };
+  if(typeof productMenu==="function"&&typeof showMenu==="function"){ const pm0=productMenu, sm0=showMenu; let pAct=null;
+    showMenu=function(x,y,t,items){ if(pAct&&Array.isArray(items)){ const p=pAct; pAct=null; const k=items.findIndex(it=>it&&it.label==="Editar"); const extra=[p.fotoId?{label:"Editar foto (zoom y encuadre)",run:()=>editarFotoDe(p)}:null,{label:p.fotoId?"Cambiar foto":"Poner foto",run:()=>cambiarFotoDe(p)}].filter(Boolean);
+        items=items.slice(); items.splice(k>=0?k+1:items.length,0,...extra); } return sm0.call(this,x,y,t,items); };
+    productMenu=function(e,p){ pAct=p; try{ return pm0.call(this,e,p); } finally{ pAct=null; } }; }
+  // la foto grande de la ficha: clic derecho o dedo sostenido
+  document.addEventListener("contextmenu",e=>{ const t=e.target instanceof Element?e.target.closest("#drawerHost .hero,#drawerHost .f2th"):null; if(!t) return; const c=(document.querySelector("#drawerHost .code")||{}).textContent; const p=c&&state.products.get(String(c).trim()); if(!p) return;
+    e.preventDefault(); e.stopPropagation(); showMenu(e.clientX,e.clientY,p.codigo+" · foto",[p.fotoId?{label:"⤢  Ver en grande",run:()=>openLightbox(p)}:null,p.fotoId?{label:"✎  Editar foto (zoom y encuadre)",run:()=>editarFotoDe(p)}:null,{label:p.fotoId?"🖼  Cambiar foto":"🖼  Poner foto",run:()=>cambiarFotoDe(p)},"-",{label:"Editar el producto",run:()=>startEdit(state.products.get(p.codigo)||p)}].filter(Boolean)); },true);
   /* en la ficha del producto: «Editar foto» y «Cambiar foto» sin tener que buscar el formulario */
   const tira=W.__foto2Strip;
   W.__foto2Strip=function(p){ const t=tira(p); if(!p||!state.products||!state.products.get(p.codigo)||typeof startEdit!=="function") return t;
     const abrir=()=>{ startEdit(state.products.get(p.codigo)||p); };
-    const bE=p.fotoId?h("button",{type:"button",class:"btn sm mvf3-fb",onclick:()=>{ abrir(); setTimeout(()=>{ pintaAjustar(); const a=document.getElementById("photoAdj1"); if(a&&!a.hidden) a.click(); },250); }},"Editar foto (zoom)"):null;
+    const bE=p.fotoId?h("button",{type:"button",class:"btn sm mvf3-fb",onclick:()=>{ abrir(); setTimeout(()=>{ pintaAjustar(); const a=document.getElementById("photoAdj1"); if(a&&!a.hidden) a.click(); },250); }},"✎ Editar foto"):null;
     const bC=h("button",{type:"button",class:"btn sm mvf3-fb",onclick:()=>{ abrir(); const i=document.getElementById("photo"); if(i) try{ i.click(); }catch(e){} }},p.fotoId?"Cambiar foto":"Poner foto");
     return h("div",{class:"mvf3-ficha"},h("div",{class:"mvf3-fbs"},bE,bC),t); };
+})();
+
+/* ===== mvGestos (4-dic-2026) · celular: ventanas emergentes que se deslizan por dentro, el fondo no se mueve, se cierran deslizando,
+   y mantener el dedo sobre algo abre el mismo menú que el clic derecho de la computadora ===== */
+(function(){
+  if(window.__mvGestos) return; window.__mvGestos=true;
+  const FONDOS=".mvpq-fondo,.mvtb-fondo,.mvrp-fondo,.mvrp-aviso-velo,.mvdlg-fondo,.mvu-fondo,.mvwl-back,.vx-modal-fondo,.vx-sheetbg,.vx-drawerbg,.lightbox,.mvfg,.gsearch,.scrim";
+  const ZONAS=FONDOS+",#drawerHost .drawer,.vx-drawer,.ctxmenu,.mvux-menu";
+  const NOGESTO="input,textarea,select,[contenteditable],canvas,video,.mvf3-marco,.mvf3-ctl,[data-nogesto],.vx-camara,#vxCamWrap";
+  const visible=e=>{ if(!e||!e.isConnected) return false; const c=getComputedStyle(e); if(c.display==="none"||c.visibility==="hidden") return false; if(c.pointerEvents==="none"||Number(c.opacity)<0.05) return false; const r=e.getBoundingClientRect(); return r.width>0&&r.height>0; };
+  const abiertas=()=>[...document.querySelectorAll(FONDOS+",#drawerHost .drawer,.vx-drawer")].filter(visible);
+  const hayVentana=()=>abiertas().length>0;
+  function desliza(el,eje,tope){ // el contenedor más cercano que sí puede deslizarse en ese eje
+    for(let e=el;e&&e!==document.body&&e!==document.documentElement;e=e.parentElement){ if(tope&&e===tope.parentElement) break; const c=getComputedStyle(e);
+      if(eje==="y"&&/(auto|scroll)/.test(c.overflowY)&&e.scrollHeight>e.clientHeight+2) return e;
+      if(eje==="x"&&/(auto|scroll)/.test(c.overflowX)&&e.scrollWidth>e.clientWidth+2) return e; }
+    return null; }
+  /* la caja que se mueve con el dedo y la forma de cerrar cada ventana */
+  function partes(t){ const dr=t.closest("#drawerHost .drawer,.vx-drawer"); if(dr) return {raiz:dr,caja:dr,fondo:null};
+    const f=t.closest(FONDOS); if(!f) return null; if(f.matches(".scrim,.vx-drawerbg")) return null;
+    let caja=null; for(const h of f.children){ if(h.contains(t)){ caja=h; break; } } if(!caja) caja=f.firstElementChild; if(!caja||f.matches(".lightbox,.mvfg")) caja=f;
+    return {raiz:f,caja,fondo:f}; }
+  const sigue=p=>p.raiz.isConnected&&visible(p.raiz);
+  async function cerrar(p){ const pausa=ms=>new Promise(r=>setTimeout(r,ms));
+    try{
+      if(p.raiz.matches("#drawerHost .drawer")&&typeof closeDrawer==="function"){ closeDrawer(); return; }
+      if(p.raiz.matches(".lightbox")&&typeof closeLightbox==="function"){ closeLightbox(); return; }
+      const x=p.raiz.querySelector('.mvpq-x,.mvtb-x,.mvrp-x,[aria-label="Cerrar"],[aria-label="cerrar"],[data-cerrar],.cerrar,.vx-x,.close')||[...p.raiz.querySelectorAll("button")].find(b=>/^\s*(×|✕|✖)\s*$/.test(b.textContent||""));
+      if(x){ x.click(); await pausa(80); if(!sigue(p)) return; }
+      if(p.fondo){ p.fondo.dispatchEvent(new MouseEvent("mousedown",{bubbles:true})); p.fondo.dispatchEvent(new MouseEvent("click",{bubbles:true,cancelable:true})); await pausa(80); if(!sigue(p)) return; }
+      const bg=document.querySelector(".vx-drawerbg,.scrim"); if(bg&&visible(bg)){ bg.click(); await pausa(80); if(!sigue(p)) return; }
+      document.dispatchEvent(new KeyboardEvent("keydown",{key:"Escape",code:"Escape",keyCode:27,which:27,bubbles:true,cancelable:true})); await pausa(80); if(!sigue(p)) return;
+      // último recurso: el botón que solo dice «Cerrar» o «Cancelar» (nunca uno que confirme o guarde algo)
+      const c=[...p.raiz.querySelectorAll("button")].find(b=>/^\s*(Cerrar|Cancelar)\s*$/i.test(b.textContent||"")); if(c) c.click(); return;
+      document.dispatchEvent(new KeyboardEvent("keydown",{key:"Escape",code:"Escape",keyCode:27,which:27,bubbles:true,cancelable:true}));
+    }catch(e){ console.warn("mvGestos",e); } }
+
+  /* ---------- 1) el fondo no se mueve mientras hay una ventana abierta; la ventana sí se desliza por dentro ---------- */
+  let g=null;
+  document.addEventListener("touchstart",e=>{ g=null; if(e.touches.length!==1) return; const t=e.target; if(!(t instanceof Element)) return;
+    const p=partes(t); const c=e.touches[0];
+    g={x:c.clientX,y:c.clientY,t0:Date.now(),p,eje:null,cierra:false,
+       nog:!!t.closest(NOGESTO)||!p||!!t.closest(".ctxmenu,.mvux-menu"),
+       sy:p?desliza(t,"y",p.raiz):null, sx:p?desliza(t,"x",p.raiz):null};
+    if(g.sy){ g.arriba=g.sy.scrollTop<=0; g.abajo=g.sy.scrollTop+g.sy.clientHeight>=g.sy.scrollHeight-1; } else { g.arriba=true; g.abajo=true; }
+  },{passive:true,capture:true});
+  document.addEventListener("touchmove",e=>{ if(e.touches.length!==1){ if(g&&g.cierra) suelta(false); g=null; return; }
+    const t=e.target; if(!(t instanceof Element)) return; const c=e.touches[0];
+    // el fondo quieto
+    if(hayVentana()&&!t.closest("input[type=range]")){ const dentro=t.closest(ZONAS); const puede=dentro&&(desliza(t,"y",dentro)||desliza(t,"x",dentro)||t.closest(".mvf3-marco"));
+      if(!puede&&e.cancelable&&!(g&&g.cierra)) e.preventDefault(); }
+    if(!g||!g.p||g.nog) return; const dx=c.clientX-g.x, dy=c.clientY-g.y;
+    if(!g.eje){ if(Math.abs(dx)<12&&Math.abs(dy)<12) return;
+      if(Math.abs(dy)>Math.abs(dx)*1.3) g.eje="y"; else if(Math.abs(dx)>Math.abs(dy)*1.8) g.eje="x"; else { g.nog=true; return; }
+      // ¿este gesto puede cerrar? hacia abajo estando hasta arriba, hacia arriba estando hasta abajo, o de lado si nada se desliza de lado
+      g.cierra=g.eje==="y"?(dy>0?g.arriba:!g.sy):(!g.sx); // hacia arriba solo cierra ventanas cortas: en una larga, llegar al final no la cierra por accidente
+      if(!g.cierra){ g.nog=true; return; }
+      g.caja=g.p.caja; g.tr=g.caja.style.transform; g.ts=g.caja.style.transition; g.op=g.caja.style.opacity; g.caja.style.transition="none"; g.caja.style.willChange="transform,opacity"; }
+    if(g.cierra){ if(e.cancelable) e.preventDefault(); const d=g.eje==="y"?dy:dx; g.d=d; const lim=g.eje==="y"?Math.max(110,g.caja.offsetHeight*0.22):Math.max(110,g.caja.offsetWidth*0.3);
+      g.pasa=Math.abs(d)>lim; g.caja.style.transform=(g.eje==="y"?"translate3d(0,"+d+"px,0)":"translate3d("+d+"px,0,0)"); g.caja.style.opacity=String(Math.max(.35,1-Math.abs(d)/(lim*2.4))); }
+  },{passive:false,capture:true});
+  function suelta(cerrarla){ if(!g||!g.caja) return; const caja=g.caja, p=g.p, eje=g.eje, d=g.d||0, tr=g.tr, ts=g.ts, op=g.op;
+    const regresa=()=>{ caja.style.transition=ts||""; caja.style.transform=tr||""; caja.style.opacity=op||""; caja.style.willChange=""; };
+    if(cerrarla){ caja.style.transition="transform .18s ease-in,opacity .18s ease-in"; const lejos=(d<0?-1:1)*(eje==="y"?window.innerHeight:window.innerWidth);
+      caja.style.transform=eje==="y"?"translate3d(0,"+lejos+"px,0)":"translate3d("+lejos+"px,0,0)"; caja.style.opacity="0";
+      setTimeout(async()=>{ await cerrar(p); setTimeout(()=>{ if(caja.isConnected) regresa(); },140); },170); try{ if(navigator.vibrate) navigator.vibrate(8); }catch(e){} }
+    else { caja.style.transition="transform .22s cubic-bezier(.2,.8,.2,1),opacity .22s"; caja.style.transform=tr||"translate3d(0,0,0)"; caja.style.opacity=op||"1"; setTimeout(regresa,240); } }
+  const fin=()=>{ if(g&&g.cierra){ const rapido=Math.abs(g.d||0)>60&&(Date.now()-g.t0)<260; suelta(!!g.pasa||rapido); } g=null; };
+  document.addEventListener("touchend",fin,{passive:true,capture:true}); document.addEventListener("touchcancel",()=>{ if(g&&g.cierra) suelta(false); g=null; },{passive:true,capture:true});
+  // en la compu: con una ventana abierta la rueda no mueve la página de atrás
+  document.addEventListener("wheel",e=>{ if(!hayVentana()||e.ctrlKey) return; const t=e.target; if(!(t instanceof Element)) return; const dentro=t.closest(ZONAS);
+    if(!dentro||!(desliza(t,"y",dentro)||t.closest(".mvf3-marco"))){ if(e.cancelable) e.preventDefault(); } },{passive:false,capture:true});
+
+  /* ---------- 2) mantener el dedo = clic derecho (abre el mismo menú de la computadora) ---------- */
+  let lp=null, real=0, tragar=0;
+  document.addEventListener("contextmenu",e=>{ if(e.isTrusted) real=Date.now(); },true);
+  document.addEventListener("touchstart",e=>{ clearTimeout(lp&&lp.t); lp=null; if(e.touches.length!==1) return; const t=e.target; if(!(t instanceof Element)||t.closest("input,textarea,select,[contenteditable],.mvf3-marco,.ctxmenu")) return;
+    const c=e.touches[0]; const o={x:c.clientX,y:c.clientY,el:t}; o.t=setTimeout(()=>{ if(lp!==o) return; if(Date.now()-real<700) return; // Android ya lo abrió solo
+      const ev=new MouseEvent("contextmenu",{bubbles:true,cancelable:true,clientX:o.x,clientY:o.y,view:window}); const libre=o.el.dispatchEvent(ev);
+      if(!libre){ tragar=Date.now(); try{ if(navigator.vibrate) navigator.vibrate(12); }catch(x){} if(g) g.nog=true; } lp=null; },520); lp=o; },{passive:true,capture:true});
+  const cancelaLP=e=>{ if(!lp) return; if(e.type==="touchmove"){ const c=e.touches[0]; if(c&&Math.abs(c.clientX-lp.x)<10&&Math.abs(c.clientY-lp.y)<10) return; } clearTimeout(lp.t); lp=null; };
+  ["touchmove","touchend","touchcancel","scroll"].forEach(n=>document.addEventListener(n,cancelaLP,{passive:true,capture:true}));
+  // al soltar el dedo después de abrir el menú, ese toque no «hace clic» en lo de abajo ni cierra el menú
+  ["click","mousedown","mouseup"].forEach(n=>document.addEventListener(n,e=>{ if(Date.now()-tragar<650&&e.isTrusted&&!(e.target instanceof Element&&e.target.closest(".ctxmenu"))){ e.preventDefault(); e.stopPropagation(); e.stopImmediatePropagation(); } },true));
+  window.mvGestos={abiertas,cerrar,partes};
 })();
 </script>
 <style>
@@ -14881,7 +15030,7 @@ body.vx-on #vxCamWrap{display:block!important}
 
 
   /* ===== mvMN · menú ☰, Reservas, Página y catálogo, deslizar para actualizar (20-nov-2026) ===== */
-  const VX_VER = "20261204j";
+  const VX_VER = "20261204k";
   const nPend = () => { try { return esAdmin() && window.mvNotas ? window.mvNotas.pendientes() : 0; } catch (e) { return 0; } };
   if (window.mvNotas) window.mvNotas.alCambiar(() => render());
   function irA(tab) { V.tab = tab; V.prod = null; V.clienta = null; V.cliForm = null; V.menu = false; V.menuU = false; if (tab === "vender") V.pantalla = "inicio"; window.scrollTo(0, 0); render(); }
