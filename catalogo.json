@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-04T18:30:02.567Z",
+ "actualizado": "2026-12-04T18:45:05.335Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -241,6 +241,18 @@
    "notas": "",
    "foto": "fotos/a2452db38a6b13fabe62406b49d71215.jpg",
    "creado": "2026-11-27T21:06:59.126Z",
+   "disponible": true
+  },
+  {
+   "codigo": "ANI-00070",
+   "nombre": "Media Churumbela Fina Ajustable",
+   "categoria": "ANI",
+   "material": "Oro Laminado",
+   "precio": 30,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/639a53e772b94ac6bb263790d8c04c73.jpg",
+   "creado": "2026-11-27T21:09:22.378Z",
    "disponible": true
   },
   {
@@ -714,6 +726,18 @@
    "disponible": true
   },
   {
+   "codigo": "ARE-00085",
+   "nombre": "Aretes Corazon con Moño",
+   "categoria": "ARE",
+   "material": "acer",
+   "precio": 35,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/aeba3752d5389413558d608b62627df8.jpg",
+   "creado": "2026-11-07T21:17:52.684Z",
+   "disponible": true
+  },
+  {
    "codigo": "ARE-00086",
    "nombre": "Aretes Moño",
    "categoria": "ARE",
@@ -923,7 +947,7 @@
    "categoria": "ARE",
    "material": "Chapa De Oro",
    "precio": 135,
-   "etiqueta": "",
+   "etiqueta": "Últimas piezas",
    "notas": "Cada par te sale en $22.50",
    "foto": "fotos/ec0a4f5cb083f67dab238613054d5383.jpg",
    "creado": "2026-11-21T23:47:35.424Z",
@@ -1080,18 +1104,6 @@
    "disponible": true
   },
   {
-   "codigo": "ARE-00136",
-   "nombre": "Arete Tou Dorado",
-   "categoria": "ARE",
-   "material": "Acero Inoxidable",
-   "precio": 40,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/4db7997fca77a3e1739ff373cca23482.jpg",
-   "creado": "2026-11-27T22:33:49.297Z",
-   "disponible": true
-  },
-  {
    "codigo": "ARE-00137",
    "nombre": "Aretes Triangulo Lila",
    "categoria": "ARE",
@@ -1176,18 +1188,6 @@
    "notas": "",
    "foto": "fotos/e2edd3a482bbfb1f009e320fe59c681d.jpg",
    "creado": "2026-11-30T18:05:47.850Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ARE-00150",
-   "nombre": "Aretes largos V",
-   "categoria": "ARE",
-   "material": "Acero Inoxidable",
-   "precio": 35,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/a73515ff68709726849436a8df6072e8.jpg",
-   "creado": "2026-12-02T00:07:52.748Z",
    "disponible": true
   },
   {
@@ -1285,18 +1285,6 @@
    "notas": "",
    "foto": "fotos/a9ccd0b8d1a8d0fea181f9a857093185.jpg",
    "creado": "2026-12-02T00:19:00.701Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ARE-00161",
-   "nombre": "Aretes Canasta Plata Lisa",
-   "categoria": "ARE",
-   "material": "Acero Inoxidable",
-   "precio": 35,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/2fc19343b868d077d88bbd407712b60c.jpg",
-   "creado": "2026-12-02T00:19:41.040Z",
    "disponible": true
   },
   {
@@ -2269,6 +2257,18 @@
    "disponible": true
   },
   {
+   "codigo": "PUL-00024",
+   "nombre": "Pulsera Vanc Lila",
+   "categoria": "PUL",
+   "material": "Oro Laminado",
+   "precio": 45,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/b05b838863e4d7590a1649abb7eba6f0.jpg",
+   "creado": "2026-11-01T20:27:54.737Z",
+   "disponible": true
+  },
+  {
    "codigo": "PUL-00029",
    "nombre": "Brazalete Ajustable Craqueleado",
    "categoria": "PUL",
@@ -2389,18 +2389,6 @@
    "disponible": true
   },
   {
-   "codigo": "PUL-00057",
-   "nombre": "Brazalete Cartier con Rayas y Brillo",
-   "categoria": "PUL",
-   "material": "Acero Inoxidable",
-   "precio": 50,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/3292f4e86620647a30767a4e5215b025.jpg",
-   "creado": "2026-11-17T23:47:17.305Z",
-   "disponible": true
-  },
-  {
    "codigo": "PUL-00058",
    "nombre": "Brazalete Cartier con Rayas y Brillo Plateado",
    "categoria": "PUL",
@@ -2456,7 +2444,7 @@
    "categoria": "PUL",
    "material": "Acero Inoxidable",
    "precio": 50,
-   "etiqueta": "",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/eae0cdc782f79ad67d6372bb77446402.jpg",
    "creado": "2026-11-21T23:16:21.133Z",
@@ -2485,18 +2473,6 @@
    "notas": "",
    "foto": "fotos/9b2939695dbc33a58fc838a136297cf2.jpg",
    "creado": "2026-11-21T23:18:36.853Z",
-   "disponible": true
-  },
-  {
-   "codigo": "PUL-00082",
-   "nombre": "Pulsera de caucho grecas",
-   "categoria": "PUL",
-   "material": "Acero Inoxidable",
-   "precio": 25,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/e989ff65498ffc433573b07676a35cc9.jpg",
-   "creado": "2026-11-21T23:24:31.112Z",
    "disponible": true
   },
   {
@@ -2706,18 +2682,6 @@
    "notas": "",
    "foto": "fotos/c977fb5619dade99643a464de01e146f.jpg",
    "creado": "2026-11-27T21:31:04.828Z",
-   "disponible": true
-  },
-  {
-   "codigo": "PUL-00107",
-   "nombre": "Semanario Bolitas",
-   "categoria": "PUL",
-   "material": "Acero Inoxidable",
-   "precio": 90,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/beb2becdbb1577d481710b9160a591d4.jpg",
-   "creado": "2026-11-27T21:48:36.293Z",
    "disponible": true
   },
   {
