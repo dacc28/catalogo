@@ -606,7 +606,7 @@ body.rol-vendedor #tab-dash,body.rol-vendedor #tab-inv,body.rol-vendedor #tab-ne
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", () => { pintarAjustes(); ponerCerrarSesion(); }); else { pintarAjustes(); ponerCerrarSesion(); }
 })();
 
-</script></head><body><title>Marvea Inventario</title>
+</script></head><body><div id="mvCarga" role="status" aria-label="Cargando Marvea"><style>#mvCarga{position:fixed;inset:0;z-index:2147483600;background:#FFFDFB;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;transition:opacity .35s ease}#mvCarga.fin{opacity:0;pointer-events:none}#mvCarga b{font:800 46px/1 -apple-system,BlinkMacSystemFont,"SF Pro Display","Helvetica Neue",Arial,sans-serif;letter-spacing:-.02em;color:#5A2748;animation:mvCargaIn .7s cubic-bezier(.2,.7,.2,1) both}#mvCarga i{width:136px;height:4px;border-radius:4px;background:#F1E4EA;overflow:hidden;position:relative;display:block}#mvCarga i::after{content:"";position:absolute;top:0;bottom:0;left:0;width:42%;border-radius:4px;background:#F2653F;animation:mvCargaBar 1.15s ease-in-out infinite}#mvCarga small{font:600 13px/1 -apple-system,BlinkMacSystemFont,Arial,sans-serif;color:#8B6A7E;letter-spacing:.02em}@keyframes mvCargaIn{from{opacity:0;transform:translateY(8px) scale(.97)}to{opacity:1;transform:none}}@keyframes mvCargaBar{0%{transform:translateX(-110%)}100%{transform:translateX(250%)}}@media (prefers-reduced-motion:reduce){#mvCarga b{animation:none}#mvCarga i::after{animation-duration:2.4s}}</style><b>Marvea</b><i></i><small>Cargando…</small></div><script>/* mvCarga (4-dic-2026): pantalla de carga con el nombre de Marvea mientras llega el sistema, al recargar y al deslizar para actualizar (ya no se queda en blanco) */(function(){var c=document.getElementById("mvCarga"),t0=Date.now(),tm=0;function fin(){if(!c||c.classList.contains("fin"))return;c.classList.add("fin");setTimeout(function(){if(c.classList.contains("fin"))c.style.display="none"},450)}function listo(){try{if(window.__marveaListo)return true;if(typeof state!=="undefined"&&state&&state.db&&state.products&&state.products.size)return true;if(document.querySelector('input[type="password"]'))return true;var d=document.body?document.body.children:[];for(var k=0;k<d.length;k++){if(d[k]!==c&&d[k].style&&d[k].style.zIndex==="99999")return true}}catch(e){}return false}var t=setInterval(function(){if(listo()||Date.now()-t0>15000){clearInterval(t);fin()}},120);function muestra(){if(!c)return;c.style.display="flex";c.classList.remove("fin");clearTimeout(tm);tm=setTimeout(fin,4000)}window.addEventListener("pagehide",muestra);window.addEventListener("beforeunload",muestra);window.addEventListener("pageshow",function(e){if(e.persisted)fin()});window.mvCarga={fin:fin,muestra:muestra}})();</script><title>Marvea Inventario</title>
 <meta name="claude:viewport-fit-sides" content="cover">
 <style>
 /* Layout: encabezado con marca y pestañas; una vista a la vez (Inventario / Nuevo / Escanear); cajón de detalle a la derecha en escritorio, pantalla completa en móvil. */
@@ -13034,9 +13034,175 @@ html.mvn-quieto,html.mvn-quieto body{overflow:hidden}
     finally{ setTimeout(()=>{ ocupado=false; if(falta){ falta=false; pide(); } },0); } } /* si algo se pintó mientras tanto, se repasa otra vez (cuando ya no hay cambios, se detiene sola) */
   const pide=()=>{ clearTimeout(t); t=setTimeout(repasa,40); };
   function arranca(){ try{ new MutationObserver(m=>{ if(ocupado){ falta=true; return; } for(const x of m){ if(x.type==="childList"&&!(x.target.classList&&x.target.classList.contains("mvpg-pie"))){ pide(); return; } } }).observe(document.body,{childList:true,subtree:true}); }catch(e){}
-    document.addEventListener("input",pide,true); document.addEventListener("change",pide,true); pide(); }
+    document.addEventListener("input",pide,true); document.addEventListener("change",pide,true); pide();
+    setInterval(()=>{ try{ if(!document.hidden) repasa(); }catch(e){} },1200); /* repaso de seguridad: si algún cambio se escapó, en un segundo queda bien */ }
   if(document.body) arranca(); else document.addEventListener("DOMContentLoaded",arranca);
   window.mvPG={repasa,ir:(clave,k)=>{ pag.set(clave,k); repasa(); },por:POR};
+})();
+</script>
+<style id="mv-rs-css">
+/* mvRS · Resumen de finanzas */
+.mvrs-oc{display:none!important}
+.mvrs{display:flex;flex-direction:column;gap:14px;margin-bottom:26px}
+.mvrs-cab{display:flex;align-items:flex-end;justify-content:space-between;gap:14px;flex-wrap:wrap}
+.mvrs-cab h2{margin:0;font-size:26px;letter-spacing:-.01em}.mvrs-cab p{margin:2px 0 0;color:var(--muted,#6B5664);font-size:14px}
+.mvrs-per{display:inline-flex;background:#F4EEF1;border-radius:999px;padding:4px;gap:2px}
+.mvrs-per button{font:inherit;font-size:13.5px;font-weight:700;border:0;background:none;color:#6B5664;border-radius:999px;padding:8px 14px;cursor:pointer;white-space:nowrap}
+.mvrs-per button.on{background:#5A2748;color:#fff}
+.mvrs-per.chico button{padding:6px 11px;font-size:12.5px}
+.mvrs-ts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.mvrs-t{font:inherit;text-align:left;color:inherit;background:var(--surface,#fff);border:1.5px solid var(--line,#E8DDD0);border-radius:20px;padding:16px 18px;display:flex;flex-direction:column;gap:4px;cursor:pointer;min-width:0;transition:border-color .15s,transform .15s}
+.mvrs-t:hover{border-color:#5A2748;transform:translateY(-1px)}
+.mvrs-t .k{font-size:12px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:#8B6A7E}
+.mvrs-t .v{font-size:30px;line-height:1.1;font-variant-numeric:tabular-nums;letter-spacing:-.01em;overflow:hidden;text-overflow:ellipsis}
+.mvrs-t .s{font-size:12.5px;color:var(--muted,#6B5664)}
+.mvrs-t.hero{background:#5A2748;border-color:#5A2748;color:#fff}.mvrs-t.hero .k{color:#F5C9D8}.mvrs-t.hero .s{color:#EBDDE5}
+.mvrs-t.ok .v{color:#1E7B45}.mvrs-t.warn .v{color:#C2560F}.mvrs-t.warn{background:#FFF8F0;border-color:#F3D9BD}
+.mvrs-inv{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;background:#FAF6F8;border-radius:16px;padding:12px 16px;font-size:14px;color:#4A3542}
+.mvrs-semb{font:inherit;font-size:14.5px;font-weight:800;border:0;border-radius:999px;background:#F2653F;color:#fff;padding:11px 20px;cursor:pointer;white-space:nowrap}
+.mvrs-semb:hover{background:#DE5631}
+.mvrs-panel{background:var(--surface,#fff);border:1.5px solid var(--line,#E8DDD0);border-radius:20px;padding:16px 18px}
+.mvrs-gcab{display:flex;align-items:flex-start;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:10px}
+.mvrs-gcab h3{margin:0;font-size:18px}.mvrs-gcab small{color:var(--muted,#6B5664)}
+.mvrs-g{display:grid;grid-template-columns:auto minmax(0,1fr);gap:8px;align-items:stretch}
+.mvrs-eje{display:flex;flex-direction:column;justify-content:space-between;height:var(--alto);font-size:11px;color:#8B6A7E;text-align:right;font-variant-numeric:tabular-nums}
+.mvrs-bs{display:flex;align-items:flex-end;gap:3px;height:calc(var(--alto) + 22px);min-width:0;background:linear-gradient(#F0E7EC,#F0E7EC) 0 0/100% 1px no-repeat,linear-gradient(#F0E7EC,#F0E7EC) 0 calc(var(--alto)/2)/100% 1px no-repeat,linear-gradient(#D9C6D1,#D9C6D1) 0 var(--alto)/100% 1px no-repeat}
+.mvrs-b{flex:1;min-width:0;height:100%;border:0;background:none;padding:0;cursor:pointer;display:flex;flex-direction:column;justify-content:flex-end;align-items:stretch;font:inherit}
+.mvrs-b i{display:block;background:#5A2748;border-radius:4px 4px 0 0;min-height:0;margin-bottom:0;flex:none;max-height:var(--alto)}
+.mvrs-b{position:relative}.mvrs-b i{position:absolute;left:12%;right:12%;bottom:22px}
+.mvrs-b.hoy i{background:#F2653F}
+.mvrs-b:hover i{background:#8B3E70}
+.mvrs-b em{position:absolute;left:50%;bottom:0;transform:translateX(-50%);font-style:normal;font-size:10.5px;color:#8B6A7E;white-space:nowrap;height:18px;line-height:18px}
+.mvrs-b.hoy em{color:#F2653F;font-weight:800}
+/* ventana de la semana */
+.mvrs-sem{width:min(760px,100%)}
+.mvrs-nav{display:flex;gap:8px;align-items:center;flex-wrap:wrap}.mvrs-sel{flex:1;min-width:200px;font:inherit;font-size:14px;font-weight:700;border:1.5px solid #E2D6DD;border-radius:12px;padding:10px 12px;background:#fff;color:#2a1a24;min-height:42px}
+.mvrs-cs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
+.mvrs-c{background:#FAF6F8;border-radius:14px;padding:10px 12px;display:flex;flex-direction:column;gap:2px;min-width:0}
+.mvrs-c span{font-size:10.5px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:#8B6A7E}
+.mvrs-c b{font-size:22px;line-height:1.15;font-variant-numeric:tabular-nums;color:#2a1a24}
+.mvrs-c small{font-size:11.5px;color:#6B5664}.mvrs-c small.sube{color:#1E7B45;font-weight:700}.mvrs-c small.baja{color:#B5333F;font-weight:700}
+.mvrs-c.hero{background:#5A2748;grid-column:span 2}.mvrs-c.hero span{color:#F5C9D8}.mvrs-c.hero b{color:#fff;font-size:28px}.mvrs-c.hero small{color:#EBDDE5!important}
+.mvrs-c.ok b{color:#1E7B45}
+.mvrs-c:nth-child(2){grid-column:span 2}
+.mvrs-cs .mvrs-c:nth-child(7){grid-column:1/-1}
+.mvrs-gt{font-size:12px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:#8B6A7E}
+.mvrs-vacio{padding:26px;text-align:center;color:#6B5664;background:#FAF6F8;border-radius:14px}
+@media (max-width:900px){ .mvrs-ts{grid-template-columns:repeat(2,minmax(0,1fr))} .mvrs-t .v{font-size:24px} .mvrs-cs{grid-template-columns:repeat(2,minmax(0,1fr))} .mvrs-c.hero,.mvrs-c:nth-child(2){grid-column:span 2}
+.mvrs-cs .mvrs-c:nth-child(7){grid-column:1/-1} }
+@media (max-width:520px){ .mvrs-cab h2{font-size:22px} .mvrs-per{width:100%;justify-content:space-between} .mvrs-per button{flex:1;padding:8px 6px;font-size:12.5px} .mvrs-t{padding:13px 14px;border-radius:16px} .mvrs-t .v{font-size:21px} .mvrs-semb{width:100%} .mvrs-bs{gap:1px} .mvrs-nav .mvpq-b{flex:1;font-size:12.5px;padding:8px} }
+</style>
+<script id="mv-rs-js">
+/* ===== mvRS · Resumen: finanzas claras, semana a semana y gráfica diaria (4-dic-2026) =====
+   Sustituye el bloque «Ventas» del Resumen y quita «Últimos lives». No cambia cómo se calcula nada: usa las mismas cuentas de
+   siempre (cartGrand, cartPagado, cartProfit, cartCost). La ganancia nunca incluye envíos ni IVA. Tienda en línea se muestra
+   ya sin la comisión de Stripe (calculada: 3.6 % + $3 por cobro + IVA de la comisión). */
+(function(){
+  if(window.__mvRS) return; window.__mvRS=true;
+  const STRIPE={pct:0.036,fijo:3,iva:0.16};
+  const R={per:"mes",dias:30,sem:null};
+  const money=x=>"$"+fmtMoney(Math.round((Number(x)||0)*100)/100);
+  const fechaDe=c=>String(c.finalizado||c.creado||"");
+  const dia0=d=>new Date(d.getFullYear(),d.getMonth(),d.getDate());
+  const lunes=d=>{ const x=dia0(d); x.setDate(x.getDate()-((x.getDay()+6)%7)); return x; };
+  const mas=(d,n)=>{ const x=new Date(d); x.setDate(x.getDate()+n); return x; };
+  const clave=d=>d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0");
+  const fCorta=d=>d.toLocaleDateString("es-MX",{day:"numeric",month:"short"});
+  const esWeb=c=>c.origen==="web"||(typeof window.__esPedidoWeb==="function"&&window.__esPedidoWeb(c));
+  const pagadoCompleto=c=>!!c.pago||(cartGrand(c)>0&&cartPagado(c)>=cartGrand(c)-0.005);
+  const pagos=c=>[].concat(c.pago&&typeof c.pago==="object"?[c.pago]:[],c.anticipos||[]);
+  const conTarjeta=p=>/stripe|tarjeta/i.test(String(p&&p.medio||"")+" "+String(p&&p.nota||""));
+  const comision=c=>pagos(c).filter(conTarjeta).reduce((s,p)=>{ const m=Number(p.monto)||0; return m>0?s+(m*STRIPE.pct+STRIPE.fijo)*(1+STRIPE.iva):s; },0);
+  const todos=()=>(state.allCarts||[]).filter(c=>c&&c.estado!=="cancelado"&&((c.items||[]).length||cartGrand(c)>0.005||cartPagado(c)>0.005)); /* igual que el Resumen de siempre: también cuenta un cobro de envío sin piezas */
+  function cuenta(l){
+    const r={n:l.length,piezas:0,vendido:0,ganancia:0,costo:0,cobrado:0,porCobrar:0,envios:0,nEnv:0,webN:0,webBruto:0,webCom:0};
+    for(const c of l){ r.piezas+=cartPieces(c); r.vendido+=cartGrand(c); r.ganancia+=cartProfit(c); r.costo+=cartCost(c); r.cobrado+=cartPagado(c); r.porCobrar+=cartPorPagar(c);
+      if(pagadoCompleto(c)&&c.envio&&Number(c.envio.precio)>0){ r.envios+=Number(c.envio.precio)||0; r.nEnv++; }
+      if(esWeb(c)){ r.webN++; r.webBruto+=cartGrand(c); r.webCom+=comision(c); } }
+    r.webNeto=r.webBruto-r.webCom; return r;
+  }
+  const entre=(a,b)=>todos().filter(c=>{ const f=new Date(fechaDe(c)); return !isNaN(f)&&f>=a&&f<b; });
+  function rango(){ const hoy=dia0(new Date());
+    if(R.per==="hoy") return [hoy,mas(hoy,1),"Hoy"]; if(R.per==="semana") return [lunes(hoy),mas(lunes(hoy),7),"Esta semana"];
+    if(R.per==="mes") return [new Date(hoy.getFullYear(),hoy.getMonth(),1),new Date(hoy.getFullYear(),hoy.getMonth()+1,1),hoy.toLocaleDateString("es-MX",{month:"long"})];
+    return [new Date(2000,0,1),new Date(2100,0,1),"Todo"]; }
+  const tarjeta=(k,v,s,cls,tipo)=>h("button",{type:"button",class:"mvrs-t "+(cls||""),title:"Ver el detalle",onclick:()=>{ try{ if(window.abrirDesglose) window.abrirDesglose(tipo); }catch(e){} }},h("span",{class:"k"},k),h("b",{class:"v"},v),s?h("small",{class:"s"},s):null);
+  /* ---------- barras de un rango de días ---------- */
+  function barras(ini,n,alto,alTocar){
+    const dias=[]; const idx=new Map(); for(let i=0;i<n;i++){ const d=mas(ini,i); const o={d,vendido:0,ganancia:0,n:0}; dias.push(o); idx.set(clave(d),o); }
+    for(const c of todos()){ const f=new Date(fechaDe(c)); if(isNaN(f)) continue; const o=idx.get(clave(f)); if(!o) continue; o.vendido+=cartGrand(c); o.ganancia+=cartProfit(c); o.n++; }
+    const max=Math.max(1,...dias.map(o=>o.vendido)); const hoyK=clave(new Date()); const cada=n<=7?1:n<=14?2:n<=31?5:10;
+    const tope=(()=>{ const p=Math.pow(10,Math.floor(Math.log10(max))); return Math.ceil(max/p)*p; })();
+    return h("div",{class:"mvrs-g",style:"--alto:"+alto+"px"},
+      h("div",{class:"mvrs-eje"},h("span",null,"$"+Math.round(tope).toLocaleString("es-MX")),h("span",null,"$"+Math.round(tope/2).toLocaleString("es-MX")),h("span",null,"$0")),
+      h("div",{class:"mvrs-bs"},...dias.map((o,i)=>h("button",{type:"button",class:"mvrs-b"+(clave(o.d)===hoyK?" hoy":"")+(o.vendido?"":" cero"),title:o.d.toLocaleDateString("es-MX",{weekday:"long",day:"numeric",month:"long"})+" · vendido "+money(o.vendido)+" · ganancia "+money(o.ganancia)+" · "+o.n+" pedido"+(o.n===1?"":"s"),
+          onclick:()=>{ if(alTocar) alTocar(o.d); }},
+        h("i",{style:"height:"+Math.max(o.vendido?3:0,Math.round(o.vendido/tope*100))+"%"}),
+        h("em",null,(i%cada===0||i===n-1)?(n<=7?o.d.toLocaleDateString("es-MX",{weekday:"short"}).replace(".","")+" "+o.d.getDate():o.d.getDate()+(o.d.getDate()===1||i===0?" "+o.d.toLocaleDateString("es-MX",{month:"short"}).replace(".",""):"")):"")))));
+  }
+  /* ---------- ventana: semana a semana ---------- */
+  let capa=null;
+  function cerrarSem(){ if(capa){ capa.remove(); capa=null; document.removeEventListener("keydown",escS,true); document.body.classList.remove("mvpq-sinscroll"); } }
+  function escS(e){ if(e.key==="Escape"&&capa){ e.preventDefault(); e.stopPropagation(); cerrarSem(); } else if(capa&&e.key==="ArrowLeft"){ R.sem=mas(R.sem,-7); semana(); } else if(capa&&e.key==="ArrowRight"&&mas(R.sem,7)<=lunes(new Date())){ R.sem=mas(R.sem,7); semana(); } }
+  function semana(d){
+    if(d) R.sem=lunes(d); if(!R.sem) R.sem=lunes(new Date());
+    const ini=R.sem, fin=mas(ini,7), esta=clave(ini)===clave(lunes(new Date())); const a=cuenta(entre(ini,fin)), ant=cuenta(entre(mas(ini,-7),ini));
+    const cmp=(x,y)=>{ if(!y&&!x) return null; if(!y) return h("small",{class:"sube"},"semana anterior: $0"); const p=Math.round((x-y)/y*100); return h("small",{class:p>=0?"sube":"baja"},(p>=0?"▲ ":"▼ ")+Math.abs(p)+"% vs. semana anterior ("+money(y)+")"); };
+    const caja=(k,v,extra,cls)=>h("div",{class:"mvrs-c "+(cls||"")},h("span",null,k),h("b",null,v),extra||null);
+    const primeras=[...new Set(todos().map(c=>{ const f=new Date(fechaDe(c)); return isNaN(f)?null:clave(lunes(f)); }).filter(Boolean))].sort().reverse();
+    const sel=h("select",{class:"mvrs-sel","aria-label":"Elegir semana"},...primeras.map(k=>{ const [y,m,dd]=k.split("-").map(Number); const l=new Date(y,m-1,dd); return h("option",{value:k},"Semana del "+fCorta(l)+" al "+fCorta(mas(l,6))+(k===clave(lunes(new Date()))?" (esta)":"")); }));
+    if(!primeras.includes(clave(ini))) sel.prepend(h("option",{value:clave(ini)},"Semana del "+fCorta(ini)+" al "+fCorta(mas(ini,6))+" (sin ventas)")); sel.value=clave(ini);
+    sel.addEventListener("change",()=>{ const [y,m,dd]=sel.value.split("-").map(Number); R.sem=new Date(y,m-1,dd); semana(); });
+    const cuerpo=h("div",{class:"mvpq-caja mvrs-sem",role:"dialog","aria-label":"Semana a semana"},
+      h("div",{class:"mvpq-cab"},h("div",null,h("span",{class:"mvpq-eti"},"Semana a semana"),h("h3",null,(esta?"Esta semana · ":"")+fCorta(ini)+" al "+fCorta(mas(ini,6)))),h("button",{type:"button",class:"mvpq-x","aria-label":"Cerrar",onclick:cerrarSem},"×")),
+      h("div",{class:"mvrs-nav"},h("button",{type:"button",class:"mvpq-b",onclick:()=>{ R.sem=mas(R.sem,-7); semana(); }},"‹ Semana anterior"),sel,h("button",{type:"button",class:"mvpq-b",...(esta?{disabled:true}:{}),onclick:()=>{ R.sem=mas(R.sem,7); semana(); }},"Semana siguiente ›")),
+      a.n?h("div",{class:"mvrs-cs"},
+        caja("Ganancia",money(a.ganancia),cmp(a.ganancia,ant.ganancia),"hero"),
+        caja("Vendido",money(a.vendido),cmp(a.vendido,ant.vendido)),
+        caja("Cobrado",money(a.cobrado),h("small",null,"Por cobrar "+money(a.porCobrar)),"ok"),
+        caja("Pedidos",String(a.n),h("small",null,a.piezas+" piezas")),
+        caja("Recuperas de inversión",money(a.costo),h("small",null,"costo de lo vendido")),
+        caja("Envíos cobrados",money(a.envios),h("small",null,a.nEnv+" envío"+(a.nEnv===1?"":"s")+" · resérvalo para DHL")),
+        caja("Tienda en línea",money(a.webNeto),h("small",null,a.webN?a.webN+" pedido"+(a.webN===1?"":"s")+" · ya sin "+money(a.webCom)+" de Stripe":"sin pedidos de la página"))):h("div",{class:"mvrs-vacio"},"No hubo ventas esta semana."),
+      h("div",{class:"mvrs-gt"},"Ventas de cada día"),barras(ini,7,150,null));
+    const nueva=h("div",{class:"mvpq-fondo mvrs-fondo"},cuerpo); nueva.addEventListener("click",e=>{ if(e.target===nueva) cerrarSem(); });
+    if(capa) capa.replaceWith(nueva); else { document.body.append(nueva); document.body.classList.add("mvpq-sinscroll"); document.addEventListener("keydown",escS,true); }
+    capa=nueva;
+  }
+  /* ---------- bloque del Resumen ---------- */
+  function pintar(){
+    const host=document.getElementById("dashHost"); if(!host||!state.products||!state.products.size) return;
+    host.querySelectorAll(".mvrs").forEach(e=>e.remove());
+    // lo de antes que este bloque sustituye
+    const sec0=host.querySelector(".dsec"), tiles0=host.querySelector(".tiles.sales"); if(sec0&&tiles0&&sec0.nextElementSibling===tiles0){ sec0.classList.add("mvrs-oc"); tiles0.classList.add("mvrs-oc"); }
+    host.querySelectorAll(".dashgrid .panel").forEach(p=>{ const t=p.querySelector("h3"); if(t&&/ltimos lives/.test(t.textContent)) p.classList.add("mvrs-oc"); });
+    const [a,b,nom]=rango(); const r=cuenta(entre(a,b)); const hoy=dia0(new Date());
+    const pers=[["hoy","Hoy"],["semana","Esta semana"],["mes","Este mes"],["todo","Todo"]];
+    const bloque=h("div",{class:"mvrs"},
+      h("div",{class:"mvrs-cab"},h("div",null,h("h2",null,"Mis finanzas"),h("p",null,"Ventas de lives, ventas directas y tienda en línea · "+(R.per==="todo"?"desde el inicio":nom))),
+        h("div",{class:"mvrs-per",role:"tablist"},...pers.map(([k,t])=>h("button",{type:"button",role:"tab","aria-selected":String(R.per===k),class:R.per===k?"on":"",onclick:()=>{ R.per=k; pintar(); }},t)))),
+      h("div",{class:"mvrs-ts"},
+        tarjeta("Ganancia",money(r.ganancia),r.n?"Lo vendido menos su costo · sin envíos":"Sin ventas en este periodo","hero","ganancia"),
+        tarjeta("Vendido",money(r.vendido),r.n+" pedido"+(r.n===1?"":"s")+" · "+r.piezas+" piezas","","vendido"),
+        tarjeta("Cobrado",money(r.cobrado),r.vendido>0?Math.round(Math.min(1,r.cobrado/r.vendido)*100)+"% de lo vendido":"","ok","cobrado"),
+        tarjeta("Por cobrar",money(r.porCobrar),r.porCobrar>0.005?"Falta que te paguen":"Todo cobrado",r.porCobrar>0.005?"warn":"","porcobrar"),
+        tarjeta("Envíos cobrados",money(r.envios),r.nEnv?r.nEnv+" envío"+(r.nEnv===1?"":"s")+" ya pagado"+(r.nEnv===1?"":"s")+" · resérvalo para DHL":"Solo pedidos pagados completos","ship","envios"),
+        tarjeta("Tienda en línea",money(r.webNeto),r.webN?r.webN+" pedido"+(r.webN===1?"":"s")+" · ya sin "+money(r.webCom)+" de comisión de Stripe":"Sin pedidos de la página","web","web")),
+      h("div",{class:"mvrs-inv"},h("span",null,"De lo vendido, ",h("b",null,money(r.costo))," es recuperación de tu inversión (costo de la mercancía) y ",h("b",null,money(r.ganancia))," es ganancia."),
+        h("button",{type:"button",class:"mvrs-semb",onclick:()=>semana(new Date())},"Ver semana a semana")),
+      h("div",{class:"mvrs-panel"},
+        h("div",{class:"mvrs-gcab"},h("div",null,h("h3",null,"Ventas día a día"),h("small",null,"Toca una barra para abrir esa semana")),
+          h("div",{class:"mvrs-per chico"},...[[14,"14 días"],[30,"30 días"],[60,"60 días"]].map(([n,t])=>h("button",{type:"button",class:R.dias===n?"on":"",onclick:()=>{ R.dias=n; pintar(); }},t)))),
+        barras(mas(hoy,-(R.dias-1)),R.dias,190,d=>semana(d))));
+    host.prepend(bloque); quitaHistorial();
+  }
+  /* «Lives (historial)» ya no se usa: se quita de la barrita de arriba del Resumen (si solo queda «Resumen», la barrita también) */
+  function quitaHistorial(){ try{ document.querySelectorAll("button,a").forEach(b=>{ if(b.children.length>2||b.textContent.trim()!=="Lives (historial)") return; b.classList.add("mvrs-oc"); const c=b.parentElement; if(c&&[...c.children].filter(x=>!x.classList.contains("mvrs-oc")).length<=1) c.classList.add("mvrs-oc"); }); }catch(e){} }
+  setInterval(quitaHistorial,1200);
+  function envolver(){ const o=window.renderDash; if(typeof o!=="function"||o.__mvRS) return typeof o==="function";
+    const n=function(){ const r=o.apply(this,arguments); try{ pintar(); }catch(e){ console.warn("mvRS",e); } return r; }; n.__mvRS=true; window.renderDash=n; try{ if(state.view==="dash") pintar(); }catch(e){} return true; }
+  (function(){ let k=0; const t=setInterval(()=>{ let ok=false; try{ ok=envolver(); }catch(e){} if(ok||++k>120) clearInterval(t); },250); })();
+  window.mvRS={pintar,semana,cuenta,comision};
 })();
 </script>
 </body></html>
