@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-04T08:00:04.478Z",
+ "actualizado": "2026-12-04T08:15:05.693Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -443,7 +443,7 @@
    "categoria": "ARE",
    "material": "Acero Inoxidable",
    "precio": 35,
-   "etiqueta": "Últimas piezas",
+   "etiqueta": "En Tendencia",
    "notas": "",
    "foto": "fotos/5fd8dbbbc4f34a1ef0209b8ca511ae76.jpg",
    "creado": "2026-10-19T02:09:50.151Z",
@@ -1642,7 +1642,7 @@
    "categoria": "COL",
    "material": "Yakli",
    "precio": 60,
-   "etiqueta": "Últimas piezas",
+   "etiqueta": "Más Vendido",
    "notas": "",
    "foto": "fotos/18177cbdd1e1807fde3e8028d590f257.jpg",
    "creado": "2026-10-20T16:31:38.009Z",
