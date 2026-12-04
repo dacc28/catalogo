@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-04T05:05:03.960Z",
+ "actualizado": "2026-12-04T05:25:03.440Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -1745,6 +1745,18 @@
    "disponible": true
   },
   {
+   "codigo": "COL-00060",
+   "nombre": "Cadena Piedras de colores",
+   "categoria": "COL",
+   "material": "Acero Inoxidable",
+   "precio": 100,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/bf011aa2bda51441af33149d4a097684.jpg",
+   "creado": "2026-11-17T20:03:04.206Z",
+   "disponible": true
+  },
+  {
    "codigo": "COL-00063",
    "nombre": "Collar colgante piedras pasteles",
    "categoria": "COL",
@@ -2334,7 +2346,7 @@
    "categoria": "PUL",
    "material": "Oro Laminado",
    "precio": 75,
-   "etiqueta": "Últimas piezas",
+   "etiqueta": "New in",
    "notas": "",
    "foto": "fotos/25957caa0773ea114908fde3253ff26d.jpg",
    "creado": "2026-11-17T19:58:22.171Z",
