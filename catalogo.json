@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-04T00:50:02.539Z",
+ "actualizado": "2026-12-04T02:55:02.822Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -846,18 +846,6 @@
    "disponible": true
   },
   {
-   "codigo": "ARE-00096",
-   "nombre": "Trio de Arracadas Tiff",
-   "categoria": "ARE",
-   "material": "Acero Inoxidable",
-   "precio": 35,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/b89334e15ce3f3ba67bb195bccf35827.jpg",
-   "creado": "2026-11-07T21:46:00.691Z",
-   "disponible": true
-  },
-  {
    "codigo": "ARE-00099",
    "nombre": "Huggie Brillo",
    "categoria": "ARE",
@@ -867,18 +855,6 @@
    "notas": "",
    "foto": "fotos/d872c201e14c5d3e1d58524aa80cdf5e.jpg",
    "creado": "2026-11-17T20:21:41.345Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ARE-00100",
-   "nombre": "Huggies Corazones",
-   "categoria": "ARE",
-   "material": "Chapa de oRO",
-   "precio": 40,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/242d0a2ba8b21b81161c3465978a2c9d.jpg",
-   "creado": "2026-11-17T20:23:48.666Z",
    "disponible": true
   },
   {
@@ -951,18 +927,6 @@
    "notas": "Cada par te sale en $22.50",
    "foto": "fotos/ec0a4f5cb083f67dab238613054d5383.jpg",
    "creado": "2026-11-21T23:47:35.424Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ARE-00111",
-   "nombre": "Paquete con 6 pares surtidos",
-   "categoria": "ARE",
-   "material": "Chapa De Oro",
-   "precio": 135,
-   "etiqueta": "Últimas piezas",
-   "notas": "Cada par te sale en $22.50!",
-   "foto": "fotos/68be626568f6b1aabff600c285a71977.jpg",
-   "creado": "2026-11-21T23:50:03.003Z",
    "disponible": true
   },
   {
@@ -1134,7 +1098,7 @@
    "categoria": "ARE",
    "material": "Acero Inoxidable",
    "precio": 35,
-   "etiqueta": "Dupe Alert",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/048c650f0b9d19a15832f284840edfff.jpg",
    "foto2": "fotos/5492481109f87e24ae2de8c6e183cfaa.jpg",
