@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-03T23:50:02.617Z",
+ "actualizado": "2026-12-04T00:20:02.526Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -144,18 +144,6 @@
    "foto": "fotos/2fabd4769560ba479cedfc80d75dcbf1.jpg",
    "foto2": "fotos/18fd708736d033aa31c6c37708ffecce.jpg",
    "creado": "2026-11-21T22:01:39.239Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ANI-00053",
-   "nombre": "Anillo Doble con Pera Ajustable",
-   "categoria": "ANI",
-   "material": "Oro Laminado",
-   "precio": 40,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/ef3a67ca92dbe969f5281a2194df3bdf.jpg",
-   "creado": "2026-11-21T22:10:23.355Z",
    "disponible": true
   },
   {
@@ -1426,7 +1414,7 @@
    "categoria": "ARE",
    "material": "Acero Inoxidable",
    "precio": 35,
-   "etiqueta": "Últimas piezas",
+   "etiqueta": "",
    "notas": "",
    "foto": "fotos/db4f0aab250590ef4bb7954e4f8ecd72.jpg",
    "creado": "2026-12-02T00:25:55.538Z",
