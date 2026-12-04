@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-04T07:45:03.253Z",
+ "actualizado": "2026-12-04T08:00:04.478Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -1167,6 +1167,18 @@
    "disponible": true
   },
   {
+   "codigo": "ARE-00145",
+   "nombre": "Aretes Corazones Bitono",
+   "categoria": "ARE",
+   "material": "Acero Inoxidable",
+   "precio": 35,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/64b3bc5f80d5b8d6017d102dcdce589c.jpg",
+   "creado": "2026-11-28T22:17:10.723Z",
+   "disponible": true
+  },
+  {
    "codigo": "ARE-00147",
    "nombre": "Aretes Gota Colores",
    "categoria": "ARE",
@@ -1297,18 +1309,6 @@
    "notas": "",
    "foto": "fotos/a9ccd0b8d1a8d0fea181f9a857093185.jpg",
    "creado": "2026-12-02T00:19:00.701Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ARE-00161",
-   "nombre": "Aretes Canasta Plata Lisa",
-   "categoria": "ARE",
-   "material": "Acero Inoxidable",
-   "precio": 35,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/2fc19343b868d077d88bbd407712b60c.jpg",
-   "creado": "2026-12-02T00:19:41.040Z",
    "disponible": true
   },
   {
@@ -1666,7 +1666,7 @@
    "categoria": "COL",
    "material": "Yakli",
    "precio": 60,
-   "etiqueta": "Últimas piezas",
+   "etiqueta": "Más Vendido",
    "notas": "",
    "foto": "fotos/67e9cfb8071fcbdab64cd4180946deb6.jpg",
    "creado": "2026-10-20T16:33:54.094Z",
@@ -2422,6 +2422,18 @@
    "notas": "",
    "foto": "fotos/4b78f88b80e55a64f07447f4be519abb.jpg",
    "creado": "2026-11-17T20:20:22.564Z",
+   "disponible": true
+  },
+  {
+   "codigo": "PUL-00057",
+   "nombre": "Brazalete Cartier con Rayas y Brillo",
+   "categoria": "PUL",
+   "material": "Acero Inoxidable",
+   "precio": 50,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/3292f4e86620647a30767a4e5215b025.jpg",
+   "creado": "2026-11-17T23:47:17.305Z",
    "disponible": true
   },
   {
