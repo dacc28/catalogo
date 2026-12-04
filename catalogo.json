@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-04T04:50:04.081Z",
+ "actualizado": "2026-12-04T05:05:03.960Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -297,7 +297,7 @@
    "categoria": "ANI",
    "material": "Oro Laminado",
    "precio": 40,
-   "etiqueta": "Últimas piezas",
+   "etiqueta": "",
    "notas": "",
    "foto": "fotos/c0791eb7c26d8cc669a4ccc3397488d3.jpg",
    "creado": "2026-11-27T21:17:57.100Z",
@@ -723,6 +723,18 @@
    "notas": "",
    "foto": "fotos/05e4d1d1317d07b601990cfa1aa362dd.jpg",
    "creado": "2026-11-07T21:14:48.951Z",
+   "disponible": true
+  },
+  {
+   "codigo": "ARE-00085",
+   "nombre": "Aretes Corazon con Moño",
+   "categoria": "ARE",
+   "material": "acer",
+   "precio": 35,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/aeba3752d5389413558d608b62627df8.jpg",
+   "creado": "2026-11-07T21:17:52.684Z",
    "disponible": true
   },
   {
@@ -1252,6 +1264,18 @@
    "disponible": true
   },
   {
+   "codigo": "ARE-00156",
+   "nombre": "Aretes Fiesta Brillos",
+   "categoria": "ARE",
+   "material": "Oro Laminado",
+   "precio": 35,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/0ba0be660361198ecdd0f659550c4314.jpg",
+   "creado": "2026-12-02T00:15:00.476Z",
+   "disponible": true
+  },
+  {
    "codigo": "ARE-00158",
    "nombre": "Aretes Corazon Plata",
    "categoria": "ARE",
@@ -1353,7 +1377,7 @@
    "categoria": "ARE",
    "material": "Acero Inoxidable",
    "precio": 35,
-   "etiqueta": "Últimas piezas",
+   "etiqueta": "",
    "notas": "",
    "foto": "fotos/db4f0aab250590ef4bb7954e4f8ecd72.jpg",
    "creado": "2026-12-02T00:25:55.538Z",
@@ -1718,18 +1742,6 @@
    "notas": "",
    "foto": "fotos/08e27f249b39f543211f068bae6a8e10.jpg",
    "creado": "2026-10-21T22:43:28.806Z",
-   "disponible": true
-  },
-  {
-   "codigo": "COL-00060",
-   "nombre": "Cadena Piedras de colores",
-   "categoria": "COL",
-   "material": "Acero Inoxidable",
-   "precio": 100,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/bf011aa2bda51441af33149d4a097684.jpg",
-   "creado": "2026-11-17T20:03:04.206Z",
    "disponible": true
   },
   {
@@ -2322,7 +2334,7 @@
    "categoria": "PUL",
    "material": "Oro Laminado",
    "precio": 75,
-   "etiqueta": "New in",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/25957caa0773ea114908fde3253ff26d.jpg",
    "creado": "2026-11-17T19:58:22.171Z",
@@ -2413,6 +2425,30 @@
    "disponible": true
   },
   {
+   "codigo": "PUL-00057",
+   "nombre": "Brazalete Cartier con Rayas y Brillo",
+   "categoria": "PUL",
+   "material": "Acero Inoxidable",
+   "precio": 50,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/3292f4e86620647a30767a4e5215b025.jpg",
+   "creado": "2026-11-17T23:47:17.305Z",
+   "disponible": true
+  },
+  {
+   "codigo": "PUL-00058",
+   "nombre": "Brazalete Cartier con Rayas y Brillo Plateado",
+   "categoria": "PUL",
+   "material": "Acero Inoxidable",
+   "precio": 50,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/a1d0ed08814058e0051c5d6bc8ef9f73.jpg",
+   "creado": "2026-11-17T23:54:00.408Z",
+   "disponible": true
+  },
+  {
    "codigo": "PUL-00068",
    "nombre": "Pulsera Diamantes con Esmeralda",
    "categoria": "PUL",
@@ -2456,7 +2492,7 @@
    "categoria": "PUL",
    "material": "Acero Inoxidable",
    "precio": 50,
-   "etiqueta": "Últimas piezas",
+   "etiqueta": "",
    "notas": "",
    "foto": "fotos/eae0cdc782f79ad67d6372bb77446402.jpg",
    "creado": "2026-11-21T23:16:21.133Z",
@@ -2485,6 +2521,18 @@
    "notas": "",
    "foto": "fotos/9b2939695dbc33a58fc838a136297cf2.jpg",
    "creado": "2026-11-21T23:18:36.853Z",
+   "disponible": true
+  },
+  {
+   "codigo": "PUL-00082",
+   "nombre": "Pulsera de caucho grecas",
+   "categoria": "PUL",
+   "material": "Acero Inoxidable",
+   "precio": 25,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/e989ff65498ffc433573b07676a35cc9.jpg",
+   "creado": "2026-11-21T23:24:31.112Z",
    "disponible": true
   },
   {
@@ -2697,12 +2745,24 @@
    "disponible": true
   },
   {
+   "codigo": "PUL-00107",
+   "nombre": "Semanario Bolitas",
+   "categoria": "PUL",
+   "material": "Acero Inoxidable",
+   "precio": 90,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/beb2becdbb1577d481710b9160a591d4.jpg",
+   "creado": "2026-11-27T21:48:36.293Z",
+   "disponible": true
+  },
+  {
    "codigo": "PUL-00108",
    "nombre": "Semanario Brillante",
    "categoria": "PUL",
    "material": "Acero Inoxidable",
    "precio": 90,
-   "etiqueta": "Últimas piezas",
+   "etiqueta": "",
    "notas": "",
    "foto": "fotos/e52a1109147cebd633bbc71f0635dce2.jpg",
    "creado": "2026-11-27T21:49:39.444Z",
