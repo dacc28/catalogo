@@ -1,4 +1,4 @@
-/* Marvea · Mi cuenta (pedidos, Business Club, catálogo, perfil) dentro de la página única · generado desde club.js v6 · mvC2 (17-nov-2026): inicio con pedido activo, tipografías y 2 colores en el catálogo · mvInv: Mi inventario */
+/* Marvea · Mi cuenta (pedidos, Business Club, catálogo, perfil) dentro de la página única · generado desde club.js v6 · mvC2 (17-nov-2026): inicio con pedido activo, tipografías y 2 colores en el catálogo · mvInv: Mi inventario · mvC4 (4-dic-2026): ganancia rápida editable, más colores */
 (() => {
   "use strict";
   const SB_URL = "https://kuuewntjxtjjktxbgxfk.supabase.co";
@@ -256,14 +256,14 @@
     const tb = $("#tablaInv tbody"); tb.innerHTML = ""; filaGan.clear(); $("#invVacio").style.display = S.inv.length ? "none" : "block"; $("#tablaInv").closest(".tabla-wrap").style.display = S.inv.length ? "" : "none"; $("#rapidos").style.display = S.inv.length ? "" : "none";
     const desde = mayoreoCfg().desde; if (document.activeElement !== $("#minMayoreo")) $("#minMayoreo").value = desde;
     for (const r of S.inv) { delete r.precioTmp; r.minMayoreo = desde; }
-    pintarResumenNegocio();
+    pintarResumenNegocio(); pintarRapidos(); const mk = multCfg();
     for (const r of S.inv) {
       const tr = document.createElement("tr"); if (!r.disponibles) tr.className = "agotado";
       const ultima = S.ventas.find(v => v.codigo === r.codigo);
       tr.innerHTML = '<td><div class="pcell">' + ((r.foto = r.foto || mvF(r.codigo)) ? '<img src="' + esc(r.foto) + '" alt="" loading="lazy">' : '<img src="logo-m.png" alt="">') + '<div><b>' + esc(r.nombre || r.codigo) + '</b><span>' + esc(r.codigo) + (r.material ? ' · ' + esc(r.material) : '') + ' · compraste ' + r.comprado + ', vendiste ' + r.vendido + '</span></div></div></td>'
         + '<td><b>' + r.disponibles + '</b></td><td>' + mxn(r.costo) + '</td>'
-        + '<td><span class="inp">$<input type="number" min="0" step="1" inputmode="numeric" class="precio" value="' + (r.precioVenta == null ? "" : Math.round(r.precioVenta)) + '" placeholder="' + Math.round(r.costo * 2) + '"></span></td>'
-        + '<td><span class="inp">$<input type="number" min="0" step="1" inputmode="numeric" class="mayoreo" value="' + (r.precioMayoreo == null ? "" : Math.round(r.precioMayoreo)) + '" placeholder="' + Math.round(r.costo * 1.5) + '"></span><small class="desde-hint">desde <b>' + r.minMayoreo + '</b> pzas</small></td>'
+        + '<td><span class="inp">$<input type="number" min="0" step="1" inputmode="numeric" class="precio" value="' + (r.precioVenta == null ? "" : Math.round(r.precioVenta)) + '" placeholder="' + Math.round(r.costo * mk.men) + '"></span></td>'
+        + '<td><span class="inp">$<input type="number" min="0" step="1" inputmode="numeric" class="mayoreo" value="' + (r.precioMayoreo == null ? "" : Math.round(r.precioMayoreo)) + '" placeholder="' + Math.round(r.costo * mk.may) + '"></span><small class="desde-hint">desde <b>' + r.minMayoreo + '</b> pzas</small></td>'
         + '<td class="gan">' + ganHTML(r, r.precioVenta, r.precioMayoreo) + '</td>'
         + '<td><div class="vender-box"><span class="inp"><input type="number" min="1" max="' + (r.disponibles || 1) + '" step="1" inputmode="numeric" class="cant" value="1" style="width:40px"></span><button class="ico vender" title="Registrar venta"' + (r.disponibles ? "" : " disabled") + '><i class="fa-solid fa-plus"></i></button>' + (ultima ? '<button class="ico deshacer" title="Cancelar la última venta de esta pieza"><i class="fa-solid fa-rotate-left"></i></button>' : '') + '</div></td>'
         + '<td><button class="ico visible' + (r.visible ? "" : " off") + '" title="' + (r.visible ? "Visible en tu catálogo" : "Oculta en tu catálogo") + '"><i class="fa-regular ' + (r.visible ? "fa-eye" : "fa-eye-slash") + '"></i></button></td>';
@@ -288,17 +288,42 @@
     }
     pintarVentasHechas();
   }
-  // rellenar de un golpe solo los precios vacíos (para no pisar lo que ya puso): una sola escritura por botón
-  $$("#rapidos [data-mult],#rapidos [data-multm]").forEach(b => b.addEventListener("click", async () => {
-    const m = Number(b.dataset.mult || b.dataset.multm), esMay = !!b.dataset.multm;
-    const vacias = S.inv.filter(r => r.disponibles && (esMay ? r.precioMayoreo == null : r.precioVenta == null));
-    if (!vacias.length) return toast("Todas tus piezas ya tienen precio de " + (esMay ? "mayoreo" : "menudeo") + "; cámbialo pieza por pieza.");
-    b.disabled = true; let ok;
-    if (esMay) { const cfg = mayoreoCfg(); vacias.forEach(r => cfg.precios[r.codigo] = Math.round(r.costo * m)); ok = await guardarMayoreo({ precios: cfg.precios }); }
-    else { const filas = vacias.map(r => ({ clienta_id: S.yo.id, codigo: r.codigo, precio_venta: Math.round(r.costo * m), visible: r.visible })); const { error } = await sb.from("precios").upsert(filas); if (error) toast("No se guardó: " + error.message, true); else filas.forEach(f => S.precios[f.codigo] = Object.assign({}, S.precios[f.codigo], f)); ok = !error; }
-    b.disabled = false; if (!ok) return;
-    calcular(); pintarNegocio(); pintarInicio(); toast("Listo: " + vacias.length + " precios de " + (esMay ? "mayoreo" : "menudeo") + " puestos (×" + m + "). Puedes ajustar cada uno.");
-  }));
+  // mvC4 · ganancia rápida: multiplica tu costo por ×2, ×2.5, ×3 o el número que tú escribas; para las piezas sin precio o para todas
+  const multCfg = () => { const m = (S.yo && S.yo.catalogo && S.yo.catalogo.mult) || {}; const ok = v => { v = Number(v); return v >= 1 && v <= 20 ? Math.round(v * 100) / 100 : null; }; return { men: ok(m.men) || 2, may: ok(m.may) || 1.5, alc: m.alc === "todas" ? "todas" : "vacias" }; };
+  const leeMult = v => { v = Number(String(v == null ? "" : v).replace(",", ".")); return v >= 1 && v <= 20 ? Math.round(v * 100) / 100 : null; };
+  function pintarRapidos() { const box = $("#rap2"); if (!box || !S.yo) return; const c = multCfg();
+    const fijos = { men: [2, 2.5, 3], may: [1.3, 1.5, 2] };
+    for (const k of ["men", "may"]) { const inp = $("#mult" + (k === "men" ? "Men" : "May")); const esFijo = fijos[k].includes(c[k]);
+      $$('#rap2 [data-k="' + k + '"]').forEach(b => b.classList.toggle("on", Number(b.dataset.m) === c[k]));
+      if (document.activeElement !== inp) inp.value = esFijo ? "" : c[k]; inp.classList.toggle("on", !esFijo); }
+    $$("#rap2 [data-alc]").forEach(b => b.classList.toggle("on", b.dataset.alc === c.alc));
+    const ej = 50; $("#rap2Ej").innerHTML = 'Ejemplo: una pieza que te costó <b>' + mxn(ej) + '</b> → menudeo <b>' + mxn(Math.round(ej * c.men)) + '</b> (ganas ' + mxn(Math.round(ej * c.men) - ej) + ') · mayoreo <b>' + mxn(Math.round(ej * c.may)) + '</b> (ganas ' + mxn(Math.round(ej * c.may) - ej) + ')';
+  }
+  function fijarMult(cambios) { S.yo.catalogo = Object.assign({}, S.yo.catalogo, { mult: Object.assign(multCfg(), cambios) }); pintarRapidos(); }
+  let aplicando = false;
+  async function aplicarMult(esMay) {
+    if (aplicando) return; const c = multCfg(), m = esMay ? c.may : c.men, todas = c.alc === "todas", tipo = esMay ? "mayoreo" : "menudeo";
+    const conPz = S.inv.filter(r => r.disponibles); const tiene = r => (esMay ? r.precioMayoreo : r.precioVenta) != null;
+    const lista = todas ? conPz : conPz.filter(r => !tiene(r));
+    if (!conPz.length) return toast("Todavía no tienes piezas disponibles para ponerles precio.");
+    if (!lista.length) return toast("Todas tus piezas ya tienen precio de " + tipo + ". Elige «Todas mis piezas» para cambiarlos de un golpe, o ajústalos pieza por pieza.");
+    const pisa = lista.filter(tiene).length;
+    if (pisa && !confirm("Vas a cambiar el precio de " + tipo + " de " + lista.length + (lista.length === 1 ? " pieza" : " piezas") + " a tu costo ×" + m + ".\n" + pisa + (pisa === 1 ? " ya tenía precio y se va a reemplazar." : " ya tenían precio y se van a reemplazar.") + "\n\n¿Continuar?")) return;
+    aplicando = true; $$("#rap2 button").forEach(b => b.disabled = true); let ok = false;
+    try {
+      if (esMay) { const cfg = mayoreoCfg(); lista.forEach(r => cfg.precios[r.codigo] = Math.round(r.costo * m)); ok = await guardarMayoreo({ precios: cfg.precios }); }
+      else { const filas = lista.map(r => ({ clienta_id: S.yo.id, codigo: r.codigo, precio_venta: Math.round(r.costo * m), visible: r.visible })); const { error } = await sb.from("precios").upsert(filas); if (error) toast("No se guardó: " + error.message, true); else { filas.forEach(f => S.precios[f.codigo] = Object.assign({}, S.precios[f.codigo], f)); ok = true; guardarMayoreo({}); } }
+    } finally { aplicando = false; $$("#rap2 button").forEach(b => b.disabled = false); }
+    if (!ok) return;
+    calcular(); pintarNegocio(); pintarInicio(); pintarInventario(); toast("Listo: " + lista.length + (lista.length === 1 ? " precio" : " precios") + " de " + tipo + " a tu costo ×" + m + ". Puedes ajustar cada uno."); medir("club_mult", { tipo, m });
+  }
+  if ($("#rap2")) {
+    $$("#rap2 [data-m]").forEach(b => b.addEventListener("click", () => fijarMult({ [b.dataset.k]: Number(b.dataset.m) })));
+    [["#multMen", "men"], ["#multMay", "may"]].forEach(([id, k]) => { const inp = $(id); const pon = () => { const v = leeMult(inp.value); if (v != null) fijarMult({ [k]: v }); }; inp.addEventListener("input", pon);
+      inp.addEventListener("change", () => { if (inp.value !== "" && leeMult(inp.value) == null) { toast("Escribe un número entre 1 y 20 (ej. 2.5)", true); inp.value = ""; pintarRapidos(); } }); });
+    $$("#rap2 [data-alc]").forEach(b => b.addEventListener("click", () => fijarMult({ alc: b.dataset.alc })));
+    $("#multMenOk").addEventListener("click", () => aplicarMult(false)); $("#multMayOk").addEventListener("click", () => aplicarMult(true));
+  }
   // "Mayoreo desde N piezas": aplica a todas las piezas; se ve al instante y se guarda una sola vez
   let tMin = null;
   function ponerDesde(v, guardar) {
@@ -312,7 +337,7 @@
   $("#minMayoreo").addEventListener("change", () => ponerDesde($("#minMayoreo").value, true));
 
   /* ---------- Mi catálogo: PDF con su nombre, logo y precios (sin links ni datos del proveedor) ---------- */
-  const COLORES = ["#5A2748", "#F2653F", "#B5333F", "#C2185B", "#E7A6B8", "#F5C9D8", "#F8EE9A", "#DCE75A", "#3C5A40", "#2F6B5A", "#1F4E5A", "#1D3557", "#8E7CC3", "#C9A227", "#8C6A3F", "#2B2B2B"];
+  const COLORES = ["#5A2748", "#7A1F3D", "#B5333F", "#D7263D", "#F2653F", "#FF8A5B", "#F4A261", "#C9A227", "#E9C46A", "#F8EE9A", "#DCE75A", "#8DB600", "#3C5A40", "#2F6B5A", "#2A9D8F", "#7FD1C7", "#1F4E5A", "#1D3557", "#3A6EA5", "#8ECAE6", "#8E7CC3", "#6A4C93", "#B388EB", "#C2185B", "#E05780", "#E7A6B8", "#F5C9D8", "#F3E9DC", "#D4B896", "#8C6A3F", "#6B6B6B", "#2B2B2B"];
   const FUENTES = [["Fraunces", "Elegante"], ["PlayfairDisplay", "Clásica"], ["Montserrat", "Moderna"], ["JosefinSans", "Minimal"], ["GreatVibes", "Romántica"]];
   const famDe = f => "'MVC " + f + "',Georgia,serif";
   let colorSel = null, color2Sel = null, fuenteSel = "Fraunces";
@@ -343,8 +368,12 @@
     colorSel = c.color || COLORES[0]; color2Sel = c.color2 || (colorSel === COLORES[0] ? COLORES[1] : colorSel); fuenteSel = FUENTES.some(f => f[0] === c.fuente) ? c.fuente : "Fraunces";
     $("#cFuentes").innerHTML = FUENTES.map(f => '<button type="button" data-f="' + f[0] + '" class="' + (f[0] === fuenteSel ? "on" : "") + '"><span class="a" style="font-family:' + famDe(f[0]) + (f[0] === "GreatVibes" ? ';font-size:28px' : '') + '">Aa</span><span class="b">' + f[1] + '</span></button>').join("");
     $$("#cFuentes button").forEach(b => b.onclick = () => { fuenteSel = b.dataset.f; $$("#cFuentes button").forEach(x => x.classList.toggle("on", x === b)); pintarPrev(); });
-    const pal = (id, sel, fijar) => { $(id).innerHTML = COLORES.map(x => '<button type="button" style="background:' + x + '" data-c="' + x + '" class="' + (x === sel ? "on" : "") + '" aria-label="Color ' + x + '"></button>').join("");
-      $$(id + " button").forEach(b => b.onclick = () => { fijar(b.dataset.c); $$(id + " button").forEach(x => x.classList.toggle("on", x === b)); pintarPrev(); }); };
+    const pal = (id, sel, fijar) => { const propio = !COLORES.some(x => x.toLowerCase() === String(sel).toLowerCase());
+      $(id).innerHTML = COLORES.map(x => '<button type="button" style="background:' + x + '" data-c="' + x + '" class="' + (x === sel ? "on" : "") + '" aria-label="Color ' + x + '"></button>').join("")
+        + '<label class="otro' + (propio ? " on" : "") + '" title="Elegir cualquier color"' + (propio ? ' style="background:' + esc(sel) + '"' : '') + '><input type="color" value="' + esc(/^#[0-9a-f]{6}$/i.test(sel) ? sel : "#5A2748") + '" aria-label="Otro color"><span><i class="fa-solid fa-eye-dropper"></i> Otro</span></label>';
+      const otro = $(id + " .otro"), inp = $("input", otro);
+      $$(id + " button").forEach(b => b.onclick = () => { fijar(b.dataset.c); $$(id + " button").forEach(x => x.classList.toggle("on", x === b)); otro.classList.remove("on"); otro.style.background = ""; pintarPrev(); });
+      inp.addEventListener("input", () => { fijar(inp.value); $$(id + " button").forEach(x => x.classList.remove("on")); otro.classList.add("on"); otro.style.background = inp.value; pintarPrev(); }); };
     pal("#cColores", colorSel, v => colorSel = v); pal("#cColores2", color2Sel, v => color2Sel = v);
     pintarLogo(); pintarMiniCat(); pintarPrev();
     const p = piezasCat(), sinPrecio = p.filter(r => r.precioVenta == null).length;

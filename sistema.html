@@ -7306,7 +7306,7 @@ body:has(.mvwl-back) .toast{z-index:96}
   document.addEventListener("click",e=>{ const b=e.target&&e.target.closest&&e.target.closest("nav.tabs [data-view=web]"); if(b) setTimeout(()=>{ try{ setView("web"); }catch(x){} },0); },true);
 })();
 </script>
-<script id="catAssets" type="application/json">null</script><script id="mv-cat-js">/* mvLigero: los recursos del catálogo PDF se bajan aparte, en segundo plano */(function(){var V="7a17d5503c",p=null;function carga(){if(p)return p;p=fetch("cat-recursos.json?v="+V).then(function(r){if(!r.ok)throw new Error("HTTP "+r.status);return r.text()}).then(function(t){if(!t||t.charAt(0)!=="{"||t.length<1000)throw new Error("incompleto");document.getElementById("catAssets").textContent=t;return true}).catch(function(e){p=null;try{console.warn("recursos del catalogo",e)}catch(x){}return false});return p}window.mvCatRecursos=carga;function pronto(){setTimeout(carga,2500)}if(document.readyState==="complete")pronto();else window.addEventListener("load",pronto);/* si alguien pide el catálogo antes de que lleguen, se piden en ese momento */var k=0,t=setInterval(function(){if(typeof window.catAssets==="function"&&!window.catAssets.__mv){var o=window.catAssets;var n=function(){var r=o();if(!r){carga();try{if(typeof toast==="function")toast("Preparando los recursos del catálogo… vuelve a intentar en unos segundos",true)}catch(e){}}return r};n.__mv=true;window.catAssets=n;clearInterval(t)}else if(++k>200)clearInterval(t)},250)})();</script><script id="mv-ver-js">window.__mvVer="20261204h";</script>
+<script id="catAssets" type="application/json">null</script><script id="mv-cat-js">/* mvLigero: los recursos del catálogo PDF se bajan aparte, en segundo plano */(function(){var V="7a17d5503c",p=null;function carga(){if(p)return p;p=fetch("cat-recursos.json?v="+V).then(function(r){if(!r.ok)throw new Error("HTTP "+r.status);return r.text()}).then(function(t){if(!t||t.charAt(0)!=="{"||t.length<1000)throw new Error("incompleto");document.getElementById("catAssets").textContent=t;return true}).catch(function(e){p=null;try{console.warn("recursos del catalogo",e)}catch(x){}return false});return p}window.mvCatRecursos=carga;function pronto(){setTimeout(carga,2500)}if(document.readyState==="complete")pronto();else window.addEventListener("load",pronto);/* si alguien pide el catálogo antes de que lleguen, se piden en ese momento */var k=0,t=setInterval(function(){if(typeof window.catAssets==="function"&&!window.catAssets.__mv){var o=window.catAssets;var n=function(){var r=o();if(!r){carga();try{if(typeof toast==="function")toast("Preparando los recursos del catálogo… vuelve a intentar en unos segundos",true)}catch(e){}}return r};n.__mv=true;window.catAssets=n;clearInterval(t)}else if(++k>200)clearInterval(t)},250)})();</script><script id="mv-ver-js">window.__mvVer="20261204i";</script>
 <script src="jspdf.umd.min.js" defer></script>
 <script src="xlsx.full.min.js" defer></script>
 <style id="mv0711lista">
@@ -13313,6 +13313,60 @@ input[type=search],input[type=text],select,textarea{border-color:var(--mvt-linea
   .mvpg-pie{margin-bottom:8px!important}
 }
 .mvux-ver{position:fixed;left:50%;transform:translateX(-50%);top:calc(10px + env(safe-area-inset-top));z-index:2147483200;font:inherit;font-size:14px;font-weight:800;border:0;border-radius:999px;background:#F2653F;color:#fff;padding:12px 18px;box-shadow:0 10px 30px rgba(90,39,72,.3);cursor:pointer;max-width:calc(100vw - 24px)}
+
+/* las filas de otras páginas siguen ocultas en celular (la vista de tarjetas no las debe mostrar) */
+html body .vx .vx-tabla .vx-tr.mvpg-oc,html body .ct-fila.mvpg-oc,html body .mvpg-oc{display:none!important}
+
+/* barra de la clienta en celular + campo del nombre bien visible */
+#mvuxCli{position:fixed;left:10px;right:10px;top:calc(8px + env(safe-area-inset-top));z-index:2147483000;display:none;align-items:center;gap:10px;border:0;border-radius:16px;background:#5A2748;color:#fff;padding:9px 12px;font:inherit;text-align:left;box-shadow:0 10px 26px rgba(66,25,58,.34);cursor:pointer}
+#mvuxCli.on{display:flex}
+body.vx-on>#mvuxCli.on:not(#_n0):not(#_n1):not(#_n2):not(#_n3):not(#_n4):not(#_n5):not(#_n6):not(#_n7):not(#_n8):not(#_n9):not(#_n10){display:flex!important}
+body.vx-on>#mvuxVer:not(#_n0):not(#_n1):not(#_n2):not(#_n3):not(#_n4):not(#_n5):not(#_n6):not(#_n7):not(#_n8):not(#_n9):not(#_n10){display:block!important}
+#mvuxCli .ico{width:34px;height:34px;border-radius:50%;background:rgba(255,255,255,.16);display:grid;place-items:center;flex:none}
+#mvuxCli .tx{flex:1;min-width:0;display:flex;flex-direction:column;line-height:1.15}
+#mvuxCli .tx small{font-size:10.5px;font-weight:800;letter-spacing:.09em;text-transform:uppercase;opacity:.75}
+#mvuxCli .tx b{font-size:16.5px;font-weight:800;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#mvuxCli .ed{flex:none;font-size:12px;font-weight:800;background:#fff;color:#5A2748;border-radius:999px;padding:6px 10px}
+#mvuxCli.falta{background:#F2653F}#mvuxCli.falta .ed{color:#C2401D}
+@media (max-width:820px){
+  #ventaCli,#vxCli{font-size:18px!important;font-weight:700!important;min-height:56px!important;padding:12px 14px!important;border:2px solid #5A2748!important;border-radius:14px!important;background:#fff!important;color:#2a1a24!important;box-shadow:0 0 0 4px rgba(90,39,72,.08)!important;width:100%!important;box-sizing:border-box!important;display:block!important;visibility:visible!important;opacity:1!important;-webkit-text-fill-color:#2a1a24}
+  #ventaCli::placeholder,#vxCli::placeholder{color:#9A8793!important;font-weight:600!important;-webkit-text-fill-color:#9A8793}
+  #ventaCli:focus,#vxCli:focus{border-color:#F2653F!important;box-shadow:0 0 0 4px rgba(242,101,63,.18)!important;outline:none!important}
+  /* iPhone: ningún campo hace zoom al tocarlo (por eso «se movía» la página) */
+  input:not([type=checkbox]):not([type=radio]):not([type=range]),select,textarea{font-size:max(16px,1em)}
+}
+
+@media (max-width:820px){ .vd-antform{grid-template-columns:1fr 1fr!important} .vd-antform #ventaAntMonto{grid-column:1/-1} }
+
+/* botones agrupados */
+.mvuxAgr{display:none!important}
+.mvux-agrb .fl{font-size:11px;opacity:.7;margin-left:2px}
+.mvux-menu{position:fixed;z-index:2147483100;background:#fff;border:1px solid #E7DED6;border-radius:16px;box-shadow:0 18px 44px rgba(66,25,58,.22);padding:6px;display:grid;gap:2px}
+.mvux-menu button{border:0;background:transparent;text-align:left;font:inherit;font-weight:700;font-size:14.5px;color:#2a1a24;padding:12px 14px;border-radius:11px;cursor:pointer}
+.mvux-menu button:hover,.mvux-menu button:focus{background:#F4EFEA;outline:none}
+
+/* ===== mvVende2 · la app del celular (Marvea Vende) con los colores Marvea y entrada animada ===== */
+html body.vx-on{background:#F4EFEA!important}
+html body.vx-on #vx{background:linear-gradient(180deg,#F7F2EE 0%,#F4EFEA 40%,#F1E9E3 100%)!important;color:#2a1a24}
+html body.vx-on #vx .vx-top{background:rgba(247,242,238,.9)!important;-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);border-bottom:1px solid #E7DED6!important}
+html body.vx-on #vx .vx-fecha{color:#F2653F!important;font-weight:800;letter-spacing:.08em}
+html body.vx-on #vx .vx-hola,html body.vx-on #vx .vx-h2{color:#5A2748!important}
+html body.vx-on #vx .vx-h2n{background:#F2653F!important;color:#fff!important}
+html body.vx-on #vx .vx-kpi{border-radius:22px!important;box-shadow:0 10px 26px rgba(66,25,58,.10)}
+html body.vx-on #vx .vx-kpi:first-child{background:linear-gradient(150deg,#5A2748,#7A2F5E)!important}
+html body.vx-on #vx .vx-cta{background:linear-gradient(135deg,#5A2748,#7A2F5E)!important;border-radius:20px!important;box-shadow:0 12px 28px rgba(90,39,72,.30)!important;min-height:60px;font-weight:800}
+html body.vx-on #vx .vx-cta:active{transform:scale(.98)}
+html body.vx-on #vx .vx-cta2{background:#fff!important;border:1.5px solid #E7DED6!important;border-radius:20px!important;color:#5A2748!important;font-weight:800;min-height:56px}
+html body.vx-on #vx .vx-fila,html body.vx-on #vx .vx-card{background:#fff!important;border:1px solid #EADFD8!important;border-radius:20px!important;box-shadow:0 6px 18px rgba(66,25,58,.06)!important}
+html body.vx-on #vx .vx-fila:active{transform:scale(.985);border-color:#5A2748!important}
+html body.vx-on #vx .vx-fila .vx-chip{background:#F4EFEA;color:#5A2748;font-weight:800}
+html body.vx-on #vx .vx-vacio{border-color:#DDCFC7!important;background:rgba(255,255,255,.55)!important;border-radius:20px!important;color:#6B5664!important}
+html body.vx-on #vx .vx-menubtn{background:#5A2748!important;color:#fff!important}
+@media (prefers-reduced-motion:no-preference){
+  html body.vx-on.mvvx-ini #vx .vx-main>*{animation:mvVxEntra .42s cubic-bezier(.2,.8,.2,1) both}
+  html body.vx-on.mvvx-ini #vx .vx-main>*:nth-child(2){animation-delay:.04s}html body.vx-on.mvvx-ini #vx .vx-main>*:nth-child(3){animation-delay:.08s}html body.vx-on.mvvx-ini #vx .vx-main>*:nth-child(4){animation-delay:.12s}html body.vx-on.mvvx-ini #vx .vx-main>*:nth-child(5){animation-delay:.16s}html body.vx-on.mvvx-ini #vx .vx-main>*:nth-child(n+6){animation-delay:.2s}
+  @keyframes mvVxEntra{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+}
 </style>
 <script id="mv-ux-js">
 /* ===== mvUX (4-dic-2026) · al salir de algo que se abrió (una venta, un live), la lista regresa a donde estabas, no hasta arriba ===== */
@@ -13336,10 +13390,44 @@ input[type=search],input[type=text],select,textarea{border-color:var(--mvt-linea
   let avisado=false;
   async function revisaVersion(){ try{ if(avisado||!window.__mvVer||document.body.classList.contains("vx-on")||navigator.onLine===false) return;
       const r=await fetch("vende-version.json?x="+Date.now(),{cache:"no-store"}); if(!r.ok) return; const v=(await r.json()).v; if(!v||v===window.__mvVer) return; avisado=true;
-      const b=document.createElement("button"); b.type="button"; b.className="mvux-ver"; b.textContent="Hay una versión nueva del sistema · toca aquí para actualizar"; b.addEventListener("click",()=>{ try{ if(window.mvCarga) window.mvCarga.muestra(); }catch(e){} location.reload(); }); document.body.append(b);
+      const b=document.createElement("button"); b.type="button"; b.className="mvux-ver"; b.id="mvuxVer"; b.textContent="Hay una versión nueva del sistema · toca aquí para actualizar"; b.addEventListener("click",()=>{ try{ if(window.mvCarga) window.mvCarga.muestra(); }catch(e){} location.reload(); }); document.body.append(b);
     }catch(e){} }
   setTimeout(revisaVersion,8000); setInterval(revisaVersion,120000); document.addEventListener("visibilitychange",()=>{ if(!document.hidden) revisaVersion(); });
-  window.mvUX={mem,guardada,revisaVersion};
+  /* ----- barra de la clienta (celular): al hacer un pedido siempre se ve a quién se le vende; al tocarla lleva al nombre ----- */
+  const esCel=()=>window.matchMedia("(max-width:820px)").matches;
+  let barra=null;
+  function campoCli(){ const a=document.getElementById("vxCli"), b=document.getElementById("ventaCli"); const ok=e=>e&&e.offsetParent!==null; return ok(a)?a:(ok(b)?b:null); }
+  function pintaCli(){ try{
+      const i=esCel()?campoCli():null;
+      if(!i){ if(barra) barra.classList.remove("on"); return; }
+      if(!barra){ barra=document.createElement("button"); barra.type="button"; barra.id="mvuxCli"; barra.innerHTML='<span class="ico"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.4 3.6-7 8-7s8 2.6 8 7"/></svg></span><span class="tx"><small>Clienta</small><b></b></span><span class="ed">Cambiar</span>';
+        barra.addEventListener("click",()=>{ const c=campoCli(); if(!c) return; c.scrollIntoView({block:"center",behavior:"smooth"}); setTimeout(()=>{ try{ c.focus({preventScroll:true}); if(c.select&&!c.disabled) c.select(); }catch(e){} },350); });
+        document.body.append(barra); }
+      const nom=(i.value||"").trim(); const r=i.getBoundingClientRect(); const aLaVista=r.bottom>70&&r.top<(window.innerHeight-90);
+      barra.querySelector("b").textContent=nom||"Falta el nombre · toca aquí"; barra.querySelector(".ed").textContent=nom?"Cambiar":"Escribir";
+      barra.classList.toggle("falta",!nom); barra.classList.toggle("on",!aLaVista&&document.activeElement!==i);
+    }catch(e){} }
+  window.addEventListener("scroll",pintaCli,{passive:true}); window.addEventListener("resize",pintaCli); document.addEventListener("input",pintaCli,true); document.addEventListener("focusin",pintaCli); document.addEventListener("focusout",()=>setTimeout(pintaCli,60)); setInterval(pintaCli,600);
+  /* ----- botones agrupados: varios botones parecidos se juntan en uno que abre un menú (no se quita ninguna función) ----- */
+  const GRUPOS=[{ caja:".vx .vx-top", titulo:"Etiquetas", ico:"🏷️", es:t=>/^\W*Etiquetas /i.test(t) }];
+  let menuAb=null; const cierraMenu=()=>{ if(menuAb){ menuAb.remove(); menuAb=null; } };
+  document.addEventListener("click",e=>{ if(menuAb&&!e.target.closest(".mvux-menu,.mvux-agrb")) cierraMenu(); },true);
+  window.addEventListener("scroll",cierraMenu,{passive:true});
+  function agrupa(){ try{ for(const g of GRUPOS){ document.querySelectorAll(g.caja).forEach(caja=>{
+        const orig=[...caja.querySelectorAll("button,a")].filter(b=>!b.classList.contains("mvux-agrb")&&g.es((b.textContent||"").trim()));
+        let bt=caja.querySelector(".mvux-agrb");
+        if(orig.length<2){ if(bt) bt.remove(); orig.forEach(o=>o.classList.remove("mvuxAgr")); return; }
+        orig.forEach(o=>o.classList.add("mvuxAgr"));
+        if(!bt){ bt=document.createElement("button"); bt.type="button"; bt.className=(orig[0].className||"").replace(/\bmvuxAgr\b/g,"")+" mvux-agrb"; bt.innerHTML=g.ico+" "+g.titulo+' <span class="fl">▾</span>'; orig[0].parentNode.insertBefore(bt,orig[0]);
+          bt.addEventListener("click",()=>{ if(menuAb){ cierraMenu(); return; }
+            const ahora=[...caja.querySelectorAll(".mvuxAgr")]; const m=document.createElement("div"); m.className="mvux-menu mvpq-fondo-no"; m.setAttribute("role","menu");
+            ahora.forEach(o=>{ const it=document.createElement("button"); it.type="button"; it.setAttribute("role","menuitem"); it.textContent=(o.textContent||"").trim(); it.addEventListener("click",()=>{ cierraMenu(); o.click(); }); m.append(it); });
+            const r=bt.getBoundingClientRect(); document.body.append(m); const w=Math.max(r.width,230); m.style.minWidth=w+"px"; m.style.top=(r.bottom+6)+"px"; m.style.left=Math.max(8,Math.min(r.left,window.innerWidth-w-8))+"px"; menuAb=m; }); }
+      }); } }catch(e){} }
+  setInterval(agrupa,700); setTimeout(agrupa,300);
+  /* la entrada animada de la app del celular solo corre una vez, al abrir (no en cada cambio de pantalla) */
+  try{ document.documentElement.classList.add("mvvx-pre"); const pon=()=>{ document.body.classList.add("mvvx-ini"); let n=0; const iv=setInterval(()=>{ n++; if(document.querySelector("#vx .vx-main")||n>40){ clearInterval(iv); setTimeout(()=>document.body.classList.remove("mvvx-ini"),1400); } },150); }; if(document.body) pon(); else document.addEventListener("DOMContentLoaded",pon); }catch(e){}
+  window.mvUX={mem,guardada,revisaVersion,pintaCli,agrupa};
 })();
 </script>
 <style id="mv-f3-css">

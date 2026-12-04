@@ -18,7 +18,7 @@
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer">
 <script>/* auto-actualización: si hay versión nueva publicada, la página se recarga sola */
 window.MV_VER="20261125a";(function(){try{fetch("version.json?t="+Date.now(),{cache:"no-store"}).then(function(r){return r.ok?r.json():null}).then(function(j){if(!j||!j.v||j.v===window.MV_VER)return;var k="mv.recarga."+j.v;if(sessionStorage.getItem(k))return;sessionStorage.setItem(k,"1");var q=location.search.replace(/[?&]v=[^&]*/g,"").replace(/^&/,"?");location.replace(location.pathname+(q?q+"&":"?")+"v="+j.v+location.hash)}).catch(function(){})}catch(e){}})();</script>
-<link rel="stylesheet" href="mv.css?v=20261117b">
+<link rel="stylesheet" href="mv.css?v=20261204a">
 <link rel="stylesheet" href="bf.css?v=20261113f">
 <link rel="stylesheet" href="pausa.css?v=20261113f">
 <link rel="stylesheet" href="portada.css?v=20261125a">
@@ -380,7 +380,13 @@ window.MV_VER="20261125a";(function(){try{fetch("version.json?t="+Date.now(),{ca
           <div class="caja">
             <div class="cab"><div><h2>Mis precios y ventas</h2><p>Pon tu precio de <b>menudeo</b> (pieza por pieza) y, si quieres, uno de <b>mayoreo</b> para cuando te compren varias. Registra cada venta con <b>+</b> y mira cuánto has ganado. Lo que ocultes (<i class="fa-regular fa-eye-slash"></i>) no sale en tu catálogo.</p></div></div>
             <div class="rapidos" id="rapidos">
-              <div class="rap-g"><span class="rap-t"><i class="fa-solid fa-wand-magic-sparkles"></i> Llenar precios vacíos</span><button class="btn blanco sm" data-mult="2">Menudeo ×2</button><button class="btn blanco sm" data-mult="3">Menudeo ×3</button><button class="btn blanco sm" data-multm="1.5">Mayoreo ×1.5</button></div>
+              <div class="rap2" id="rap2">
+                <div class="rap2-cab"><span class="rap-t"><i class="fa-solid fa-wand-magic-sparkles"></i> Tu ganancia rápida</span><small>Multiplica tu costo: elige ×2, ×3 o escribe el número que tú quieras.</small></div>
+                <div class="rap2-f"><b>Menudeo</b><div class="rap2-ch"><button type="button" data-k="men" data-m="2">×2</button><button type="button" data-k="men" data-m="2.5">×2.5</button><button type="button" data-k="men" data-m="3">×3</button><label class="rap2-x">×<input id="multMen" type="number" inputmode="decimal" min="1" max="20" step="0.1" placeholder="otro" aria-label="Otro multiplicador de menudeo"></label></div><button type="button" class="btn sm" id="multMenOk">Poner precios</button></div>
+                <div class="rap2-f"><b>Mayoreo</b><div class="rap2-ch"><button type="button" data-k="may" data-m="1.3">×1.3</button><button type="button" data-k="may" data-m="1.5">×1.5</button><button type="button" data-k="may" data-m="2">×2</button><label class="rap2-x">×<input id="multMay" type="number" inputmode="decimal" min="1" max="20" step="0.1" placeholder="otro" aria-label="Otro multiplicador de mayoreo"></label></div><button type="button" class="btn sm" id="multMayOk">Poner precios</button></div>
+                <div class="rap2-alc"><span>Aplicar a</span><div class="iv-seg"><button type="button" data-alc="vacias" class="on">Solo las que no tienen precio</button><button type="button" data-alc="todas">Todas mis piezas</button></div></div>
+                <p class="rap2-ej" id="rap2Ej"></p>
+              </div>
               <div class="minm" id="minMayoreoBox"><span class="rap-t"><i class="fa-solid fa-layer-group"></i> Precio de mayoreo a partir de</span><div class="stepper"><button type="button" data-d="-1" aria-label="una pieza menos">−</button><input id="minMayoreo" type="number" inputmode="numeric" min="2" max="99" value="3" aria-label="piezas para mayoreo"><button type="button" data-d="1" aria-label="una pieza más">+</button></div><span>piezas</span></div>
             </div>
             <div class="resumen" id="resumenNegocio"></div>
@@ -503,7 +509,7 @@ window.MV_VER="20261125a";(function(){try{fetch("version.json?t="+Date.now(),{ca
 <script src="supabase-2.45.4.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js" defer></script>
 <script src="mv-tienda.js?v=20261117a"></script>
-<script src="mv-cuenta.js?v=20261117b"></script>
+<script src="mv-cuenta.js?v=20261204a"></script>
 <script src="portada.js?v=20261125a"></script>
 <script src="bf.js?v=20261113f"></script>
 <script src="pausa.js?v=20261113f"></script>
