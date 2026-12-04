@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-04T02:55:02.822Z",
+ "actualizado": "2026-12-04T03:10:03.649Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -208,18 +208,6 @@
    "disponible": true
   },
   {
-   "codigo": "ANI-00064",
-   "nombre": "Anillo Media Churmbela  con Pera Ajustable",
-   "categoria": "ANI",
-   "material": "Oro Laminado",
-   "precio": 40,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/532f9370bfc2b7dd3a4c374ad4b629e6.jpg",
-   "creado": "2026-11-27T21:02:48.257Z",
-   "disponible": true
-  },
-  {
    "codigo": "ANI-00065",
    "nombre": "Anillo Corona de Peras Ajustable",
    "categoria": "ANI",
@@ -229,42 +217,6 @@
    "notas": "",
    "foto": "fotos/4b1c2943792612d0c84ed7df1f36d032.jpg",
    "creado": "2026-11-27T21:04:51.724Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ANI-00067",
-   "nombre": "Anillo Compromiso Dorado Ajustable",
-   "categoria": "ANI",
-   "material": "Oro Laminado",
-   "precio": 35,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/a2452db38a6b13fabe62406b49d71215.jpg",
-   "creado": "2026-11-27T21:06:59.126Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ANI-00070",
-   "nombre": "Media Churumbela Fina Ajustable",
-   "categoria": "ANI",
-   "material": "Oro Laminado",
-   "precio": 30,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/639a53e772b94ac6bb263790d8c04c73.jpg",
-   "creado": "2026-11-27T21:09:22.378Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ANI-00071",
-   "nombre": "Anillo Marquesa Ajustable",
-   "categoria": "ANI",
-   "material": "Oro Laminado",
-   "precio": 35,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/368b33905174c156a84532547f0e5fe3.jpg",
-   "creado": "2026-11-27T21:10:22.917Z",
    "disponible": true
   },
   {
@@ -280,24 +232,12 @@
    "disponible": true
   },
   {
-   "codigo": "ANI-00073",
-   "nombre": "Churumbela Completa Dorada Ajustable",
-   "categoria": "ANI",
-   "material": "Oro Laminado",
-   "precio": 35,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/f402e2c9bc25abcd218346c13792b9fd.jpg",
-   "creado": "2026-11-27T21:12:18.637Z",
-   "disponible": true
-  },
-  {
    "codigo": "ANI-00078",
    "nombre": "Anillo Doble Dorado Ajustable",
    "categoria": "ANI",
    "material": "Oro Laminado",
    "precio": 40,
-   "etiqueta": "",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/c0791eb7c26d8cc669a4ccc3397488d3.jpg",
    "creado": "2026-11-27T21:17:57.100Z",
@@ -359,7 +299,7 @@
    "categoria": "ANI",
    "material": "Chapa De Oro",
    "precio": 30,
-   "etiqueta": "",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/a9f4e78d3ac697ceeaac4c4f9d0bd1d5.jpg",
    "creado": "2026-12-01T23:48:11.851Z",
@@ -431,7 +371,7 @@
    "categoria": "ARE",
    "material": "Acero Inoxidable",
    "precio": 55,
-   "etiqueta": "En Tendencia",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/a5debac664f188ea1a64b42f06beb857.jpg",
    "creado": "2026-10-19T01:50:35.213Z",
@@ -443,7 +383,7 @@
    "categoria": "ARE",
    "material": "Acero Inoxidable",
    "precio": 35,
-   "etiqueta": "En Tendencia",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/5fd8dbbbc4f34a1ef0209b8ca511ae76.jpg",
    "creado": "2026-10-19T02:09:50.151Z",
@@ -455,7 +395,7 @@
    "categoria": "ARE",
    "material": "Acero Inoxidable",
    "precio": 25,
-   "etiqueta": "",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/d0f74768f08a10e1721efd0f75841208.jpg",
    "creado": "2026-10-20T23:05:34.760Z",
@@ -507,18 +447,6 @@
    "notas": "",
    "foto": "fotos/94d3d63f4edd45d5ab77226af5667dc1.jpg",
    "creado": "2026-10-20T23:11:59.577Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ARE-00031",
-   "nombre": "Aretes Xuping  Elegante Negro",
-   "categoria": "ARE",
-   "material": "Acero Inoxidable",
-   "precio": 25,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/29d8cbc772da1facb51475fced7c262e.jpg",
-   "creado": "2026-10-20T23:12:55.345Z",
    "disponible": true
   },
   {
@@ -695,7 +623,7 @@
    "categoria": "ARE",
    "material": "cero",
    "precio": 35,
-   "etiqueta": "",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/10471cdc49b5e2380b46b3706fe7be98.jpg",
    "creado": "2026-11-07T21:13:21.343Z",
@@ -1167,18 +1095,6 @@
    "disponible": true
   },
   {
-   "codigo": "ARE-00150",
-   "nombre": "Aretes largos V",
-   "categoria": "ARE",
-   "material": "Acero Inoxidable",
-   "precio": 35,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/a73515ff68709726849436a8df6072e8.jpg",
-   "creado": "2026-12-02T00:07:52.748Z",
-   "disponible": true
-  },
-  {
    "codigo": "ARE-00151",
    "nombre": "Aretes fiesta Espacial",
    "categoria": "ARE",
@@ -1273,18 +1189,6 @@
    "notas": "",
    "foto": "fotos/a9ccd0b8d1a8d0fea181f9a857093185.jpg",
    "creado": "2026-12-02T00:19:00.701Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ARE-00161",
-   "nombre": "Aretes Canasta Plata Lisa",
-   "categoria": "ARE",
-   "material": "Acero Inoxidable",
-   "precio": 35,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/2fc19343b868d077d88bbd407712b60c.jpg",
-   "creado": "2026-12-02T00:19:41.040Z",
    "disponible": true
   },
   {
@@ -1550,18 +1454,6 @@
    "notas": "",
    "foto": "fotos/8cdfcd265e808a582cfa2b422c59cc15.jpg",
    "creado": "2026-11-20T03:13:41.340Z",
-   "disponible": true
-  },
-  {
-   "codigo": "CAD-00028",
-   "nombre": "Arete Tou Plateado",
-   "categoria": "ARE",
-   "material": "Acero Inoxidable",
-   "precio": 50,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/f9d2900ccd389d6dc1302621700e98e8.jpg",
-   "creado": "2026-11-27T22:34:47.277Z",
    "disponible": true
   },
   {
@@ -2269,18 +2161,6 @@
    "disponible": true
   },
   {
-   "codigo": "PUL-00024",
-   "nombre": "Pulsera Vanc Lila",
-   "categoria": "PUL",
-   "material": "Oro Laminado",
-   "precio": 45,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/b05b838863e4d7590a1649abb7eba6f0.jpg",
-   "creado": "2026-11-01T20:27:54.737Z",
-   "disponible": true
-  },
-  {
    "codigo": "PUL-00029",
    "nombre": "Brazalete Ajustable Craqueleado",
    "categoria": "PUL",
@@ -2293,36 +2173,12 @@
    "disponible": true
   },
   {
-   "codigo": "PUL-00045",
-   "nombre": "Pulsera Monaco Lisadu",
-   "categoria": "PUL",
-   "material": "Chapa de oro",
-   "precio": 70,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/127b8655607b796301e7f8b7d409f72f.jpg",
-   "creado": "2026-11-17T18:51:04.356Z",
-   "disponible": true
-  },
-  {
-   "codigo": "PUL-00047",
-   "nombre": "Pulsera Rigida Oro Florentino",
-   "categoria": "PUL",
-   "material": "Oro Laminado",
-   "precio": 75,
-   "etiqueta": "New in",
-   "notas": "",
-   "foto": "fotos/25957caa0773ea114908fde3253ff26d.jpg",
-   "creado": "2026-11-17T19:58:22.171Z",
-   "disponible": true
-  },
-  {
    "codigo": "PUL-00048",
    "nombre": "Pulsera Planchada 3 oros",
    "categoria": "PUL",
    "material": "Oro Laminado",
    "precio": 100,
-   "etiqueta": "En Tendencia",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/163887e8877875adbbde9ef557d323cf.jpg",
    "creado": "2026-11-17T20:01:06.620Z",
@@ -2346,7 +2202,7 @@
    "categoria": "PUL",
    "material": "Chapa De Oro",
    "precio": 35,
-   "etiqueta": "Dupe Alert",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/6f64c21219a2cb20b16b8b8bb30809fd.jpg",
    "creado": "2026-11-17T20:12:14.223Z",
@@ -2398,30 +2254,6 @@
    "notas": "",
    "foto": "fotos/4b78f88b80e55a64f07447f4be519abb.jpg",
    "creado": "2026-11-17T20:20:22.564Z",
-   "disponible": true
-  },
-  {
-   "codigo": "PUL-00057",
-   "nombre": "Brazalete Cartier con Rayas y Brillo",
-   "categoria": "PUL",
-   "material": "Acero Inoxidable",
-   "precio": 50,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/3292f4e86620647a30767a4e5215b025.jpg",
-   "creado": "2026-11-17T23:47:17.305Z",
-   "disponible": true
-  },
-  {
-   "codigo": "PUL-00058",
-   "nombre": "Brazalete Cartier con Rayas y Brillo Plateado",
-   "categoria": "PUL",
-   "material": "Acero Inoxidable",
-   "precio": 50,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/a1d0ed08814058e0051c5d6bc8ef9f73.jpg",
-   "creado": "2026-11-17T23:54:00.408Z",
    "disponible": true
   },
   {
@@ -2493,7 +2325,7 @@
    "categoria": "PUL",
    "material": "Acero Inoxidable",
    "precio": 30,
-   "etiqueta": "",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/9b2939695dbc33a58fc838a136297cf2.jpg",
    "creado": "2026-11-21T23:18:36.853Z",
@@ -2567,7 +2399,7 @@
    "categoria": "PUL",
    "material": "Acero Inoxidable",
    "precio": 45,
-   "etiqueta": "Dupe Alert",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/d5cc98fc1843cf8f1244acb54f8ed9ba.jpg",
    "creado": "2026-11-24T19:16:38.576Z",
@@ -2738,7 +2570,7 @@
    "categoria": "PUL",
    "material": "Acero Inoxidable",
    "precio": 90,
-   "etiqueta": "",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/e52a1109147cebd633bbc71f0635dce2.jpg",
    "creado": "2026-11-27T21:49:39.444Z",
@@ -2754,18 +2586,6 @@
    "notas": "",
    "foto": "fotos/0c40dde8cc790a0ef1f643b9bd9efb4e.jpg",
    "creado": "2026-11-27T21:50:28.184Z",
-   "disponible": true
-  },
-  {
-   "codigo": "PUL-00110",
-   "nombre": "Semanario Cartie",
-   "categoria": "PUL",
-   "material": "Acero Inoxidable",
-   "precio": 90,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/cae510c86dadbe2645bf5cfe09cb7450.jpg",
-   "creado": "2026-11-27T21:52:36.708Z",
    "disponible": true
   },
   {
