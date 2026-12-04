@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-04T03:25:03.704Z",
+ "actualizado": "2026-12-04T03:40:03.613Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -431,7 +431,7 @@
    "categoria": "ARE",
    "material": "Acero Inoxidable",
    "precio": 55,
-   "etiqueta": "Últimas piezas",
+   "etiqueta": "En Tendencia",
    "notas": "",
    "foto": "fotos/a5debac664f188ea1a64b42f06beb857.jpg",
    "creado": "2026-10-19T01:50:35.213Z",
@@ -443,7 +443,7 @@
    "categoria": "ARE",
    "material": "Acero Inoxidable",
    "precio": 35,
-   "etiqueta": "Últimas piezas",
+   "etiqueta": "En Tendencia",
    "notas": "",
    "foto": "fotos/5fd8dbbbc4f34a1ef0209b8ca511ae76.jpg",
    "creado": "2026-10-19T02:09:50.151Z",
@@ -455,7 +455,7 @@
    "categoria": "ARE",
    "material": "Acero Inoxidable",
    "precio": 25,
-   "etiqueta": "Últimas piezas",
+   "etiqueta": "",
    "notas": "",
    "foto": "fotos/d0f74768f08a10e1721efd0f75841208.jpg",
    "creado": "2026-10-20T23:05:34.760Z",
@@ -507,6 +507,18 @@
    "notas": "",
    "foto": "fotos/94d3d63f4edd45d5ab77226af5667dc1.jpg",
    "creado": "2026-10-20T23:11:59.577Z",
+   "disponible": true
+  },
+  {
+   "codigo": "ARE-00031",
+   "nombre": "Aretes Xuping  Elegante Negro",
+   "categoria": "ARE",
+   "material": "Acero Inoxidable",
+   "precio": 25,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/29d8cbc772da1facb51475fced7c262e.jpg",
+   "creado": "2026-10-20T23:12:55.345Z",
    "disponible": true
   },
   {
@@ -992,6 +1004,19 @@
    "disponible": true
   },
   {
+   "codigo": "ARE-00119",
+   "nombre": "Paquete Duo Bvlgari - Dos pares (dorado y plateado)",
+   "categoria": "ARE",
+   "material": "Acero Inoxidable",
+   "precio": 45,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/8c8b355566d9a6378846e172d346480e.jpg",
+   "foto2": "fotos/9a41407ed6e912f790e82c977e175315.jpg",
+   "creado": "2026-11-24T19:08:59.729Z",
+   "disponible": true
+  },
+  {
    "codigo": "ARE-00121",
    "nombre": "Arracadas lisas medianas",
    "categoria": "ARE",
@@ -1076,6 +1101,18 @@
    "notas": "",
    "foto": "fotos/547a82e007eb0eaf106b03d98029b02c.jpg",
    "creado": "2026-11-27T21:42:31.627Z",
+   "disponible": true
+  },
+  {
+   "codigo": "ARE-00136",
+   "nombre": "Arete Tou Dorado",
+   "categoria": "ARE",
+   "material": "Acero Inoxidable",
+   "precio": 40,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/4db7997fca77a3e1739ff373cca23482.jpg",
+   "creado": "2026-11-27T22:33:49.297Z",
    "disponible": true
   },
   {
@@ -1340,10 +1377,22 @@
    "categoria": "ARE",
    "material": "Acero Inoxidable",
    "precio": 35,
-   "etiqueta": "Últimas piezas",
+   "etiqueta": "",
    "notas": "",
    "foto": "fotos/db4f0aab250590ef4bb7954e4f8ecd72.jpg",
    "creado": "2026-12-02T00:25:55.538Z",
+   "disponible": true
+  },
+  {
+   "codigo": "ARE-00169",
+   "nombre": "Aretes de Fiesta Tornasol",
+   "categoria": "ARE",
+   "material": "Acero Inoxidable",
+   "precio": 35,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/fee6a22fdd6343a666af727703dbeec6.jpg",
+   "creado": "2026-12-02T00:27:16.165Z",
    "disponible": true
   },
   {
