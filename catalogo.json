@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-04T17:58:55.903Z",
+ "actualizado": "2026-12-04T18:15:02.801Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -241,18 +241,6 @@
    "notas": "",
    "foto": "fotos/a2452db38a6b13fabe62406b49d71215.jpg",
    "creado": "2026-11-27T21:06:59.126Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ANI-00070",
-   "nombre": "Media Churumbela Fina Ajustable",
-   "categoria": "ANI",
-   "material": "Oro Laminado",
-   "precio": 30,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/639a53e772b94ac6bb263790d8c04c73.jpg",
-   "creado": "2026-11-27T21:09:22.378Z",
    "disponible": true
   },
   {
@@ -723,18 +711,6 @@
    "notas": "",
    "foto": "fotos/05e4d1d1317d07b601990cfa1aa362dd.jpg",
    "creado": "2026-11-07T21:14:48.951Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ARE-00085",
-   "nombre": "Aretes Corazon con Moño",
-   "categoria": "ARE",
-   "material": "acer",
-   "precio": 35,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/aeba3752d5389413558d608b62627df8.jpg",
-   "creado": "2026-11-07T21:17:52.684Z",
    "disponible": true
   },
   {
@@ -2305,18 +2281,6 @@
    "disponible": true
   },
   {
-   "codigo": "PUL-00024",
-   "nombre": "Pulsera Vanc Lila",
-   "categoria": "PUL",
-   "material": "Oro Laminado",
-   "precio": 45,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/b05b838863e4d7590a1649abb7eba6f0.jpg",
-   "creado": "2026-11-01T20:27:54.737Z",
-   "disponible": true
-  },
-  {
    "codigo": "PUL-00029",
    "nombre": "Brazalete Ajustable Craqueleado",
    "categoria": "PUL",
@@ -2603,7 +2567,7 @@
    "categoria": "PUL",
    "material": "Acero Inoxidable",
    "precio": 45,
-   "etiqueta": "Dupe Alert",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/d5cc98fc1843cf8f1244acb54f8ed9ba.jpg",
    "creado": "2026-11-24T19:16:38.576Z",
