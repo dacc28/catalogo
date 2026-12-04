@@ -7306,7 +7306,7 @@ body:has(.mvwl-back) .toast{z-index:96}
   document.addEventListener("click",e=>{ const b=e.target&&e.target.closest&&e.target.closest("nav.tabs [data-view=web]"); if(b) setTimeout(()=>{ try{ setView("web"); }catch(x){} },0); },true);
 })();
 </script>
-<script id="catAssets" type="application/json">null</script><script id="mv-cat-js">/* mvLigero: los recursos del catálogo PDF se bajan aparte, en segundo plano */(function(){var V="7a17d5503c",p=null;function carga(){if(p)return p;p=fetch("cat-recursos.json?v="+V).then(function(r){if(!r.ok)throw new Error("HTTP "+r.status);return r.text()}).then(function(t){if(!t||t.charAt(0)!=="{"||t.length<1000)throw new Error("incompleto");document.getElementById("catAssets").textContent=t;return true}).catch(function(e){p=null;try{console.warn("recursos del catalogo",e)}catch(x){}return false});return p}window.mvCatRecursos=carga;function pronto(){setTimeout(carga,2500)}if(document.readyState==="complete")pronto();else window.addEventListener("load",pronto);/* si alguien pide el catálogo antes de que lleguen, se piden en ese momento */var k=0,t=setInterval(function(){if(typeof window.catAssets==="function"&&!window.catAssets.__mv){var o=window.catAssets;var n=function(){var r=o();if(!r){carga();try{if(typeof toast==="function")toast("Preparando los recursos del catálogo… vuelve a intentar en unos segundos",true)}catch(e){}}return r};n.__mv=true;window.catAssets=n;clearInterval(t)}else if(++k>200)clearInterval(t)},250)})();</script><script id="mv-ver-js">window.__mvVer="20261204i";</script>
+<script id="catAssets" type="application/json">null</script><script id="mv-cat-js">/* mvLigero: los recursos del catálogo PDF se bajan aparte, en segundo plano */(function(){var V="7a17d5503c",p=null;function carga(){if(p)return p;p=fetch("cat-recursos.json?v="+V).then(function(r){if(!r.ok)throw new Error("HTTP "+r.status);return r.text()}).then(function(t){if(!t||t.charAt(0)!=="{"||t.length<1000)throw new Error("incompleto");document.getElementById("catAssets").textContent=t;return true}).catch(function(e){p=null;try{console.warn("recursos del catalogo",e)}catch(x){}return false});return p}window.mvCatRecursos=carga;function pronto(){setTimeout(carga,2500)}if(document.readyState==="complete")pronto();else window.addEventListener("load",pronto);/* si alguien pide el catálogo antes de que lleguen, se piden en ese momento */var k=0,t=setInterval(function(){if(typeof window.catAssets==="function"&&!window.catAssets.__mv){var o=window.catAssets;var n=function(){var r=o();if(!r){carga();try{if(typeof toast==="function")toast("Preparando los recursos del catálogo… vuelve a intentar en unos segundos",true)}catch(e){}}return r};n.__mv=true;window.catAssets=n;clearInterval(t)}else if(++k>200)clearInterval(t)},250)})();</script><script id="mv-ver-js">window.__mvVer="20261204j";</script>
 <script src="jspdf.umd.min.js" defer></script>
 <script src="xlsx.full.min.js" defer></script>
 <style id="mv0711lista">
@@ -13367,6 +13367,11 @@ html body.vx-on #vx .vx-menubtn{background:#5A2748!important;color:#fff!importan
   html body.vx-on.mvvx-ini #vx .vx-main>*:nth-child(2){animation-delay:.04s}html body.vx-on.mvvx-ini #vx .vx-main>*:nth-child(3){animation-delay:.08s}html body.vx-on.mvvx-ini #vx .vx-main>*:nth-child(4){animation-delay:.12s}html body.vx-on.mvvx-ini #vx .vx-main>*:nth-child(5){animation-delay:.16s}html body.vx-on.mvvx-ini #vx .vx-main>*:nth-child(n+6){animation-delay:.2s}
   @keyframes mvVxEntra{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
 }
+
+/* la lista de clientas sugeridas no se corta dentro de la tarjeta (se «perdía» el nombre al escribir) */
+html body .vx-card.vx-cardcli,html body .vx-cardcli{overflow:visible!important}
+html body .vx-cardcli .vx-sug{z-index:80!important}
+html body .vx-cardcli .vx-sug{background:#fff!important;-webkit-backdrop-filter:none!important;backdrop-filter:none!important;border:1.5px solid #5A2748!important}
 </style>
 <script id="mv-ux-js">
 /* ===== mvUX (4-dic-2026) · al salir de algo que se abrió (una venta, un live), la lista regresa a donde estabas, no hasta arriba ===== */
@@ -14876,7 +14881,7 @@ body.vx-on #vxCamWrap{display:block!important}
 
 
   /* ===== mvMN · menú ☰, Reservas, Página y catálogo, deslizar para actualizar (20-nov-2026) ===== */
-  const VX_VER = "20261204i";
+  const VX_VER = "20261204j";
   const nPend = () => { try { return esAdmin() && window.mvNotas ? window.mvNotas.pendientes() : 0; } catch (e) { return 0; } };
   if (window.mvNotas) window.mvNotas.alCambiar(() => render());
   function irA(tab) { V.tab = tab; V.prod = null; V.clienta = null; V.cliForm = null; V.menu = false; V.menuU = false; if (tab === "vender") V.pantalla = "inicio"; window.scrollTo(0, 0); render(); }
