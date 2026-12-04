@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-04T08:30:05.682Z",
+ "actualizado": "2026-12-04T17:58:55.903Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -47,7 +47,7 @@
    "p": "ROS"
   }
  ],
- "piezas": 1467,
+ "piezas": 1220,
  "productos": [
   {
    "codigo": "ANI-00002",
@@ -2868,7 +2868,7 @@
    "codigo": "PUL-00116",
    "nombre": "Pulsera Cristal Corazon Ajustable",
    "categoria": "PUL",
-   "material": "Acero Inoxidable",
+   "material": "Oro Laminado",
    "precio": 50,
    "etiqueta": "",
    "notas": "",
@@ -2927,7 +2927,7 @@
   },
   {
    "codigo": "PUL-00121",
-   "nombre": "Brazalete Colores Corazon",
+   "nombre": "Brazalete Colores Dijes Surtidos",
    "categoria": "PUL",
    "material": "Oro Laminado",
    "precio": 55,
