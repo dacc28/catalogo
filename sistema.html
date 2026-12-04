@@ -606,7 +606,7 @@ body.rol-vendedor #tab-dash,body.rol-vendedor #tab-inv,body.rol-vendedor #tab-ne
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", () => { pintarAjustes(); ponerCerrarSesion(); }); else { pintarAjustes(); ponerCerrarSesion(); }
 })();
 
-</script></head><body><div id="mvCarga" role="status" aria-label="Cargando Marvea"><style>#mvCarga{position:fixed;inset:0;z-index:2147483600;background:#FFFDFB;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;transition:opacity .35s ease}#mvCarga.fin{opacity:0;pointer-events:none}#mvCarga b{font:800 46px/1 -apple-system,BlinkMacSystemFont,"SF Pro Display","Helvetica Neue",Arial,sans-serif;letter-spacing:-.02em;color:#5A2748;animation:mvCargaIn .7s cubic-bezier(.2,.7,.2,1) both}#mvCarga i{width:136px;height:4px;border-radius:4px;background:#F1E4EA;overflow:hidden;position:relative;display:block}#mvCarga i::after{content:"";position:absolute;top:0;bottom:0;left:0;width:42%;border-radius:4px;background:#F2653F;animation:mvCargaBar 1.15s ease-in-out infinite}#mvCarga small{font:600 13px/1 -apple-system,BlinkMacSystemFont,Arial,sans-serif;color:#8B6A7E;letter-spacing:.02em}@keyframes mvCargaIn{from{opacity:0;transform:translateY(8px) scale(.97)}to{opacity:1;transform:none}}@keyframes mvCargaBar{0%{transform:translateX(-110%)}100%{transform:translateX(250%)}}@media (prefers-reduced-motion:reduce){#mvCarga b{animation:none}#mvCarga i::after{animation-duration:2.4s}}</style><b>Marvea</b><i></i><small>Cargando…</small></div><script>/* mvCarga (4-dic-2026): pantalla de carga con el nombre de Marvea mientras llega el sistema, al recargar y al deslizar para actualizar (ya no se queda en blanco) */(function(){var c=document.getElementById("mvCarga"),t0=Date.now(),tm=0;function fin(){if(!c||c.classList.contains("fin"))return;c.classList.add("fin");setTimeout(function(){if(c.classList.contains("fin"))c.style.display="none"},450)}function listo(){try{if(window.__marveaListo)return true;if(typeof state!=="undefined"&&state&&state.db&&state.products&&state.products.size)return true;if(document.querySelector('input[type="password"]'))return true;var d=document.body?document.body.children:[];for(var k=0;k<d.length;k++){if(d[k]!==c&&d[k].style&&d[k].style.zIndex==="99999")return true}}catch(e){}return false}var t=setInterval(function(){if(listo()||Date.now()-t0>15000){clearInterval(t);fin()}},120);function muestra(){if(!c)return;c.style.display="flex";c.classList.remove("fin");clearTimeout(tm);tm=setTimeout(fin,4000)}window.addEventListener("pagehide",muestra);window.addEventListener("beforeunload",muestra);window.addEventListener("pageshow",function(e){if(e.persisted)fin()});window.mvCarga={fin:fin,muestra:muestra}})();</script><title>Marvea Inventario</title>
+</script></head><body><div id="mvCarga" role="status" aria-label="Cargando Marvea"><style>#mvCarga{position:fixed;inset:0;z-index:2147483600;background:#FFFDFB;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;transition:opacity .35s ease}#mvCarga.fin{opacity:0;pointer-events:none}#mvCarga b{font:800 46px/1 -apple-system,BlinkMacSystemFont,"SF Pro Display","Helvetica Neue",Arial,sans-serif;letter-spacing:-.02em;color:#5A2748;animation:mvCargaIn .7s cubic-bezier(.2,.7,.2,1) both}#mvCarga i{width:136px;height:4px;border-radius:4px;background:#F1E4EA;overflow:hidden;position:relative;display:block}#mvCarga i::after{content:"";position:absolute;top:0;bottom:0;left:0;width:42%;border-radius:4px;background:#F2653F;animation:mvCargaBar 1.15s ease-in-out infinite}#mvCarga small{font:700 11px/1 -apple-system,BlinkMacSystemFont,Arial,sans-serif;color:#8B6A7E;letter-spacing:.16em;text-transform:uppercase;animation:mvCargaIn .7s .25s cubic-bezier(.2,.7,.2,1) both}#mvCarga i{animation:mvCargaIn .6s .12s ease both}@keyframes mvCargaIn{from{opacity:0;transform:translateY(8px) scale(.97)}to{opacity:1;transform:none}}@keyframes mvCargaBar{0%{transform:translateX(-110%)}100%{transform:translateX(250%)}}@media (prefers-reduced-motion:reduce){#mvCarga b{animation:none}#mvCarga i::after{animation-duration:2.4s}}</style><b>Marvea</b><i></i><small>Donde emprendes tu negocio</small></div><script>/* mvCarga (4-dic-2026): pantalla de carga con el nombre de Marvea mientras llega el sistema, al recargar y al deslizar para actualizar (ya no se queda en blanco) */(function(){var c=document.getElementById("mvCarga"),t0=Date.now(),tm=0;function fin(){if(!c||c.classList.contains("fin"))return;c.classList.add("fin");setTimeout(function(){if(c.classList.contains("fin"))c.style.display="none"},450)}var esV=/vende/i.test(location.pathname);function listo(){try{if(Date.now()-t0<1100)return false;/* se alcanza a ver la animación */if(esV){if(document.querySelector(".vx-cta,.vx-kpi"))return true}else{if(window.__marveaListo)return true;if(typeof state!=="undefined"&&state&&state.db&&state.products&&state.products.size)return true}if(document.querySelector('input[type="password"]'))return true;var d=document.body?document.body.children:[];for(var k=0;k<d.length;k++){if(d[k]!==c&&d[k].style&&d[k].style.zIndex==="99999")return true}}catch(e){}return false}var t=setInterval(function(){if(listo()||Date.now()-t0>15000){clearInterval(t);fin()}},120);function muestra(){if(!c)return;c.style.display="flex";c.classList.remove("fin");clearTimeout(tm);tm=setTimeout(fin,4000)}window.addEventListener("pagehide",muestra);window.addEventListener("beforeunload",muestra);window.addEventListener("pageshow",function(e){if(e.persisted)fin()});window.mvCarga={fin:fin,muestra:muestra}})();</script><title>Marvea Inventario</title>
 <meta name="claude:viewport-fit-sides" content="cover">
 <style>
 /* Layout: encabezado con marca y pestañas; una vista a la vez (Inventario / Nuevo / Escanear); cajón de detalle a la derecha en escritorio, pantalla completa en móvil. */
@@ -13228,4 +13228,83 @@ nav.tabs [role=tab][aria-selected="true"]{background:var(--mvt-ciruela)!importan
 #mvCarga{background:#F4EFEA!important}
 input[type=search],input[type=text],select,textarea{border-color:var(--mvt-linea)}
 </style>
+<style id="mv-ux-css">
+/* mvUX (4-dic-2026) · celular: tablas ordenadas en tarjetas · ficha del producto como ventana al centro */
+/* ---------- ficha del producto: ventana emergente al centro (antes barra lateral) ---------- */
+#drawerHost .drawer{position:fixed!important;top:50%!important;left:50%!important;right:auto!important;bottom:auto!important;transform:translate(-50%,-50%)!important;width:min(780px,calc(100vw - 32px))!important;max-width:none!important;height:auto!important;max-height:min(88vh,920px)!important;max-height:min(88dvh,920px)!important;border-radius:24px!important;overflow-y:auto!important;box-shadow:0 30px 80px rgba(40,10,30,.32)!important;animation:mvuxIn .2s cubic-bezier(.2,.7,.2,1)!important;border:1px solid #E7DED6!important}
+@keyframes mvuxIn{from{opacity:0;transform:translate(-50%,-48%) scale(.97)}to{opacity:1;transform:translate(-50%,-50%) scale(1)}}
+#drawerHost{z-index:2147483000!important}
+#drawerHost .scrim{background:rgba(40,22,34,.46)!important;-webkit-backdrop-filter:blur(4px);backdrop-filter:blur(4px)}
+@media (min-width:821px){ #drawerHost .drawer .hero{max-width:420px;margin:0 auto} }
+@media (max-width:820px){ #drawerHost .drawer{width:calc(100vw - 16px)!important;max-height:92vh!important;max-height:92dvh!important;border-radius:22px!important} }
+/* ---------- CELULAR ---------- */
+@media (max-width:820px){
+  /* Ventas: botones de arriba parejos, en cuadrícula */
+  .vx .vx-top{display:grid!important;grid-template-columns:1fr 1fr;gap:10px;align-items:stretch}
+  .vx .vx-top .vx-ttl{grid-column:1/-1}
+  .vx .vx-top>button,.vx .vx-top>a,.vx .vx-top>.btn,.vx .vx-top>div:not(.vx-ttl){width:100%!important;margin:0!important;justify-content:center;text-align:center;min-height:48px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-size:14.5px!important;padding-left:10px!important;padding-right:10px!important}
+  .vx .vx-top>div:not(.vx-ttl){display:contents}
+  .vx .vx-tabs{overflow-x:auto;flex-wrap:nowrap!important;scrollbar-width:none;-webkit-overflow-scrolling:touch}.vx .vx-tabs::-webkit-scrollbar{display:none}
+  .vx .vx-tab{white-space:nowrap;flex:none}
+  .vx .vx-filtros{display:grid!important;grid-template-columns:1fr;gap:8px}
+  .vx .vx-filtros .vx-select{width:100%}
+  .vx .vx-resumen{display:grid!important;grid-template-columns:1fr 1fr;gap:6px 12px;font-size:13.5px}
+  /* cada venta = una tarjeta cuadrada: nombre y estado · pedido, fecha, piezas · total, pagado, falta · estatus y ticket */
+  .vx .vx-tabla .vx-tr.vx-th{display:none!important}
+  .vx .vx-tabla .vx-tr{display:grid!important;grid-template-columns:1fr 1fr 1fr!important;grid-template-areas:"cli cli est" "ped fec pz" "tot pag fal" "sts tk tk"!important;gap:12px 10px!important;padding:16px 14px!important;align-items:center!important;min-width:0!important}
+  .vx .vx-tabla .vx-tr>*{min-width:0;justify-self:stretch!important;text-align:left!important;margin:0!important}
+  .vx .vx-tabla .vx-tr>.vx-cli{grid-area:cli}
+  .vx .vx-tabla .vx-tr>.vx-cli b{font-size:16.5px;line-height:1.2;display:block;overflow:hidden;text-overflow:ellipsis}
+  .vx .vx-tabla .vx-tr>.vx-est{grid-area:est;justify-self:end!important;text-align:right!important}
+  .vx .vx-tabla .vx-tr>.vx-est .vx-pill{white-space:normal;text-align:center;line-height:1.15;font-size:12px;padding:5px 10px}
+  .vx .vx-tabla .vx-tr>.vx-ped{grid-area:ped}
+  .vx .vx-tabla .vx-tr>.vx-fecha{grid-area:fec}
+  .vx .vx-tabla .vx-tr>:nth-child(4){grid-area:pz}
+  .vx .vx-tabla .vx-tr>:nth-child(5){grid-area:tot}
+  .vx .vx-tabla .vx-tr>:nth-child(6){grid-area:pag}
+  .vx .vx-tabla .vx-tr>:nth-child(7){grid-area:fal}
+  .vx .vx-tabla .vx-tr>.vx-sts{grid-area:sts;display:flex!important;flex-direction:column!important;align-items:flex-start!important;gap:3px}
+  .vx .vx-tabla .vx-tr>.vx-tk{grid-area:tk;display:flex!important;flex-direction:row;align-items:center!important;justify-content:flex-end;gap:8px;justify-self:end!important}
+  .vx .vx-tabla .vx-tr>.vx-tk .mvtb-filabox{display:flex;justify-content:flex-end}
+  .vx .vx-tabla .vx-tr [data-l]{display:flex!important;flex-direction:column;gap:2px;align-items:flex-start!important}
+  .vx .vx-tabla .vx-tr [data-l]::before{content:attr(data-l);font-size:10.5px;font-weight:800;letter-spacing:.07em;text-transform:uppercase;color:#8B6A7E}
+  .vx .vx-tabla .vx-tr>.vx-fecha{flex-direction:column!important}
+  .vx .vx-tabla .vx-tr>.vx-fecha small{font-size:12px;color:#8B6A7E}
+  .vx .vx-tabla .vx-tr .vx-num{font-size:15.5px;font-variant-numeric:tabular-nums}
+  .vx .vx-tabla .vx-tr .vx-pgb{padding:5px 10px;font-size:13px}
+  .vx .vx-tabla .vx-tr+.vx-tr{border-top:8px solid #F4EFEA}
+  /* Cobro con tarjeta: nombre y total arriba · estado del link y botón abajo */
+  .ct-fila{display:grid!important;grid-template-columns:minmax(0,1fr) auto!important;grid-template-areas:"cli mon" "est acc"!important;gap:10px 12px!important;padding:16px 14px!important;align-items:center!important}
+  .ct-fila>.ct-cli{grid-area:cli;min-width:0}.ct-fila>.ct-mon{grid-area:mon;text-align:right}.ct-fila>.ct-est{grid-area:est;min-width:0}.ct-fila>.ct-acc{grid-area:acc;justify-self:end;display:flex;flex-wrap:wrap;gap:6px;justify-content:flex-end}
+  .ct-fila>.ct-cli b{font-size:16.5px;display:block;overflow:hidden;text-overflow:ellipsis}
+  .ct-fila .ct-acc .btn,.ct-fila .ct-acc button{white-space:nowrap}
+  .ct-fila+.ct-fila{border-top:8px solid #F4EFEA}
+  /* Clientas y Logística: renglones con aire y sin columnas encimadas */
+  .mvl-tabla .mvl-fila,.mvl-tabla .mvl-lg{padding:14px 12px!important;row-gap:8px!important}
+  /* «Notas» no tapa lo de abajo */
+  body{padding-bottom:calc(150px + env(safe-area-inset-bottom))!important}
+  .mvpg-pie{margin-bottom:8px!important}
+}
+</style>
+<script id="mv-ux-js">
+/* ===== mvUX (4-dic-2026) · al salir de algo que se abrió (una venta, un live), la lista regresa a donde estabas, no hasta arriba ===== */
+(function(){
+  if(window.__mvUX) return; window.__mvUX=true;
+  const mem=new Map(), guardada=new Map(); let ant={v:null,det:false}, hasta=0;
+  const vista=()=>{ try{ return state.view; }catch(e){ return null; } };
+  // ¿hay algo «abierto» dentro de la pestaña? (una venta, una venta nueva, un live)
+  function enDetalle(){ try{ const v=state.view;
+      if(v==="venta"||v==="bf") return !!state.ventaCartId||state.mvxVer==="nueva"||state.mvxVer==="venta";
+      if(v==="envivo") return !!document.querySelector("#mvLVHost .mvlv-volver");
+      if(v==="live"||v==="rapido") return !!state.cartId;
+    }catch(e){} return false; }
+  window.addEventListener("scroll",()=>{ if(Date.now()<hasta) return; const v=vista(); if(v&&!enDetalle()) mem.set(v,window.scrollY); },{passive:true});
+  function regresa(v,y){ let n=0; hasta=Date.now()+900; const paso=()=>{ if(vista()!==v||enDetalle()) return; const max=document.documentElement.scrollHeight-window.innerHeight; if(max>=y-4||n>12){ window.scrollTo(0,Math.min(y,Math.max(0,max))); mem.set(v,window.scrollY); if(n<3){ n=3; setTimeout(paso,120); } return; } n++; setTimeout(paso,70); }; paso(); }
+  setInterval(()=>{ const act={v:vista(),det:enDetalle()};
+    if(act.v===ant.v){ if(!ant.det&&act.det) guardada.set(act.v,mem.get(act.v)||0); // entró a algo: se anota dónde estaba la lista
+      else if(ant.det&&!act.det){ const y=guardada.get(act.v)||0; if(y>40) regresa(act.v,y); } }
+    ant=act; },90);
+  window.mvUX={mem,guardada};
+})();
+</script>
 </body></html>
