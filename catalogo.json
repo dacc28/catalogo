@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-04T23:25:02.901Z",
+ "actualizado": "2026-12-04T23:40:03.667Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -954,18 +954,6 @@
    "disponible": true
   },
   {
-   "codigo": "ARE-00111",
-   "nombre": "Paquete con 6 pares surtidos",
-   "categoria": "ARE",
-   "material": "Chapa De Oro",
-   "precio": 135,
-   "etiqueta": "Últimas piezas",
-   "notas": "Cada par te sale en $22.50!",
-   "foto": "fotos/68be626568f6b1aabff600c285a71977.jpg",
-   "creado": "2026-11-21T23:50:03.003Z",
-   "disponible": true
-  },
-  {
    "codigo": "ARE-00112",
    "nombre": "Paquete con 6 pares surtidos",
    "categoria": "ARE",
@@ -1026,6 +1014,18 @@
    "notas": "",
    "foto": "fotos/14fea444ff1c2ebf100b9ce3980e3f75.jpg",
    "creado": "2026-11-24T19:24:23.793Z",
+   "disponible": true
+  },
+  {
+   "codigo": "ARE-00123",
+   "nombre": "Arracadas con diseño grandes",
+   "categoria": "ARE",
+   "material": "Acero Inoxidable",
+   "precio": 15,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/014c0009feb657410feb3730f0261a9a.jpg",
+   "creado": "2026-11-24T19:28:47.262Z",
    "disponible": true
   },
   {
@@ -1493,6 +1493,18 @@
    "disponible": true
   },
   {
+   "codigo": "CAD-00016",
+   "nombre": "Cadena Barbada 45cm",
+   "categoria": "CAD",
+   "material": "Oro Laminado",
+   "precio": 45,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/d7717972eca12dfd873984ba82b99014.jpg",
+   "creado": "2026-11-07T20:28:26.089Z",
+   "disponible": true
+  },
+  {
    "codigo": "CAD-00017",
    "nombre": "Cadena espejo punto y coma 60cm",
    "categoria": "CAD",
@@ -1586,6 +1598,18 @@
    "notas": "",
    "foto": "fotos/f9d2900ccd389d6dc1302621700e98e8.jpg",
    "creado": "2026-11-27T22:34:47.277Z",
+   "disponible": true
+  },
+  {
+   "codigo": "COL-00002",
+   "nombre": "Collar de Piedra Natural Clara",
+   "categoria": "COL",
+   "material": "Acero Inoxidable",
+   "precio": 35,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/4f6a1fe22fe13f1e6b63f38d7effb3b8.jpg",
+   "creado": "2026-10-19T00:55:53.709Z",
    "disponible": true
   },
   {
@@ -2446,6 +2470,18 @@
    "notas": "",
    "foto": "fotos/0dfe552cb26104cd3ab0d1e3faa0740a.jpg",
    "creado": "2026-11-21T20:23:35.486Z",
+   "disponible": true
+  },
+  {
+   "codigo": "PUL-00070",
+   "nombre": "Pulsera Diamantes Blanco",
+   "categoria": "PUL",
+   "material": "Oro Laminado",
+   "precio": 50,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/514d0a3ab3618c000da62987a0bfaf7d.jpg",
+   "creado": "2026-11-21T20:34:38.193Z",
    "disponible": true
   },
   {
