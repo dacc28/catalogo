@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-05T01:10:04.020Z",
+ "actualizado": "2026-12-05T01:25:02.173Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -241,18 +241,6 @@
    "notas": "",
    "foto": "fotos/a2452db38a6b13fabe62406b49d71215.jpg",
    "creado": "2026-11-27T21:06:59.126Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ANI-00070",
-   "nombre": "Media Churumbela Fina Ajustable",
-   "categoria": "ANI",
-   "material": "Oro Laminado",
-   "precio": 30,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/639a53e772b94ac6bb263790d8c04c73.jpg",
-   "creado": "2026-11-27T21:09:22.378Z",
    "disponible": true
   },
   {
@@ -1558,7 +1546,7 @@
    "categoria": "CAD",
    "material": "Oro Laminado",
    "precio": 40,
-   "etiqueta": "",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/8cdfcd265e808a582cfa2b422c59cc15.jpg",
    "creado": "2026-11-20T03:13:41.340Z",
@@ -1827,7 +1815,7 @@
    "categoria": "COL",
    "material": "Acero Inoxidable",
    "precio": 55,
-   "etiqueta": "Dupe Alert",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/43fed7c5a4fae633b16219b479b412ee.jpg",
    "foto2": "fotos/e71c48e42a1961628f5fd9ab4aa5d615.jpg",
@@ -2536,18 +2524,6 @@
    "disponible": true
   },
   {
-   "codigo": "PUL-00086",
-   "nombre": "Pulsera Fancy Diamonds",
-   "categoria": "PUL",
-   "material": "",
-   "precio": 70,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/dae96b2ebaf38c69b409501754cec7bb.jpg",
-   "creado": "2026-11-24T18:50:55.767Z",
-   "disponible": true
-  },
-  {
    "codigo": "PUL-00087",
    "nombre": "Trio de pulseras con corazon",
    "categoria": "PUL",
@@ -2578,7 +2554,7 @@
    "categoria": "PUL",
    "material": "Acero Inoxidable",
    "precio": 45,
-   "etiqueta": "Dupe Alert",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/d3a296285782f0c9ddff896de5c9b60e.jpg",
    "foto2": "fotos/8dbeb3dabb1d0a8b4a9bafa3d23a2aec.jpg",
