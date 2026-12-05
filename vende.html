@@ -7306,7 +7306,7 @@ body:has(.mvwl-back) .toast{z-index:96}
   document.addEventListener("click",e=>{ const b=e.target&&e.target.closest&&e.target.closest("nav.tabs [data-view=web]"); if(b) setTimeout(()=>{ try{ setView("web"); }catch(x){} },0); },true);
 })();
 </script>
-<script id="catAssets" type="application/json">null</script><script id="mv-cat-js">/* mvLigero: los recursos del catálogo PDF se bajan aparte, en segundo plano */(function(){var V="7a17d5503c",p=null;function carga(){if(p)return p;p=fetch("cat-recursos.json?v="+V).then(function(r){if(!r.ok)throw new Error("HTTP "+r.status);return r.text()}).then(function(t){if(!t||t.charAt(0)!=="{"||t.length<1000)throw new Error("incompleto");document.getElementById("catAssets").textContent=t;return true}).catch(function(e){p=null;try{console.warn("recursos del catalogo",e)}catch(x){}return false});return p}window.mvCatRecursos=carga;function pronto(){setTimeout(carga,2500)}if(document.readyState==="complete")pronto();else window.addEventListener("load",pronto);/* si alguien pide el catálogo antes de que lleguen, se piden en ese momento */var k=0,t=setInterval(function(){if(typeof window.catAssets==="function"&&!window.catAssets.__mv){var o=window.catAssets;var n=function(){var r=o();if(!r){carga();try{if(typeof toast==="function")toast("Preparando los recursos del catálogo… vuelve a intentar en unos segundos",true)}catch(e){}}return r};n.__mv=true;window.catAssets=n;clearInterval(t)}else if(++k>200)clearInterval(t)},250)})();</script><script id="mv-ver-js">window.__mvVer="20261205c";</script>
+<script id="catAssets" type="application/json">null</script><script id="mv-cat-js">/* mvLigero: los recursos del catálogo PDF se bajan aparte, en segundo plano */(function(){var V="7a17d5503c",p=null;function carga(){if(p)return p;p=fetch("cat-recursos.json?v="+V).then(function(r){if(!r.ok)throw new Error("HTTP "+r.status);return r.text()}).then(function(t){if(!t||t.charAt(0)!=="{"||t.length<1000)throw new Error("incompleto");document.getElementById("catAssets").textContent=t;return true}).catch(function(e){p=null;try{console.warn("recursos del catalogo",e)}catch(x){}return false});return p}window.mvCatRecursos=carga;function pronto(){setTimeout(carga,2500)}if(document.readyState==="complete")pronto();else window.addEventListener("load",pronto);/* si alguien pide el catálogo antes de que lleguen, se piden en ese momento */var k=0,t=setInterval(function(){if(typeof window.catAssets==="function"&&!window.catAssets.__mv){var o=window.catAssets;var n=function(){var r=o();if(!r){carga();try{if(typeof toast==="function")toast("Preparando los recursos del catálogo… vuelve a intentar en unos segundos",true)}catch(e){}}return r};n.__mv=true;window.catAssets=n;clearInterval(t)}else if(++k>200)clearInterval(t)},250)})();</script><script id="mv-ver-js">window.__mvVer="20261205d";</script>
 <script src="jspdf.umd.min.js" defer></script>
 <script src="xlsx.full.min.js" defer></script>
 <style id="mv0711lista">
@@ -14026,26 +14026,49 @@ body.vx-on>.mvux-menu:not(#_n0):not(#_n1):not(#_n2):not(#_n3):not(#_n4):not(#_n5
   body:not(.vx-on) .mvcb-card .mvcb-chk{background:#241A20;border-color:#6A5A63}
   body:not(.vx-on) .mvcb-card .mvcb-chk.on{background:#2E7D5B;border-color:#2E7D5B}
 }
-/* tablero pequeño: un rectángulo aparte, arriba de la tabla (5-dic-2026) */
-.mvcb-card{max-width:430px;padding:10px 12px;gap:8px;border-radius:16px}
-.mvcb-card .mvcb-top{flex-wrap:nowrap;gap:8px}
+/* tablero rectangular (5-dic-2026): renglones en columnas parejas · palomita · nombre · pedido · cuándo pagó */
+.mvcb-lista{gap:0}
+.mvcb-fila{display:grid;grid-template-columns:36px minmax(0,1fr) 92px 132px;align-items:center;column-gap:12px;border:0;border-top:1px solid #EDE5DF;border-radius:0;padding:9px 4px;background:none}
+.mvcb-fila:first-child{border-top:0}
+.mvcb-fila.hecha{background:none}
+.mvcb-chk{width:32px;height:32px}
+.mvcb-chk svg{width:17px;height:17px}
+.mvcb-info{padding:0;display:block;min-width:0}
+.mvcb-info b{display:block;font-size:15px;line-height:1.25;overflow-wrap:anywhere}
+.mvcb-fila.hecha .mvcb-info b{color:#7A6A73}
+.mvcb-ped{justify-self:start;font-size:12px;padding:3px 10px}
+.mvcb-ped.sin{visibility:hidden}
+.mvcb-cuando{display:flex;flex-direction:column;align-items:flex-end;line-height:1.2;text-align:right;white-space:nowrap}
+.mvcb-cuando small{font-size:10.5px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:#8A7A83}
+.mvcb-cuando b{font-size:13.5px;font-weight:700;color:#2a1a24}
+.mvcb-card{max-width:560px;padding:12px 16px 6px;gap:6px;border-radius:16px}
+.mvcb-card .mvcb-top{flex-wrap:nowrap;gap:10px;padding-bottom:8px;border-bottom:1px solid #DCEBE2}
+.mvcb-card:not(.hay) .mvcb-top{border-bottom:0;padding-bottom:6px}
 .mvcb-card .mvcb-ico{width:30px;height:30px;border-radius:10px}
 .mvcb-card .mvcb-ico svg{width:17px;height:17px}
 .mvcb-card .mvcb-tit{flex-basis:auto}
-.mvcb-card .mvcb-tit b{font-size:14px}
+.mvcb-card .mvcb-tit b{font-size:15px}
 .mvcb-card .mvcb-tit small{display:none}
 .mvcb-card .mvcb-n{min-width:24px;height:24px;font-size:13px}
-.mvcb-card .mvcb-link{margin-left:0;font-size:12px;padding:5px 10px}
-.mvcb-card .mvcb-lista{max-height:292px;overflow:auto;overscroll-behavior:contain}
-.mvcb-card .mvcb-fila{flex-wrap:nowrap;gap:8px;padding:6px 8px 6px 6px;border-radius:12px}
-.mvcb-card .mvcb-chk{width:32px;height:32px}
-.mvcb-card .mvcb-chk svg{width:17px;height:17px}
-.mvcb-card .mvcb-info{flex-basis:auto}
-.mvcb-card .mvcb-l1 b{font-size:14px}
-.mvcb-card .mvcb-l2{font-size:12px}
-.mvcb-card .mvcb-ped{font-size:10.5px;padding:1px 7px}
-.mvcb-card .mvcb-dest{margin-left:0;font-size:11px;padding:4px 8px}
-@media (max-width:720px){.mvcb-card{max-width:none}.mvcb-card .mvcb-chk{width:38px;height:38px}}
+.mvcb-card .mvcb-link{margin-left:0;font-size:12.5px;padding:6px 12px}
+.mvcb-card .mvcb-lista{max-height:286px;overflow:auto;overscroll-behavior:contain}
+.mvcb-card .mvcb-mas{margin-bottom:6px}
+.mvcb-caja .mvcb-lista{border:1px solid #EDE5DF;border-radius:14px;padding:2px 12px}
+@media (max-width:720px){
+  .mvcb-card{max-width:none;padding:10px 12px 4px}
+  .mvcb-fila{grid-template-columns:40px minmax(0,1fr) auto;grid-template-areas:"c n n" "c p t";row-gap:4px;column-gap:10px;flex-wrap:initial}
+  .mvcb-chk{grid-area:c;width:38px;height:38px}
+  .mvcb-info{grid-area:n;flex-basis:auto}
+  .mvcb-ped{grid-area:p;margin:0}
+  .mvcb-cuando{grid-area:t;flex-direction:row;align-items:baseline;gap:5px}
+  .mvcb-link{margin-left:0}
+  .mvcb-tit{flex-basis:auto}
+  .mvcb-top{flex-wrap:nowrap}
+}
+@media (prefers-color-scheme:dark){
+  body:not(.vx-on) .mvcb-card .mvcb-fila{background:none;border-color:#3A2C34}
+  body:not(.vx-on) .mvcb-card .mvcb-cuando b{color:#F2E9ED}
+}
 </style>
 <script id="mv-cambio-js">
 /* ===== mvCambio (5-dic-2026) · «Ya pagaron · falta el cambio físico» =====
@@ -14160,11 +14183,11 @@ body.vx-on>.mvux-menu:not(#_n0):not(#_n1):not(#_n2):not(#_n3):not(#_n4):not(#_n5
       onclick:e=>{ e.stopPropagation(); marcar(f.id,!hecha); }}); chk.innerHTML=PALOMA;
     const sub=hecha?(f.auto?"Ya salió · "+f.dest.t.toLowerCase():"Cambiada "+cuando(f.hecho)+(f.por?" · "+f.por:""))
                    :"Pagó "+cuando(f.up.t)+(f.up.medio?" · "+f.up.medio:"");
+    /* solo lo que trae la etiqueta QR del pedido: nombre y número de pedido, y cuándo pagó (6-col: palomita · nombre · pedido · pago) */
     return H("div",{class:"mvcb-fila"+(hecha?" hecha":""),"data-id":f.id},chk,
-      H("button",{type:"button",class:"mvcb-info",title:"Abrir el pedido",onclick:()=>abrirPedido(f)},
-        H("span",{class:"mvcb-l1"},H("b",null,x.cliente||"Sin nombre"),n.ped?H("i",{class:"mvcb-ped"},"Pedido "+n.ped):null,n.res?H("i",{class:"mvcb-ped res"},"Resguardo "+n.res):null),
-        H("span",{class:"mvcb-l2"},pzs+(pzs===1?" pza":" pzas")+" · "+dinero(total)+" · "+(corta&&!hecha?"pagó "+cuando(f.up.t):sub))),
-      H("span",{class:"mvcb-dest "+f.dest.k,title:f.dest.k==="pen"?"Todavía no eliges si se envía, se entrega o va a resguardo":"A dónde va el paquete"},(hecha?"":"→ ")+(f.dest.k==="pen"&&!hecha?"Sin definir":f.dest.t)));
+      H("button",{type:"button",class:"mvcb-info",title:"Abrir el pedido",onclick:()=>abrirPedido(f)},H("b",null,x.cliente||"Sin nombre")),
+      H("span",{class:"mvcb-ped"+(n.ped?"":" sin")},n.ped?"Pedido "+n.ped:"Pedido"),
+      H("span",{class:"mvcb-cuando"},hecha?H("small",null,f.auto?"Ya salió":"Cambiada"+(f.por?" · "+f.por:"")):H("small",null,"Pagó"),H("b",null,cuando(hecha&&!f.auto?f.hecho:f.up.t))));
   }
   const vacio=t=>H("div",{class:"mvcb-vacio"},t);
 
@@ -15556,7 +15579,7 @@ body.vx-on #vxCamWrap{display:block!important}
 
 
   /* ===== mvMN · menú ☰, Reservas, Página y catálogo, deslizar para actualizar (20-nov-2026) ===== */
-  const VX_VER = "20261205c";
+  const VX_VER = "20261205d";
   const nPend = () => { try { return esAdmin() && window.mvNotas ? window.mvNotas.pendientes() : 0; } catch (e) { return 0; } };
   if (window.mvNotas) window.mvNotas.alCambiar(() => render());
   const nCamb = () => { try { return esAdmin() && window.mvCambio ? window.mvCambio.pendientes() : 0; } catch (e) { return 0; } }; /* mvCambio */
