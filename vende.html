@@ -7306,7 +7306,7 @@ body:has(.mvwl-back) .toast{z-index:96}
   document.addEventListener("click",e=>{ const b=e.target&&e.target.closest&&e.target.closest("nav.tabs [data-view=web]"); if(b) setTimeout(()=>{ try{ setView("web"); }catch(x){} },0); },true);
 })();
 </script>
-<script id="catAssets" type="application/json">null</script><script id="mv-cat-js">/* mvLigero: los recursos del catálogo PDF se bajan aparte, en segundo plano */(function(){var V="7a17d5503c",p=null;function carga(){if(p)return p;p=fetch("cat-recursos.json?v="+V).then(function(r){if(!r.ok)throw new Error("HTTP "+r.status);return r.text()}).then(function(t){if(!t||t.charAt(0)!=="{"||t.length<1000)throw new Error("incompleto");document.getElementById("catAssets").textContent=t;return true}).catch(function(e){p=null;try{console.warn("recursos del catalogo",e)}catch(x){}return false});return p}window.mvCatRecursos=carga;function pronto(){setTimeout(carga,2500)}if(document.readyState==="complete")pronto();else window.addEventListener("load",pronto);/* si alguien pide el catálogo antes de que lleguen, se piden en ese momento */var k=0,t=setInterval(function(){if(typeof window.catAssets==="function"&&!window.catAssets.__mv){var o=window.catAssets;var n=function(){var r=o();if(!r){carga();try{if(typeof toast==="function")toast("Preparando los recursos del catálogo… vuelve a intentar en unos segundos",true)}catch(e){}}return r};n.__mv=true;window.catAssets=n;clearInterval(t)}else if(++k>200)clearInterval(t)},250)})();</script><script id="mv-ver-js">window.__mvVer="20261205a";</script>
+<script id="catAssets" type="application/json">null</script><script id="mv-cat-js">/* mvLigero: los recursos del catálogo PDF se bajan aparte, en segundo plano */(function(){var V="7a17d5503c",p=null;function carga(){if(p)return p;p=fetch("cat-recursos.json?v="+V).then(function(r){if(!r.ok)throw new Error("HTTP "+r.status);return r.text()}).then(function(t){if(!t||t.charAt(0)!=="{"||t.length<1000)throw new Error("incompleto");document.getElementById("catAssets").textContent=t;return true}).catch(function(e){p=null;try{console.warn("recursos del catalogo",e)}catch(x){}return false});return p}window.mvCatRecursos=carga;function pronto(){setTimeout(carga,2500)}if(document.readyState==="complete")pronto();else window.addEventListener("load",pronto);/* si alguien pide el catálogo antes de que lleguen, se piden en ese momento */var k=0,t=setInterval(function(){if(typeof window.catAssets==="function"&&!window.catAssets.__mv){var o=window.catAssets;var n=function(){var r=o();if(!r){carga();try{if(typeof toast==="function")toast("Preparando los recursos del catálogo… vuelve a intentar en unos segundos",true)}catch(e){}}return r};n.__mv=true;window.catAssets=n;clearInterval(t)}else if(++k>200)clearInterval(t)},250)})();</script><script id="mv-ver-js">window.__mvVer="20261205b";</script>
 <script src="jspdf.umd.min.js" defer></script>
 <script src="xlsx.full.min.js" defer></script>
 <style id="mv0711lista">
@@ -13789,7 +13789,11 @@ body.vx-on>.mvux-menu:not(#_n0):not(#_n1):not(#_n2):not(#_n3):not(#_n4):not(#_n5
   // parecido entre dos nombres ya normalizados (0 a 1): letras en común por pares + palabras en común
   function parecido(a,b){ if(a===b) return 1; const bi=s=>{ const t=" "+s+" ", m=new Map(); for(let i=0;i<t.length-1;i++){ const g=t.slice(i,i+2); m.set(g,(m.get(g)||0)+1); } return m; };
     const A=bi(a),B=bi(b); let com=0,na=0,nb=0; for(const v of A.values()) na+=v; for(const v of B.values()) nb+=v; for(const [g,v] of A) com+=Math.min(v,B.get(g)||0); const dice=2*com/Math.max(1,na+nb);
-    const pa=new Set(a.split(" ")),pb=new Set(b.split(" ")); let pc=0; for(const w of pa) if(pb.has(w)) pc++; const pal=pc/Math.max(pa.size,pb.size); return 0.6*dice+0.4*pal; }
+    const pa=new Set(a.split(" ")),pb=new Set(b.split(" ")); let pc=0; for(const w of pa) if(pb.has(w)) pc++; const pal=pc/Math.max(pa.size,pb.size);
+    // cada palabra debe tener su pareja parecida: «Brazalete Colores Corazón» NO es «Brazalete Colores Colibrí»
+    const d2=(x,y)=>{ if(x===y) return 1; if(Math.min(x.length,y.length)>=3&&(x.startsWith(y)||y.startsWith(x))) return 0.85; /* abreviatura: «cart» = «cartier» */ const X=bi(x),Y=bi(y); let c=0,nx=0,ny=0; for(const v of X.values()) nx+=v; for(const v of Y.values()) ny+=v; for(const [g,v] of X) c+=Math.min(v,Y.get(g)||0); return 2*c/Math.max(1,nx+ny); };
+    const [ch,gr]=pa.size<=pb.size?[pa,pb]:[pb,pa]; if(gr.size-ch.size>1) return 0; let suma=0; for(const w of ch){ let m=0; for(const v of gr) m=Math.max(m,d2(w,v)); if(m<0.7) return 0; suma+=m; }
+    return Math.max(0.6*dice+0.4*pal, 0.9*suma/gr.size); }
   function carpetaDe(liga){ const s=String(liga||"").trim(); let m=s.match(/\/folders\/([A-Za-z0-9_-]{10,})/)||s.match(/[?&]id=([A-Za-z0-9_-]{10,})/); if(m) return m[1]; if(/^[A-Za-z0-9_-]{20,}$/.test(s)) return s; return ""; }
 
   /* ---------- llave de Google (se guarda en la nube del sistema, no en el código) ---------- */
@@ -15274,7 +15278,7 @@ body.vx-on #vxCamWrap{display:block!important}
 
 
   /* ===== mvMN · menú ☰, Reservas, Página y catálogo, deslizar para actualizar (20-nov-2026) ===== */
-  const VX_VER = "20261205a";
+  const VX_VER = "20261205b";
   const nPend = () => { try { return esAdmin() && window.mvNotas ? window.mvNotas.pendientes() : 0; } catch (e) { return 0; } };
   if (window.mvNotas) window.mvNotas.alCambiar(() => render());
   function irA(tab) { V.tab = tab; V.prod = null; V.clienta = null; V.cliForm = null; V.menu = false; V.menuU = false; if (tab === "vender") V.pantalla = "inicio"; window.scrollTo(0, 0); render(); }
