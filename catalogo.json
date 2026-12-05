@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-05T05:40:02.607Z",
+ "actualizado": "2026-12-05T05:55:03.093Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -431,7 +431,7 @@
    "categoria": "ARE",
    "material": "Acero Inoxidable",
    "precio": 55,
-   "etiqueta": "Últimas piezas",
+   "etiqueta": "En Tendencia",
    "notas": "",
    "foto": "fotos/a5debac664f188ea1a64b42f06beb857.jpg",
    "creado": "2026-10-19T01:50:35.213Z",
@@ -443,10 +443,22 @@
    "categoria": "ARE",
    "material": "Acero Inoxidable",
    "precio": 35,
-   "etiqueta": "Últimas piezas",
+   "etiqueta": "En Tendencia",
    "notas": "",
    "foto": "fotos/5fd8dbbbc4f34a1ef0209b8ca511ae76.jpg",
    "creado": "2026-10-19T02:09:50.151Z",
+   "disponible": true
+  },
+  {
+   "codigo": "ARE-00022",
+   "nombre": "Aretes Xuping  triangulo blanco",
+   "categoria": "ARE",
+   "material": "Acero Inoxidable",
+   "precio": 25,
+   "etiqueta": "",
+   "notas": "",
+   "foto": "fotos/d0f74768f08a10e1721efd0f75841208.jpg",
+   "creado": "2026-10-20T23:05:34.760Z",
    "disponible": true
   },
   {
@@ -467,7 +479,7 @@
    "categoria": "ARE",
    "material": "Acero Inoxidable",
    "precio": 25,
-   "etiqueta": "Últimas piezas",
+   "etiqueta": "",
    "notas": "",
    "foto": "fotos/5feed9707890ac67c83d2085fad5b4c0.jpg",
    "creado": "2026-10-20T23:10:20.995Z",
@@ -491,10 +503,22 @@
    "categoria": "ARE",
    "material": "Acero Inoxidable",
    "precio": 35,
-   "etiqueta": "Últimas piezas",
+   "etiqueta": "",
    "notas": "",
    "foto": "fotos/94d3d63f4edd45d5ab77226af5667dc1.jpg",
    "creado": "2026-10-20T23:11:59.577Z",
+   "disponible": true
+  },
+  {
+   "codigo": "ARE-00031",
+   "nombre": "Aretes Xuping  Elegante Negro",
+   "categoria": "ARE",
+   "material": "Acero Inoxidable",
+   "precio": 25,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/29d8cbc772da1facb51475fced7c262e.jpg",
+   "creado": "2026-10-20T23:12:55.345Z",
    "disponible": true
   },
   {
@@ -507,6 +531,18 @@
    "notas": "",
    "foto": "fotos/3c090beb932e26d6e3e3da6d7587f74a.jpg",
    "creado": "2026-10-20T23:19:58.813Z",
+   "disponible": true
+  },
+  {
+   "codigo": "ARE-00040",
+   "nombre": "Aretes Xuping  Colgante Marmol Oscuro",
+   "categoria": "ARE",
+   "material": "Acero Inoxidable",
+   "precio": 35,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/d74c0777b16440cb6dbff036b3bdcd45.jpg",
+   "creado": "2026-10-20T23:25:24.722Z",
    "disponible": true
   },
   {
@@ -527,7 +563,7 @@
    "categoria": "ARE",
    "material": "Acero Inoxidable",
    "precio": 25,
-   "etiqueta": "Últimas piezas",
+   "etiqueta": "",
    "notas": "",
    "foto": "fotos/3381139ec490a66319471e67b736bc37.jpg",
    "creado": "2026-10-20T23:34:00.795Z",
@@ -719,7 +755,7 @@
    "categoria": "ARE",
    "material": "Acero Inoxidable",
    "precio": 35,
-   "etiqueta": "Últimas piezas",
+   "etiqueta": "En Tendencia",
    "notas": "",
    "foto": "fotos/dc5b9637b2a393f35f6f44c166c4faea.jpg",
    "creado": "2026-11-07T21:22:26.865Z",
@@ -791,7 +827,7 @@
    "categoria": "ARE",
    "material": "Acero Inoxidable",
    "precio": 35,
-   "etiqueta": "Últimas piezas",
+   "etiqueta": "",
    "notas": "",
    "foto": "fotos/70d30cbc064b5a2e2cbb1562fe64b3cc.jpg",
    "creado": "2026-11-07T21:41:09.711Z",
@@ -923,7 +959,7 @@
    "categoria": "ARE",
    "material": "Chapa De Oro",
    "precio": 135,
-   "etiqueta": "Últimas piezas",
+   "etiqueta": "",
    "notas": "Cada par te sale en $22.50!",
    "foto": "fotos/cc9ec1aed719cdd8afcbc9aceccf403f.jpg",
    "creado": "2026-11-21T23:50:41.132Z",
@@ -1333,6 +1369,18 @@
    "notas": "",
    "foto": "fotos/db4f0aab250590ef4bb7954e4f8ecd72.jpg",
    "creado": "2026-12-02T00:25:55.538Z",
+   "disponible": true
+  },
+  {
+   "codigo": "ARE-00169",
+   "nombre": "Aretes de Fiesta Tornasol",
+   "categoria": "ARE",
+   "material": "Acero Inoxidable",
+   "precio": 35,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/fee6a22fdd6343a666af727703dbeec6.jpg",
+   "creado": "2026-12-02T00:27:16.165Z",
    "disponible": true
   },
   {
