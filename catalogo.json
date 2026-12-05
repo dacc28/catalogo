@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-05T04:55:02.452Z",
+ "actualizado": "2026-12-05T05:10:03.272Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -241,6 +241,18 @@
    "notas": "",
    "foto": "fotos/a2452db38a6b13fabe62406b49d71215.jpg",
    "creado": "2026-11-27T21:06:59.126Z",
+   "disponible": true
+  },
+  {
+   "codigo": "ANI-00070",
+   "nombre": "Media Churumbela Fina Ajustable",
+   "categoria": "ANI",
+   "material": "Oro Laminado",
+   "precio": 30,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/639a53e772b94ac6bb263790d8c04c73.jpg",
+   "creado": "2026-11-27T21:09:22.378Z",
    "disponible": true
   },
   {
@@ -2754,6 +2766,18 @@
    "notas": "",
    "foto": "fotos/c977fb5619dade99643a464de01e146f.jpg",
    "creado": "2026-11-27T21:31:04.828Z",
+   "disponible": true
+  },
+  {
+   "codigo": "PUL-00107",
+   "nombre": "Semanario Bolitas",
+   "categoria": "PUL",
+   "material": "Acero Inoxidable",
+   "precio": 90,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/beb2becdbb1577d481710b9160a591d4.jpg",
+   "creado": "2026-11-27T21:48:36.293Z",
    "disponible": true
   },
   {
