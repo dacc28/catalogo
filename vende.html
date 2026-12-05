@@ -7306,7 +7306,7 @@ body:has(.mvwl-back) .toast{z-index:96}
   document.addEventListener("click",e=>{ const b=e.target&&e.target.closest&&e.target.closest("nav.tabs [data-view=web]"); if(b) setTimeout(()=>{ try{ setView("web"); }catch(x){} },0); },true);
 })();
 </script>
-<script id="catAssets" type="application/json">null</script><script id="mv-cat-js">/* mvLigero: los recursos del catálogo PDF se bajan aparte, en segundo plano */(function(){var V="7a17d5503c",p=null;function carga(){if(p)return p;p=fetch("cat-recursos.json?v="+V).then(function(r){if(!r.ok)throw new Error("HTTP "+r.status);return r.text()}).then(function(t){if(!t||t.charAt(0)!=="{"||t.length<1000)throw new Error("incompleto");document.getElementById("catAssets").textContent=t;return true}).catch(function(e){p=null;try{console.warn("recursos del catalogo",e)}catch(x){}return false});return p}window.mvCatRecursos=carga;function pronto(){setTimeout(carga,2500)}if(document.readyState==="complete")pronto();else window.addEventListener("load",pronto);/* si alguien pide el catálogo antes de que lleguen, se piden en ese momento */var k=0,t=setInterval(function(){if(typeof window.catAssets==="function"&&!window.catAssets.__mv){var o=window.catAssets;var n=function(){var r=o();if(!r){carga();try{if(typeof toast==="function")toast("Preparando los recursos del catálogo… vuelve a intentar en unos segundos",true)}catch(e){}}return r};n.__mv=true;window.catAssets=n;clearInterval(t)}else if(++k>200)clearInterval(t)},250)})();</script><script id="mv-ver-js">window.__mvVer="20261204m";</script>
+<script id="catAssets" type="application/json">null</script><script id="mv-cat-js">/* mvLigero: los recursos del catálogo PDF se bajan aparte, en segundo plano */(function(){var V="7a17d5503c",p=null;function carga(){if(p)return p;p=fetch("cat-recursos.json?v="+V).then(function(r){if(!r.ok)throw new Error("HTTP "+r.status);return r.text()}).then(function(t){if(!t||t.charAt(0)!=="{"||t.length<1000)throw new Error("incompleto");document.getElementById("catAssets").textContent=t;return true}).catch(function(e){p=null;try{console.warn("recursos del catalogo",e)}catch(x){}return false});return p}window.mvCatRecursos=carga;function pronto(){setTimeout(carga,2500)}if(document.readyState==="complete")pronto();else window.addEventListener("load",pronto);/* si alguien pide el catálogo antes de que lleguen, se piden en ese momento */var k=0,t=setInterval(function(){if(typeof window.catAssets==="function"&&!window.catAssets.__mv){var o=window.catAssets;var n=function(){var r=o();if(!r){carga();try{if(typeof toast==="function")toast("Preparando los recursos del catálogo… vuelve a intentar en unos segundos",true)}catch(e){}}return r};n.__mv=true;window.catAssets=n;clearInterval(t)}else if(++k>200)clearInterval(t)},250)})();</script><script id="mv-ver-js">window.__mvVer="20261205a";</script>
 <script src="jspdf.umd.min.js" defer></script>
 <script src="xlsx.full.min.js" defer></script>
 <style id="mv0711lista">
@@ -13530,6 +13530,8 @@ body.vx-on>.mvux-menu:not(#_n0):not(#_n1):not(#_n2):not(#_n3):not(#_n4):not(#_n5
 .mvdr-caja{max-width:460px;width:100%;padding:18px}.mvdr-cab{display:flex;justify-content:space-between;align-items:center;margin-bottom:12px}.mvdr-cab b{font-size:17px;color:#5A2748}
 .mvdr-caja .mvdr-pie{margin:12px 0 0;justify-content:flex-end}
 @media (max-width:640px){.mvdr-fila .btn{flex:1}.mvdr-pie .btn{width:100%}}
+.mvdr-sug{border:1.5px solid #F2C9BB;background:#FFF6F2;border-radius:14px;padding:10px 12px;margin-bottom:10px;display:grid;gap:8px}.mvdr-sug>b{font-size:13.5px;color:#B5401F}
+.mvdr-sg{display:flex;gap:8px;flex-wrap:wrap;align-items:center;justify-content:space-between;font-size:13px}.mvdr-sg i{color:#7A6872;font-style:normal}.mvdr-sg small{color:#7A6872}.mvdr-sgb{display:flex;gap:6px}
 </style>
 <script id="mv-f3-js">
 /* ===== mvF3 (4-dic-2026) · hasta 3 fotos por producto + ajustar la foto (acercar, alejar, mover) antes de guardarla =====
@@ -13784,12 +13786,17 @@ body.vx-on>.mvux-menu:not(#_n0):not(#_n1):not(#_n2):not(#_n3):not(#_n4):not(#_n5
     const m=b.match(/^(.*?)[\s_\-]*(?:\((\d)\)|[\s_\-](\d))$/); // «… (2)», «… 2», «…-2», «…_2»
     if(m&&m[1].trim()){ const k=Number(m[2]||m[3]); if(k>=1&&k<=9){ n=k; b=m[1]; } }
     return {clave:norm(b),completo:norm(String(archivo||"").replace(/\.[a-z0-9]{2,5}$/i,"")),n}; }
+  // parecido entre dos nombres ya normalizados (0 a 1): letras en común por pares + palabras en común
+  function parecido(a,b){ if(a===b) return 1; const bi=s=>{ const t=" "+s+" ", m=new Map(); for(let i=0;i<t.length-1;i++){ const g=t.slice(i,i+2); m.set(g,(m.get(g)||0)+1); } return m; };
+    const A=bi(a),B=bi(b); let com=0,na=0,nb=0; for(const v of A.values()) na+=v; for(const v of B.values()) nb+=v; for(const [g,v] of A) com+=Math.min(v,B.get(g)||0); const dice=2*com/Math.max(1,na+nb);
+    const pa=new Set(a.split(" ")),pb=new Set(b.split(" ")); let pc=0; for(const w of pa) if(pb.has(w)) pc++; const pal=pc/Math.max(pa.size,pb.size); return 0.6*dice+0.4*pal; }
   function carpetaDe(liga){ const s=String(liga||"").trim(); let m=s.match(/\/folders\/([A-Za-z0-9_-]{10,})/)||s.match(/[?&]id=([A-Za-z0-9_-]{10,})/); if(m) return m[1]; if(/^[A-Za-z0-9_-]{20,}$/.test(s)) return s; return ""; }
 
   /* ---------- llave de Google (se guarda en la nube del sistema, no en el código) ---------- */
-  async function cargaLlave(){ try{ const d=await state.db.doc("config/drive").get(); const x=d&&d.exists?d.data():null; D.llave=(x&&x.llave)||""; D.hechos=(x&&x.hechos)||{}; }catch(e){ console.warn("mvDrive",e); } }
+  async function cargaLlave(){ try{ const d=await state.db.doc("config/drive").get(); const x=d&&d.exists?d.data():null; D.llave=(x&&x.llave)||""; D.hechos=(x&&x.hechos)||{}; if(x&&typeof x.liga==="string"){ D.liga=x.liga; D.auto=x.auto!==false&&!!x.liga; } }catch(e){ console.warn("mvDrive",e); } }
   async function guardaCfg(extra){ const now=new Date().toISOString(); let prev={}; try{ const d=await state.db.doc("config/drive").get(); prev=d&&d.exists?d.data():{}; }catch(e){}
-    await state.db.doc("config/drive").set(Object.assign({},prev,{llave:D.llave,hechos:D.hechos,actualizado:now},extra||{})); }
+    await state.db.doc("config/drive").set(Object.assign({},prev,{llave:D.llave,hechos:Object.assign({},prev.hechos||{},D.hechos),liga:D.liga,auto:!!D.auto,actualizado:now},extra||{})); }
+  let tGuarda=null; const guardaPronto=()=>{ clearTimeout(tGuarda); tGuarda=setTimeout(()=>{ guardaCfg().catch(e=>console.warn("mvDrive",e)); },900); };
   function pedirLlave(){ if(!esAdm()){ aviso("Solo un administrador puede poner la llave de Google",true); return; }
     const inp=H("input",{type:"password",class:"mvdr-inp",placeholder:"AIza…",autocomplete:"off",autocapitalize:"off",spellcheck:"false",value:D.llave||""});
     const ver=H("button",{type:"button",class:"mvpq-b",onclick:()=>{ inp.type=inp.type==="password"?"text":"password"; ver.textContent=inp.type==="password"?"Ver":"Ocultar"; }},"Ver");
@@ -13813,11 +13820,16 @@ body.vx-on>.mvux-menu:not(#_n0):not(#_n1):not(#_n2):not(#_n3):not(#_n4):not(#_n5
     return "Google respondió con un error ("+st+"). "+m; }
   async function pide(url){ let r; try{ r=await fetch(url,{cache:"no-store"}); }catch(e){ throw new Error("No se pudo conectar con Google (¿hay internet?)"); }
     if(!r.ok){ let j=null; try{ j=await r.json(); }catch(e){} throw new Error(errorDrive(r.status,j)); } return r; }
-  async function listar(carpeta){ const out=[]; let tok="";
+  async function listarUna(carpeta){ const out=[]; let tok="";
     for(let i=0;i<20;i++){ const q=encodeURIComponent("'"+carpeta+"' in parents and trashed=false");
       const u=API+"?q="+q+"&fields="+encodeURIComponent("nextPageToken,files(id,name,mimeType,size,modifiedTime)")+"&pageSize=1000&orderBy=name&supportsAllDrives=true&includeItemsFromAllDrives=true"+(tok?"&pageToken="+encodeURIComponent(tok):"")+"&key="+encodeURIComponent(D.llave);
       const j=await (await pide(u)).json(); for(const f of j.files||[]) out.push(f); tok=j.nextPageToken||""; if(!tok) break; }
     return out; }
+  /* Marvea Estudio guarda cada sesión como  Sesión / <Producto> / <Producto>_1.jpg, _2, _3 : se entra a las carpetas de cada producto (y un nivel más, por si se pega la carpeta general) */
+  async function listar(carpeta){ const raiz=await listarUna(carpeta); const out=[]; const esC=f=>f.mimeType==="application/vnd.google-apps.folder"; const omite=f=>/^[_.]/.test(f.name||"")||/^(papelera|descartadas)$/i.test(f.name||"");
+    async function entra(lista,nivel,ruta){ const carps=[]; for(const f of lista){ if(esC(f)){ if(!omite(f)&&nivel<2) carps.push(f); else if(nivel>=2&&!omite(f)) out.push(Object.assign({},f,{carpeta:ruta})); } else out.push(Object.assign({},f,{carpeta:ruta})); }
+      for(let i=0;i<carps.length;i+=4){ const tanda=carps.slice(i,i+4); const rs=await Promise.all(tanda.map(c=>listarUna(c.id))); for(let j=0;j<tanda.length;j++) await entra(rs[j],nivel+1,tanda[j].name||""); if(D.ocupado&&!D.prog){ D.msg="Leyendo la carpeta… "+Math.min(carps.length,i+4)+" de "+carps.length+" productos"; pinta(); } } }
+    await entra(raiz,0,""); return out; }
   async function baja(id){ const r=await pide(API+"/"+encodeURIComponent(id)+"?alt=media&supportsAllDrives=true&key="+encodeURIComponent(D.llave)); const b=await r.blob(); if(!b||!b.size) throw new Error("La foto llegó vacía"); return b; }
 
   /* ---------- plan: qué foto va a qué producto ---------- */
@@ -13828,8 +13840,16 @@ body.vx-on>.mvux-menu:not(#_n0):not(#_n1):not(#_n2):not(#_n3):not(#_n4):not(#_n5
     for(const f of fotos){ const a=parteNombre(f.name); let p=null, n=a.n;
       if(idx.has(a.completo)&&!dup.has(a.completo)){ p=idx.get(a.completo); n=0; } // el nombre del producto termina en número («Collar 2»)
       else if(idx.has(a.clave)&&!dup.has(a.clave)) p=idx.get(a.clave);
-      if(!p){ (dup.has(a.clave)||dup.has(a.completo)?repetidos:sin).push(f); continue; }
+      else { const c=norm(f.carpeta); if(c&&idx.has(c)&&!dup.has(c)) p=idx.get(c); } // la carpeta del producto (así las guarda Marvea Estudio)
+      if(!p){ (dup.has(a.clave)||dup.has(a.completo)||dup.has(norm(f.carpeta))?repetidos:sin).push(f); continue; }
       if(!porProd.has(p.codigo)) porProd.set(p.codigo,{p,fs:[]}); porProd.get(p.codigo).fs.push({f,n}); }
+    /* nombre parecido (no igual): se sugiere y tú confirmas; nunca se aplica solo */
+    const sug=[]; if(sin.length){ const cand=[...state.reservas.values()].filter(p=>!porProd.has(p.codigo)).map(p=>({p,k:norm(p.nombre)})).filter(c=>c.k.length>=4); const grupos=new Map();
+      for(const f of sin){ const a=parteNombre(f.name); const k=(f.carpeta&&norm(f.carpeta))||a.clave; if(!k||k.length<4) continue; if(!grupos.has(k)) grupos.set(k,[]); grupos.get(k).push({f,n:a.n}); }
+      for(const [k,fs] of grupos){ let m1=null,m2=null; for(const c of cand){ const v=parecido(k,c.k); if(!m1||v>m1.v){ m2=m1; m1={v,p:c.p}; } else if(!m2||v>m2.v) m2={v,p:c.p}; }
+        if(m1&&m1.v>=0.72&&(!m2||m1.v-m2.v>=0.08)) sug.push({clave:k,p:m1.p,fs,v:m1.v}); } }
+    for(const g of sug){ if(D.acepta&&D.acepta[g.clave]===g.p.codigo){ porProd.set(g.p.codigo,{p:g.p,fs:g.fs}); for(const x of g.fs){ const i=sin.indexOf(x.f); if(i>=0) sin.splice(i,1); } } }
+    const sugeridas=sug.filter(g=>!(D.acepta&&D.acepta[g.clave]===g.p.codigo)&&!(D.rechaza&&D.rechaza[g.clave]===g.p.codigo));
     const filas=[]; for(const {p,fs} of porProd.values()){ fs.sort((a,b)=>(a.n||1)-(b.n||1)||String(a.f.name).localeCompare(String(b.f.name),"es",{numeric:true}));
       const tiene=[p.fotoId,p.fotoId2,p.fotoId3].filter(Boolean).length; const ya=fs.filter(x=>D.hechos[x.f.id]===p.codigo+"|"+(x.f.modifiedTime||""));
       const nuevos=fs.filter(x=>!ya.includes(x)); let usar=[], motivo="";
@@ -13839,7 +13859,7 @@ body.vx-on>.mvux-menu:not(#_n0):not(#_n1):not(#_n2):not(#_n3):not(#_n4):not(#_n5
       filas.push({p,fs,usar,motivo,tiene,sobran:Math.max(0,nuevos.length-usar.length)}); }
     filas.sort((a,b)=>(b.usar.length?1:0)-(a.usar.length?1:0)||a.p.nombre.localeCompare(b.p.nombre,"es"));
     const conFoto=new Set(porProd.keys()); const faltan=[...state.reservas.values()].filter(p=>!p.fotoId&&!conFoto.has(p.codigo));
-    return {filas,sin,repetidos,noFoto,carpetas,faltan,total:filas.reduce((s,r)=>s+r.usar.length,0),fotos:fotos.length}; }
+    return {filas,sin,repetidos,noFoto,carpetas,faltan,sugeridas,arch:archivos,total:filas.reduce((s,r)=>s+r.usar.length,0),fotos:fotos.length}; }
 
   /* ---------- cargar: bajar de Drive → subir a la nube del sistema → ponerla en el producto ---------- */
   async function aplica(plan,reemplazar){ const filas=plan.filas.filter(r=>r.usar.length); const total=filas.reduce((s,r)=>s+r.usar.length,0); let hechas=0, prods=0; const fallas=[];
@@ -13853,6 +13873,7 @@ body.vx-on>.mvux-menu:not(#_n0):not(#_n1):not(#_n2):not(#_n3):not(#_n4):not(#_n5
       try{ // se relee el producto justo antes de guardar: no se pisa nada que haya cambiado mientras tanto
         let cr=null; try{ const d=await state.db.doc("reservas/"+cod).get(); cr=d&&d.exists?d.data():null; }catch(e){} if(!cr&&window.mvRPCrudo) cr=window.mvRPCrudo(cod);
         if(!cr){ fallas.push(r.p.nombre+": ya no está en Reservas"); continue; }
+        if(!reemplazar&&r.tiene===0&&(cr.fotoId||cr.fotoId2||cr.fotoId3)){ for(const n of nuevos) D.hechos[n.f.id]=cod+"|"+(n.f.modifiedTime||""); continue; } // otro equipo ya le puso foto mientras tanto: no se duplica
         const viejos=reemplazar?[]:[cr.fotoId,cr.fotoId2,cr.fotoId3].filter(Boolean); const ids=[...viejos,...nuevos.map(n=>n.id)].slice(0,3);
         const data=Object.assign({},cr,{codigo:cod,fotoId:ids[0]||null,actualizado:new Date().toISOString()}); if(ids[1]) data.fotoId2=ids[1]; else delete data.fotoId2; if(ids[2]) data.fotoId3=ids[2]; else delete data.fotoId3;
         await state.db.doc("reservas/"+cod).set(data); const loc=state.reservas.get(cod); if(loc){ loc.fotoId=data.fotoId; loc.fotoId2=data.fotoId2; loc.fotoId3=data.fotoId3; }
@@ -13884,14 +13905,14 @@ body.vx-on>.mvux-menu:not(#_n0):not(#_n1):not(#_n2):not(#_n3):not(#_n4):not(#_n5
     if(!host){ host=H("section",{id:"mvDrive",class:"mvdr"}); res.parentNode.insertBefore(host,res); }
     const foco=document.activeElement&&document.activeElement.id==="mvdrLiga"; const pos=foco?document.activeElement.selectionStart:0;
     const liga=H("input",{id:"mvdrLiga",type:"url",class:"mvdr-inp",placeholder:"Pega aquí la liga de la carpeta de Drive de esta sesión",value:D.liga,autocomplete:"off",autocapitalize:"off",spellcheck:"false",disabled:D.ocupado});
-    liga.addEventListener("input",()=>{ D.liga=liga.value.trim(); D.plan=null; D.res=null; D.err=""; graba(); pinta(); });
+    liga.addEventListener("input",()=>{ D.liga=liga.value.trim(); D.plan=null; D.res=null; D.err=""; graba(); guardaPronto(); pinta(); });
     liga.addEventListener("keydown",e=>{ if(e.key==="Enter"){ e.preventDefault(); revisar(false); } });
     liga.addEventListener("paste",()=>setTimeout(()=>{ D.liga=liga.value.trim(); graba(); if(carpetaDe(D.liga)&&D.llave) revisar(false); },30));
     const cab=H("button",{type:"button",class:"mvdr-cabz","aria-expanded":String(abierto),onclick:()=>{ abierto=!abierto; pinta(); }},H("span",{class:"mvdr-ico"},"📸"),H("span",{class:"mvdr-tit"},H("b",null,"Fotos de Marvea Estudio"),H("small",null,D.llave?(D.auto&&carpetaDe(D.liga)?"Revisando la carpeta cada minuto":"Pega la liga de Drive de la sesión y las fotos se ponen solas"):"Falta poner la llave de Google (una sola vez)")),H("span",{class:"mvdr-fl"},abierto?"▴":"▾"));
     const k=[cab];
     if(abierto){
       k.push(H("div",{class:"mvdr-fila"},liga,H("button",{type:"button",class:"btn primary",disabled:D.ocupado||!D.liga,onclick:()=>revisar(false)},D.ocupado&&!D.prog?"Leyendo…":"Revisar carpeta"),H("button",{type:"button",class:"btn",title:"Llave de Google Drive",onclick:pedirLlave},D.llave?"Llave ✓":"Llave")));
-      k.push(H("p",{class:"mvdr-nota"},"La carpeta debe estar compartida como «Cualquier persona con el enlace». Cada foto se pone en el producto de Reservas que se llama igual que el archivo; para más de una foto usa «Nombre 2» y «Nombre 3»."));
+      k.push(H("p",{class:"mvdr-nota"},"La carpeta debe estar compartida como «Cualquier persona con el enlace». Puedes pegar la carpeta de la sesión tal como la guarda Marvea Estudio (una carpeta por producto con sus 3 fotos): cada foto se pone en el producto de Reservas que se llama igual."));
       if(D.err) k.push(H("p",{class:"mvdr-err",role:"alert"},D.err));
       if(D.msg) k.push(H("p",{class:"mvdr-msg"},D.msg));
       if(D.prog) k.push(H("div",{class:"mvdr-prog"},H("div",{class:"mvdr-barra"},H("i",{style:"width:"+Math.round(100*D.prog.hechas/Math.max(1,D.prog.total))+"%"})),H("small",null,"Cargando "+D.prog.hechas+" de "+D.prog.total+" · "+(D.prog.txt||""))));
@@ -13900,25 +13921,27 @@ body.vx-on>.mvux-menu:not(#_n0):not(#_n1):not(#_n2):not(#_n3):not(#_n4):not(#_n5
       const P=D.plan;
       if(P&&!D.prog){ const listos=P.filas.filter(r=>r.usar.length), otros=P.filas.filter(r=>!r.usar.length);
         k.push(H("div",{class:"mvdr-res"},H("span",{class:"mvdr-chip on"},P.total+(P.total===1?" foto lista":" fotos listas")+" para "+listos.length+(listos.length===1?" producto":" productos")),P.sin.length?H("span",{class:"mvdr-chip mal"},P.sin.length+" sin producto con ese nombre"):null,otros.length?H("span",{class:"mvdr-chip"},otros.length+" ya atendidos"):null,P.faltan.length?H("span",{class:"mvdr-chip"},P.faltan.length+" productos de Reservas siguen sin foto"):null));
-        if(!P.fotos) k.push(H("p",{class:"mvdr-msg"},P.carpetas.length?"En esa carpeta no hay fotos sueltas, solo "+P.carpetas.length+" subcarpeta(s). Pega la liga de la carpeta donde están las fotos.":"Esa carpeta no tiene fotos (JPG o PNG)."));
+        if(!P.fotos) k.push(H("p",{class:"mvdr-msg"},"Esa carpeta no tiene fotos (JPG o PNG), ni dentro de sus carpetas de producto."));
         if(listos.length) k.push(H("div",{class:"mvdr-lista"},listos.slice(0,60).map(r=>H("div",{class:"mvdr-it"},H("b",null,r.p.nombre),H("span",null,r.usar.map(x=>x.f.name).join(" · ")),r.sobran?H("small",null,"+"+r.sobran+" que no caben (máximo 3)"):null)),listos.length>60?H("small",null,"… y "+(listos.length-60)+" más"):null));
-        if(P.sin.length) k.push(H("details",{class:"mvdr-det"},H("summary",null,"Fotos que no encontraron producto ("+P.sin.length+")"),H("p",{class:"mvdr-nota"},"El nombre del archivo debe ser igual al nombre del producto en Reservas (o su código)."),H("ul",null,P.sin.slice(0,80).map(f=>H("li",null,f.name)))));
+        if(P.sugeridas&&P.sugeridas.length) k.push(H("div",{class:"mvdr-sug"},H("b",null,"Nombre parecido, ¿es este producto? ("+P.sugeridas.length+")"),P.sugeridas.slice(0,30).map(g=>H("div",{class:"mvdr-sg"},H("span",null,H("i",null,"«"+(g.fs[0].f.carpeta||g.fs[0].f.name)+"»")," → ",H("b",null,g.p.nombre),H("small",null," · "+g.p.codigo+" · "+g.fs.length+(g.fs.length===1?" foto":" fotos"))),
+          H("span",{class:"mvdr-sgb"},H("button",{type:"button",class:"btn sm primary",onclick:()=>{ D.acepta=D.acepta||{}; D.acepta[g.clave]=g.p.codigo; D.plan=armaPlan(P.arch,true); pinta(); }},"Sí, es ese"),H("button",{type:"button",class:"btn sm",onclick:()=>{ D.rechaza=D.rechaza||{}; D.rechaza[g.clave]=g.p.codigo; D.plan=armaPlan(P.arch,true); pinta(); }},"No"))))));
+        if(P.sin.length) k.push(H("details",{class:"mvdr-det"},H("summary",null,"Fotos que no encontraron producto ("+P.sin.length+")"),H("p",{class:"mvdr-nota"},"El nombre del archivo debe ser igual al nombre del producto en Reservas (o su código)."),H("ul",null,P.sin.slice(0,80).map(f=>H("li",null,(f.carpeta?f.carpeta+" / ":"")+f.name)))));
         if(P.repetidos.length) k.push(H("details",{class:"mvdr-det mal"},H("summary",null,"Nombre repetido en Reservas ("+P.repetidos.length+")"),H("p",{class:"mvdr-nota"},"Hay dos productos con ese mismo nombre; nombra el archivo con el código (ej. COL-00123)."),H("ul",null,P.repetidos.slice(0,40).map(f=>H("li",null,f.name)))));
         if(otros.length) k.push(H("details",{class:"mvdr-det"},H("summary",null,"Ya atendidos ("+otros.length+")"),H("ul",null,otros.slice(0,80).map(r=>H("li",null,r.p.nombre+" — "+r.motivo)))));
         if(P.noFoto.length) k.push(H("details",{class:"mvdr-det"},H("summary",null,"Archivos que no son JPG o PNG ("+P.noFoto.length+")"),H("ul",null,P.noFoto.slice(0,40).map(f=>H("li",null,f.name)))));
-        k.push(H("div",{class:"mvdr-pie"},H("label",{class:"mvdr-auto"},(()=>{ const c=H("input",{type:"checkbox"}); c.checked=!!D.auto; c.addEventListener("change",()=>{ D.auto=c.checked; graba(); pinta(); }); return c; })(),H("span",null,"Seguir revisando cada minuto y poner las fotos nuevas solas")),
+        k.push(H("div",{class:"mvdr-pie"},H("label",{class:"mvdr-auto"},(()=>{ const c=H("input",{type:"checkbox"}); c.checked=!!D.auto; c.addEventListener("change",()=>{ D.auto=c.checked; graba(); guardaPronto(); pinta(); }); return c; })(),H("span",null,"Seguir revisando cada minuto y poner las fotos nuevas solas (con el sistema abierto en cualquier pantalla)")),
           H("button",{type:"button",class:"btn primary",disabled:D.ocupado||!P.total,onclick:cargar},P.total?"Cargar "+P.total+(P.total===1?" foto":" fotos"):"Nada nuevo por cargar"))); }
     }
     host.replaceChildren(...k); if(foco){ const i=document.getElementById("mvdrLiga"); if(i){ i.focus(); try{ i.setSelectionRange(pos,pos); }catch(e){} } }
   }
   /* arranque: el panel aparece cuando se abre Reservas; con «seguir revisando», cada minuto mientras esa pantalla esté abierta */
   let listo=false, tic=0;
-  setInterval(async()=>{ try{ if(typeof state==="undefined"||!state.db||!state.reservas) return; const res=document.getElementById("mvRPRes"); const visible=!!res&&res.offsetParent!==null;
-      if(!listo&&visible){ listo=true; const g=lee(); D.liga=g.liga||""; D.auto=!!g.auto; await cargaLlave(); abierto=!D.llave||!!D.liga; pinta(); return; }
-      if(!listo) return; if(visible&&!document.getElementById("mvDrive")) pinta(); if(!visible) return;
-      tic++; if(D.auto&&D.llave&&carpetaDe(D.liga)&&!D.ocupado&&tic%60===0&&!document.hidden) revisar(true);
+  setInterval(async()=>{ try{ if(typeof state==="undefined"||!state.db||!state.reservas||!esAdm()) return; const res=document.getElementById("mvRPRes"); const visible=!!res&&res.offsetParent!==null;
+      if(!listo){ if(!state.reservas.size&&tic++<8) return; listo=true; tic=0; const g=lee(); D.liga=g.liga||""; D.auto=!!g.auto; await cargaLlave(); abierto=!D.llave||!D.liga; if(visible) pinta(); return; }
+      if(visible&&!document.getElementById("mvDrive")) pinta();
+      tic++; if(D.auto&&D.llave&&carpetaDe(D.liga)&&!D.ocupado&&tic%60===0&&!document.hidden&&navigator.onLine!==false) revisar(true); // con el sistema abierto en cualquier pantalla
     }catch(e){ console.warn("mvDrive",e); } },1000);
-  window.mvDrive={D,norm,parteNombre,carpetaDe,armaPlan,revisar,cargar,pinta,pedirLlave};
+  window.mvDrive={D,norm,parteNombre,carpetaDe,parecido,armaPlan,revisar,cargar,pinta,pedirLlave};
 })();
 </script>
 <style>
@@ -15251,7 +15274,7 @@ body.vx-on #vxCamWrap{display:block!important}
 
 
   /* ===== mvMN · menú ☰, Reservas, Página y catálogo, deslizar para actualizar (20-nov-2026) ===== */
-  const VX_VER = "20261204m";
+  const VX_VER = "20261205a";
   const nPend = () => { try { return esAdmin() && window.mvNotas ? window.mvNotas.pendientes() : 0; } catch (e) { return 0; } };
   if (window.mvNotas) window.mvNotas.alCambiar(() => render());
   function irA(tab) { V.tab = tab; V.prod = null; V.clienta = null; V.cliForm = null; V.menu = false; V.menuU = false; if (tab === "vender") V.pantalla = "inicio"; window.scrollTo(0, 0); render(); }
