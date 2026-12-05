@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-05T00:40:03.516Z",
+ "actualizado": "2026-12-05T01:10:04.020Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -942,18 +942,6 @@
    "disponible": true
   },
   {
-   "codigo": "ARE-00109",
-   "nombre": "Paquete con 6 pares surtidos",
-   "categoria": "ARE",
-   "material": "Chapa De Oro",
-   "precio": 135,
-   "etiqueta": "Últimas piezas",
-   "notas": "Cada par te sale en $22.50",
-   "foto": "fotos/ec0a4f5cb083f67dab238613054d5383.jpg",
-   "creado": "2026-11-21T23:47:35.424Z",
-   "disponible": true
-  },
-  {
    "codigo": "ARE-00112",
    "nombre": "Paquete con 6 pares surtidos",
    "categoria": "ARE",
@@ -1261,18 +1249,6 @@
    "notas": "",
    "foto": "fotos/210569a9662871b6f9a511fe5ce5c36c.jpg",
    "creado": "2026-12-02T00:14:12.460Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ARE-00156",
-   "nombre": "Aretes Fiesta Brillos",
-   "categoria": "ARE",
-   "material": "Oro Laminado",
-   "precio": 35,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/0ba0be660361198ecdd0f659550c4314.jpg",
-   "creado": "2026-12-02T00:15:00.476Z",
    "disponible": true
   },
   {
@@ -2947,18 +2923,6 @@
    "notas": "",
    "foto": "fotos/2483a8c3e42262f3fc4517fafffed293.jpg",
    "creado": "2026-12-02T01:08:15.478Z",
-   "disponible": true
-  },
-  {
-   "codigo": "PUL-00123",
-   "nombre": "Pulsera Brillante Virgencita",
-   "categoria": "PUL",
-   "material": "Oro Laminado",
-   "precio": 60,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/88d24f042972ddb131f20a9614905e4b.jpg",
-   "creado": "2026-12-02T01:09:53.461Z",
    "disponible": true
   },
   {
