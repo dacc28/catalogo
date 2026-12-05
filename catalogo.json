@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-05T18:20:03.873Z",
+ "actualizado": "2026-12-05T18:35:03.725Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -189,7 +189,7 @@
    "categoria": "ANI",
    "material": "Oro Laminado",
    "precio": 35,
-   "etiqueta": "Últimas piezas",
+   "etiqueta": "",
    "notas": "",
    "foto": "fotos/ae983ea86b16bddcfa06284edeba6799.jpg",
    "creado": "2026-11-27T20:57:32.726Z",
@@ -213,7 +213,7 @@
    "categoria": "ANI",
    "material": "Oro Laminado",
    "precio": 40,
-   "etiqueta": "Últimas piezas",
+   "etiqueta": "",
    "notas": "",
    "foto": "fotos/532f9370bfc2b7dd3a4c374ad4b629e6.jpg",
    "creado": "2026-11-27T21:02:48.257Z",
@@ -651,6 +651,30 @@
    "notas": "",
    "foto": "fotos/9a4bf4a6aebc5191c7c57df2a79acfa1.jpg",
    "creado": "2026-11-07T21:05:28.204Z",
+   "disponible": true
+  },
+  {
+   "codigo": "ARE-00073",
+   "nombre": "Arete Espiral",
+   "categoria": "ARE",
+   "material": "Acero Inoxidable",
+   "precio": 35,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/607445a6c6b9e74e4120c0911ea4009b.jpg",
+   "creado": "2026-11-07T21:06:19.973Z",
+   "disponible": true
+  },
+  {
+   "codigo": "ARE-00074",
+   "nombre": "Arracadas Con Zirconia",
+   "categoria": "ARE",
+   "material": "Acero Inoxidable",
+   "precio": 35,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/a27f24ebc077f44e7ee24db996fd91b0.jpg",
+   "creado": "2026-11-07T21:07:16.006Z",
    "disponible": true
   },
   {
@@ -1345,6 +1369,18 @@
    "notas": "",
    "foto": "fotos/005195765d8c0c6d5bad4673fb34e717.jpg",
    "creado": "2026-12-02T00:22:51.630Z",
+   "disponible": true
+  },
+  {
+   "codigo": "ARE-00165",
+   "nombre": "Aretes C plata",
+   "categoria": "ARE",
+   "material": "Acero Inoxidable",
+   "precio": 35,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/9c581c6cfcd0179e1bdaf98edea63e81.jpg",
+   "creado": "2026-12-02T00:23:23.793Z",
    "disponible": true
   },
   {
@@ -2045,10 +2081,22 @@
    "categoria": "DIJ",
    "material": "Oro Laminado",
    "precio": 45,
-   "etiqueta": "Últimas piezas",
+   "etiqueta": "",
    "notas": "",
    "foto": "fotos/eb0ab25a619981eadaf6536ede0c54ab.jpg",
    "creado": "2026-11-21T20:07:26.204Z",
+   "disponible": true
+  },
+  {
+   "codigo": "DIJ-00029",
+   "nombre": "Dije Brillante",
+   "categoria": "DIJ",
+   "material": "Oro Laminado",
+   "precio": 35,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/eadf6d88c418d5753ba0fe4f798d365d.jpg",
+   "creado": "2026-12-01T22:20:03.706Z",
    "disponible": true
   },
   {
@@ -2061,6 +2109,42 @@
    "notas": "",
    "foto": "fotos/1102c4d944397af54859683f710d4120.jpg",
    "creado": "2026-12-01T22:21:58.537Z",
+   "disponible": true
+  },
+  {
+   "codigo": "DIJ-00031",
+   "nombre": "Dije Perla",
+   "categoria": "DIJ",
+   "material": "Oro Laminado",
+   "precio": 35,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/f84fef408d2b1ea6b55aba028516782e.jpg",
+   "creado": "2026-12-01T22:23:39.416Z",
+   "disponible": true
+  },
+  {
+   "codigo": "DIJ-00032",
+   "nombre": "Dije Gota Doble",
+   "categoria": "DIJ",
+   "material": "Oro Laminado",
+   "precio": 45,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/fb8cff48db953a72bd9a39bcdb00d191.jpg",
+   "creado": "2026-12-01T22:24:37.782Z",
+   "disponible": true
+  },
+  {
+   "codigo": "DIJ-00033",
+   "nombre": "Dije Cuadrado",
+   "categoria": "DIJ",
+   "material": "Oro Laminado",
+   "precio": 40,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/80e10af8b0c22f735f197f029826354d.jpg",
+   "creado": "2026-12-01T22:27:01.348Z",
    "disponible": true
   },
   {
@@ -2081,7 +2165,7 @@
    "categoria": "DIJ",
    "material": "Oro Laminado",
    "precio": 35,
-   "etiqueta": "Últimas piezas",
+   "etiqueta": "",
    "notas": "",
    "foto": "fotos/ac4b5f486479670696569360f9dc9961.jpg",
    "creado": "2026-12-01T22:32:34.220Z",
@@ -2326,6 +2410,18 @@
    "notas": "",
    "foto": "fotos/4fdf1902b77d64794e90065717cc685d.jpg",
    "creado": "2026-11-01T20:57:30.191Z",
+   "disponible": true
+  },
+  {
+   "codigo": "PUL-00032",
+   "nombre": "Brazalete 3 Hilos",
+   "categoria": "PUL",
+   "material": "Oro Laminado",
+   "precio": 70,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/e7354c88519a669d52b6b178469b1f4e.jpg",
+   "creado": "2026-11-01T21:06:01.761Z",
    "disponible": true
   },
   {
@@ -2959,6 +3055,18 @@
    "notas": "",
    "foto": "fotos/88d24f042972ddb131f20a9614905e4b.jpg",
    "creado": "2026-12-02T01:09:53.461Z",
+   "disponible": true
+  },
+  {
+   "codigo": "PUL-00124",
+   "nombre": "Pulsera Bolitas Virgencita",
+   "categoria": "PUL",
+   "material": "Oro Laminado",
+   "precio": 60,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/3efa9d9d07b29a276c84c8311e61bb44.jpg",
+   "creado": "2026-12-02T01:10:29.605Z",
    "disponible": true
   },
   {
