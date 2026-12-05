@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-05T01:25:02.173Z",
+ "actualizado": "2026-12-05T01:40:02.902Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -241,6 +241,18 @@
    "notas": "",
    "foto": "fotos/a2452db38a6b13fabe62406b49d71215.jpg",
    "creado": "2026-11-27T21:06:59.126Z",
+   "disponible": true
+  },
+  {
+   "codigo": "ANI-00070",
+   "nombre": "Media Churumbela Fina Ajustable",
+   "categoria": "ANI",
+   "material": "Oro Laminado",
+   "precio": 30,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/639a53e772b94ac6bb263790d8c04c73.jpg",
+   "creado": "2026-11-27T21:09:22.378Z",
    "disponible": true
   },
   {
@@ -930,6 +942,18 @@
    "disponible": true
   },
   {
+   "codigo": "ARE-00109",
+   "nombre": "Paquete con 6 pares surtidos",
+   "categoria": "ARE",
+   "material": "Chapa De Oro",
+   "precio": 135,
+   "etiqueta": "Últimas piezas",
+   "notas": "Cada par te sale en $22.50",
+   "foto": "fotos/ec0a4f5cb083f67dab238613054d5383.jpg",
+   "creado": "2026-11-21T23:47:35.424Z",
+   "disponible": true
+  },
+  {
    "codigo": "ARE-00112",
    "nombre": "Paquete con 6 pares surtidos",
    "categoria": "ARE",
@@ -1240,6 +1264,18 @@
    "disponible": true
   },
   {
+   "codigo": "ARE-00156",
+   "nombre": "Aretes Fiesta Brillos",
+   "categoria": "ARE",
+   "material": "Oro Laminado",
+   "precio": 35,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/0ba0be660361198ecdd0f659550c4314.jpg",
+   "creado": "2026-12-02T00:15:00.476Z",
+   "disponible": true
+  },
+  {
    "codigo": "ARE-00158",
    "nombre": "Aretes Corazon Plata",
    "categoria": "ARE",
@@ -1546,7 +1582,7 @@
    "categoria": "CAD",
    "material": "Oro Laminado",
    "precio": 40,
-   "etiqueta": "Últimas piezas",
+   "etiqueta": "",
    "notas": "",
    "foto": "fotos/8cdfcd265e808a582cfa2b422c59cc15.jpg",
    "creado": "2026-11-20T03:13:41.340Z",
@@ -1815,7 +1851,7 @@
    "categoria": "COL",
    "material": "Acero Inoxidable",
    "precio": 55,
-   "etiqueta": "Últimas piezas",
+   "etiqueta": "Dupe Alert",
    "notas": "",
    "foto": "fotos/43fed7c5a4fae633b16219b479b412ee.jpg",
    "foto2": "fotos/e71c48e42a1961628f5fd9ab4aa5d615.jpg",
@@ -2524,6 +2560,18 @@
    "disponible": true
   },
   {
+   "codigo": "PUL-00086",
+   "nombre": "Pulsera Fancy Diamonds",
+   "categoria": "PUL",
+   "material": "",
+   "precio": 70,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/dae96b2ebaf38c69b409501754cec7bb.jpg",
+   "creado": "2026-11-24T18:50:55.767Z",
+   "disponible": true
+  },
+  {
    "codigo": "PUL-00087",
    "nombre": "Trio de pulseras con corazon",
    "categoria": "PUL",
@@ -2554,7 +2602,7 @@
    "categoria": "PUL",
    "material": "Acero Inoxidable",
    "precio": 45,
-   "etiqueta": "Últimas piezas",
+   "etiqueta": "Dupe Alert",
    "notas": "",
    "foto": "fotos/d3a296285782f0c9ddff896de5c9b60e.jpg",
    "foto2": "fotos/8dbeb3dabb1d0a8b4a9bafa3d23a2aec.jpg",
@@ -2899,6 +2947,18 @@
    "notas": "",
    "foto": "fotos/2483a8c3e42262f3fc4517fafffed293.jpg",
    "creado": "2026-12-02T01:08:15.478Z",
+   "disponible": true
+  },
+  {
+   "codigo": "PUL-00123",
+   "nombre": "Pulsera Brillante Virgencita",
+   "categoria": "PUL",
+   "material": "Oro Laminado",
+   "precio": 60,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/88d24f042972ddb131f20a9614905e4b.jpg",
+   "creado": "2026-12-02T01:09:53.461Z",
    "disponible": true
   },
   {
