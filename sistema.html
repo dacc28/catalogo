@@ -7306,7 +7306,7 @@ body:has(.mvwl-back) .toast{z-index:96}
   document.addEventListener("click",e=>{ const b=e.target&&e.target.closest&&e.target.closest("nav.tabs [data-view=web]"); if(b) setTimeout(()=>{ try{ setView("web"); }catch(x){} },0); },true);
 })();
 </script>
-<script id="catAssets" type="application/json">null</script><script id="mv-cat-js">/* mvLigero: los recursos del catálogo PDF se bajan aparte, en segundo plano */(function(){var V="7a17d5503c",p=null;function carga(){if(p)return p;p=fetch("cat-recursos.json?v="+V).then(function(r){if(!r.ok)throw new Error("HTTP "+r.status);return r.text()}).then(function(t){if(!t||t.charAt(0)!=="{"||t.length<1000)throw new Error("incompleto");document.getElementById("catAssets").textContent=t;return true}).catch(function(e){p=null;try{console.warn("recursos del catalogo",e)}catch(x){}return false});return p}window.mvCatRecursos=carga;function pronto(){setTimeout(carga,2500)}if(document.readyState==="complete")pronto();else window.addEventListener("load",pronto);/* si alguien pide el catálogo antes de que lleguen, se piden en ese momento */var k=0,t=setInterval(function(){if(typeof window.catAssets==="function"&&!window.catAssets.__mv){var o=window.catAssets;var n=function(){var r=o();if(!r){carga();try{if(typeof toast==="function")toast("Preparando los recursos del catálogo… vuelve a intentar en unos segundos",true)}catch(e){}}return r};n.__mv=true;window.catAssets=n;clearInterval(t)}else if(++k>200)clearInterval(t)},250)})();</script><script id="mv-ver-js">window.__mvVer="20261205d";</script>
+<script id="catAssets" type="application/json">null</script><script id="mv-cat-js">/* mvLigero: los recursos del catálogo PDF se bajan aparte, en segundo plano */(function(){var V="7a17d5503c",p=null;function carga(){if(p)return p;p=fetch("cat-recursos.json?v="+V).then(function(r){if(!r.ok)throw new Error("HTTP "+r.status);return r.text()}).then(function(t){if(!t||t.charAt(0)!=="{"||t.length<1000)throw new Error("incompleto");document.getElementById("catAssets").textContent=t;return true}).catch(function(e){p=null;try{console.warn("recursos del catalogo",e)}catch(x){}return false});return p}window.mvCatRecursos=carga;function pronto(){setTimeout(carga,2500)}if(document.readyState==="complete")pronto();else window.addEventListener("load",pronto);/* si alguien pide el catálogo antes de que lleguen, se piden en ese momento */var k=0,t=setInterval(function(){if(typeof window.catAssets==="function"&&!window.catAssets.__mv){var o=window.catAssets;var n=function(){var r=o();if(!r){carga();try{if(typeof toast==="function")toast("Preparando los recursos del catálogo… vuelve a intentar en unos segundos",true)}catch(e){}}return r};n.__mv=true;window.catAssets=n;clearInterval(t)}else if(++k>200)clearInterval(t)},250)})();</script><script id="mv-ver-js">window.__mvVer="20261205f";</script>
 <script src="jspdf.umd.min.js" defer></script>
 <script src="xlsx.full.min.js" defer></script>
 <style id="mv0711lista">
@@ -9298,6 +9298,10 @@ try{ window.__marveaApi={ get state(){ return state; }, get addToCart(){ return 
     const buscar = h("input", { id: "mvxBuscar", class: "vx-buscar", type: "search", placeholder: "Buscar por clienta, # de venta o referencia", value: st.mvxQ || "", autocomplete: "off", "aria-label": "Buscar venta" });
     const fecha = h("select", { class: "vx-select", "aria-label": "Fechas" }, ...FECHAS.map(([v, t]) => h("option", { value: v }, t)));
     fecha.value = st.mvxRango; fecha.addEventListener("change", () => { st.mvxRango = fecha.value; renderVenta(); });
+    /* mvOrden: del más viejo al más nuevo por fecha de creación (se puede invertir; se recuerda en este equipo) */
+    const ordenV = () => { try { return localStorage.getItem("marvea.ventasOrden") === "nuevo" ? "nuevo" : "viejo"; } catch (e) { return "viejo"; } };
+    const orden = h("select", { class: "vx-select", id: "mvxOrden", "aria-label": "Orden de la tabla" }, h("option", { value: "viejo" }, "Más viejo primero"), h("option", { value: "nuevo" }, "Más nuevo primero"));
+    orden.value = ordenV(); orden.addEventListener("change", () => { try { localStorage.setItem("marvea.ventasOrden", orden.value); } catch (e) {} renderVenta(); });
 
     const tabs = h("div", { class: "vx-tabs", role: "tablist" }, ...TABS.map(([k, t]) => {
       const n = todas.filter(x => enTab(x, k) && pasaFecha(x)).length;
@@ -9308,7 +9312,7 @@ try{ window.__marveaApi={ get state(){ return state; }, get addToCart(){ return 
     const tablaHost = h("div", { class: "vx-tabla" });
     const pintar = () => {
       const lista = todas.filter(x => enTab(x, st.mvxTab) && pasaFecha(x) && pasaQ(x))
-        .sort((a, b) => String(fechaDe(b)).localeCompare(String(fechaDe(a))));
+        .sort((a, b) => { const d = String(a.creado || fechaDe(a)).localeCompare(String(b.creado || fechaDe(b))) || String(a.id).localeCompare(String(b.id)); return ordenV() === "nuevo" ? -d : d; }); /* mvOrden */
       const validas = lista.filter(x => etapa(x) !== "cancel");
       const total = validas.reduce((s, x) => s + cartGrand(x), 0), cobrado = validas.reduce((s, x) => s + Math.min(cartPagado(x), cartGrand(x)), 0), falta = validas.reduce((s, x) => s + Math.max(0, cartSaldo(x)), 0);
       const dia = st.mvxRango === "hoy" ? hoyKey() : st.mvxRango === "ayer" ? (() => { const d = new Date(); d.setDate(d.getDate() - 1); return hoyKey(d); })() : null;
@@ -9356,7 +9360,7 @@ try{ window.__marveaApi={ get state(){ return state; }, get addToCart(){ return 
         nuevaBtn),
       h("div", { class: "vx-card" },
         tabs,
-        h("div", { class: "vx-filtros" }, buscar, fecha),
+        h("div", { class: "vx-filtros" }, buscar, fecha, orden),
         resumen,
         tablaHost));
   }
@@ -14069,6 +14073,100 @@ body.vx-on>.mvux-menu:not(#_n0):not(#_n1):not(#_n2):not(#_n3):not(#_n4):not(#_n5
   body:not(.vx-on) .mvcb-card .mvcb-fila{background:none;border-color:#3A2C34}
   body:not(.vx-on) .mvcb-card .mvcb-cuando b{color:#F2E9ED}
 }
+/* tarjeta a lo ancho (5-dic-2026, v «e»): del ancho de la tabla de Ventas, letra chica, varias por renglón y lista que se desliza */
+.mvcb-card.ancho{max-width:none;margin:0 0 12px;padding:8px 14px 8px;gap:6px;border-radius:18px;background:#fff;border:1px solid #E7DED6;box-shadow:0 1px 2px rgba(0,0,0,.04)}
+.mvcb-card.ancho.hay{background:#fff;border-color:#CFE3D7;box-shadow:0 1px 2px rgba(0,0,0,.04)}
+.mvcb-card.ancho .mvcb-top{padding:0 0 7px;gap:8px;border-bottom:1px solid #EDE5DF}
+.mvcb-card.ancho:not(.hay) .mvcb-top{border-bottom:0;padding-bottom:0}
+.mvcb-card.ancho .mvcb-ico{width:24px;height:24px;border-radius:8px}
+.mvcb-card.ancho .mvcb-ico svg{width:14px;height:14px}
+.mvcb-card.ancho .mvcb-tit b{font-size:13px;letter-spacing:.01em}
+.mvcb-card.ancho .mvcb-n{min-width:20px;height:20px;font-size:11.5px;padding:0 6px;border-radius:10px}
+.mvcb-card.ancho .mvcb-link{font-size:11.5px;padding:4px 10px}
+.mvcb-card.ancho .mvcb-lista{display:grid;grid-template-columns:repeat(auto-fill,minmax(310px,1fr));gap:0 22px;max-height:88px;overflow-y:auto;overscroll-behavior:contain;-webkit-overflow-scrolling:touch;touch-action:pan-y;scrollbar-width:thin;padding-right:2px}
+.mvcb-card.ancho .mvcb-fila{grid-template-columns:26px minmax(0,1fr) auto auto;column-gap:8px;padding:5px 2px;min-height:34px;border-top:0;border-bottom:1px solid #F1EAE5}
+.mvcb-card.ancho .mvcb-chk{width:24px;height:24px;border-width:1.75px}
+.mvcb-card.ancho .mvcb-chk svg{width:13px;height:13px}
+.mvcb-card.ancho .mvcb-info b{font-size:13px;line-height:1.2;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.mvcb-card.ancho .mvcb-ped{font-size:10.5px;padding:2px 8px}
+.mvcb-card.ancho .mvcb-cuando{flex-direction:row;align-items:baseline;gap:4px}
+.mvcb-card.ancho .mvcb-cuando small{font-size:11px;font-weight:500;letter-spacing:0;text-transform:none;color:#8A7A83}
+.mvcb-card.ancho .mvcb-cuando b{font-size:11.5px;font-weight:600;color:#5A4A53}
+@media (max-width:720px){
+  .mvcb-card.ancho{padding:8px 10px}
+  .mvcb-card.ancho .mvcb-lista{grid-template-columns:1fr;max-height:132px}
+  .mvcb-card.ancho .mvcb-fila{grid-template-columns:34px minmax(0,1fr) auto auto;grid-template-areas:none;row-gap:0;column-gap:8px;padding:6px 0;min-height:44px}
+  .mvcb-card.ancho .mvcb-chk{grid-area:auto;width:32px;height:32px}
+  .mvcb-card.ancho .mvcb-info,.mvcb-card.ancho .mvcb-ped,.mvcb-card.ancho .mvcb-cuando{grid-area:auto}
+  .mvcb-card.ancho .mvcb-cuando small{display:none}
+}
+@media (prefers-color-scheme:dark){
+  body:not(.vx-on) .mvcb-card.ancho{background:#241A20;border-color:#3A2C34}
+  body:not(.vx-on) .mvcb-card.ancho .mvcb-fila{border-color:#3A2C34}
+  body:not(.vx-on) .mvcb-card.ancho .mvcb-cuando b{color:#D9CBD2}
+}
+
+/* mvBono (5-dic-2026) · Bonificaciones: saldo a favor y envío gratis */
+.mvbn-btn{position:relative}
+.mvbn-btn .mvbn-ico{margin-right:6px;color:#F2653F}
+.mvbn-btn .mvbn-fl{margin-left:8px;font-size:.7em;opacity:.7}
+.mvbn-btn .mvbn-n{font-style:normal;margin-left:7px;min-width:20px;height:20px;border-radius:10px;background:#5A2748;color:#fff;font-size:11.5px;font-weight:800;display:inline-grid;place-items:center;padding:0 6px;vertical-align:middle}
+.mvbn-menu{position:absolute;z-index:2147483050;min-width:270px;background:#fff;border:1px solid #E7DED6;border-radius:16px;box-shadow:0 18px 48px rgba(40,10,30,.18);padding:6px;display:flex;flex-direction:column;gap:2px}
+.mvbn-mi{all:unset;box-sizing:border-box;cursor:pointer;display:flex;flex-direction:column;gap:2px;padding:10px 12px;border-radius:11px;color:#2a1a24;font-family:inherit}
+.mvbn-mi:hover,.mvbn-mi:focus-visible{background:#F6F0F3}
+.mvbn-mi b{font-size:14.5px}
+.mvbn-mi span{font-size:12.5px;color:#7A6A73}
+.mvbn-caja{width:min(480px,100%)!important;gap:8px!important}
+.mvbn-caja.mvbn-lista{width:min(600px,100%)!important;gap:12px!important}
+.mvbn-lab{font-size:12px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:#7A6A73;margin-top:6px}
+.mvbn-lab small{font-weight:500;letter-spacing:0;text-transform:none}
+.mvbn-in{width:100%;box-sizing:border-box;border:1.5px solid #E2D6DD;border-radius:12px;background:#fff;color:#2a1a24;font:inherit;font-size:16px;padding:11px 13px;outline:none}
+.mvbn-in:focus{border-color:#5A2748;box-shadow:0 0 0 3px rgba(90,39,72,.14)}
+.mvbn-cli{position:relative}
+.mvbn-sug{display:flex;flex-direction:column;margin-top:4px;max-height:232px;overflow:auto;overscroll-behavior:contain}
+.mvbn-op{all:unset;box-sizing:border-box;cursor:pointer;display:flex;align-items:baseline;justify-content:space-between;gap:10px;padding:9px 12px;border-radius:10px;font-family:inherit;color:#2a1a24}
+.mvbn-op:hover,.mvbn-op:focus-visible{background:#F6F0F3}
+.mvbn-op b{font-size:15px}
+.mvbn-op span{font-size:12.5px;color:#8A7A83;white-space:nowrap}
+.mvbn-nada{padding:10px 12px;font-size:13.5px;color:#7A6A73}
+.mvbn-chip{display:flex;align-items:center;justify-content:space-between;gap:10px;border:1.5px solid #5A2748;background:#FAF6F8;border-radius:12px;padding:9px 10px 9px 13px}
+.mvbn-chip b{font-size:16px;overflow-wrap:anywhere}
+.mvbn-chip button{all:unset;cursor:pointer;font-size:13px;font-weight:700;color:#5A2748;padding:4px 8px;border-radius:8px}
+.mvbn-chip button:hover{background:#F0E4EA}
+.mvbn-pesos{display:flex;align-items:center;gap:8px}
+.mvbn-pesos span{font-size:22px;font-weight:700;color:#5A2748}
+.mvbn-monto{font-size:22px!important;font-weight:700;font-variant-numeric:tabular-nums}
+.mvbn-info{display:flex;flex-direction:column;gap:6px;margin-top:8px}
+.mvbn-info:empty{display:none}
+.mvbn-li{font-size:13.5px;line-height:1.4;color:#4A3A43;background:#F6F1EC;border-radius:10px;padding:8px 11px}
+.mvbn-li.ok{background:#E6F3EC;color:#1F5C42}
+.mvbn-li.mal{background:#FDE7E2;color:#A2301C}
+.mvbn-li.nota{background:none;padding:0 2px;color:#8A7A83;font-size:12.5px}
+.mvbn-carga{font-size:13px;color:#8A7A83}
+.mvbn-rad{display:flex;align-items:center;gap:9px;font-size:14.5px;padding:7px 4px;cursor:pointer}
+.mvbn-rad input{width:18px;height:18px;accent-color:#5A2748;flex:none}
+.mvbn-msg{margin:4px 0 0;min-height:18px;font-size:13px;color:#7A6A73}
+.mvbn-msg.mal{color:#B3261E;font-weight:600}
+.mvbn-pie{display:flex;justify-content:flex-end;gap:8px;margin-top:4px}
+.mvbn-nuevas{display:flex;gap:8px;flex-wrap:wrap}
+.mvbn-filas{display:flex;flex-direction:column;max-height:min(50vh,440px);overflow:auto;overscroll-behavior:contain;border:1px solid #EDE5DF;border-radius:14px;padding:2px 12px}
+.mvbn-fila{display:grid;grid-template-columns:104px minmax(0,1fr) auto;align-items:center;column-gap:12px;padding:10px 0;border-top:1px solid #EDE5DF}
+.mvbn-fila:first-child{border-top:0}
+.mvbn-tipo{justify-self:start;font-size:13px;font-weight:800;border-radius:999px;padding:4px 10px;white-space:nowrap;background:#E6F3EC;color:#1F5C42;font-variant-numeric:tabular-nums}
+.mvbn-tipo.env{background:#F8EE9A;color:#4A3A10}
+.mvbn-quien{min-width:0;display:flex;flex-direction:column;gap:1px}
+.mvbn-quien b{font-size:15px;overflow-wrap:anywhere}
+.mvbn-quien small{font-size:12px;color:#8A7A83}
+.mvbn-acc{all:unset;cursor:pointer;font-size:12.5px;font-weight:700;color:#5A2748;border:1px solid #E2D6DD;border-radius:999px;padding:6px 12px;white-space:nowrap}
+.mvbn-acc:hover{background:#FAF6F8}
+.mvbn-acc.quita{color:#A2301C;border-color:#F0CFC8}
+.mvbn-acc:disabled{opacity:.6;cursor:default}
+.mvbn-acc:focus-visible,.mvbn-op:focus-visible,.mvbn-mi:focus-visible,.mvbn-chip button:focus-visible{outline:3px solid rgba(90,39,72,.35);outline-offset:2px}
+@media (max-width:720px){
+  .mvbn-fila{grid-template-columns:minmax(0,1fr) auto;grid-template-areas:"q a" "t a";row-gap:5px}
+  .mvbn-quien{grid-area:q}.mvbn-tipo{grid-area:t}.mvbn-acc{grid-area:a}
+  .mvbn-pie .mvpq-b{flex:1;text-align:center}
+}
 </style>
 <script id="mv-cambio-js">
 /* ===== mvCambio (5-dic-2026) · «Ya pagaron · falta el cambio físico» =====
@@ -14209,15 +14307,14 @@ body.vx-on>.mvux-menu:not(#_n0):not(#_n1):not(#_n2):not(#_n3):not(#_n4):not(#_n5
 
   /* ---------- tarjeta fija en Venta y en Logística ---------- */
   const TOPE=5;
-  function tarjeta(id,pend,hechas){ const t=H("section",{id,class:"mvcb-card"+(pend.length?" hay":""),"aria-label":"Pedidos pagados por cambiar"});
+  function tarjeta(id,pend,hechas){ const t=H("section",{id,class:"mvcb-card ancho"+(pend.length?" hay":""),"aria-label":"Pedidos pagados por cambiar"});
     const ic=H("span",{class:"mvcb-ico"}); ic.innerHTML=ICONO;
     t.append(H("div",{class:"mvcb-top"},ic,
       H("div",{class:"mvcb-tit"},H("b",null,pend.length?"Ya pagaron · por cambiar":"Sin pagadas por cambiar"),
         H("small",null,pend.length?"Palomea cada pedido cuando ya lo cambiaste de caja.":"Cuando una clienta pague un pedido pendiente, aparece aquí.")),
       pend.length?H("span",{class:"mvcb-n","aria-label":pend.length+" por cambiar"},String(pend.length)):null,
       H("button",{type:"button",class:"mvcb-link",onclick:()=>abrir("hechas")},"Ya cambiadas"+(hechas.length?" ("+hechas.length+")":""))));
-    if(pend.length){ t.append(H("div",{class:"mvcb-lista"},pend.slice(0,TOPE).map(f=>fila(f,true))));
-      if(pend.length>TOPE) t.append(H("button",{type:"button",class:"mvcb-mas",onclick:()=>abrir("pend")},"Ver los "+pend.length+" pedidos por cambiar")); }
+    if(pend.length) t.append(H("div",{class:"mvcb-lista",tabindex:"0","aria-label":"Pedidos pagados por cambiar (desliza para ver más)"},pend.map(f=>fila(f,true)))); // todas: la lista se desliza hacia abajo
     return t; }
   function pinta(){ const adm=esAdm()&&C.sus; const {pend,hechas}=listas(); const listo=C.listoC&&C.listoM; let st=null; try{ st=state; }catch(e){}
     const vista=st?st.view:""; const lista=!st||!st.mvxVer||st.mvxVer==="lista"; const vende=enVende();
@@ -14227,7 +14324,9 @@ body.vx-on>.mvux-menu:not(#_n0):not(#_n1):not(#_n2):not(#_n3):not(#_n4):not(#_n5
     if(firma===C.firma&&!faltaV&&!faltaL){ chip(adm&&listo,pend,ponV||ponL); return; } C.firma=firma;
     for(const [id,host,pon] of [["mvCambioV","ventaHost",ponV],["mvCambioL","logiHost",ponL]]){ const vieja=document.getElementById(id); const h=document.getElementById(host);
       if(!pon||!h||!h.parentNode){ if(vieja) vieja.remove(); continue; }
-      const nueva=tarjeta(id,pend,hechas); if(vieja) vieja.replaceWith(nueva); else h.parentNode.insertBefore(nueva,h); }
+      const lv=vieja&&vieja.querySelector(".mvcb-lista"); const y=lv?lv.scrollTop:0;
+      const nueva=tarjeta(id,pend,hechas); if(vieja) vieja.replaceWith(nueva); else h.parentNode.insertBefore(nueva,h);
+      const ln=nueva.querySelector(".mvcb-lista"); if(ln&&y) ln.scrollTop=y; }
     chip(adm&&listo,pend,ponV||ponL); pintaCapa(); }
 
   /* ---------- botón flotante (cualquier pantalla y Marvea Vende) ---------- */
@@ -14245,6 +14344,216 @@ body.vx-on>.mvux-menu:not(#_n0):not(#_n1):not(#_n2):not(#_n3):not(#_n4):not(#_n5
   document.addEventListener("visibilitychange",()=>{ if(!document.hidden){ C.todosT=0; cambio(); } });
 
   window.mvCambio={ abrir, cerrar, marcar, pendientes:()=>listas().pend.length, lista:listas, alCambiar:f=>{ C.cbs.add(f); return ()=>C.cbs.delete(f); }, _estado:C };
+})();
+
+/* ===== mvBono (5-dic-2026) · Bonificaciones: saldo a favor (dinero) y envío gratis =====
+   Botón «Bonificación ▾» junto a «Escanear» en Ventas (y menú ☰ de Marvea Vende).
+   · Bonificación de dinero: se elige la clienta y el monto. Se aplica COMPLETA en su próximo pedido (el que tenga abierto con
+     piezas, o el siguiente que se le haga). Entra al pedido como abono con forma «Bonificación» (sale en el ticket). No vence.
+   · Envío gratis: se guarda para la siguiente vez que la clienta tenga que PAGAR envío. No aplica en recoger en Monterrey ni en
+     pedidos que se suman a un paquete en resguardo ya pagado; mientras el pedido siga abierto, el monto sigue al envío elegido.
+   · Datos: colección «bonos» (un documento por bonificación; nunca se borran: pendiente → aplicado / cancelado). El enlace con
+     el pedido va en la nota del abono («… · ref <id>»), porque los abonos del carrito solo guardan monto, forma, fecha, nota y usuario.
+   · La aplica sola cualquier equipo de ADMINISTRADOR con el sistema abierto (los vendedores no pueden escribir «bonos»). */
+(function(){
+  if(window.mvBono) return;
+  const MEDIO={dinero:"Bonificación",envio:"Envío gratis"};
+  const B={bonos:new Map(),abiertos:new Map(),sus:false,listoB:false,listoA:false,ocup:new Set(),yo:Math.random().toString(36).slice(2,10),capa:null,menu:null,rev:new Map(),cola:Promise.resolve(),tab:"pend",cbs:new Set(),nAnt:-1};
+  const H=(t,a,...k)=>{ const e=document.createElement(t); if(a) for(const [n,v] of Object.entries(a)){ if(v==null||v===false) continue; if(n==="class") e.className=v; else if(n.startsWith("on")) e.addEventListener(n.slice(2),v); else e.setAttribute(n,v===true?"":v); } for(const c of k.flat()) if(c!=null&&c!==false) e.append(c.nodeType?c:document.createTextNode(String(c))); return e; };
+  const db=()=>{ try{ return state.db||null; }catch(e){ return null; } };
+  const perfil=()=>{ try{ return JSON.parse(localStorage.getItem("marvea.perfil")||"null")||{}; }catch(e){ return {}; } };
+  const rol=()=>{ try{ if(window.MarveaNube&&typeof window.MarveaNube.rol==="function"){ const r=window.MarveaNube.rol(); if(r) return r; } }catch(e){} return perfil().rol||""; };
+  const esAdm=()=>rol()==="administrador";
+  const yo=()=>String(perfil().usuario||"").toUpperCase();
+  const aviso=(m,mal)=>{ try{ toast(m,!!mal); }catch(e){} };
+  const ms=s=>{ const t=Date.parse(s||""); return isNaN(t)?0:t; };
+  const nrm=t=>String(t||"").normalize("NFD").replace(/[̀-ͯ]/g,"").toLowerCase().replace(/\s+/g," ").trim();
+  const dinero=n=>"$"+(Math.round((Number(n)||0)*100)/100).toLocaleString("es-MX",{minimumFractionDigits:0,maximumFractionDigits:2});
+  const r2=n=>Math.round((Number(n)||0)*100)/100;
+  const fechaC=t=>t?new Date(t).toLocaleDateString("es-MX",{day:"numeric",month:"short"}):"";
+  const espera=n=>new Promise(r=>setTimeout(r,n));
+  const REF=id=>"ref "+id;
+  const refs=(raw,id)=>(Array.isArray(raw&&raw.anticipos)?raw.anticipos:[]).filter(a=>a&&String(a.nota||"").includes(REF(id)));
+  const finales=()=>{ try{ const E=window.mvCambio&&window.mvCambio._estado; return E&&E.listoC?E.carts:null; }catch(e){ return null; } };
+  const esDe=(b,raw)=>raw.clienteId?raw.clienteId===b.clienteId:(!!nrm(raw.cliente)&&nrm(raw.cliente)===nrm(b.cliente));
+
+  /* ---------- reglas ---------- */
+  // lo que la clienta tendría que pagar de envío en ese pedido (0 = no paga envío ahí)
+  function cargoEnvio(c,raw){ try{ if(!raw.envio||raw.entregaMty) return 0; if(raw.envio.id==="dif-resguardo") return 0;
+      if(raw.resguardo&&raw.envioPrevio) return 0;                    // se suma a un paquete en resguardo que ya pagó su envío
+      const s=cartShip(c); if(!(s>0.005)) return 0; return r2(s*(raw.factura?1+(typeof IVA_TASA==="number"?IVA_TASA:0.16):1)); }catch(e){ return 0; } }
+  function sirve(b,o,abierto){ const raw=o.raw; if(!esDe(b,raw)) return false; if(!Array.isArray(raw.items)||!raw.items.length) return false;
+    if((b.saltar||[]).includes(o.id)) return false; if(refs(raw,b.id).length) return true;
+    if(!abierto){ let s=0; try{ s=cartSaldo(o.c); }catch(e){ return false; } if(!(s>0.005)) return false; if(b.para!==o.id&&ms(raw.finalizado)<ms(b.creado)) return false; }
+    if(b.tipo==="envio"&&!(cargoEnvio(o.c,raw)>0)) return false; return true; }
+  function candidato(b){ const xs=[]; for(const o of B.abiertos.values()) if(sirve(b,o,true)) xs.push(o);
+    const F=finales(); if(F) for(const o of F.values()) if(sirve(b,o,false)) xs.push(o);
+    xs.sort((a,z)=>String(a.raw.creado||"").localeCompare(String(z.raw.creado||""))); return xs[0]||null; }
+
+  /* ---------- escribir ---------- */
+  async function guardaBono(b){ const d=Object.assign({},b); delete d.id; d.actualizado=new Date().toISOString(); B.bonos.set(b.id,Object.assign({id:b.id},d)); await db().doc("bonos/"+b.id).set(d); }
+  async function editaCarrito(id,fn){ const s=await db().doc("carritos/"+id).get(); const d=s&&s.exists?s.data():null; if(!d) return null;
+    let c=null; try{ if(state.ventaCartId===id&&state.ventaCarts&&state.ventaCarts.get(id)) c=state.ventaCarts.get(id); }catch(e){}
+    const enPantalla=!!c; if(!c) c=cartFromDoc(id,d); else c.anticipos=cartFromDoc(id,d).anticipos; // los abonos siempre desde la nube: no se pisa un pago que acaba de entrar
+    const r=await fn(c,d); if(r===false) return {c,d,cambio:false}; await saveCart(c); if(enPantalla){ try{ renderVenta(); }catch(e){} } return {c,d,cambio:true}; }
+
+  async function aplicar(b,o){ if(B.ocup.has(b.id)) return; B.ocup.add(b.id);
+    try{
+      await guardaBono(Object.assign({},b,{estado:"aplicando",turno:B.yo,turnoT:new Date().toISOString()}));
+      await espera(1100+Math.random()*700);                              // si dos equipos lo intentan a la vez, solo sigue el último que apartó el turno
+      const s=await db().doc("bonos/"+b.id).get(); const f=s&&s.exists?s.data():null; if(!f||f.estado!=="aplicando"||f.turno!==B.yo) return;
+      let monto=0, ya=false, fuera=false;
+      const r=await editaCarrito(o.id,(c,d)=>{ if(d.estado!=="abierto"&&d.estado!=="final"){ fuera=true; return false; }
+        if(refs(d,b.id).length){ ya=true; monto=Number(refs(d,b.id)[0].monto)||0; return false; }
+        monto=b.tipo==="envio"?cargoEnvio(c,d):r2(b.monto); if(!(monto>0)){ fuera=true; return false; }
+        c.anticipos=[...(c.anticipos||[]),{monto,medio:MEDIO[b.tipo]||"Bonificación",fecha:new Date().toISOString(),nota:[b.motivo,REF(b.id)].filter(Boolean).join(" · "),usuario:yo()||"bonificación"}]; });
+      if(!r||fuera){ await guardaBono(Object.assign({},b,{estado:"pendiente",turno:"",turnoT:""})); return; }
+      await guardaBono(Object.assign({},b,{estado:"aplicado",carritoId:o.id,aplicado:new Date().toISOString(),montoAplicado:monto,turno:"",turnoT:""}));
+      if(!ya) aviso(b.tipo==="envio"?"Envío gratis aplicado al pedido de "+b.cliente+" ("+dinero(monto)+")":"Bonificación de "+dinero(monto)+" aplicada al pedido de "+b.cliente);
+    }catch(e){ console.warn("mvBono aplicar",e); }
+    finally{ B.ocup.delete(b.id); pinta(); } }
+
+  async function revisaAplicado(b){ if(B.ocup.has(b.id)) return; const F=finales(); const ab=B.abiertos.get(b.carritoId); const o=ab||(F&&F.get(b.carritoId));
+    if(Date.now()-ms(b.aplicado)<8000) return;                          // se le da tiempo a la nube de avisar del abono recién puesto
+    if(o){ const rs=refs(o.raw,b.id);
+      if(!rs.length){ B.ocup.add(b.id); try{ await guardaBono(Object.assign({},b,{estado:"pendiente",carritoId:"",aplicado:"",montoAplicado:0,saltar:[...(b.saltar||[]),o.id]})); aviso("Se quitó la bonificación del pedido de "+b.cliente+": vuelve a quedar pendiente"); }catch(e){} finally{ B.ocup.delete(b.id); } return; }
+      if(rs.length>1){ B.ocup.add(b.id); try{ await editaCarrito(o.id,c=>{ let visto=false; c.anticipos=(c.anticipos||[]).filter(a=>{ if(!String(a.nota||"").includes(REF(b.id))) return true; if(visto) return false; visto=true; return true; }); }); }catch(e){} finally{ B.ocup.delete(b.id); } return; }
+      if(b.tipo==="envio"&&ab){ const nuevo=cargoEnvio(o.c,o.raw); const act=Number(rs[0].monto)||0;
+        if(!(nuevo>0)){ B.ocup.add(b.id); try{ await editaCarrito(o.id,c=>{ c.anticipos=(c.anticipos||[]).filter(a=>!String(a.nota||"").includes(REF(b.id))); }); await guardaBono(Object.assign({},b,{estado:"pendiente",carritoId:"",aplicado:"",montoAplicado:0})); aviso("Ese pedido de "+b.cliente+" ya no paga envío: su envío gratis se guarda para el siguiente"); }catch(e){} finally{ B.ocup.delete(b.id); } }
+        else if(Math.abs(nuevo-act)>0.005){ B.ocup.add(b.id); try{ await editaCarrito(o.id,c=>{ c.anticipos=(c.anticipos||[]).map(a=>String(a.nota||"").includes(REF(b.id))?Object.assign({},a,{monto:nuevo}):a); }); await guardaBono(Object.assign({},b,{montoAplicado:nuevo})); }catch(e){} finally{ B.ocup.delete(b.id); } } }
+      return; }
+    if(!F||!B.listoA) return; const u=B.rev.get(b.id)||0; if(Date.now()-u<300000) return; B.rev.set(b.id,Date.now()); // el pedido ya no está abierto ni cerrado: ¿se canceló o se borró?
+    try{ const s=await db().doc("carritos/"+b.carritoId).get(); const d=s&&s.exists?s.data():null;
+      if(!d||d.estado==="cancelado"){ await guardaBono(Object.assign({},b,{estado:"pendiente",carritoId:"",aplicado:"",montoAplicado:0})); aviso("El pedido de "+b.cliente+" se canceló: su bonificación vuelve a quedar pendiente"); } }catch(e){} }
+
+  function revisar(){ if(!esAdm()||!B.listoB||!B.listoA) return;
+    B.cola=B.cola.then(async()=>{ for(const b of [...B.bonos.values()]){ try{
+        if(b.estado==="aplicado"&&b.carritoId){ await revisaAplicado(b); continue; }
+        const libre=b.estado==="pendiente"||(b.estado==="aplicando"&&Date.now()-ms(b.turnoT)>30000); if(!libre||B.ocup.has(b.id)) continue;
+        const o=candidato(b); if(o) await aplicar(b,o);
+      }catch(e){ console.warn("mvBono",e); } } }).catch(e=>console.warn("mvBono",e)); }
+
+  function suscribir(){ const d=db(); if(B.sus||!d||!esAdm()) return; B.sus=true;
+    try{
+      d.collection("bonos").onSnapshot(s=>{ const m=new Map(); for(const x of s.docs){ const v=x.data(); if(v&&v.tipo) m.set(x.id,Object.assign({id:x.id},v)); }
+        for(const id of B.ocup) if(B.bonos.has(id)) m.set(id,B.bonos.get(id)); B.bonos=m; B.listoB=true; revisar(); pinta(); },e=>{ console.warn("mvBono bonos",e); });
+      d.collection("carritos").where("estado","==","abierto").onSnapshot(s=>{ const m=new Map(); for(const x of s.docs){ const v=x.data(); if(!v) continue; try{ m.set(x.id,{id:x.id,raw:v,c:cartFromDoc(x.id,v)}); }catch(e){} }
+        B.abiertos=m; B.listoA=true; revisar(); },e=>console.warn("mvBono carritos",e));
+    }catch(e){ console.warn("mvBono",e); B.sus=false; } }
+
+  const pendientes=()=>[...B.bonos.values()].filter(b=>b.estado==="pendiente"||b.estado==="aplicando").sort((a,z)=>String(a.creado).localeCompare(String(z.creado)));
+  const aplicadas=()=>[...B.bonos.values()].filter(b=>b.estado==="aplicado").sort((a,z)=>String(z.aplicado).localeCompare(String(a.aplicado)));
+
+  /* ---------- ventanas ---------- */
+  function cerrar(){ if(B.capa){ B.capa.remove(); B.capa=null; document.removeEventListener("keydown",esc,true); } }
+  function esc(e){ if(e.key==="Escape"){ if(B.menu){ cerrarMenu(); e.stopPropagation(); } else if(B.capa){ e.stopPropagation(); cerrar(); } } }
+  function capa(caja){ cerrar(); cerrarMenu(); B.capa=H("div",{class:"mvpq-fondo mvbn-fondo",onclick:e=>{ if(e.target===B.capa) cerrar(); }},caja); document.body.append(B.capa); document.addEventListener("keydown",esc,true); return B.capa; }
+  const cab=(t,sub)=>H("div",{class:"mvcb-cab"},H("div",null,H("h3",null,t),sub?H("p",null,sub):null),H("button",{type:"button",class:"mvpq-x mvcb-x","aria-label":"Cerrar",onclick:cerrar},"×"));
+
+  async function situacion(k){ const out={abierto:null,cobrar:[],resguardo:false,total:0,envioPend:false};
+    try{ const s=await db().collection("carritos").where("clienteId","==",k.id).get();
+      const xs=s.docs.map(d=>({id:d.id,raw:d.data()||{}})).map(o=>Object.assign(o,{c:cartFromDoc(o.id,o.raw)})).filter(o=>o.raw.estado!=="cancelado");
+      out.total=xs.filter(o=>(o.raw.items||[]).length).length;
+      out.abierto=xs.filter(o=>o.raw.estado==="abierto"&&(o.raw.items||[]).length).sort((a,z)=>String(a.raw.creado).localeCompare(String(z.raw.creado)))[0]||null;
+      out.cobrar=xs.filter(o=>o.raw.estado==="final"&&(o.raw.items||[]).length&&cartSaldo(o.c)>0.005);
+      out.resguardo=xs.some(o=>o.raw.resguardo&&!o.raw.enviado&&!o.raw.entregado&&(o.raw.items||[]).length);
+    }catch(e){ console.warn("mvBono",e); out.error=true; }
+    out.envioPend=pendientes().some(b=>b.tipo==="envio"&&b.clienteId===k.id); return out; }
+
+  function nueva(tipo){ if(!esAdm()){ aviso("Solo un administrador puede dar bonificaciones",true); return; } suscribir();
+    const esEnvio=tipo==="envio"; let sel=null, sit=null, para="";
+    const inCli=H("input",{type:"text",class:"mvbn-in",id:"mvbnCli",placeholder:"Escribe el nombre de la clienta",autocomplete:"off",autocapitalize:"words",spellcheck:"false","aria-label":"Clienta"});
+    const sug=H("div",{class:"mvbn-sug",role:"listbox"}); const elegida=H("div",{class:"mvbn-eleg"}); const info=H("div",{class:"mvbn-info"});
+    const inMonto=esEnvio?null:H("input",{type:"number",class:"mvbn-in mvbn-monto",id:"mvbnMonto",min:"0",step:"0.01",inputmode:"decimal",placeholder:"0.00","aria-label":"Monto de la bonificación"});
+    const inMot=H("input",{type:"text",class:"mvbn-in",id:"mvbnMotivo",maxlength:"60",placeholder:esEnvio?"Sorteo":"Devolución de producto",autocomplete:"off","aria-label":"Motivo"});
+    const msg=H("p",{class:"mvbn-msg"}); const ok=H("button",{type:"button",class:"mvpq-b prim mvbn-ok",id:"mvbnOk"},esEnvio?"Guardar envío gratis":"Guardar bonificación");
+    const clientas=()=>{ try{ return [...state.clientas.values()]; }catch(e){ return []; } };
+    function pintaSug(){ const q=nrm(inCli.value); if(sel||!q){ sug.replaceChildren(); return; }
+      const xs=clientas().filter(k=>nrm(k.nombre).includes(q)).sort((a,z)=>(nrm(a.nombre).startsWith(q)?0:1)-(nrm(z.nombre).startsWith(q)?0:1)||a.nombre.localeCompare(z.nombre,"es")).slice(0,7);
+      sug.replaceChildren(...(xs.length?xs.map(k=>H("button",{type:"button",class:"mvbn-op",role:"option",onclick:()=>elige(k)},H("b",null,k.nombre),k.whatsapp?H("span",null,String(k.whatsapp)):null)):[H("div",{class:"mvbn-nada"},"No hay ninguna clienta con ese nombre. Primero dala de alta en Clientas.")])); }
+    function pintaInfo(){ if(!sel){ info.replaceChildren(); return; } if(!sit){ info.replaceChildren(H("span",{class:"mvbn-carga"},"Revisando sus pedidos…")); return; }
+      const L=[]; const li=(t,cls)=>L.push(H("div",{class:"mvbn-li"+(cls?" "+cls:"")},t));
+      if(esEnvio){
+        if(sit.envioPend) li("Ya tiene un envío gratis pendiente. No hace falta darle otro.","mal");
+        else if(sit.abierto&&cargoEnvio(sit.abierto.c,sit.abierto.raw)>0) li("Tiene un pedido abierto que paga envío: se le aplica ahí en cuanto guardes.","ok");
+        else if(sit.resguardo) li("Tiene paquete en resguardo (ese envío ya está pagado). El envío gratis se guarda y aplica cuando se le mande ese paquete y vuelva a pagar un envío.");
+        else if(!sit.total) li("Todavía no tiene pedidos: se aplica en su primer pedido que pague envío.");
+        else li("Se guarda y se aplica la siguiente vez que tenga que pagar envío.");
+        li("No aplica cuando recoge en Monterrey.","nota");
+      } else {
+        if(sit.abierto) li("Tiene un pedido abierto ("+sit.abierto.raw.items.reduce((s,i)=>s+(Number(i.cant)||0),0)+" pzas): la bonificación se aplica ahí, completa, en cuanto guardes.","ok");
+        else if(sit.cobrar.length){ const o=sit.cobrar.sort((a,z)=>String(z.raw.creado).localeCompare(String(a.raw.creado)))[0]; const nom="mvbnPara";
+          const r1=H("input",{type:"radio",name:nom,value:"",checked:true}), r2x=H("input",{type:"radio",name:nom,value:o.id});
+          r1.addEventListener("change",()=>{ para=""; }); r2x.addEventListener("change",()=>{ para=o.id; });
+          li("Tiene un pedido cerrado por cobrar (falta "+dinero(cartSaldo(o.c))+"). ¿Dónde la aplico?");
+          L.push(H("label",{class:"mvbn-rad"},r1,H("span",null,"Guardarla para su próximo pedido")),H("label",{class:"mvbn-rad"},r2x,H("span",null,"Aplicarla a ese pedido por cobrar"))); }
+        else li("No tiene pedido abierto: se guarda y se aplica sola, completa, en su próximo pedido.");
+        const yaP=pendientes().filter(b=>b.tipo==="dinero"&&b.clienteId===sel.id); if(yaP.length) li("Ya tiene "+dinero(yaP.reduce((s,b)=>s+(Number(b.monto)||0),0))+" de bonificación pendiente; esta se suma.","nota");
+      }
+      if(sit.error) li("No pude revisar sus pedidos (¿hay internet?). Se puede guardar de todos modos.","nota");
+      info.replaceChildren(...L); }
+    async function elige(k){ sel=k; sit=null; para=""; inCli.value=k.nombre; inCli.hidden=true; sug.replaceChildren();
+      elegida.replaceChildren(H("span",{class:"mvbn-chip"},H("b",null,k.nombre),H("button",{type:"button","aria-label":"Cambiar de clienta",onclick:()=>{ sel=null; sit=null; inCli.hidden=false; inCli.value=""; elegida.replaceChildren(); pintaInfo(); inCli.focus(); }},"Cambiar")));
+      pintaInfo(); setTimeout(()=>{ (inMonto||inMot).focus(); },30); sit=await situacion(k); if(sel===k) pintaInfo(); }
+    inCli.addEventListener("input",pintaSug); inCli.addEventListener("keydown",e=>{ if(e.key==="Enter"){ const b=sug.querySelector(".mvbn-op"); if(b) b.click(); } });
+    const error=(t,el)=>{ msg.textContent=t; msg.classList.add("mal"); if(el) el.focus(); };
+    ok.addEventListener("click",async()=>{ msg.textContent=""; msg.classList.remove("mal");
+      if(!sel){ error("Elige a la clienta de la lista.",inCli); return; }
+      const monto=esEnvio?0:r2(inMonto.value); if(!esEnvio&&!(monto>0)){ error("Escribe el monto de la bonificación.",inMonto); return; }
+      if(esEnvio&&sit&&sit.envioPend){ error("Esa clienta ya tiene un envío gratis pendiente."); return; }
+      if(!esEnvio&&monto>=5000&&!confirm("¿Bonificar "+dinero(monto)+" a "+sel.nombre+"? Revisa que el monto esté bien.")) return;
+      ok.disabled=true; const ahora=new Date().toISOString(); const id="b"+Date.now().toString(36)+Math.random().toString(36).slice(2,6);
+      const b={id,tipo:esEnvio?"envio":"dinero",clienteId:sel.id,cliente:sel.nombre,monto,motivo:(inMot.value.trim()||(esEnvio?"Sorteo":"Devolución de producto")).slice(0,60),estado:"pendiente",creado:ahora,por:yo(),para:para||""};
+      try{ await guardaBono(b); aviso(esEnvio?"Envío gratis guardado para "+sel.nombre:"Bonificación de "+dinero(monto)+" guardada para "+sel.nombre); cerrar(); pinta(); revisar(); }
+      catch(e){ console.warn(e); B.bonos.delete(id); ok.disabled=false; error("No se pudo guardar (¿hay internet?)."); } });
+    capa(H("div",{class:"mvpq-caja mvcb-caja mvbn-caja",role:"dialog","aria-modal":"true","aria-label":esEnvio?"Envío gratis":"Bonificación de dinero"},
+      cab(esEnvio?"Envío gratis":"Bonificación de dinero",esEnvio?"Se guarda para la siguiente vez que la clienta tenga que pagar envío.":"Saldo a favor de la clienta. Se aplica completo en su próximo pedido y no vence."),
+      H("label",{class:"mvbn-lab",for:"mvbnCli"},"Clienta"),H("div",{class:"mvbn-cli"},inCli,elegida,sug),
+      esEnvio?null:H("label",{class:"mvbn-lab",for:"mvbnMonto"},"Monto"),esEnvio?null:H("div",{class:"mvbn-pesos"},H("span",null,"$"),inMonto),
+      H("label",{class:"mvbn-lab",for:"mvbnMotivo"},"Motivo ",H("small",null,"(opcional)")),inMot,info,msg,
+      H("div",{class:"mvbn-pie"},H("button",{type:"button",class:"mvpq-b",onclick:cerrar},"Cancelar"),ok)));
+    setTimeout(()=>inCli.focus(),60); }
+
+  function filaBono(b){ const env=b.tipo==="envio"; const apl=b.estado==="aplicado";
+    const quita=async()=>{ if(!confirm("¿Cancelar "+(env?"el envío gratis":"la bonificación de "+dinero(b.monto))+" de "+b.cliente+"? Ya no se aplicará.")) return;
+      try{ await guardaBono(Object.assign({},b,{estado:"cancelado",cancelado:new Date().toISOString(),canceladoPor:yo()})); aviso("Bonificación cancelada"); pinta(); }catch(e){ aviso("No se pudo cancelar (¿hay internet?)",true); } };
+    const abre=()=>{ const F=finales(); const o=B.abiertos.get(b.carritoId)||(F&&F.get(b.carritoId)); if(!o){ aviso("Ese pedido ya no está en la lista",true); return; } cerrar(); try{ if(window.mvTBAbrirPedido) window.mvTBAbrirPedido(o.c); else if(window.mvIrACarrito) window.mvIrACarrito(o.c); }catch(e){} };
+    return H("div",{class:"mvbn-fila","data-id":b.id},
+      H("span",{class:"mvbn-tipo "+(env?"env":"din")},env?"Envío gratis":dinero(apl&&b.montoAplicado?b.montoAplicado:b.monto)),
+      H("div",{class:"mvbn-quien"},H("b",null,b.cliente||"Sin nombre"),H("small",null,[b.motivo,apl?"aplicada "+fechaC(b.aplicado)+(env&&b.montoAplicado?" · "+dinero(b.montoAplicado):""):"dada "+fechaC(b.creado),b.por].filter(Boolean).join(" · "))),
+      apl?H("button",{type:"button",class:"mvbn-acc",onclick:abre},"Ver pedido"):H("button",{type:"button",class:"mvbn-acc quita",disabled:b.estado==="aplicando",onclick:quita},b.estado==="aplicando"?"Aplicando…":"Cancelar")); }
+  function lista(tab){ if(!esAdm()){ aviso("Solo para administradores",true); return; } suscribir(); if(tab) B.tab=tab; const P=pendientes(), A=aplicadas(); const xs=B.tab==="apl"?A:P;
+    const tabB=(k,t,n)=>H("button",{type:"button",class:"mvcb-tab"+(B.tab===k?" on":""),role:"tab","aria-selected":B.tab===k?"true":"false",onclick:()=>lista(k)},t,H("em",null,String(n)));
+    capa(H("div",{class:"mvpq-caja mvcb-caja mvbn-caja mvbn-lista",role:"dialog","aria-modal":"true","aria-label":"Bonificaciones"},
+      cab("Bonificaciones","Saldo a favor y envíos gratis de las clientas. Se aplican solas en su próximo pedido."),
+      H("div",{class:"mvbn-nuevas"},H("button",{type:"button",class:"mvpq-b prim",onclick:()=>nueva("dinero")},"+ Bonificación de dinero"),H("button",{type:"button",class:"mvpq-b",onclick:()=>nueva("envio")},"+ Envío gratis")),
+      H("div",{class:"mvcb-tabs",role:"tablist"},tabB("pend","Pendientes",P.length),tabB("apl","Aplicadas",A.length)),
+      H("div",{class:"mvbn-filas"},!B.listoB?H("div",{class:"mvcb-vacio"},"Cargando…"):xs.length?xs.map(filaBono):H("div",{class:"mvcb-vacio"},B.tab==="apl"?"Todavía no se aplica ninguna bonificación.":"No hay bonificaciones pendientes.")))); }
+
+  /* ---------- botón «Bonificación ▾» junto a «Escanear» en Ventas ---------- */
+  function cerrarMenu(){ if(B.menu){ B.menu.remove(); B.menu=null; document.removeEventListener("mousedown",fuera,true); } }
+  function fuera(e){ if(B.menu&&!B.menu.contains(e.target)&&!(e.target.closest&&e.target.closest("#mvBonoBtn"))) cerrarMenu(); }
+  function abrirMenu(btn){ if(B.menu){ cerrarMenu(); return; } const n=pendientes().length; const r=btn.getBoundingClientRect();
+    const it=(t,s,f)=>H("button",{type:"button",class:"mvbn-mi",role:"menuitem",onclick:()=>{ cerrarMenu(); f(); }},H("b",null,t),H("span",null,s));
+    B.menu=H("div",{class:"mvbn-menu",role:"menu"},
+      it("Bonificación de dinero","Saldo a favor para su próximo pedido",()=>nueva("dinero")),
+      it("Envío gratis","Para la siguiente vez que pague envío",()=>nueva("envio")),
+      it("Ver bonificaciones"+(n?" ("+n+" pendientes)":""),"Pendientes y aplicadas",()=>lista("pend")));
+    document.body.append(B.menu); const w=B.menu.offsetWidth; B.menu.style.left=Math.max(8,Math.min(window.innerWidth-w-8,r.left))+"px"; B.menu.style.top=(r.bottom+6+window.scrollY)+"px";
+    document.addEventListener("mousedown",fuera,true); document.addEventListener("keydown",esc,true); }
+  function ponBoton(){ const host=document.getElementById("ventaHost"); const viejo=document.getElementById("mvBonoBtn"); const n=pendientes().length;
+    if(!host||!esAdm()){ if(viejo) viejo.remove(); return; }
+    const esc2=[...host.querySelectorAll("button")].find(b=>b.id!=="mvBonoBtn"&&/Escanear/.test(b.textContent)&&!b.closest(".vx-tabla"));
+    if(!esc2){ if(viejo&&!host.contains(viejo)) viejo.remove(); return; }
+    let btn=viejo&&host.contains(viejo)?viejo:null;
+    if(!btn){ if(viejo) viejo.remove(); btn=H("button",{type:"button",id:"mvBonoBtn","aria-haspopup":"menu",onclick:()=>abrirMenu(btn)}); btn.className=esc2.className; btn.classList.remove("mvtb-escbtn"); btn.classList.add("mvbn-btn"); /* sin la clase que abre el escáner */ esc2.insertAdjacentElement("afterend",btn); }
+    const t="Bonificación"+(n?" "+n:""); if(btn.dataset.t!==t){ btn.dataset.t=t; btn.replaceChildren(...[H("span",{class:"mvbn-ico","aria-hidden":"true"},"✦"),"Bonificación",n?H("em",{class:"mvbn-n","aria-label":n+" pendientes"},String(n)):null,H("span",{class:"mvbn-fl","aria-hidden":"true"},"▾")].filter(Boolean)); } }
+  function pinta(){ ponBoton(); if(B.capa&&B.capa.querySelector(".mvbn-lista")) lista(); const n=pendientes().length; if(n!==B.nAnt){ B.nAnt=n; for(const f of B.cbs){ try{ f(); }catch(e){} } } }
+
+  let obs=null; function vigila(){ const host=document.getElementById("ventaHost"); if(!host||obs) return; try{ obs=new MutationObserver(()=>ponBoton()); obs.observe(host,{childList:true,subtree:true}); }catch(e){} }
+  setInterval(()=>{ suscribir(); vigila(); ponBoton(); revisar(); },1500);
+
+  window.mvBono={ nueva, lista, abrir:()=>lista("pend"), pendientes:()=>pendientes().length, alCambiar:f=>{ B.cbs.add(f); return ()=>B.cbs.delete(f); }, _estado:B, _revisar:revisar, _cargoEnvio:cargoEnvio };
 })();
 </script>
 </body></html>
