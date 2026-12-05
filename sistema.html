@@ -7306,7 +7306,7 @@ body:has(.mvwl-back) .toast{z-index:96}
   document.addEventListener("click",e=>{ const b=e.target&&e.target.closest&&e.target.closest("nav.tabs [data-view=web]"); if(b) setTimeout(()=>{ try{ setView("web"); }catch(x){} },0); },true);
 })();
 </script>
-<script id="catAssets" type="application/json">null</script><script id="mv-cat-js">/* mvLigero: los recursos del catálogo PDF se bajan aparte, en segundo plano */(function(){var V="7a17d5503c",p=null;function carga(){if(p)return p;p=fetch("cat-recursos.json?v="+V).then(function(r){if(!r.ok)throw new Error("HTTP "+r.status);return r.text()}).then(function(t){if(!t||t.charAt(0)!=="{"||t.length<1000)throw new Error("incompleto");document.getElementById("catAssets").textContent=t;return true}).catch(function(e){p=null;try{console.warn("recursos del catalogo",e)}catch(x){}return false});return p}window.mvCatRecursos=carga;function pronto(){setTimeout(carga,2500)}if(document.readyState==="complete")pronto();else window.addEventListener("load",pronto);/* si alguien pide el catálogo antes de que lleguen, se piden en ese momento */var k=0,t=setInterval(function(){if(typeof window.catAssets==="function"&&!window.catAssets.__mv){var o=window.catAssets;var n=function(){var r=o();if(!r){carga();try{if(typeof toast==="function")toast("Preparando los recursos del catálogo… vuelve a intentar en unos segundos",true)}catch(e){}}return r};n.__mv=true;window.catAssets=n;clearInterval(t)}else if(++k>200)clearInterval(t)},250)})();</script><script id="mv-ver-js">window.__mvVer="20261204l";</script>
+<script id="catAssets" type="application/json">null</script><script id="mv-cat-js">/* mvLigero: los recursos del catálogo PDF se bajan aparte, en segundo plano */(function(){var V="7a17d5503c",p=null;function carga(){if(p)return p;p=fetch("cat-recursos.json?v="+V).then(function(r){if(!r.ok)throw new Error("HTTP "+r.status);return r.text()}).then(function(t){if(!t||t.charAt(0)!=="{"||t.length<1000)throw new Error("incompleto");document.getElementById("catAssets").textContent=t;return true}).catch(function(e){p=null;try{console.warn("recursos del catalogo",e)}catch(x){}return false});return p}window.mvCatRecursos=carga;function pronto(){setTimeout(carga,2500)}if(document.readyState==="complete")pronto();else window.addEventListener("load",pronto);/* si alguien pide el catálogo antes de que lleguen, se piden en ese momento */var k=0,t=setInterval(function(){if(typeof window.catAssets==="function"&&!window.catAssets.__mv){var o=window.catAssets;var n=function(){var r=o();if(!r){carga();try{if(typeof toast==="function")toast("Preparando los recursos del catálogo… vuelve a intentar en unos segundos",true)}catch(e){}}return r};n.__mv=true;window.catAssets=n;clearInterval(t)}else if(++k>200)clearInterval(t)},250)})();</script><script id="mv-ver-js">window.__mvVer="20261204m";</script>
 <script src="jspdf.umd.min.js" defer></script>
 <script src="xlsx.full.min.js" defer></script>
 <style id="mv0711lista">
@@ -13503,6 +13503,33 @@ body.vx-on>.mvux-menu:not(#_n0):not(#_n1):not(#_n2):not(#_n3):not(#_n4):not(#_n5
 /* dedo sostenido: que el iPhone no saque su propio menú ni seleccione texto en tarjetas y fotos */
 .card,.card *,.photo,.photo img,#drawerHost .hero,#drawerHost .hero img,.f2th,.f2th img,.vx-fila,.vx-tr{-webkit-touch-callout:none}
 @media (pointer:coarse){ .card,.photo,#drawerHost .hero,.f2th,.vx-fila{-webkit-user-select:none;user-select:none} }
+
+/* mvDrive · Fotos de Marvea Estudio desde Google Drive (panel en Reservas) */
+.mvdr{background:#fff;border:1px solid #E7DED6;border-radius:18px;margin:0 0 14px;overflow:hidden}
+.mvdr-cabz{width:100%;display:flex;align-items:center;gap:12px;border:0;background:transparent;padding:12px 14px;font:inherit;text-align:left;cursor:pointer;color:#2a1a24}
+.mvdr-ico{width:38px;height:38px;border-radius:12px;background:#F4EFEA;display:grid;place-items:center;font-size:19px;flex:none}
+.mvdr-tit{flex:1;min-width:0;display:flex;flex-direction:column;line-height:1.25}.mvdr-tit b{font-size:15px;color:#5A2748}.mvdr-tit small{font-size:12.5px;color:#7A6872}
+.mvdr-fl{color:#5A2748;font-size:13px}
+.mvdr>*:not(.mvdr-cabz){margin-left:14px;margin-right:14px}
+.mvdr-fila{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-bottom:8px}
+.mvdr-inp{flex:1 1 280px;min-width:0;border:1.5px solid #D9CBD3;border-radius:12px;padding:10px 12px;font:inherit;font-size:15px;background:#fff;color:#2a1a24}
+.mvdr-inp:focus{outline:none;border-color:#5A2748;box-shadow:0 0 0 3px rgba(90,39,72,.12)}
+.mvdr-nota{margin:0 0 10px;font-size:12.5px;color:#7A6872;line-height:1.4}.mvdr-nota.mal{color:#B3261E;font-weight:600}
+.mvdr-err{margin:0 0 10px;background:#FDECEA;color:#8C1D18;border-radius:12px;padding:10px 12px;font-size:13.5px;font-weight:600}
+.mvdr-msg{margin:0 0 10px;font-size:13.5px;color:#5A2748;font-weight:600}
+.mvdr-ok{margin:0 0 10px;background:#E8F3EC;color:#1E5B3A;border-radius:12px;padding:10px 12px;font-size:13.5px;font-weight:700}
+.mvdr-prog{margin-bottom:12px}.mvdr-barra{height:8px;border-radius:99px;background:#EFE6E0;overflow:hidden}.mvdr-barra i{display:block;height:100%;background:#F2653F;border-radius:99px;transition:width .25s}
+.mvdr-prog small{display:block;margin-top:5px;font-size:12px;color:#7A6872;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.mvdr-res{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:10px}
+.mvdr-chip{font-size:12.5px;font-weight:700;background:#F4EFEA;color:#5A2748;border-radius:999px;padding:5px 11px}.mvdr-chip.on{background:#5A2748;color:#fff}.mvdr-chip.mal{background:#FDE9E2;color:#B5401F}
+.mvdr-lista{display:grid;gap:6px;max-height:260px;overflow:auto;margin-bottom:10px;padding-right:4px}
+.mvdr-it{display:grid;gap:1px;border:1px solid #EFE6E0;border-radius:12px;padding:8px 11px}.mvdr-it b{font-size:13.5px;color:#2a1a24}.mvdr-it span{font-size:12px;color:#7A6872;word-break:break-word}.mvdr-it small{font-size:11.5px;color:#B5401F}
+.mvdr-det{margin-bottom:8px;font-size:13px;color:#4a3a44}.mvdr-det summary{cursor:pointer;font-weight:700;color:#5A2748;padding:4px 0}.mvdr-det.mal summary{color:#B3261E}.mvdr-det ul{margin:4px 0 6px 18px;padding:0;max-height:180px;overflow:auto}.mvdr-det li{margin:2px 0;word-break:break-word}
+.mvdr-pie{display:flex;gap:10px;flex-wrap:wrap;align-items:center;justify-content:space-between;margin-bottom:14px}
+.mvdr-auto{display:flex;gap:8px;align-items:center;font-size:13px;color:#4a3a44;cursor:pointer}.mvdr-auto input{width:18px;height:18px;accent-color:#5A2748}
+.mvdr-caja{max-width:460px;width:100%;padding:18px}.mvdr-cab{display:flex;justify-content:space-between;align-items:center;margin-bottom:12px}.mvdr-cab b{font-size:17px;color:#5A2748}
+.mvdr-caja .mvdr-pie{margin:12px 0 0;justify-content:flex-end}
+@media (max-width:640px){.mvdr-fila .btn{flex:1}.mvdr-pie .btn{width:100%}}
 </style>
 <script id="mv-f3-js">
 /* ===== mvF3 (4-dic-2026) · hasta 3 fotos por producto + ajustar la foto (acercar, alejar, mover) antes de guardarla =====
@@ -13735,6 +13762,163 @@ body.vx-on>.mvux-menu:not(#_n0):not(#_n1):not(#_n2):not(#_n3):not(#_n4):not(#_n5
   // al soltar el dedo después de abrir el menú, ese toque no «hace clic» en lo de abajo ni cierra el menú
   ["click","mousedown","mouseup"].forEach(n=>document.addEventListener(n,e=>{ if(Date.now()-tragar<650&&e.isTrusted&&!(e.target instanceof Element&&e.target.closest(".ctxmenu"))){ e.preventDefault(); e.stopPropagation(); e.stopImmediatePropagation(); } },true));
   window.mvGestos={abiertas,cerrar,partes};
+})();
+
+/* ===== mvDrive (4-dic-2026) · Fotos de Marvea Estudio desde Google Drive =====
+   En Registro de productos › Reservas: se pega la liga de la carpeta de la sesión y las fotos se ponen solas
+   en el producto de Reservas que se llama igual (hasta 3 por producto: «Nombre», «Nombre 2», «Nombre 3»). */
+(function(){
+  if(window.mvDrive) return;
+  const API="https://www.googleapis.com/drive/v3/files";
+  const LS="marvea.drive";
+  const D={llave:"",liga:"",auto:false,ocupado:false,plan:null,msg:"",err:"",hechos:{},prog:null,ult:null};
+  const lee=()=>{ try{ return JSON.parse(localStorage.getItem(LS)||"{}"); }catch(e){ return {}; } };
+  const graba=()=>{ try{ localStorage.setItem(LS,JSON.stringify({liga:D.liga,auto:D.auto})); }catch(e){} };
+  const esAdm=()=>{ try{ return typeof esAdmin==="function"?!!esAdmin():true; }catch(e){ return true; } };
+  const H=(t,a,...k)=>{ const e=document.createElement(t); if(a) for(const [n,v] of Object.entries(a)){ if(v==null||v===false) continue; if(n==="class") e.className=v; else if(n.startsWith("on")) e.addEventListener(n.slice(2),v); else e.setAttribute(n,v===true?"":v); } for(const c of k.flat()) if(c!=null&&c!==false) e.append(c.nodeType?c:document.createTextNode(String(c))); return e; };
+  const aviso=(m,mal)=>{ try{ toast(m,!!mal); }catch(e){ console.log(m); } };
+
+  /* ---------- nombres: «Collar Perla Dorada 2.JPG» → producto «collar perla dorada», foto 2 ---------- */
+  const norm=s=>String(s||"").normalize("NFD").replace(/[̀-ͯ]/g,"").toLowerCase().replace(/[^a-z0-9]+/g," ").trim();
+  function parteNombre(archivo){ let b=String(archivo||"").replace(/\.[a-z0-9]{2,5}$/i,"").trim(); let n=0;
+    const m=b.match(/^(.*?)[\s_\-]*(?:\((\d)\)|[\s_\-](\d))$/); // «… (2)», «… 2», «…-2», «…_2»
+    if(m&&m[1].trim()){ const k=Number(m[2]||m[3]); if(k>=1&&k<=9){ n=k; b=m[1]; } }
+    return {clave:norm(b),completo:norm(String(archivo||"").replace(/\.[a-z0-9]{2,5}$/i,"")),n}; }
+  function carpetaDe(liga){ const s=String(liga||"").trim(); let m=s.match(/\/folders\/([A-Za-z0-9_-]{10,})/)||s.match(/[?&]id=([A-Za-z0-9_-]{10,})/); if(m) return m[1]; if(/^[A-Za-z0-9_-]{20,}$/.test(s)) return s; return ""; }
+
+  /* ---------- llave de Google (se guarda en la nube del sistema, no en el código) ---------- */
+  async function cargaLlave(){ try{ const d=await state.db.doc("config/drive").get(); const x=d&&d.exists?d.data():null; D.llave=(x&&x.llave)||""; D.hechos=(x&&x.hechos)||{}; }catch(e){ console.warn("mvDrive",e); } }
+  async function guardaCfg(extra){ const now=new Date().toISOString(); let prev={}; try{ const d=await state.db.doc("config/drive").get(); prev=d&&d.exists?d.data():{}; }catch(e){}
+    await state.db.doc("config/drive").set(Object.assign({},prev,{llave:D.llave,hechos:D.hechos,actualizado:now},extra||{})); }
+  function pedirLlave(){ if(!esAdm()){ aviso("Solo un administrador puede poner la llave de Google",true); return; }
+    const inp=H("input",{type:"password",class:"mvdr-inp",placeholder:"AIza…",autocomplete:"off",autocapitalize:"off",spellcheck:"false",value:D.llave||""});
+    const ver=H("button",{type:"button",class:"mvpq-b",onclick:()=>{ inp.type=inp.type==="password"?"text":"password"; ver.textContent=inp.type==="password"?"Ver":"Ocultar"; }},"Ver");
+    const msg=H("p",{class:"mvdr-nota"},"Pégala tal cual la copiaste de Google Cloud (Credenciales › Clave de API). Se guarda en la nube del sistema para todos tus equipos.");
+    const cerrar=()=>fondo.remove();
+    const ok=H("button",{type:"button",class:"mvpq-b prim",onclick:async()=>{ const v=inp.value.trim(); if(v&&!/^[A-Za-z0-9_-]{30,60}$/.test(v)){ msg.textContent="Eso no parece una llave de Google (son unas 39 letras y números, empieza con AIza). Revisa que no tenga espacios."; msg.classList.add("mal"); return; }
+      ok.disabled=true; D.llave=v; try{ await guardaCfg(); aviso(v?"Llave guardada":"Llave quitada"); cerrar(); pinta(); }catch(e){ console.error(e); msg.textContent="No se pudo guardar (¿hay internet?)"; msg.classList.add("mal"); ok.disabled=false; } }},"Guardar llave");
+    const fondo=H("div",{class:"mvpq-fondo mvdr-fondo",onclick:e=>{ if(e.target===fondo) cerrar(); }},H("div",{class:"mvpq-caja mvdr-caja",role:"dialog","aria-label":"Llave de Google Drive"},
+      H("div",{class:"mvdr-cab"},H("b",null,"Llave de Google Drive"),H("button",{type:"button",class:"mvpq-x","aria-label":"Cerrar",onclick:cerrar},"×")),
+      H("div",{class:"mvdr-fila"},inp,ver),msg,H("div",{class:"mvdr-pie"},H("button",{type:"button",class:"mvpq-b",onclick:cerrar},"Cancelar"),ok)));
+    document.body.append(fondo); setTimeout(()=>inp.focus(),50); }
+
+  /* ---------- Drive ---------- */
+  function errorDrive(st,cuerpo){ const r=(cuerpo&&cuerpo.error&&cuerpo.error.errors&&cuerpo.error.errors[0]&&cuerpo.error.errors[0].reason)||""; const m=(cuerpo&&cuerpo.error&&cuerpo.error.message)||"";
+    if(st===404||r==="notFound") return "Google no encontró esa carpeta. Revisa la liga y que la carpeta esté compartida como «Cualquier persona con el enlace».";
+    if(st===403&&/referer|referrer|ip address|blocked/i.test(m+r)) return "La llave de Google no acepta esta página. En Google Cloud › Credenciales, la llave debe permitir https://www.marveamayoreo.com/* (Páginas web).";
+    if(st===403&&/disabled|not been used|accessNotConfigured/i.test(m+r)) return "La API de Google Drive no está habilitada en el proyecto de la llave.";
+    if(st===400&&/API key not valid|keyInvalid/i.test(m+r)) return "La llave de Google no es válida. Vuelve a pegarla (botón «Llave»).";
+    if(st===403) return "Google no dio permiso para leer la carpeta. Compártela como «Cualquier persona con el enlace · Lector».";
+    if(st===429||/rateLimit|quota/i.test(r)) return "Google pidió esperar un momento (demasiadas consultas). Intenta en un minuto.";
+    return "Google respondió con un error ("+st+"). "+m; }
+  async function pide(url){ let r; try{ r=await fetch(url,{cache:"no-store"}); }catch(e){ throw new Error("No se pudo conectar con Google (¿hay internet?)"); }
+    if(!r.ok){ let j=null; try{ j=await r.json(); }catch(e){} throw new Error(errorDrive(r.status,j)); } return r; }
+  async function listar(carpeta){ const out=[]; let tok="";
+    for(let i=0;i<20;i++){ const q=encodeURIComponent("'"+carpeta+"' in parents and trashed=false");
+      const u=API+"?q="+q+"&fields="+encodeURIComponent("nextPageToken,files(id,name,mimeType,size,modifiedTime)")+"&pageSize=1000&orderBy=name&supportsAllDrives=true&includeItemsFromAllDrives=true"+(tok?"&pageToken="+encodeURIComponent(tok):"")+"&key="+encodeURIComponent(D.llave);
+      const j=await (await pide(u)).json(); for(const f of j.files||[]) out.push(f); tok=j.nextPageToken||""; if(!tok) break; }
+    return out; }
+  async function baja(id){ const r=await pide(API+"/"+encodeURIComponent(id)+"?alt=media&supportsAllDrives=true&key="+encodeURIComponent(D.llave)); const b=await r.blob(); if(!b||!b.size) throw new Error("La foto llegó vacía"); return b; }
+
+  /* ---------- plan: qué foto va a qué producto ---------- */
+  function armaPlan(archivos,soloSinFoto){ const fotos=archivos.filter(f=>/^image\//.test(f.mimeType||"")&&!/heic|heif|tiff|raw|x-/.test(f.mimeType||"")||/\.(jpe?g|png|webp)$/i.test(f.name||""));
+    const noFoto=archivos.filter(f=>!fotos.includes(f)&&f.mimeType!=="application/vnd.google-apps.folder"); const carpetas=archivos.filter(f=>f.mimeType==="application/vnd.google-apps.folder");
+    const idx=new Map(), dup=new Set(); for(const p of state.reservas.values()){ for(const k of new Set([norm(p.nombre),norm(p.codigo)])){ if(!k) continue; if(idx.has(k)&&idx.get(k).codigo!==p.codigo) dup.add(k); else idx.set(k,p); } }
+    const porProd=new Map(), sin=[], repetidos=[];
+    for(const f of fotos){ const a=parteNombre(f.name); let p=null, n=a.n;
+      if(idx.has(a.completo)&&!dup.has(a.completo)){ p=idx.get(a.completo); n=0; } // el nombre del producto termina en número («Collar 2»)
+      else if(idx.has(a.clave)&&!dup.has(a.clave)) p=idx.get(a.clave);
+      if(!p){ (dup.has(a.clave)||dup.has(a.completo)?repetidos:sin).push(f); continue; }
+      if(!porProd.has(p.codigo)) porProd.set(p.codigo,{p,fs:[]}); porProd.get(p.codigo).fs.push({f,n}); }
+    const filas=[]; for(const {p,fs} of porProd.values()){ fs.sort((a,b)=>(a.n||1)-(b.n||1)||String(a.f.name).localeCompare(String(b.f.name),"es",{numeric:true}));
+      const tiene=[p.fotoId,p.fotoId2,p.fotoId3].filter(Boolean).length; const ya=fs.filter(x=>D.hechos[x.f.id]===p.codigo+"|"+(x.f.modifiedTime||""));
+      const nuevos=fs.filter(x=>!ya.includes(x)); let usar=[], motivo="";
+      if(!nuevos.length) motivo="ya cargadas";
+      else if(soloSinFoto&&tiene>0&&!ya.length) motivo="ya tiene foto";
+      else { const libres=soloSinFoto?Math.max(0,3-tiene):3; usar=nuevos.slice(0,libres); if(!usar.length) motivo="ya tiene 3 fotos"; }
+      filas.push({p,fs,usar,motivo,tiene,sobran:Math.max(0,nuevos.length-usar.length)}); }
+    filas.sort((a,b)=>(b.usar.length?1:0)-(a.usar.length?1:0)||a.p.nombre.localeCompare(b.p.nombre,"es"));
+    const conFoto=new Set(porProd.keys()); const faltan=[...state.reservas.values()].filter(p=>!p.fotoId&&!conFoto.has(p.codigo));
+    return {filas,sin,repetidos,noFoto,carpetas,faltan,total:filas.reduce((s,r)=>s+r.usar.length,0),fotos:fotos.length}; }
+
+  /* ---------- cargar: bajar de Drive → subir a la nube del sistema → ponerla en el producto ---------- */
+  async function aplica(plan,reemplazar){ const filas=plan.filas.filter(r=>r.usar.length); const total=filas.reduce((s,r)=>s+r.usar.length,0); let hechas=0, prods=0; const fallas=[];
+    D.prog={hechas:0,total,txt:""}; pinta();
+    for(const r of filas){ const cod=r.p.codigo; const nuevos=[];
+      for(const x of r.usar){ D.prog.txt=r.p.nombre+" · "+x.f.name; pinta();
+        try{ const b=await baja(x.f.id); const arch=new File([b],x.f.name||"foto.jpg",{type:b.type||x.f.mimeType||"image/jpeg"}); const chica=await compressImage(arch,1800);
+          if(!state.assets) throw new Error("Tu usuario no puede subir fotos"); const up=await state.assets.upload(chica,{type:"image/jpeg"}); nuevos.push({id:up.id,f:x.f}); hechas++; D.prog.hechas=hechas; pinta(); }
+        catch(e){ console.warn("mvDrive",x.f.name,e); fallas.push(x.f.name+": "+(e&&e.message||e)); } }
+      if(!nuevos.length) continue;
+      try{ // se relee el producto justo antes de guardar: no se pisa nada que haya cambiado mientras tanto
+        let cr=null; try{ const d=await state.db.doc("reservas/"+cod).get(); cr=d&&d.exists?d.data():null; }catch(e){} if(!cr&&window.mvRPCrudo) cr=window.mvRPCrudo(cod);
+        if(!cr){ fallas.push(r.p.nombre+": ya no está en Reservas"); continue; }
+        const viejos=reemplazar?[]:[cr.fotoId,cr.fotoId2,cr.fotoId3].filter(Boolean); const ids=[...viejos,...nuevos.map(n=>n.id)].slice(0,3);
+        const data=Object.assign({},cr,{codigo:cod,fotoId:ids[0]||null,actualizado:new Date().toISOString()}); if(ids[1]) data.fotoId2=ids[1]; else delete data.fotoId2; if(ids[2]) data.fotoId3=ids[2]; else delete data.fotoId3;
+        await state.db.doc("reservas/"+cod).set(data); const loc=state.reservas.get(cod); if(loc){ loc.fotoId=data.fotoId; loc.fotoId2=data.fotoId2; loc.fotoId3=data.fotoId3; }
+        for(const n of nuevos) D.hechos[n.f.id]=cod+"|"+(n.f.modifiedTime||""); prods++;
+      }catch(e){ console.error(e); fallas.push(r.p.nombre+": no se pudo guardar"); } }
+    const ks=Object.keys(D.hechos); if(ks.length>3000) for(const k of ks.slice(0,ks.length-3000)) delete D.hechos[k];
+    try{ await guardaCfg({ultima:{liga:D.liga,fecha:new Date().toISOString(),fotos:hechas,productos:prods}}); }catch(e){ console.warn(e); }
+    D.prog=null; return {hechas,prods,fallas,total}; }
+
+  async function revisar(silencio){ if(D.ocupado) return; D.err=""; D.msg="";
+    const carpeta=carpetaDe(D.liga); if(!D.llave){ D.err="Falta la llave de Google. Toca «Llave» y pégala (solo una vez)."; pinta(); return; }
+    if(!carpeta){ D.err="Esa liga no es de una carpeta de Google Drive. Debe verse así: drive.google.com/drive/folders/…"; pinta(); return; }
+    D.ocupado=true; if(!silencio){ D.plan=null; D.msg="Leyendo la carpeta…"; } pinta();
+    try{ const arch=await listar(carpeta); const plan=armaPlan(arch,true); D.ult=new Date();
+      if(silencio){ if(plan.total>0){ const r=await aplica(plan,false); if(r.hechas) aviso("Drive: "+r.hechas+(r.hechas===1?" foto nueva puesta":" fotos nuevas puestas")+" en "+r.prods+(r.prods===1?" producto":" productos")); D.plan=armaPlan(arch,true); D.res=r; } else if(D.plan) D.plan=plan; }
+      else { D.plan=plan; D.res=null; D.msg=""; } }
+    catch(e){ D.err=e.message||String(e); if(silencio){ D.auto=false; graba(); } }
+    finally{ D.ocupado=false; D.msg=""; pinta(); } }
+  async function cargar(){ if(D.ocupado||!D.plan||!D.plan.total) return; D.ocupado=true; D.err=""; pinta();
+    try{ const r=await aplica(D.plan,false); D.res=r; aviso(r.hechas?("Listo: "+r.hechas+(r.hechas===1?" foto":" fotos")+" en "+r.prods+(r.prods===1?" producto":" productos")):"No se cargó ninguna foto",!r.hechas);
+      try{ const arch=await listar(carpetaDe(D.liga)); D.plan=armaPlan(arch,true); }catch(e){} }
+    catch(e){ console.error(e); D.err=e.message||String(e); }
+    finally{ D.ocupado=false; D.prog=null; pinta(); } }
+
+  /* ---------- panel en Reservas ---------- */
+  let abierto=false;
+  function pinta(){ const res=document.getElementById("mvRPRes"); let host=document.getElementById("mvDrive");
+    if(!res||!esAdm()){ if(host) host.remove(); return; }
+    if(!host){ host=H("section",{id:"mvDrive",class:"mvdr"}); res.parentNode.insertBefore(host,res); }
+    const foco=document.activeElement&&document.activeElement.id==="mvdrLiga"; const pos=foco?document.activeElement.selectionStart:0;
+    const liga=H("input",{id:"mvdrLiga",type:"url",class:"mvdr-inp",placeholder:"Pega aquí la liga de la carpeta de Drive de esta sesión",value:D.liga,autocomplete:"off",autocapitalize:"off",spellcheck:"false",disabled:D.ocupado});
+    liga.addEventListener("input",()=>{ D.liga=liga.value.trim(); D.plan=null; D.res=null; D.err=""; graba(); pinta(); });
+    liga.addEventListener("keydown",e=>{ if(e.key==="Enter"){ e.preventDefault(); revisar(false); } });
+    liga.addEventListener("paste",()=>setTimeout(()=>{ D.liga=liga.value.trim(); graba(); if(carpetaDe(D.liga)&&D.llave) revisar(false); },30));
+    const cab=H("button",{type:"button",class:"mvdr-cabz","aria-expanded":String(abierto),onclick:()=>{ abierto=!abierto; pinta(); }},H("span",{class:"mvdr-ico"},"📸"),H("span",{class:"mvdr-tit"},H("b",null,"Fotos de Marvea Estudio"),H("small",null,D.llave?(D.auto&&carpetaDe(D.liga)?"Revisando la carpeta cada minuto":"Pega la liga de Drive de la sesión y las fotos se ponen solas"):"Falta poner la llave de Google (una sola vez)")),H("span",{class:"mvdr-fl"},abierto?"▴":"▾"));
+    const k=[cab];
+    if(abierto){
+      k.push(H("div",{class:"mvdr-fila"},liga,H("button",{type:"button",class:"btn primary",disabled:D.ocupado||!D.liga,onclick:()=>revisar(false)},D.ocupado&&!D.prog?"Leyendo…":"Revisar carpeta"),H("button",{type:"button",class:"btn",title:"Llave de Google Drive",onclick:pedirLlave},D.llave?"Llave ✓":"Llave")));
+      k.push(H("p",{class:"mvdr-nota"},"La carpeta debe estar compartida como «Cualquier persona con el enlace». Cada foto se pone en el producto de Reservas que se llama igual que el archivo; para más de una foto usa «Nombre 2» y «Nombre 3»."));
+      if(D.err) k.push(H("p",{class:"mvdr-err",role:"alert"},D.err));
+      if(D.msg) k.push(H("p",{class:"mvdr-msg"},D.msg));
+      if(D.prog) k.push(H("div",{class:"mvdr-prog"},H("div",{class:"mvdr-barra"},H("i",{style:"width:"+Math.round(100*D.prog.hechas/Math.max(1,D.prog.total))+"%"})),H("small",null,"Cargando "+D.prog.hechas+" de "+D.prog.total+" · "+(D.prog.txt||""))));
+      if(D.res&&!D.prog){ k.push(H("p",{class:"mvdr-ok"},"Se cargaron "+D.res.hechas+" de "+D.res.total+(D.res.total===1?" foto":" fotos")+" en "+D.res.prods+(D.res.prods===1?" producto.":" productos.")));
+        if(D.res.fallas.length) k.push(H("details",{class:"mvdr-det mal",open:true},H("summary",null,D.res.fallas.length+" no se pudieron cargar"),H("ul",null,D.res.fallas.slice(0,40).map(t=>H("li",null,t))))); }
+      const P=D.plan;
+      if(P&&!D.prog){ const listos=P.filas.filter(r=>r.usar.length), otros=P.filas.filter(r=>!r.usar.length);
+        k.push(H("div",{class:"mvdr-res"},H("span",{class:"mvdr-chip on"},P.total+(P.total===1?" foto lista":" fotos listas")+" para "+listos.length+(listos.length===1?" producto":" productos")),P.sin.length?H("span",{class:"mvdr-chip mal"},P.sin.length+" sin producto con ese nombre"):null,otros.length?H("span",{class:"mvdr-chip"},otros.length+" ya atendidos"):null,P.faltan.length?H("span",{class:"mvdr-chip"},P.faltan.length+" productos de Reservas siguen sin foto"):null));
+        if(!P.fotos) k.push(H("p",{class:"mvdr-msg"},P.carpetas.length?"En esa carpeta no hay fotos sueltas, solo "+P.carpetas.length+" subcarpeta(s). Pega la liga de la carpeta donde están las fotos.":"Esa carpeta no tiene fotos (JPG o PNG)."));
+        if(listos.length) k.push(H("div",{class:"mvdr-lista"},listos.slice(0,60).map(r=>H("div",{class:"mvdr-it"},H("b",null,r.p.nombre),H("span",null,r.usar.map(x=>x.f.name).join(" · ")),r.sobran?H("small",null,"+"+r.sobran+" que no caben (máximo 3)"):null)),listos.length>60?H("small",null,"… y "+(listos.length-60)+" más"):null));
+        if(P.sin.length) k.push(H("details",{class:"mvdr-det"},H("summary",null,"Fotos que no encontraron producto ("+P.sin.length+")"),H("p",{class:"mvdr-nota"},"El nombre del archivo debe ser igual al nombre del producto en Reservas (o su código)."),H("ul",null,P.sin.slice(0,80).map(f=>H("li",null,f.name)))));
+        if(P.repetidos.length) k.push(H("details",{class:"mvdr-det mal"},H("summary",null,"Nombre repetido en Reservas ("+P.repetidos.length+")"),H("p",{class:"mvdr-nota"},"Hay dos productos con ese mismo nombre; nombra el archivo con el código (ej. COL-00123)."),H("ul",null,P.repetidos.slice(0,40).map(f=>H("li",null,f.name)))));
+        if(otros.length) k.push(H("details",{class:"mvdr-det"},H("summary",null,"Ya atendidos ("+otros.length+")"),H("ul",null,otros.slice(0,80).map(r=>H("li",null,r.p.nombre+" — "+r.motivo)))));
+        if(P.noFoto.length) k.push(H("details",{class:"mvdr-det"},H("summary",null,"Archivos que no son JPG o PNG ("+P.noFoto.length+")"),H("ul",null,P.noFoto.slice(0,40).map(f=>H("li",null,f.name)))));
+        k.push(H("div",{class:"mvdr-pie"},H("label",{class:"mvdr-auto"},(()=>{ const c=H("input",{type:"checkbox"}); c.checked=!!D.auto; c.addEventListener("change",()=>{ D.auto=c.checked; graba(); pinta(); }); return c; })(),H("span",null,"Seguir revisando cada minuto y poner las fotos nuevas solas")),
+          H("button",{type:"button",class:"btn primary",disabled:D.ocupado||!P.total,onclick:cargar},P.total?"Cargar "+P.total+(P.total===1?" foto":" fotos"):"Nada nuevo por cargar"))); }
+    }
+    host.replaceChildren(...k); if(foco){ const i=document.getElementById("mvdrLiga"); if(i){ i.focus(); try{ i.setSelectionRange(pos,pos); }catch(e){} } }
+  }
+  /* arranque: el panel aparece cuando se abre Reservas; con «seguir revisando», cada minuto mientras esa pantalla esté abierta */
+  let listo=false, tic=0;
+  setInterval(async()=>{ try{ if(typeof state==="undefined"||!state.db||!state.reservas) return; const res=document.getElementById("mvRPRes"); const visible=!!res&&res.offsetParent!==null;
+      if(!listo&&visible){ listo=true; const g=lee(); D.liga=g.liga||""; D.auto=!!g.auto; await cargaLlave(); abierto=!D.llave||!!D.liga; pinta(); return; }
+      if(!listo) return; if(visible&&!document.getElementById("mvDrive")) pinta(); if(!visible) return;
+      tic++; if(D.auto&&D.llave&&carpetaDe(D.liga)&&!D.ocupado&&tic%60===0&&!document.hidden) revisar(true);
+    }catch(e){ console.warn("mvDrive",e); } },1000);
+  window.mvDrive={D,norm,parteNombre,carpetaDe,armaPlan,revisar,cargar,pinta,pedirLlave};
 })();
 </script>
 </body></html>
