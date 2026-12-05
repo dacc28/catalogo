@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-05T05:55:03.093Z",
+ "actualizado": "2026-12-05T08:05:07.941Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -1104,18 +1104,6 @@
    "disponible": true
   },
   {
-   "codigo": "ARE-00136",
-   "nombre": "Arete Tou Dorado",
-   "categoria": "ARE",
-   "material": "Acero Inoxidable",
-   "precio": 40,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/4db7997fca77a3e1739ff373cca23482.jpg",
-   "creado": "2026-11-27T22:33:49.297Z",
-   "disponible": true
-  },
-  {
    "codigo": "ARE-00137",
    "nombre": "Aretes Triangulo Lila",
    "categoria": "ARE",
@@ -1586,18 +1574,6 @@
    "notas": "",
    "foto": "fotos/8cdfcd265e808a582cfa2b422c59cc15.jpg",
    "creado": "2026-11-20T03:13:41.340Z",
-   "disponible": true
-  },
-  {
-   "codigo": "CAD-00028",
-   "nombre": "Arete Tou Plateado",
-   "categoria": "ARE",
-   "material": "Acero Inoxidable",
-   "precio": 50,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/f9d2900ccd389d6dc1302621700e98e8.jpg",
-   "creado": "2026-11-27T22:34:47.277Z",
    "disponible": true
   },
   {
