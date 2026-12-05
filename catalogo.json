@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-05T21:10:02.943Z",
+ "actualizado": "2026-12-05T23:15:03.779Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -59,6 +59,18 @@
    "notas": "",
    "foto": "fotos/ff05cb89eee4acd1aa3cada802bbf177.jpg",
    "creado": "2026-10-19T01:28:52.775Z",
+   "disponible": true
+  },
+  {
+   "codigo": "ANI-00008",
+   "nombre": "Anillo Triple Dupe Talla 8",
+   "categoria": "ANI",
+   "material": "Acero Inoxidable",
+   "precio": 45,
+   "etiqueta": "Dupe Alert",
+   "notas": "",
+   "foto": "fotos/701ddae51aea00707ae22fae9814a8a4.jpg",
+   "creado": "2026-10-20T17:15:43.616Z",
    "disponible": true
   },
   {
