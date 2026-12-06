@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-06T21:05:03.076Z",
+ "actualizado": "2026-12-06T21:20:04.229Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -455,7 +455,7 @@
    "categoria": "ARE",
    "material": "Acero Inoxidable",
    "precio": 35,
-   "etiqueta": "En Tendencia",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/5fd8dbbbc4f34a1ef0209b8ca511ae76.jpg",
    "creado": "2026-10-19T02:09:50.151Z",
@@ -522,6 +522,18 @@
    "disponible": true
   },
   {
+   "codigo": "ARE-00031",
+   "nombre": "Aretes Xuping  Elegante Negro",
+   "categoria": "ARE",
+   "material": "Acero Inoxidable",
+   "precio": 25,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/29d8cbc772da1facb51475fced7c262e.jpg",
+   "creado": "2026-10-20T23:12:55.345Z",
+   "disponible": true
+  },
+  {
    "codigo": "ARE-00036",
    "nombre": "Aretes Xuping  Colgante Aqua",
    "categoria": "ARE",
@@ -575,7 +587,7 @@
    "categoria": "ARE",
    "material": "Acero Inoxidable",
    "precio": 25,
-   "etiqueta": "Últimas piezas",
+   "etiqueta": "",
    "notas": "",
    "foto": "fotos/69ef185dce151cb9e3596ac3a7b4c7a3.jpg",
    "creado": "2026-10-20T23:34:37.725Z",
@@ -666,6 +678,18 @@
    "disponible": true
   },
   {
+   "codigo": "ARE-00074",
+   "nombre": "Arracadas Con Zirconia",
+   "categoria": "ARE",
+   "material": "Acero Inoxidable",
+   "precio": 35,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/a27f24ebc077f44e7ee24db996fd91b0.jpg",
+   "creado": "2026-11-07T21:07:16.006Z",
+   "disponible": true
+  },
+  {
    "codigo": "ARE-00077",
    "nombre": "Arracadas Craqueleadas",
    "categoria": "ARE",
@@ -707,7 +731,7 @@
    "categoria": "ARE",
    "material": "cero",
    "precio": 35,
-   "etiqueta": "Últimas piezas",
+   "etiqueta": "",
    "notas": "",
    "foto": "fotos/10471cdc49b5e2380b46b3706fe7be98.jpg",
    "creado": "2026-11-07T21:13:21.343Z",
@@ -1215,6 +1239,18 @@
    "disponible": true
   },
   {
+   "codigo": "ARE-00150",
+   "nombre": "Aretes largos V",
+   "categoria": "ARE",
+   "material": "Acero Inoxidable",
+   "precio": 35,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/a73515ff68709726849436a8df6072e8.jpg",
+   "creado": "2026-12-02T00:07:52.748Z",
+   "disponible": true
+  },
+  {
    "codigo": "ARE-00151",
    "nombre": "Aretes fiesta Espacial",
    "categoria": "ARE",
@@ -1261,6 +1297,18 @@
    "notas": "",
    "foto": "fotos/210569a9662871b6f9a511fe5ce5c36c.jpg",
    "creado": "2026-12-02T00:14:12.460Z",
+   "disponible": true
+  },
+  {
+   "codigo": "ARE-00156",
+   "nombre": "Aretes Fiesta Brillos",
+   "categoria": "ARE",
+   "material": "Oro Laminado",
+   "precio": 35,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/0ba0be660361198ecdd0f659550c4314.jpg",
+   "creado": "2026-12-02T00:15:00.476Z",
    "disponible": true
   },
   {
@@ -1321,6 +1369,18 @@
    "notas": "",
    "foto": "fotos/b0304ccda011c2bc631dd8fadf0ddc05.jpg",
    "creado": "2026-12-02T00:21:17.657Z",
+   "disponible": true
+  },
+  {
+   "codigo": "ARE-00164",
+   "nombre": "Trio Arracadas Brillantes",
+   "categoria": "ARE",
+   "material": "Oro Laminado",
+   "precio": 35,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/005195765d8c0c6d5bad4673fb34e717.jpg",
+   "creado": "2026-12-02T00:22:51.630Z",
    "disponible": true
   },
   {
@@ -1574,19 +1634,6 @@
    "notas": "",
    "foto": "fotos/8cdfcd265e808a582cfa2b422c59cc15.jpg",
    "creado": "2026-11-20T03:13:41.340Z",
-   "disponible": true
-  },
-  {
-   "codigo": "CAD-00027",
-   "nombre": "Cadena Panza de Vibora",
-   "categoria": "CAD",
-   "material": "",
-   "precio": 45,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/bf4a7a961f2726819c5557cbc17cf367.jpg",
-   "foto2": "fotos/444ed7921c296b6b8180ee78417b6933.jpg",
-   "creado": "2026-11-21T21:34:54.379Z",
    "disponible": true
   },
   {
@@ -2063,6 +2110,18 @@
    "notas": "",
    "foto": "fotos/eb0ab25a619981eadaf6536ede0c54ab.jpg",
    "creado": "2026-11-21T20:07:26.204Z",
+   "disponible": true
+  },
+  {
+   "codigo": "DIJ-00029",
+   "nombre": "Dije Brillante",
+   "categoria": "DIJ",
+   "material": "Oro Laminado",
+   "precio": 35,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/eadf6d88c418d5753ba0fe4f798d365d.jpg",
+   "creado": "2026-12-01T22:20:03.706Z",
    "disponible": true
   },
   {
