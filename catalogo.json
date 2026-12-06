@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-06T16:50:03.852Z",
+ "actualizado": "2026-12-06T17:15:04.826Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -1140,6 +1140,18 @@
    "disponible": true
   },
   {
+   "codigo": "ARE-00136",
+   "nombre": "Arete Tou Dorado",
+   "categoria": "ARE",
+   "material": "Acero Inoxidable",
+   "precio": 40,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/4db7997fca77a3e1739ff373cca23482.jpg",
+   "creado": "2026-11-27T22:33:49.297Z",
+   "disponible": true
+  },
+  {
    "codigo": "ARE-00137",
    "nombre": "Aretes Triangulo Lila",
    "categoria": "ARE",
@@ -1200,6 +1212,18 @@
    "notas": "",
    "foto": "fotos/64b3bc5f80d5b8d6017d102dcdce589c.jpg",
    "creado": "2026-11-28T22:17:10.723Z",
+   "disponible": true
+  },
+  {
+   "codigo": "ARE-00147",
+   "nombre": "Aretes Gota Colores",
+   "categoria": "ARE",
+   "material": "Acero Inoxidable",
+   "precio": 35,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/4636df1d2da587b9f9fb9343364c34b7.jpg",
+   "creado": "2026-11-28T22:21:07.059Z",
    "disponible": true
   },
   {
@@ -1357,6 +1381,18 @@
    "notas": "",
    "foto": "fotos/005195765d8c0c6d5bad4673fb34e717.jpg",
    "creado": "2026-12-02T00:22:51.630Z",
+   "disponible": true
+  },
+  {
+   "codigo": "ARE-00165",
+   "nombre": "Aretes C plata",
+   "categoria": "ARE",
+   "material": "Acero Inoxidable",
+   "precio": 35,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/9c581c6cfcd0179e1bdaf98edea63e81.jpg",
+   "creado": "2026-12-02T00:23:23.793Z",
    "disponible": true
   },
   {
@@ -1679,7 +1715,7 @@
    "categoria": "CAD",
    "material": "Acero Inoxidable",
    "precio": 30,
-   "etiqueta": "Últimas piezas",
+   "etiqueta": "",
    "notas": "",
    "foto": "fotos/67ede3a771efdca5ba0b186e65553427.jpg",
    "creado": "2026-10-19T02:25:46.170Z",
@@ -1889,7 +1925,7 @@
    "categoria": "COL",
    "material": "Acero Inoxidable",
    "precio": 55,
-   "etiqueta": "Últimas piezas",
+   "etiqueta": "Dupe Alert",
    "notas": "",
    "foto": "fotos/43fed7c5a4fae633b16219b479b412ee.jpg",
    "foto2": "fotos/e71c48e42a1961628f5fd9ab4aa5d615.jpg",
