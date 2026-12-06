@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-06T04:20:04.826Z",
+ "actualizado": "2026-12-06T04:35:04.111Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -201,7 +201,7 @@
    "categoria": "ANI",
    "material": "Oro Laminado",
    "precio": 35,
-   "etiqueta": "Últimas piezas",
+   "etiqueta": "",
    "notas": "",
    "foto": "fotos/ae983ea86b16bddcfa06284edeba6799.jpg",
    "creado": "2026-11-27T20:57:32.726Z",
@@ -289,6 +289,18 @@
    "notas": "",
    "foto": "fotos/cd08be813b6ccca01251a88f892ec2aa.jpg",
    "creado": "2026-11-27T21:11:36.727Z",
+   "disponible": true
+  },
+  {
+   "codigo": "ANI-00073",
+   "nombre": "Churumbela Completa Dorada Ajustable",
+   "categoria": "ANI",
+   "material": "Oro Laminado",
+   "precio": 35,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/f402e2c9bc25abcd218346c13792b9fd.jpg",
+   "creado": "2026-11-27T21:12:18.637Z",
    "disponible": true
   },
   {
@@ -719,7 +731,7 @@
    "categoria": "ARE",
    "material": "cero",
    "precio": 35,
-   "etiqueta": "Últimas piezas",
+   "etiqueta": "",
    "notas": "",
    "foto": "fotos/10471cdc49b5e2380b46b3706fe7be98.jpg",
    "creado": "2026-11-07T21:13:21.343Z",
@@ -1128,6 +1140,18 @@
    "disponible": true
   },
   {
+   "codigo": "ARE-00136",
+   "nombre": "Arete Tou Dorado",
+   "categoria": "ARE",
+   "material": "Acero Inoxidable",
+   "precio": 40,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/4db7997fca77a3e1739ff373cca23482.jpg",
+   "creado": "2026-11-27T22:33:49.297Z",
+   "disponible": true
+  },
+  {
    "codigo": "ARE-00137",
    "nombre": "Aretes Triangulo Lila",
    "categoria": "ARE",
@@ -1360,6 +1384,18 @@
    "disponible": true
   },
   {
+   "codigo": "ARE-00165",
+   "nombre": "Aretes C plata",
+   "categoria": "ARE",
+   "material": "Acero Inoxidable",
+   "precio": 35,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/9c581c6cfcd0179e1bdaf98edea63e81.jpg",
+   "creado": "2026-12-02T00:23:23.793Z",
+   "disponible": true
+  },
+  {
    "codigo": "ARE-00166",
    "nombre": "Paquete 6 Violadores Chanel",
    "categoria": "ARE",
@@ -1481,6 +1517,18 @@
    "disponible": true
   },
   {
+   "codigo": "CAD-00014",
+   "nombre": "Cadena Bibiana Larga 60cm",
+   "categoria": "CAD",
+   "material": "Oro Laminado",
+   "precio": 45,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/8372c67ecd569a63ce367a8462df1bce.jpg",
+   "creado": "2026-11-07T20:26:02.349Z",
+   "disponible": true
+  },
+  {
    "codigo": "CAD-00015",
    "nombre": "Cadena Diseño 45cm",
    "categoria": "CAD",
@@ -1599,6 +1647,18 @@
    "foto": "fotos/bf4a7a961f2726819c5557cbc17cf367.jpg",
    "foto2": "fotos/444ed7921c296b6b8180ee78417b6933.jpg",
    "creado": "2026-11-21T21:34:54.379Z",
+   "disponible": true
+  },
+  {
+   "codigo": "CAD-00028",
+   "nombre": "Arete Tou Plateado",
+   "categoria": "ARE",
+   "material": "Acero Inoxidable",
+   "precio": 50,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/f9d2900ccd389d6dc1302621700e98e8.jpg",
+   "creado": "2026-11-27T22:34:47.277Z",
    "disponible": true
   },
   {
@@ -1792,6 +1852,19 @@
    "foto": "fotos/9266570cb7adc6acb79db88ce7a36161.jpg",
    "foto2": "fotos/48b381be07ef93e5e4f08aaa44cd109e.jpg",
    "creado": "2026-11-21T21:37:41.034Z",
+   "disponible": true
+  },
+  {
+   "codigo": "COL-00067",
+   "nombre": "Collar Tiff",
+   "categoria": "COL",
+   "material": "Oro Laminado",
+   "precio": 40,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/e42dbc82097e90040b6e626fd16adf68.jpg",
+   "foto2": "fotos/36d8331ff31d39d24df7fb2c692ab3e8.jpg",
+   "creado": "2026-11-21T21:39:13.777Z",
    "disponible": true
   },
   {
@@ -2407,7 +2480,7 @@
    "categoria": "PUL",
    "material": "Oro Laminado",
    "precio": 100,
-   "etiqueta": "Últimas piezas",
+   "etiqueta": "En Tendencia",
    "notas": "",
    "foto": "fotos/163887e8877875adbbde9ef557d323cf.jpg",
    "creado": "2026-11-17T20:01:06.620Z",
@@ -2483,6 +2556,30 @@
    "notas": "",
    "foto": "fotos/4b78f88b80e55a64f07447f4be519abb.jpg",
    "creado": "2026-11-17T20:20:22.564Z",
+   "disponible": true
+  },
+  {
+   "codigo": "PUL-00057",
+   "nombre": "Brazalete Cartier con Rayas y Brillo",
+   "categoria": "PUL",
+   "material": "Acero Inoxidable",
+   "precio": 50,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/3292f4e86620647a30767a4e5215b025.jpg",
+   "creado": "2026-11-17T23:47:17.305Z",
+   "disponible": true
+  },
+  {
+   "codigo": "PUL-00058",
+   "nombre": "Brazalete Cartier con Rayas y Brillo Plateado",
+   "categoria": "PUL",
+   "material": "Acero Inoxidable",
+   "precio": 50,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/a1d0ed08814058e0051c5d6bc8ef9f73.jpg",
+   "creado": "2026-11-17T23:54:00.408Z",
    "disponible": true
   },
   {
