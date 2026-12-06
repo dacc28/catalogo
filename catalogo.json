@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-06T06:35:03.889Z",
+ "actualizado": "2026-12-06T13:45:03.029Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -678,18 +678,6 @@
    "disponible": true
   },
   {
-   "codigo": "ARE-00074",
-   "nombre": "Arracadas Con Zirconia",
-   "categoria": "ARE",
-   "material": "Acero Inoxidable",
-   "precio": 35,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/a27f24ebc077f44e7ee24db996fd91b0.jpg",
-   "creado": "2026-11-07T21:07:16.006Z",
-   "disponible": true
-  },
-  {
    "codigo": "ARE-00077",
    "nombre": "Arracadas Craqueleadas",
    "categoria": "ARE",
@@ -903,18 +891,6 @@
    "notas": "",
    "foto": "fotos/d872c201e14c5d3e1d58524aa80cdf5e.jpg",
    "creado": "2026-11-17T20:21:41.345Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ARE-00100",
-   "nombre": "Huggies Corazones",
-   "categoria": "ARE",
-   "material": "Chapa de oRO",
-   "precio": 40,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/242d0a2ba8b21b81161c3465978a2c9d.jpg",
-   "creado": "2026-11-17T20:23:48.666Z",
    "disponible": true
   },
   {
