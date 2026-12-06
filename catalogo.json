@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-06T01:20:03.802Z",
+ "actualizado": "2026-12-06T01:35:03.481Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -83,18 +83,6 @@
    "notas": "",
    "foto": "fotos/0cea7a46c4415de7defb1685bc8f6a51.jpg",
    "creado": "2026-11-17T23:29:26.247Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ANI-00035",
-   "nombre": "Anillo Cartie plata con flor Talla7",
-   "categoria": "ANI",
-   "material": "Acero Inoxidable",
-   "precio": 35,
-   "etiqueta": "Dupe Alert",
-   "notas": "",
-   "foto": "fotos/054c849f89290f08ab19afcad22ddc0b.jpg",
-   "creado": "2026-11-17T23:30:17.572Z",
    "disponible": true
   },
   {
@@ -923,7 +911,7 @@
    "categoria": "ANI",
    "material": "Acero Inoxidable",
    "precio": 35,
-   "etiqueta": "Dupe Alert",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/7df8c5096941f7c301ccd8c06260d3b7.jpg",
    "creado": "2026-11-17T23:26:20.300Z",
