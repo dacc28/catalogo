@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-06T04:05:03.361Z",
+ "actualizado": "2026-12-06T04:20:04.826Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -201,7 +201,7 @@
    "categoria": "ANI",
    "material": "Oro Laminado",
    "precio": 35,
-   "etiqueta": "",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/ae983ea86b16bddcfa06284edeba6799.jpg",
    "creado": "2026-11-27T20:57:32.726Z",
@@ -289,18 +289,6 @@
    "notas": "",
    "foto": "fotos/cd08be813b6ccca01251a88f892ec2aa.jpg",
    "creado": "2026-11-27T21:11:36.727Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ANI-00073",
-   "nombre": "Churumbela Completa Dorada Ajustable",
-   "categoria": "ANI",
-   "material": "Oro Laminado",
-   "precio": 35,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/f402e2c9bc25abcd218346c13792b9fd.jpg",
-   "creado": "2026-11-27T21:12:18.637Z",
    "disponible": true
   },
   {
@@ -1493,18 +1481,6 @@
    "disponible": true
   },
   {
-   "codigo": "CAD-00014",
-   "nombre": "Cadena Bibiana Larga 60cm",
-   "categoria": "CAD",
-   "material": "Oro Laminado",
-   "precio": 45,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/8372c67ecd569a63ce367a8462df1bce.jpg",
-   "creado": "2026-11-07T20:26:02.349Z",
-   "disponible": true
-  },
-  {
    "codigo": "CAD-00015",
    "nombre": "Cadena Diseño 45cm",
    "categoria": "CAD",
@@ -1816,19 +1792,6 @@
    "foto": "fotos/9266570cb7adc6acb79db88ce7a36161.jpg",
    "foto2": "fotos/48b381be07ef93e5e4f08aaa44cd109e.jpg",
    "creado": "2026-11-21T21:37:41.034Z",
-   "disponible": true
-  },
-  {
-   "codigo": "COL-00067",
-   "nombre": "Collar Tiff",
-   "categoria": "COL",
-   "material": "Oro Laminado",
-   "precio": 40,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/e42dbc82097e90040b6e626fd16adf68.jpg",
-   "foto2": "fotos/36d8331ff31d39d24df7fb2c692ab3e8.jpg",
-   "creado": "2026-11-21T21:39:13.777Z",
    "disponible": true
   },
   {
