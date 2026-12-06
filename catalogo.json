@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-06T21:35:03.497Z",
+ "actualizado": "2026-12-06T21:50:04.076Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -455,7 +455,7 @@
    "categoria": "ARE",
    "material": "Acero Inoxidable",
    "precio": 35,
-   "etiqueta": "Últimas piezas",
+   "etiqueta": "En Tendencia",
    "notas": "",
    "foto": "fotos/5fd8dbbbc4f34a1ef0209b8ca511ae76.jpg",
    "creado": "2026-10-19T02:09:50.151Z",
@@ -1574,6 +1574,19 @@
    "notas": "",
    "foto": "fotos/8cdfcd265e808a582cfa2b422c59cc15.jpg",
    "creado": "2026-11-20T03:13:41.340Z",
+   "disponible": true
+  },
+  {
+   "codigo": "CAD-00027",
+   "nombre": "Cadena Panza de Vibora",
+   "categoria": "CAD",
+   "material": "",
+   "precio": 45,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/bf4a7a961f2726819c5557cbc17cf367.jpg",
+   "foto2": "fotos/444ed7921c296b6b8180ee78417b6933.jpg",
+   "creado": "2026-11-21T21:34:54.379Z",
    "disponible": true
   },
   {
