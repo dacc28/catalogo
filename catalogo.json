@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-06T13:45:03.029Z",
+ "actualizado": "2026-12-06T14:00:04.716Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -663,18 +663,6 @@
    "notas": "",
    "foto": "fotos/9a4bf4a6aebc5191c7c57df2a79acfa1.jpg",
    "creado": "2026-11-07T21:05:28.204Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ARE-00073",
-   "nombre": "Arete Espiral",
-   "categoria": "ARE",
-   "material": "Acero Inoxidable",
-   "precio": 35,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/607445a6c6b9e74e4120c0911ea4009b.jpg",
-   "creado": "2026-11-07T21:06:19.973Z",
    "disponible": true
   },
   {
@@ -3057,18 +3045,6 @@
    "notas": "",
    "foto": "fotos/88d24f042972ddb131f20a9614905e4b.jpg",
    "creado": "2026-12-02T01:09:53.461Z",
-   "disponible": true
-  },
-  {
-   "codigo": "PUL-00124",
-   "nombre": "Pulsera Bolitas Virgencita",
-   "categoria": "PUL",
-   "material": "Oro Laminado",
-   "precio": 60,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/3efa9d9d07b29a276c84c8311e61bb44.jpg",
-   "creado": "2026-12-02T01:10:29.605Z",
    "disponible": true
   },
   {
