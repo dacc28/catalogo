@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-06T14:00:04.716Z",
+ "actualizado": "2026-12-06T14:15:03.289Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -666,6 +666,30 @@
    "disponible": true
   },
   {
+   "codigo": "ARE-00073",
+   "nombre": "Arete Espiral",
+   "categoria": "ARE",
+   "material": "Acero Inoxidable",
+   "precio": 35,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/607445a6c6b9e74e4120c0911ea4009b.jpg",
+   "creado": "2026-11-07T21:06:19.973Z",
+   "disponible": true
+  },
+  {
+   "codigo": "ARE-00074",
+   "nombre": "Arracadas Con Zirconia",
+   "categoria": "ARE",
+   "material": "Acero Inoxidable",
+   "precio": 35,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/a27f24ebc077f44e7ee24db996fd91b0.jpg",
+   "creado": "2026-11-07T21:07:16.006Z",
+   "disponible": true
+  },
+  {
    "codigo": "ARE-00077",
    "nombre": "Arracadas Craqueleadas",
    "categoria": "ARE",
@@ -879,6 +903,18 @@
    "notas": "",
    "foto": "fotos/d872c201e14c5d3e1d58524aa80cdf5e.jpg",
    "creado": "2026-11-17T20:21:41.345Z",
+   "disponible": true
+  },
+  {
+   "codigo": "ARE-00100",
+   "nombre": "Huggies Corazones",
+   "categoria": "ARE",
+   "material": "Chapa de oRO",
+   "precio": 40,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/242d0a2ba8b21b81161c3465978a2c9d.jpg",
+   "creado": "2026-11-17T20:23:48.666Z",
    "disponible": true
   },
   {
@@ -3045,6 +3081,18 @@
    "notas": "",
    "foto": "fotos/88d24f042972ddb131f20a9614905e4b.jpg",
    "creado": "2026-12-02T01:09:53.461Z",
+   "disponible": true
+  },
+  {
+   "codigo": "PUL-00124",
+   "nombre": "Pulsera Bolitas Virgencita",
+   "categoria": "PUL",
+   "material": "Oro Laminado",
+   "precio": 60,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/3efa9d9d07b29a276c84c8311e61bb44.jpg",
+   "creado": "2026-12-02T01:10:29.605Z",
    "disponible": true
   },
   {
