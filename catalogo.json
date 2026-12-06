@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-06T01:55:09.071Z",
+ "actualizado": "2026-12-06T04:05:03.361Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -731,7 +731,7 @@
    "categoria": "ARE",
    "material": "cero",
    "precio": 35,
-   "etiqueta": "",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/10471cdc49b5e2380b46b3706fe7be98.jpg",
    "creado": "2026-11-07T21:13:21.343Z",
@@ -1140,18 +1140,6 @@
    "disponible": true
   },
   {
-   "codigo": "ARE-00136",
-   "nombre": "Arete Tou Dorado",
-   "categoria": "ARE",
-   "material": "Acero Inoxidable",
-   "precio": 40,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/4db7997fca77a3e1739ff373cca23482.jpg",
-   "creado": "2026-11-27T22:33:49.297Z",
-   "disponible": true
-  },
-  {
    "codigo": "ARE-00137",
    "nombre": "Aretes Triangulo Lila",
    "categoria": "ARE",
@@ -1381,18 +1369,6 @@
    "notas": "",
    "foto": "fotos/005195765d8c0c6d5bad4673fb34e717.jpg",
    "creado": "2026-12-02T00:22:51.630Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ARE-00165",
-   "nombre": "Aretes C plata",
-   "categoria": "ARE",
-   "material": "Acero Inoxidable",
-   "precio": 35,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/9c581c6cfcd0179e1bdaf98edea63e81.jpg",
-   "creado": "2026-12-02T00:23:23.793Z",
    "disponible": true
   },
   {
@@ -1647,18 +1623,6 @@
    "foto": "fotos/bf4a7a961f2726819c5557cbc17cf367.jpg",
    "foto2": "fotos/444ed7921c296b6b8180ee78417b6933.jpg",
    "creado": "2026-11-21T21:34:54.379Z",
-   "disponible": true
-  },
-  {
-   "codigo": "CAD-00028",
-   "nombre": "Arete Tou Plateado",
-   "categoria": "ARE",
-   "material": "Acero Inoxidable",
-   "precio": 50,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/f9d2900ccd389d6dc1302621700e98e8.jpg",
-   "creado": "2026-11-27T22:34:47.277Z",
    "disponible": true
   },
   {
@@ -2480,7 +2444,7 @@
    "categoria": "PUL",
    "material": "Oro Laminado",
    "precio": 100,
-   "etiqueta": "En Tendencia",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/163887e8877875adbbde9ef557d323cf.jpg",
    "creado": "2026-11-17T20:01:06.620Z",
@@ -2556,30 +2520,6 @@
    "notas": "",
    "foto": "fotos/4b78f88b80e55a64f07447f4be519abb.jpg",
    "creado": "2026-11-17T20:20:22.564Z",
-   "disponible": true
-  },
-  {
-   "codigo": "PUL-00057",
-   "nombre": "Brazalete Cartier con Rayas y Brillo",
-   "categoria": "PUL",
-   "material": "Acero Inoxidable",
-   "precio": 50,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/3292f4e86620647a30767a4e5215b025.jpg",
-   "creado": "2026-11-17T23:47:17.305Z",
-   "disponible": true
-  },
-  {
-   "codigo": "PUL-00058",
-   "nombre": "Brazalete Cartier con Rayas y Brillo Plateado",
-   "categoria": "PUL",
-   "material": "Acero Inoxidable",
-   "precio": 50,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/a1d0ed08814058e0051c5d6bc8ef9f73.jpg",
-   "creado": "2026-11-17T23:54:00.408Z",
    "disponible": true
   },
   {
