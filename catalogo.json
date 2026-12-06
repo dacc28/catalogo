@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-06T00:55:03.237Z",
+ "actualizado": "2026-12-06T01:20:03.802Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -103,7 +103,7 @@
    "categoria": "ANI",
    "material": "Acero Inoxidable",
    "precio": 35,
-   "etiqueta": "Últimas piezas",
+   "etiqueta": "Dupe Alert",
    "notas": "",
    "foto": "fotos/97d7b50ad711d9f6474879b33faf7ed7.jpg",
    "creado": "2026-11-17T23:31:35.723Z",
@@ -666,6 +666,18 @@
    "disponible": true
   },
   {
+   "codigo": "ARE-00073",
+   "nombre": "Arete Espiral",
+   "categoria": "ARE",
+   "material": "Acero Inoxidable",
+   "precio": 35,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/607445a6c6b9e74e4120c0911ea4009b.jpg",
+   "creado": "2026-11-07T21:06:19.973Z",
+   "disponible": true
+  },
+  {
    "codigo": "ARE-00074",
    "nombre": "Arracadas Con Zirconia",
    "categoria": "ARE",
@@ -719,7 +731,7 @@
    "categoria": "ARE",
    "material": "cero",
    "precio": 35,
-   "etiqueta": "Últimas piezas",
+   "etiqueta": "",
    "notas": "",
    "foto": "fotos/10471cdc49b5e2380b46b3706fe7be98.jpg",
    "creado": "2026-11-07T21:13:21.343Z",
