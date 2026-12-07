@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-07T17:50:03.235Z",
+ "actualizado": "2026-12-07T18:20:03.547Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -635,7 +635,7 @@
    "categoria": "ARE",
    "material": "Acero Inoxidable",
    "precio": 55,
-   "etiqueta": "Últimas piezas",
+   "etiqueta": "En Tendencia",
    "notas": "",
    "foto": "fotos/a5debac664f188ea1a64b42f06beb857.jpg",
    "creado": "2026-10-19T01:50:35.213Z",
@@ -1369,6 +1369,18 @@
    "disponible": true
   },
   {
+   "codigo": "ARE-00147",
+   "nombre": "Aretes Gota Colores",
+   "categoria": "ARE",
+   "material": "Acero Inoxidable",
+   "precio": 35,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/4636df1d2da587b9f9fb9343364c34b7.jpg",
+   "creado": "2026-11-28T22:21:07.059Z",
+   "disponible": true
+  },
+  {
    "codigo": "ARE-00148",
    "nombre": "Aretes Diamante V",
    "categoria": "ARE",
@@ -1880,7 +1892,7 @@
    "categoria": "CAD",
    "material": "Acero Inoxidable",
    "precio": 30,
-   "etiqueta": "Últimas piezas",
+   "etiqueta": "",
    "notas": "",
    "foto": "fotos/67ede3a771efdca5ba0b186e65553427.jpg",
    "creado": "2026-10-19T02:25:46.170Z",
@@ -2077,7 +2089,7 @@
    "categoria": "COL",
    "material": "Acero Inoxidable",
    "precio": 55,
-   "etiqueta": "Últimas piezas",
+   "etiqueta": "Dupe Alert",
    "notas": "",
    "foto": "fotos/43fed7c5a4fae633b16219b479b412ee.jpg",
    "foto2": "fotos/e71c48e42a1961628f5fd9ab4aa5d615.jpg",
@@ -2900,7 +2912,7 @@
    "categoria": "PUL",
    "material": "Acero Inoxidable",
    "precio": 45,
-   "etiqueta": "Últimas piezas",
+   "etiqueta": "Dupe Alert",
    "notas": "",
    "foto": "fotos/d3a296285782f0c9ddff896de5c9b60e.jpg",
    "foto2": "fotos/8dbeb3dabb1d0a8b4a9bafa3d23a2aec.jpg",
