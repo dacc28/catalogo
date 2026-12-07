@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-07T21:55:02.997Z",
+ "actualizado": "2026-12-07T22:20:02.598Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -1884,18 +1884,6 @@
    "notas": "",
    "foto": "fotos/b78c9b18648a9665b9cd45b2fabd39ab.jpg",
    "creado": "2026-10-19T02:21:15.687Z",
-   "disponible": true
-  },
-  {
-   "codigo": "COL-00024",
-   "nombre": "Cadena Mini",
-   "categoria": "CAD",
-   "material": "Acero Inoxidable",
-   "precio": 30,
-   "etiqueta": "",
-   "notas": "",
-   "foto": "fotos/67ede3a771efdca5ba0b186e65553427.jpg",
-   "creado": "2026-10-19T02:25:46.170Z",
    "disponible": true
   },
   {
