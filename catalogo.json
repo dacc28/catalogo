@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-06T23:00:05.601Z",
+ "actualizado": "2026-12-07T01:20:03.096Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -666,18 +666,6 @@
    "disponible": true
   },
   {
-   "codigo": "ARE-00073",
-   "nombre": "Arete Espiral",
-   "categoria": "ARE",
-   "material": "Acero Inoxidable",
-   "precio": 35,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/607445a6c6b9e74e4120c0911ea4009b.jpg",
-   "creado": "2026-11-07T21:06:19.973Z",
-   "disponible": true
-  },
-  {
    "codigo": "ARE-00074",
    "nombre": "Arracadas Con Zirconia",
    "categoria": "ARE",
@@ -1025,19 +1013,6 @@
    "foto": "fotos/2e3fa8b9b21c667b87fdd0c4a407a8e1.jpg",
    "foto2": "fotos/ceab2112819b2a780b7ab8db7827175d.jpg",
    "creado": "2026-11-24T18:34:22.135Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ARE-00119",
-   "nombre": "Paquete Duo Bvlgari - Dos pares (dorado y plateado)",
-   "categoria": "ARE",
-   "material": "Acero Inoxidable",
-   "precio": 45,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/8c8b355566d9a6378846e172d346480e.jpg",
-   "foto2": "fotos/9a41407ed6e912f790e82c977e175315.jpg",
-   "creado": "2026-11-24T19:08:59.729Z",
    "disponible": true
   },
   {
@@ -1691,7 +1666,7 @@
    "categoria": "COL",
    "material": "Yakli con Acero Inoxidable",
    "precio": 45,
-   "etiqueta": "En Tendencia",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/5d9c078db8e30f32ea9249cc76180c63.jpg",
    "creado": "2026-10-19T01:04:03.209Z",
@@ -1852,19 +1827,6 @@
    "foto": "fotos/9266570cb7adc6acb79db88ce7a36161.jpg",
    "foto2": "fotos/48b381be07ef93e5e4f08aaa44cd109e.jpg",
    "creado": "2026-11-21T21:37:41.034Z",
-   "disponible": true
-  },
-  {
-   "codigo": "COL-00067",
-   "nombre": "Collar Tiff",
-   "categoria": "COL",
-   "material": "Oro Laminado",
-   "precio": 40,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/e42dbc82097e90040b6e626fd16adf68.jpg",
-   "foto2": "fotos/36d8331ff31d39d24df7fb2c692ab3e8.jpg",
-   "creado": "2026-11-21T21:39:13.777Z",
    "disponible": true
   },
   {
@@ -2638,7 +2600,7 @@
    "categoria": "PUL",
    "material": "Acero Inoxidable",
    "precio": 50,
-   "etiqueta": "",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/eae0cdc782f79ad67d6372bb77446402.jpg",
    "creado": "2026-11-21T23:16:21.133Z",
