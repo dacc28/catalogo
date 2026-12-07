@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-07T02:20:02.493Z",
+ "actualizado": "2026-12-07T02:45:03.466Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -990,25 +990,12 @@
    "disponible": true
   },
   {
-   "codigo": "ARE-00113",
-   "nombre": "Arete Violador Rosa",
-   "categoria": "ARE",
-   "material": "Oro Laminado",
-   "precio": 35,
-   "etiqueta": "",
-   "notas": "",
-   "foto": "fotos/f0bfd7a732bd9a55a83f8ae169a9b3e6.jpg",
-   "foto2": "fotos/bd9528c5ba73eb7d317f4a24cdafbaa9.jpg",
-   "creado": "2026-11-24T18:33:05.651Z",
-   "disponible": true
-  },
-  {
    "codigo": "ARE-00114",
    "nombre": "Arete Violador Colores",
    "categoria": "ARE",
    "material": "Oro Laminado",
    "precio": 35,
-   "etiqueta": "",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/2e3fa8b9b21c667b87fdd0c4a407a8e1.jpg",
    "foto2": "fotos/ceab2112819b2a780b7ab8db7827175d.jpg",
