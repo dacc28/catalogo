@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-07T04:22:45.053Z",
+ "actualizado": "2026-12-07T04:35:04.418Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -1319,18 +1319,6 @@
    "disponible": true
   },
   {
-   "codigo": "ARE-00136",
-   "nombre": "Arete Tou Dorado",
-   "categoria": "ARE",
-   "material": "Acero Inoxidable",
-   "precio": 40,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/4db7997fca77a3e1739ff373cca23482.jpg",
-   "creado": "2026-11-27T22:33:49.297Z",
-   "disponible": true
-  },
-  {
    "codigo": "ARE-00137",
    "nombre": "Aretes Triangulo Lila",
    "categoria": "ARE",
@@ -1647,18 +1635,6 @@
    "disponible": true
   },
   {
-   "codigo": "ARE-00178",
-   "nombre": "Broqueles Letras",
-   "categoria": "ARE",
-   "material": "Acero Inoxidable",
-   "precio": 30,
-   "etiqueta": "Dupe Alert",
-   "notas": "",
-   "foto": "fotos/33fd790fd4feec907f65fb00e92c8b87.jpg",
-   "creado": "2026-12-05T22:14:03.256Z",
-   "disponible": true
-  },
-  {
    "codigo": "ARE-00182",
    "nombre": "Aretes CD",
    "categoria": "ARE",
@@ -1860,18 +1836,6 @@
    "notas": "",
    "foto": "fotos/8cdfcd265e808a582cfa2b422c59cc15.jpg",
    "creado": "2026-11-20T03:13:41.340Z",
-   "disponible": true
-  },
-  {
-   "codigo": "CAD-00028",
-   "nombre": "Arete Tou Plateado",
-   "categoria": "ARE",
-   "material": "Acero Inoxidable",
-   "precio": 50,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/f9d2900ccd389d6dc1302621700e98e8.jpg",
-   "creado": "2026-11-27T22:34:47.277Z",
    "disponible": true
   },
   {
@@ -2163,7 +2127,7 @@
    "categoria": "COL",
    "material": "Baño de Rodio",
    "precio": 35,
-   "etiqueta": "",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/2d1b2b87521d7753a6b835f85a73dbf4.jpg",
    "creado": "2026-12-05T21:02:22.000Z",
@@ -2179,18 +2143,6 @@
    "notas": "",
    "foto": "fotos/94c420a2116376d6dd8cb074b9c87bee.jpg",
    "creado": "2026-12-05T22:03:19.618Z",
-   "disponible": true
-  },
-  {
-   "codigo": "COL-00109",
-   "nombre": "Collar Marquesa con Cadena Bolitas",
-   "categoria": "COL",
-   "material": "Oro Laminado",
-   "precio": 45,
-   "etiqueta": "",
-   "notas": "",
-   "foto": "fotos/10bff797579231cb8d366d6f1eccdc8d.jpg",
-   "creado": "2026-12-05T22:25:13.687Z",
    "disponible": true
   },
   {
