@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-07T23:30:03.881Z",
+ "actualizado": "2026-12-07T23:45:03.482Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -503,7 +503,7 @@
    "categoria": "ANI",
    "material": "Acero Inoxidable",
    "precio": 30,
-   "etiqueta": "Últimas piezas",
+   "etiqueta": "",
    "notas": "",
    "foto": "fotos/f32137546996b9918c4c061db86d076c.jpg",
    "creado": "2026-12-05T23:54:49.589Z",
@@ -1183,6 +1183,19 @@
    "disponible": true
   },
   {
+   "codigo": "ARE-00119",
+   "nombre": "Paquete Duo Bvlgari - Dos pares (dorado y plateado)",
+   "categoria": "ARE",
+   "material": "Acero Inoxidable",
+   "precio": 45,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/8c8b355566d9a6378846e172d346480e.jpg",
+   "foto2": "fotos/9a41407ed6e912f790e82c977e175315.jpg",
+   "creado": "2026-11-24T19:08:59.729Z",
+   "disponible": true
+  },
+  {
    "codigo": "ARE-00121",
    "nombre": "Arracadas lisas medianas",
    "categoria": "ARE",
@@ -1501,6 +1514,18 @@
    "disponible": true
   },
   {
+   "codigo": "ARE-00164",
+   "nombre": "Trio Arracadas Brillantes",
+   "categoria": "ARE",
+   "material": "Oro Laminado",
+   "precio": 35,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/005195765d8c0c6d5bad4673fb34e717.jpg",
+   "creado": "2026-12-02T00:22:51.630Z",
+   "disponible": true
+  },
+  {
    "codigo": "ARE-00166",
    "nombre": "Paquete 6 Violadores Chanel",
    "categoria": "ARE",
@@ -1583,6 +1608,18 @@
    "notas": "",
    "foto": "fotos/a28ed9e67d9526e9d9c5750b1e684fc9.jpg",
    "creado": "2026-12-05T22:50:27.115Z",
+   "disponible": true
+  },
+  {
+   "codigo": "ARE-00185",
+   "nombre": "Aretes Ferr lisos",
+   "categoria": "ARE",
+   "material": "Acero Inoxidable",
+   "precio": 35,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/89ac0393d4f8e312e0709d426a92bdd3.jpg",
+   "creado": "2026-12-05T23:29:51.482Z",
    "disponible": true
   },
   {
@@ -1898,18 +1935,6 @@
    "disponible": true
   },
   {
-   "codigo": "COL-00060",
-   "nombre": "Cadena Piedras de colores",
-   "categoria": "COL",
-   "material": "Acero Inoxidable",
-   "precio": 100,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/bf011aa2bda51441af33149d4a097684.jpg",
-   "creado": "2026-11-17T20:03:04.206Z",
-   "disponible": true
-  },
-  {
    "codigo": "COL-00063",
    "nombre": "Collar colgante piedras pasteles",
    "categoria": "COL",
@@ -2061,18 +2086,6 @@
    "disponible": true
   },
   {
-   "codigo": "DIJ-00007",
-   "nombre": "Relicario corazon blanco",
-   "categoria": "DIJ",
-   "material": "Chapa de oro",
-   "precio": 35,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/179e93258f5139984a3d2aed078a151a.jpg",
-   "creado": "2026-11-17T19:15:00.773Z",
-   "disponible": true
-  },
-  {
    "codigo": "DIJ-00008",
    "nombre": "Relicario Rosa",
    "categoria": "DIJ",
@@ -2162,7 +2175,7 @@
    "categoria": "DIJ",
    "material": "Oro Laminado",
    "precio": 30,
-   "etiqueta": "Últimas piezas",
+   "etiqueta": "En Tendencia",
    "notas": "",
    "foto": "fotos/cf68fe9bb3d55697c658d235e6dddaf1.jpg",
    "creado": "2026-11-17T23:40:24.976Z",
@@ -2595,7 +2608,7 @@
    "categoria": "PUL",
    "material": "Oro Laminado",
    "precio": 60,
-   "etiqueta": "Últimas piezas",
+   "etiqueta": "",
    "notas": "",
    "foto": "fotos/d259f8b025d95107639261e7cad6d986.jpg",
    "creado": "2026-11-17T20:16:49.028Z",
