@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-07T17:00:03.304Z",
+ "actualizado": "2026-12-07T17:15:04.814Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -515,7 +515,7 @@
    "categoria": "ANI",
    "material": "Baño de Rodio",
    "precio": 45,
-   "etiqueta": "",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/08e328b32035273f704901739cec053c.jpg",
    "creado": "2026-12-05T23:47:50.253Z",
