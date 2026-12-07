@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-07T04:05:03.554Z",
+ "actualizado": "2026-12-07T04:22:45.053Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -47,7 +47,7 @@
    "p": "ROS"
   }
  ],
- "piezas": 1179,
+ "piezas": 1325,
  "productos": [
   {
    "codigo": "ANI-00002",
@@ -423,6 +423,210 @@
    "notas": "",
    "foto": "fotos/cf657d6f1117b98e3559d850e6245b8c.jpg",
    "creado": "2026-12-01T23:56:15.165Z",
+   "disponible": true
+  },
+  {
+   "codigo": "ANI-00096",
+   "nombre": "Anillo Ovales Ajustable",
+   "categoria": "ANI",
+   "material": "Chapa De Oro",
+   "precio": 30,
+   "etiqueta": "",
+   "notas": "",
+   "foto": "fotos/bbac7907b928d30abd0cdaf00c6cd715.jpg",
+   "creado": "2026-12-05T21:22:48.076Z",
+   "disponible": true
+  },
+  {
+   "codigo": "ANI-00099",
+   "nombre": "Anillo Cartie con brillo #7",
+   "categoria": "ANI",
+   "material": "Acero Inoxidable",
+   "precio": 35,
+   "etiqueta": "Dupe Alert",
+   "notas": "",
+   "foto": "fotos/ca34f9fc45411243cb774d57ecd96888.jpg",
+   "creado": "2026-12-05T21:41:15.188Z",
+   "disponible": true
+  },
+  {
+   "codigo": "ANI-00101",
+   "nombre": "Anillo Chunky con Marquesa Rosa #8",
+   "categoria": "ANI",
+   "material": "Acero Inoxidable",
+   "precio": 40,
+   "etiqueta": "",
+   "notas": "",
+   "foto": "fotos/96c00487b658f540c7d002be938e9b60.jpg",
+   "creado": "2026-12-05T22:36:15.592Z",
+   "disponible": true
+  },
+  {
+   "codigo": "ANI-00106",
+   "nombre": "Anillo Placa Ajustable",
+   "categoria": "ANI",
+   "material": "Acero Inoxidable",
+   "precio": 30,
+   "etiqueta": "",
+   "notas": "",
+   "foto": "fotos/412a3edd0e5e7b2e3f0a9a70bce3ffbc.jpg",
+   "creado": "2026-12-05T23:39:58.218Z",
+   "disponible": true
+  },
+  {
+   "codigo": "ANI-00107",
+   "nombre": "Anillo Cristal #7",
+   "categoria": "ANI",
+   "material": "Oro Laminado",
+   "precio": 30,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/8e7e9f32752df16313154a60dd5d41c9.jpg",
+   "creado": "2026-12-05T23:42:51.349Z",
+   "disponible": true
+  },
+  {
+   "codigo": "ANI-00108",
+   "nombre": "Anillo Biselado Redondo #7",
+   "categoria": "ANI",
+   "material": "Oro Laminado",
+   "precio": 30,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/415dd640309e3dbc13c6355e6dbf3a65.jpg",
+   "creado": "2026-12-05T23:44:06.057Z",
+   "disponible": true
+  },
+  {
+   "codigo": "ANI-00109",
+   "nombre": "Anillo Peras Dorado Ajustable",
+   "categoria": "ANI",
+   "material": "Oro Laminado",
+   "precio": 45,
+   "etiqueta": "",
+   "notas": "",
+   "foto": "fotos/6b7b776ab1adca3cf60f5eaa4065ddc5.jpg",
+   "creado": "2026-12-05T23:47:01.947Z",
+   "disponible": true
+  },
+  {
+   "codigo": "ANI-00110",
+   "nombre": "Anillo Peras Plata Ajustable",
+   "categoria": "ANI",
+   "material": "Baño de Rodio",
+   "precio": 45,
+   "etiqueta": "",
+   "notas": "",
+   "foto": "fotos/08e328b32035273f704901739cec053c.jpg",
+   "creado": "2026-12-05T23:47:50.253Z",
+   "disponible": true
+  },
+  {
+   "codigo": "ANI-00113",
+   "nombre": "Anillo Corazones Ajustablea",
+   "categoria": "ANI",
+   "material": "Acero Inoxidable",
+   "precio": 30,
+   "etiqueta": "",
+   "notas": "",
+   "foto": "fotos/f32137546996b9918c4c061db86d076c.jpg",
+   "creado": "2026-12-05T23:54:49.589Z",
+   "disponible": true
+  },
+  {
+   "codigo": "ANI-00114",
+   "nombre": "Anillo Cadena Ajustable",
+   "categoria": "ANI",
+   "material": "Acero Inoxidable",
+   "precio": 30,
+   "etiqueta": "",
+   "notas": "",
+   "foto": "fotos/80316d3e4be9165fed89bf50c7a12879.jpg",
+   "creado": "2026-12-05T23:57:00.154Z",
+   "disponible": true
+  },
+  {
+   "codigo": "ANI-00117",
+   "nombre": "Arete Cadena con Blanco",
+   "categoria": "ANI",
+   "material": "Acero Inoxidable",
+   "precio": 30,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/8550fbcdf96307bca0bd52963a82bc75.jpg",
+   "creado": "2026-12-06T00:09:16.748Z",
+   "disponible": true
+  },
+  {
+   "codigo": "ANI-00119",
+   "nombre": "Arete Hojas Ajustable",
+   "categoria": "ANI",
+   "material": "Acero Inoxidable",
+   "precio": 30,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/1a27fd04f9737eafb6bec93c8941a2d7.jpg",
+   "creado": "2026-12-06T00:15:50.831Z",
+   "disponible": true
+  },
+  {
+   "codigo": "ANI-00120",
+   "nombre": "Anillo mariposas Ajustables",
+   "categoria": "ANI",
+   "material": "Acero Inoxidable",
+   "precio": 30,
+   "etiqueta": "",
+   "notas": "",
+   "foto": "fotos/ba925a8fcf63f21c691a8867b3e0b014.jpg",
+   "creado": "2026-12-06T00:22:12.484Z",
+   "disponible": true
+  },
+  {
+   "codigo": "ANI-00121",
+   "nombre": "Anillo Flor Ajustable",
+   "categoria": "ANI",
+   "material": "Acero Inoxidable",
+   "precio": 30,
+   "etiqueta": "",
+   "notas": "",
+   "foto": "fotos/b4f0ca74ce933ad6495f8b757ccded8c.jpg",
+   "creado": "2026-12-06T00:23:37.950Z",
+   "disponible": true
+  },
+  {
+   "codigo": "ANI-00122",
+   "nombre": "Anillo Daisy Ajustable",
+   "categoria": "ANI",
+   "material": "Acero Inoxidable",
+   "precio": 30,
+   "etiqueta": "",
+   "notas": "",
+   "foto": "fotos/964da5b248fae0b87f7267a096fadf87.jpg",
+   "creado": "2026-12-06T00:24:36.162Z",
+   "disponible": true
+  },
+  {
+   "codigo": "ANI-00123",
+   "nombre": "Anillo Moño Ajustable",
+   "categoria": "ANI",
+   "material": "Acero Inoxidable",
+   "precio": 30,
+   "etiqueta": "",
+   "notas": "",
+   "foto": "fotos/97db2a251a79dd51f8eaa6b0bf57849f.jpg",
+   "creado": "2026-12-06T00:25:44.058Z",
+   "disponible": true
+  },
+  {
+   "codigo": "ANI-00124",
+   "nombre": "Anillo Circulos Ajustable",
+   "categoria": "ANI",
+   "material": "Acero Inoxidable",
+   "precio": 30,
+   "etiqueta": "",
+   "notas": "",
+   "foto": "fotos/f39bfc2e3f2d2d4e91620b732f77d2e6.jpg",
+   "creado": "2026-12-06T00:26:27.282Z",
    "disponible": true
   },
   {
@@ -1274,6 +1478,18 @@
    "disponible": true
   },
   {
+   "codigo": "ARE-00157",
+   "nombre": "Aretes Dobles Osito",
+   "categoria": "ARE",
+   "material": "Acero Inoxidable",
+   "precio": 35,
+   "etiqueta": "",
+   "notas": "",
+   "foto": "fotos/7fc4163343bac9617bb3923322e855e9.jpg",
+   "creado": "2026-12-02T00:16:09.664Z",
+   "disponible": true
+  },
+  {
    "codigo": "ARE-00158",
    "nombre": "Aretes Corazon Plata",
    "categoria": "ARE",
@@ -1416,6 +1632,54 @@
    "foto": "fotos/a97d09ef65bc690a93bb6399623a7628.jpg",
    "foto2": "fotos/ab2dc244b18924ff9315a0dbe305bead.jpg",
    "creado": "2026-12-02T00:32:23.533Z",
+   "disponible": true
+  },
+  {
+   "codigo": "ARE-00177",
+   "nombre": "Aretes H blanco",
+   "categoria": "ARE",
+   "material": "Acero Inoxidable",
+   "precio": 35,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/12c76adaaaba08945426bcdea6a16ecc.jpg",
+   "creado": "2026-12-05T21:37:15.173Z",
+   "disponible": true
+  },
+  {
+   "codigo": "ARE-00178",
+   "nombre": "Broqueles Letras",
+   "categoria": "ARE",
+   "material": "Acero Inoxidable",
+   "precio": 30,
+   "etiqueta": "Dupe Alert",
+   "notas": "",
+   "foto": "fotos/33fd790fd4feec907f65fb00e92c8b87.jpg",
+   "creado": "2026-12-05T22:14:03.256Z",
+   "disponible": true
+  },
+  {
+   "codigo": "ARE-00182",
+   "nombre": "Aretes CD",
+   "categoria": "ARE",
+   "material": "Acero Inoxidable",
+   "precio": 35,
+   "etiqueta": "Dupe Alert",
+   "notas": "",
+   "foto": "fotos/a28ed9e67d9526e9d9c5750b1e684fc9.jpg",
+   "creado": "2026-12-05T22:50:27.115Z",
+   "disponible": true
+  },
+  {
+   "codigo": "ARE-00185",
+   "nombre": "Aretes Ferr lisos",
+   "categoria": "ARE",
+   "material": "Acero Inoxidable",
+   "precio": 35,
+   "etiqueta": "",
+   "notas": "",
+   "foto": "fotos/89ac0393d4f8e312e0709d426a92bdd3.jpg",
+   "creado": "2026-12-05T23:29:51.482Z",
    "disponible": true
   },
   {
@@ -1879,6 +2143,66 @@
    "foto": "fotos/3af04be0fcfcce71e55e8f54f3b7e0c4.jpg",
    "foto2": "fotos/b890a482f621e02e1dc68228dc4704f9.jpg",
    "creado": "2026-11-24T18:49:13.889Z",
+   "disponible": true
+  },
+  {
+   "codigo": "COL-00096",
+   "nombre": "Collar CD Dorado",
+   "categoria": "COL",
+   "material": "Acero Inoxidable",
+   "precio": 35,
+   "etiqueta": "Dupe Alert",
+   "notas": "",
+   "foto": "fotos/e3e588b2ce49f83bd8c7ca37d525b7df.jpg",
+   "creado": "2026-12-05T20:24:36.768Z",
+   "disponible": true
+  },
+  {
+   "codigo": "COL-00097",
+   "nombre": "Collar Gota Roja",
+   "categoria": "COL",
+   "material": "Baño de Rodio",
+   "precio": 35,
+   "etiqueta": "",
+   "notas": "",
+   "foto": "fotos/2d1b2b87521d7753a6b835f85a73dbf4.jpg",
+   "creado": "2026-12-05T21:02:22.000Z",
+   "disponible": true
+  },
+  {
+   "codigo": "COL-00104",
+   "nombre": "Collar Tenis Rosa",
+   "categoria": "COL",
+   "material": "Acero Inoxidable",
+   "precio": 45,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/94c420a2116376d6dd8cb074b9c87bee.jpg",
+   "creado": "2026-12-05T22:03:19.618Z",
+   "disponible": true
+  },
+  {
+   "codigo": "COL-00109",
+   "nombre": "Collar Marquesa con Cadena Bolitas",
+   "categoria": "COL",
+   "material": "Oro Laminado",
+   "precio": 45,
+   "etiqueta": "",
+   "notas": "",
+   "foto": "fotos/10bff797579231cb8d366d6f1eccdc8d.jpg",
+   "creado": "2026-12-05T22:25:13.687Z",
+   "disponible": true
+  },
+  {
+   "codigo": "COL-00111",
+   "nombre": "Collar CD",
+   "categoria": "COL",
+   "material": "Acero Inoxidable",
+   "precio": 40,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/bbb90911786d854ebcae8f08598a8aa7.jpg",
+   "creado": "2026-12-05T22:48:34.527Z",
    "disponible": true
   },
   {
@@ -2993,6 +3317,30 @@
    "notas": "",
    "foto": "fotos/54257dcc0b00a21fa5c51cdd2f373158.jpg",
    "creado": "2026-12-02T01:11:03.655Z",
+   "disponible": true
+  },
+  {
+   "codigo": "PUL-00126",
+   "nombre": "Pulsera Verde Marmoleada",
+   "categoria": "PUL",
+   "material": "Yakli",
+   "precio": 35,
+   "etiqueta": "En Tendencia",
+   "notas": "",
+   "foto": "fotos/a2e8367d3a16137e443e2971791dad56.jpg",
+   "creado": "2026-12-05T20:29:55.129Z",
+   "disponible": true
+  },
+  {
+   "codigo": "PUL-00127",
+   "nombre": "Pulsera Blanca Marmoleada",
+   "categoria": "PUL",
+   "material": "Yakli",
+   "precio": 35,
+   "etiqueta": "En Tendencia",
+   "notas": "",
+   "foto": "fotos/40aca3dff7e9f80cba5dd746a42286e8.jpg",
+   "creado": "2026-12-05T20:30:33.878Z",
    "disponible": true
   },
   {
