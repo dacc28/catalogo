@@ -4539,7 +4539,8 @@ function logiClave(c){ return c.clienteId||normaliza(c.cliente||""); }
 function logiTodos(){ const m=new Map(); for(const src of [state.logiFinal,state.cartsAbiertos,state.ventaCarts]) for(const c of (src||new Map()).values()) if(c&&c.id) m.set(c.id,c); return [...m.values()]; }
 function envioHermano(c){ // el envío que ya pagó en otro pedido de su paquete en resguardo (el más reciente anterior a este)
   if(!c||!c.resguardo) return null; const k=logiClave(c); if(!k) return null;
-  const xs=logiTodos().filter(x=>x.id!==c.id&&x.estado!=="cancelado"&&!x.enviado&&x.resguardo&&x.envio&&logiClave(x)===k&&String(x.creado)<String(c.creado)).sort((a,b)=>String(b.creado).localeCompare(String(a.creado)));
+  const suyos=logiTodos().filter(x=>x.estado!=="cancelado"&&logiClave(x)===k); const gEnv=new Set(); for(const x of suyos){ if(x.guia&&(x.enviado||x.entregado)) gEnv.add(String(x.guia).trim()); } /* 7-dic-2026: el que lleva la guía de un paquete ya enviado ya salió: su envío no se descuenta de un pedido nuevo */
+  const xs=suyos.filter(x=>x.id!==c.id&&!x.enviado&&!x.entregado&&!(x.guia&&gEnv.has(String(x.guia).trim()))&&x.resguardo&&x.envio&&String(x.creado)<String(c.creado)).sort((a,b)=>String(b.creado).localeCompare(String(a.creado)));
   const x=xs[0]; return x?{id:x.id,nombre:x.envio.nombre||"",precio:Number(x.envio.precio)||0}:null;
 }
 function envioAviso(c){ if(!c||!c.envio||!c.envioPrevio) return null; const d=(Number(c.envio.precio)||0)-(Number(c.envioPrevio.precio)||0);
@@ -5179,7 +5180,8 @@ function idDeClienta(nombre,clienteId){ if(clienteId) return clienteId; const q=
 async function resguardoDe(nombre,clienteId,excepto){ // su pedido cerrado en resguardo (sin enviar), solo clientas registradas
   const id=idDeClienta(nombre,clienteId); if(!id||!state.db) return null;
   try{ const s=await state.db.collection("carritos").where("estado","==","final").get();
-    return s.docs.map(d=>cartFromDoc(d.id,d.data()||{})).filter(c=>c.id!==excepto&&c.clienteId===id&&c.resguardo&&!c.enviado&&esVentaDirectaCart(c)&&c.items.length).sort((a,b)=>String(a.creado).localeCompare(String(b.creado)))[0]||null; }catch(e){ return null; }
+    const suyos=s.docs.map(d=>cartFromDoc(d.id,d.data()||{})).filter(c=>c.clienteId===id); const gEnv=new Set(); for(const c of suyos){ if(c.guia&&(c.enviado||c.entregado)) gEnv.add(String(c.guia).trim()); } /* 7-dic-2026: el que lleva la guía de un paquete ya enviado ya no es resguardo pendiente */
+    return suyos.filter(c=>c.id!==excepto&&c.resguardo&&!c.enviado&&!c.entregado&&!(c.guia&&gEnv.has(String(c.guia).trim()))&&esVentaDirectaCart(c)&&c.items.length).sort((a,b)=>String(a.creado).localeCompare(String(b.creado)))[0]||null; }catch(e){ return null; }
 }
 async function reabrirResguardo(c){ pagoAAnticipo(c); c.estado="abierto"; c.finalizado=""; const m="Pedido en resguardo: se le siguen sumando piezas"; c.nota=String(c.nota||"").includes(m)?c.nota:((c.nota?c.nota+" · ":"")+m); await saveCart(c); toast(`${c.cliente}: su pedido en resguardo se reabrió y se le suma ahí`); return c; }
 async function abiertaDeClienta(nombre,clienteId,excepto){ return await abiertaDeClienta0(nombre,clienteId,excepto); }
@@ -7391,7 +7393,7 @@ body:has(.mvwl-back) .toast{z-index:96}
   document.addEventListener("click",e=>{ const b=e.target&&e.target.closest&&e.target.closest("nav.tabs [data-view=web]"); if(b) setTimeout(()=>{ try{ setView("web"); }catch(x){} },0); },true);
 })();
 </script>
-<script id="catAssets" type="application/json">null</script><script id="mv-cat-js">/* mvLigero: los recursos del catálogo PDF se bajan aparte, en segundo plano */(function(){var V="7a17d5503c",p=null;function carga(){if(p)return p;p=fetch("cat-recursos.json?v="+V).then(function(r){if(!r.ok)throw new Error("HTTP "+r.status);return r.text()}).then(function(t){if(!t||t.charAt(0)!=="{"||t.length<1000)throw new Error("incompleto");document.getElementById("catAssets").textContent=t;return true}).catch(function(e){p=null;try{console.warn("recursos del catalogo",e)}catch(x){}return false});return p}window.mvCatRecursos=carga;function pronto(){setTimeout(carga,2500)}if(document.readyState==="complete")pronto();else window.addEventListener("load",pronto);/* si alguien pide el catálogo antes de que lleguen, se piden en ese momento */var k=0,t=setInterval(function(){if(typeof window.catAssets==="function"&&!window.catAssets.__mv){var o=window.catAssets;var n=function(){var r=o();if(!r){carga();try{if(typeof toast==="function")toast("Preparando los recursos del catálogo… vuelve a intentar en unos segundos",true)}catch(e){}}return r};n.__mv=true;window.catAssets=n;clearInterval(t)}else if(++k>200)clearInterval(t)},250)})();</script><script id="mv-ver-js">window.__mvVer="20261207f";</script>
+<script id="catAssets" type="application/json">null</script><script id="mv-cat-js">/* mvLigero: los recursos del catálogo PDF se bajan aparte, en segundo plano */(function(){var V="7a17d5503c",p=null;function carga(){if(p)return p;p=fetch("cat-recursos.json?v="+V).then(function(r){if(!r.ok)throw new Error("HTTP "+r.status);return r.text()}).then(function(t){if(!t||t.charAt(0)!=="{"||t.length<1000)throw new Error("incompleto");document.getElementById("catAssets").textContent=t;return true}).catch(function(e){p=null;try{console.warn("recursos del catalogo",e)}catch(x){}return false});return p}window.mvCatRecursos=carga;function pronto(){setTimeout(carga,2500)}if(document.readyState==="complete")pronto();else window.addEventListener("load",pronto);/* si alguien pide el catálogo antes de que lleguen, se piden en ese momento */var k=0,t=setInterval(function(){if(typeof window.catAssets==="function"&&!window.catAssets.__mv){var o=window.catAssets;var n=function(){var r=o();if(!r){carga();try{if(typeof toast==="function")toast("Preparando los recursos del catálogo… vuelve a intentar en unos segundos",true)}catch(e){}}return r};n.__mv=true;window.catAssets=n;clearInterval(t)}else if(++k>200)clearInterval(t)},250)})();</script><script id="mv-ver-js">window.__mvVer="20261207g";</script>
 <script src="jspdf.umd.min.js" defer></script>
 <script src="xlsx.full.min.js" defer></script>
 <style id="mv0711lista">
@@ -7892,16 +7894,19 @@ button.dg-f.mvr-a{cursor:pointer}
   function envioEstandar(){ const l=((state.ship&&state.ship.length?state.ship:DEFAULT_SHIP)||[]).filter(o=>Number(o.precio)>0); if(!l.length) return null;
     return l.find(o=>o.id==="1-2kg")||l.slice().sort((a,b)=>Number(a.precio)-Number(b.precio))[0]; }
   function esPrimerPedido(c){ if(c.nueva) return true; if(!c.clienteId) return false; if(!state.logiFinal) return null;
-    const vistos=new Set([c.id]); let ult=null;
+    const vistos=new Set([c.id]); let ult=null; const suyos=[];
     for(const src of [state.logiFinal,state.ventaCarts,state.ventaAbiertas,state.cartsAbiertos,state.carts,state.mvxCerr]) if(src&&typeof src.values==="function")
-      for(const x of src.values()){ if(!x||vistos.has(x.id)) continue; vistos.add(x.id); if(x.clienteId!==c.clienteId||x.estado==="cancelado"||!(x.items||[]).length) continue;
-        if(!(x.enviado||x.entregado)) return false;                       /* tiene otro pedido que aún no sale: este no es su «Pedido 1» */
+      for(const x of src.values()){ if(!x||vistos.has(x.id)) continue; vistos.add(x.id); if(x.clienteId!==c.clienteId||x.estado==="cancelado"||!(x.items||[]).length) continue; suyos.push(x); }
+    /* 7-dic-2026 (tarde): igual que el número de pedido — el que lleva la guía de un paquete ya enviado salió en ese paquete */
+    const gEnv=new Set(); for(const x of suyos){ if(x.guia&&(x.enviado||x.entregado)) gEnv.add(String(x.guia).trim()); }
+    for(const x of suyos){
+        if(!(x.enviado||x.entregado||(x.guia&&gEnv.has(String(x.guia).trim())))) return false;   /* tiene otro pedido que aún no sale: este no es su «Pedido 1» */
         if(!ult||String(x.creado||"")>String(ult.creado||"")) ult=x; }
     /* 7-dic-2026: también cuenta como primer pedido cuando todos los anteriores ya se enviaron o entregaron (vuelve a ser «Pedido 1»
        y hay que cobrar envío otra vez). Si su último pedido lo recogió en Monterrey no se carga: lo normal es que vuelva a recoger. */
     if(ult&&ult.entregaMty) return false;
     return true; }
-  function envioPrimerPedido(c){ if(!c||c.envioAuto||c.envio||c.estado!=="abierto"||c.origen==="web"||c.entregaMty||c.resguardo||!(c.items||[]).length) return;
+  function envioPrimerPedido(c){ if(!c||c.envioAuto||c.envio||c.estado!=="abierto"||c.origen==="web"||c.entregaMty||!(c.items||[]).length) return; /* 7-dic (tarde): «Pedido 1» paga envío aunque se vaya a resguardo */
     if(esPrimerPedido(c)!==true) return; const o=envioEstandar(); if(!o) return;
     c.envio={id:o.id,nombre:o.nombre,precio:Number(o.precio)}; c.envioAuto=true;
     try{ toast((c.cliente||"Clienta")+": Pedido 1 · se cargó "+o.nombre+" ($"+fmtMoney(o.precio)+")"); }catch(e){} }
@@ -16653,7 +16658,7 @@ body.vx-on #vxCamWrap{display:block!important}
 
 
   /* ===== mvMN · menú ☰, Reservas, Página y catálogo, deslizar para actualizar (20-nov-2026) ===== */
-  const VX_VER = "20261207f";
+  const VX_VER = "20261207g";
   const nPend = () => { try { return esAdmin() && window.mvNotas ? window.mvNotas.pendientes() : 0; } catch (e) { return 0; } };
   if (window.mvNotas) window.mvNotas.alCambiar(() => render());
   const nCamb = () => { try { return esAdmin() && window.mvCambio ? window.mvCambio.pendientes() : 0; } catch (e) { return 0; } }; /* mvCambio */
