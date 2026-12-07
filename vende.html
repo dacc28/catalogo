@@ -1690,6 +1690,51 @@ nav.tabs button[aria-selected="true"] .beta{background:rgba(248,238,154,.9);colo
 <div id="drawerHost"></div>
 <div id="toastHost"></div>
 
+<script id="mv-fluido0-js">
+/* ===== mvFluido · parte 1 (7-dic-2026) · va ANTES del sistema =====
+   Cuando llega un cambio (propio o de otro equipo) la nube avisa a muchas partes del sistema a la vez y cada una pedía
+   volver a pintar la pantalla: la misma pantalla se pintaba de 3 a 10 veces por cada cambio. Aquí solo se anota qué
+   pantallas pidieron pintarse mientras llegan los avisos; al terminar se pinta UNA sola vez cada una (ver parte 2). */
+(function(){
+  if(window.mvLote) return;
+  const L=window.mvLote={en:0,paso:false,pend:[],prog:false,vaciar:null};
+  const programa=()=>{ if(L.prog||!L.pend.length) return; L.prog=true; queueMicrotask(()=>{ L.prog=false; try{ if(L.vaciar) L.vaciar(); else L.pend.length=0; }catch(e){ console.warn("mvFluido",e); } }); };
+  L.programa=programa;
+  const aviso=o=>{ if(!o||typeof o.onSnapshot!=="function"||o.__mvL) return o; const s=o.onSnapshot;
+    o.onSnapshot=function(next,err){ return s.call(o,function(){ L.en++; try{ return next.apply(this,arguments); } finally{ L.en--; programa(); } },err); }; o.__mvL=true; return o; };
+  const consulta=q=>{ if(!q||q.__mvL) return q; aviso(q);
+    for(const k of ["where","orderBy","limit"]){ const f=q[k]; if(typeof f==="function") q[k]=function(){ return consulta(f.apply(q,arguments)); }; }
+    const d=q.doc; if(typeof d==="function") q.doc=function(){ return aviso(d.apply(q,arguments)); };
+    return q; };
+  const base=db=>{ if(!db||db.__mvL) return db; try{ const d=db.doc, c=db.collection;
+      if(typeof d==="function") db.doc=function(){ return aviso(d.apply(db,arguments)); };
+      if(typeof c==="function") db.collection=function(){ return consulta(c.apply(db,arguments)); };
+      db.__mvL=true; }catch(e){} return db; };
+  /* Fechas y cantidades con formato («5 dic», «$1,250.00»): preparar el formato es lo lento y al pintar una tabla se pide
+     cientos de veces. El formato se prepara una vez y se reutiliza; el texto que sale es exactamente el mismo. */
+  try{ const F=new Map(); const FE=["weekday","year","month","day"], HO=["dayPeriod","hour","minute","second","fractionalSecondDigits"];
+    const fecha=(nombre,pide,pone)=>{ const o=Date.prototype[nombre]; if(typeof o!=="function"||o.__mvM) return;
+      const w=function(loc,op){ try{
+          if(arguments.length>2||!(this instanceof Date)||isNaN(this.getTime())||(op!=null&&(typeof op!=="object"||op.dateStyle!==undefined||op.timeStyle!==undefined))) return o.apply(this,arguments);
+          const k=nombre+"|"+(loc==null?"":typeof loc==="string"?loc:JSON.stringify(loc))+"|"+(op==null?"":JSON.stringify(op)); let f=F.get(k);
+          if(!f){ const q=Object.assign({},op||{}); if(!pide.some(c=>q[c]!==undefined)) for(const c of pone) q[c]="numeric"; f=new Intl.DateTimeFormat(loc==null?undefined:loc,q); if(F.size>400) F.clear(); F.set(k,f); }
+          return f.format(this);
+        }catch(e){ return o.apply(this,arguments); } };
+      w.__mvM=true; Date.prototype[nombre]=w; };
+    fecha("toLocaleString",FE.concat(HO),["year","month","day","hour","minute","second"]);
+    fecha("toLocaleDateString",FE,["year","month","day"]);
+    fecha("toLocaleTimeString",HO,["hour","minute","second"]);
+    const on=Number.prototype.toLocaleString;
+    if(typeof on==="function"&&!on.__mvM){ const w=function(loc,op){ try{ if(arguments.length>2||typeof this.valueOf()!=="number") return on.apply(this,arguments);
+          const k="n|"+(loc==null?"":typeof loc==="string"?loc:JSON.stringify(loc))+"|"+(op==null?"":JSON.stringify(op)); let f=F.get(k);
+          if(!f){ f=new Intl.NumberFormat(loc==null?undefined:loc,op==null?undefined:op); if(F.size>400) F.clear(); F.set(k,f); }
+          return f.format(this.valueOf());
+        }catch(e){ return on.apply(this,arguments); } };
+      w.__mvM=true; Number.prototype.toLocaleString=w; }
+  }catch(e){}
+  try{ const c=window.claude; if(c&&typeof c.use==="function"&&!c.__mvL){ const u=c.use; c.use=async function(n){ const x=await u.apply(c,arguments); return n==="db"?base(x):x; }; c.__mvL=true; } }catch(e){}
+})();
+</script>
 <script id="mv-qr-js">
 /* ===== mvQR · códigos QR en todo el sistema (20-nov-2026) =====
    Librería: qrcode-generator 1.4.4 (MIT, Kazuhiko Arase, github.com/kazuhikoarase/qrcode-generator), envuelta para no ensuciar el global.
@@ -4725,6 +4770,7 @@ async function marcarEntregado(c,v){ const now=new Date().toISOString(); c.entre
 async function entregadoMty(c){ await marcarEntregado(c,true); renderLogistica(); }
 function renderGrid(){
   vigilarApartados();
+  if(state.booted&&state.view!=="inv"){ state.gridSucio=true; return; } /* mvFluido: solo se arma cuando el Inventario está a la vista */
   const grid=$("#grid"); const list=productosVisibles();
   if(!state.products.size){
     grid.replaceChildren(h("div",{class:"empty",style:"grid-column:1/-1"},h("h3",null,"Todavía no hay productos registrados"),h("p",{style:"margin:0 0 14px"},"Cada pieza que registres recibe un código único (por ejemplo COL-00001) y su código de barras listo para imprimir."),h("button",{class:"btn primary",onclick:()=>setView("new")},"Registrar el primero")));
@@ -4733,8 +4779,10 @@ function renderGrid(){
   if(!list.length){ grid.replaceChildren(h("div",{class:"empty",style:"grid-column:1/-1"},h("p",{style:"margin:0"},"Ningún producto coincide con la búsqueda."))); return; }
   const clave=$("#q").value+"|"+$("#fcat").value; if(state.gridClave!==clave){ state.gridClave=clave; state.gridN=96; }
   const total=list.length; const vis=list.slice(0,state.gridN||96); state.gridSucio=false;
-  grid.replaceChildren(...vis.map(p=>{
-    const card=h("button",{class:"card",type:"button","aria-label":p.nombre,oncontextmenu:(e)=>productMenu(e,p),onclick:()=>openDrawer(p.codigo)},
+  /* mvFluido: la tarjeta que sale igual que la que ya está en pantalla no se vuelve a crear (ni su foto) */
+  const __mem=state.gridMem||(state.gridMem=new Map()); const __vivos=new Set();
+  const __nodos=vis.map(p=>{
+    const card=h("button",{class:"card",type:"button","aria-label":p.nombre,oncontextmenu:(e)=>productMenu(e,state.products.get(p.codigo)||p),onclick:()=>openDrawer(p.codigo)},
       imgOrPh(p),
       h("div",{class:"body"},
         h("div",{class:"row"},h("span",{class:"code"},p.codigo),p.palabra?h("span",{class:"chip word"},p.palabra):null),
@@ -4742,8 +4790,12 @@ function renderGrid(){
         h("div",{class:"row"},h("span",{class:"price"},"$"+fmtMoney(p.precio),h("small",{style:"font-size:11px;color:var(--muted);font-weight:600;margin-left:3px"},"MXN")),stockChip(p)),apartChip(p)?h("div",{class:"row"},apartChip(p)):null,
         h("div",{class:"row"},h("span",{class:"chip"},catName(p.categoria)),p.material?h("span",{style:"font-size:12px;color:var(--muted);overflow:hidden;text-overflow:ellipsis;white-space:nowrap"},p.material):null)
       ));
-    return card;
-  }));
+    __vivos.add(p.codigo); const __h=card.outerHTML; const __a=__mem.get(p.codigo); if(__a&&__a.h===__h&&__a.n) return __a.n; __mem.set(p.codigo,{h:__h,n:card}); return card;
+  });
+  for(const k of [...__mem.keys()]) if(!__vivos.has(k)) __mem.delete(k);
+  { const set=new Set(__nodos); let ref=grid.firstChild;
+    for(const n of __nodos){ while(ref&&!set.has(ref)){ const s=ref.nextSibling; ref.remove(); ref=s; } if(ref===n){ ref=ref.nextSibling; continue; } grid.insertBefore(n,ref); }
+    while(ref){ const s=ref.nextSibling; ref.remove(); ref=s; } }
   if(total>vis.length){ const mas=h("button",{class:"btn grid-mas",type:"button",style:"grid-column:1/-1;justify-self:center;margin:8px 0 18px",onclick:()=>{ state.gridN=(state.gridN||96)+192; renderGrid(); }},`Ver más · ${total-vis.length} modelos`); grid.append(mas);
     if("IntersectionObserver" in window){ const io=new IntersectionObserver(es=>{ if(es.some(e=>e.isIntersecting)&&mas.isConnected){ io.disconnect(); state.gridN=(state.gridN||96)+192; renderGrid(); } },{rootMargin:"800px"}); io.observe(mas); } }
 }
@@ -5614,9 +5666,31 @@ async function imageDataUrl(fotoId,size=300,quality=0.8){
   })();
   state.imgCache.set(key,p); return p;
 }
+/* ===== mvTK · fotos de los productos en el ticket (7-dic-2026) =====
+   El ticket que se manda a la clienta lleva la foto de cada producto: a color y con definición de sobra para hacerle zoom
+   (640 px en un cuadro de 18 mm). Para imprimir en la impresora de tickets las mismas fotos van en blanco y negro.
+   Si una foto no se puede bajar, el ticket sale igual con el cuadro vacío; si no hay ninguna, sale con el formato de antes. */
+const TK_FOTO=18, TK_PX=640;
+function ticketFotoId(cod){ try{ const p=state.products.get(cod)||(state.reservas&&typeof state.reservas.get==="function"&&state.reservas.get(cod))||null; return p&&p.fotoId?p.fotoId:null; }catch(e){ return null; } }
+const _tkGris=new Map();
+function ticketGris(data){ if(_tkGris.has(data)) return _tkGris.get(data);
+  const p=new Promise(ok=>{ const i=new Image(); i.onerror=()=>ok(null);
+    i.onload=()=>{ try{ const c=document.createElement("canvas"); c.width=i.naturalWidth; c.height=i.naturalHeight; const x=c.getContext("2d"); x.drawImage(i,0,0); const d=x.getImageData(0,0,c.width,c.height), a=d.data;
+        for(let k=0;k<a.length;k+=4){ let v=0.299*a[k]+0.587*a[k+1]+0.114*a[k+2]; v=255*Math.pow(v/255,1.15); v=(v-128)*1.18+128; v=v<0?0:v>255?255:v; a[k]=a[k+1]=a[k+2]=v; }
+        x.putImageData(d,0,0); ok(c.toDataURL("image/jpeg",0.86)); }catch(e){ ok(null); } };
+    i.src=data; });
+  if(_tkGris.size>300) _tkGris.clear(); _tkGris.set(data,p); return p; }
+async function ticketFotos(c,gris){
+  const m=new Map(); m.gris=!!gris; const cods=[...new Set(((c&&c.items)||[]).map(i=>i&&i.codigo).filter(Boolean))]; if(!cods.length) return null;
+  let hay=false;
+  const todo=Promise.all(cods.map(async cod=>{ try{ const id=ticketFotoId(cod); if(!id) return; let d=await imageDataUrl(id,TK_PX,0.86); if(d&&gris) d=await ticketGris(d); if(d){ m.set(cod,d); hay=true; } }catch(e){} }));
+  await Promise.race([todo,new Promise(ok=>setTimeout(ok,60000))]);   /* con internet lento no se queda esperando: a lo mucho 1 minuto */
+  return hay?new Map(m):null;
+}
+/* ===== fin mvTK ===== */
 /* Ticket de cuenta final para impresora térmica de 80 mm (área imprimible 72 mm = 576 puntos), blanco y negro, compacto; el largo se ajusta al contenido */
 const TICKET_W=72, TICKET_M=2.5;
-function ticketDraw(pdf,c,l,medir){
+function ticketDraw(pdf,c,l,medir,fotos){
   const W=TICKET_W, M=TICKET_M, R=W-M, CW=W-M*2; const items=c.items||[]; const money=v=>"$"+fmtMoney(v);
   const T=(s,x,y,o)=>pdf.text(s,x,y,o); const F=(st,sz)=>{ pdf.setFont("helvetica",st); pdf.setFontSize(sz); };
   const line=(y,w)=>{ pdf.setLineWidth(w||0.25); pdf.setDrawColor(0); pdf.line(M,y,R,y); };
@@ -5638,14 +5712,24 @@ function ticketDraw(pdf,c,l,medir){
   T(one((l?l.nombre+" · ":"")+new Date(c.finalizado||c.actualizado||Date.now()).toLocaleString("es-MX",{day:"numeric",month:"short",year:"numeric",hour:"2-digit",minute:"2-digit"}),CW),M,y);
   y+=2.2; dash(y); y+=3.6;
   // artículos
-  const PW=19;
+  const PW=19; const FW=fotos?TK_FOTO+2.2:0, X=M+FW; /* mvTK: con fotos, el texto va a la derecha de la foto */
+  if(fotos) y+=0.4;
   items.forEach(it=>{
+    const y0=y-2.8;
+    if(fotos&&!medir){ const d=fotos.get(it.codigo);
+      if(d){ try{ const pr=pdf.getImageProperties(d); const s=Math.min(TK_FOTO/pr.width,TK_FOTO/pr.height), w=pr.width*s, hh=pr.height*s; pdf.addImage(d,"JPEG",M+(TK_FOTO-w)/2,y0+(TK_FOTO-hh)/2,w,hh,"tk-"+it.codigo,"FAST"); }catch(e){} }
+      else { F("normal",5.4); pdf.setTextColor(130); T("sin foto",M+TK_FOTO/2,y0+TK_FOTO/2+0.8,{align:"center"}); pdf.setTextColor(0); }
+      pdf.setDrawColor(175); pdf.setLineWidth(0.12); pdf.rect(M,y0,TK_FOTO,TK_FOTO); pdf.setDrawColor(0); }
     const imp=money((Number(it.precio)||0)*(Number(it.cant)||0));
-    F("bold",7.8); const nm=pdf.splitTextToSize(it.cant+" × "+it.nombre,CW-PW).slice(0,2);
-    T(nm,M,y); T(imp,R,y,{align:"right"});
+    F("bold",7.8); const nm=pdf.splitTextToSize(it.cant+" × "+it.nombre,CW-PW-FW).slice(0,fotos?3:2);
+    T(nm,X,y); T(imp,R,y,{align:"right"});
     y+=nm.length*3.2;
-    F("normal",6.3); T(one((it.palabra?it.palabra+" · ":"")+it.codigo+" · "+it.cant+" × "+money(it.precio),CW-PW),M,y); /* mvBFT */ { const nb=Math.min(Number(it.cant)||0,cartPromoGratis(c).por[it.codigo]||0); if(nb>0){ y+=3; F("bold",6.3); T("Buen Fin 4x3 · "+(nb>=it.cant?"GRATIS":nb+" de "+it.cant+" gratis"),M,y); T("- "+money(nb*(Number(it.precio)||0)),R,y,{align:"right"}); } }
+    F("normal",6.3);
+    if(fotos){ T(one((it.palabra?it.palabra+" · ":"")+it.codigo,CW-FW),X,y); y+=2.9; T(one(it.cant+" × "+money(it.precio)+" c/u",CW-FW),X,y); }
+    else T(one((it.palabra?it.palabra+" · ":"")+it.codigo+" · "+it.cant+" × "+money(it.precio),CW-PW),M,y);
+    /* mvBFT */ { const nb=Math.min(Number(it.cant)||0,cartPromoGratis(c).por[it.codigo]||0); if(nb>0){ y+=3; F("bold",6.3); T("Buen Fin 4x3 · "+(nb>=it.cant?"GRATIS":nb+" de "+it.cant+" gratis"),X,y); T("- "+money(nb*(Number(it.precio)||0)),R,y,{align:"right"}); } }
     y+=3.7;
+    if(fotos) y=Math.max(y,y0+TK_FOTO+2.2+2.8);
   });
   y-=1; dash(y); y+=3.6;
   // totales
@@ -5684,8 +5768,9 @@ function ticketDraw(pdf,c,l,medir){
 function ticketNuevo(J,H){ return new J({orientation:H>=TICKET_W?"p":"l",unit:"mm",format:[TICKET_W,H],compress:true}); }
 async function ticketPdf(c,l){
   const J=window.jspdf&&window.jspdf.jsPDF; if(!J) throw new Error("nopdf");
-  const H=Math.ceil(ticketDraw(new J({orientation:"p",unit:"mm",format:[TICKET_W,900]}),c,l,true));
-  const pdf=ticketNuevo(J,H); ticketDraw(pdf,c,l,false);
+  let fotos=null; try{ fotos=await ticketFotos(c,false); }catch(e){ fotos=null; } /* mvTK: fotos a color */
+  const H=Math.ceil(ticketDraw(new J({orientation:"p",unit:"mm",format:[TICKET_W,3000]}),c,l,true,fotos));
+  const pdf=ticketNuevo(J,H); ticketDraw(pdf,c,l,false,fotos);
   return pdf.output("blob");
 }
 /* Nota de pago (control interno): mismo formato de 72 mm, blanco y negro */
@@ -5723,23 +5808,23 @@ async function notaPagada(c,l){
   const pdf=ticketNuevo(J,H); notaDraw(pdf,c,l,false);
   try{ const nombre=(c.cliente||"Clienta").replace(/[\/\\:*?"<>|]+/g,"").trim()||"Clienta"; await state.downloads.save({filename:`nota-pagada-${nombre}.pdf`,data:pdf.output("blob")}); toast("Nota de pago (interna) generada"); }catch(e){ if(!(e&&e.code==="declined")) toast("No se pudo generar la nota de pago",true); }
 }
-function ticketBytes(c,l){
+function ticketBytes(c,l,fotos){
   const J=window.jspdf&&window.jspdf.jsPDF; if(!J) throw new Error("nopdf");
-  const H=Math.ceil(ticketDraw(new J({orientation:"p",unit:"mm",format:[TICKET_W,900]}),c,l,true)); const pdf=ticketNuevo(J,H); ticketDraw(pdf,c,l,false);
+  const H=Math.ceil(ticketDraw(new J({orientation:"p",unit:"mm",format:[TICKET_W,3000]}),c,l,true,fotos)); const pdf=ticketNuevo(J,H); ticketDraw(pdf,c,l,false,fotos);
   return {bytes:new Uint8Array(pdf.output("arraybuffer")),hmm:H};
 }
 /* Imprimir ticket directo en la impresora de tickets (solo app de escritorio): guarda el PDF en tickets/ y lo manda a la impresora con el largo exacto; si no hay impresora, abre el PDF */
 async function printTicket(c,l){
   const n=NATIVE(); if(!n||!n.printPdf) return downloadTicket(c,l);
   try{
-    toast("Imprimiendo ticket…"); const t=ticketBytes(c,l); const nombre=(c.cliente||"Clienta").replace(/[\/\\:*?"<>|]+/g,"").trim()||"Clienta";
+    toast("Imprimiendo ticket…"); let fotos=null; try{ fotos=await ticketFotos(c,true); }catch(e){ fotos=null; } /* mvTK: impreso, fotos en blanco y negro */ const t=ticketBytes(c,l,fotos); const nombre=(c.cliente||"Clienta").replace(/[\/\\:*?"<>|]+/g,"").trim()||"Clienta";
     const r=await n.printPdf({filename:`ticket-${c.estado==="final"?"VF":"VP"}-${nombre}.pdf`,bytes:t.bytes,wmm:TICKET_W,hmm:t.hmm});
     if(r&&r.status==="printed") toast("Ticket enviado a "+r.printer); else toast("No encontré impresora de tickets; abrí el PDF para imprimirlo",true);
   }catch(e){ if(e&&e.message==="nopdf") toast("No se pudo cargar el generador de PDF",true); else toast("No se pudo imprimir el ticket",true); }
 }
 async function downloadTicket(c,l){
   if(!state.downloads){ toast("La descarga no está disponible en esta vista",true); return; }
-  try{ toast("Preparando ticket…"); const blob=await ticketPdf(c,l); const nombre=(c.cliente||"Clienta").replace(/[\/\\:*?"<>|]+/g,"").trim()||"Clienta"; await state.downloads.save({filename:`ticket-${c.estado==="final"?"VF":"VP"}-${nombre}.pdf`,data:blob}); toast("Ticket descargado"); }
+  try{ toast("Preparando ticket con fotos…"); const blob=await ticketPdf(c,l); const nombre=(c.cliente||"Clienta").replace(/[\/\\:*?"<>|]+/g,"").trim()||"Clienta"; await state.downloads.save({filename:`ticket-${c.estado==="final"?"VF":"VP"}-${nombre}.pdf`,data:blob}); toast("Ticket descargado"); }
   catch(e){ if(e&&e.message==="nopdf") toast("No se pudo cargar el generador de PDF",true); else if(!(e&&e.code==="declined")) toast("No se pudo generar el ticket",true); }
 }
 /* Reporte del live: Excel (SheetJS) o PDF */
@@ -7306,7 +7391,7 @@ body:has(.mvwl-back) .toast{z-index:96}
   document.addEventListener("click",e=>{ const b=e.target&&e.target.closest&&e.target.closest("nav.tabs [data-view=web]"); if(b) setTimeout(()=>{ try{ setView("web"); }catch(x){} },0); },true);
 })();
 </script>
-<script id="catAssets" type="application/json">null</script><script id="mv-cat-js">/* mvLigero: los recursos del catálogo PDF se bajan aparte, en segundo plano */(function(){var V="7a17d5503c",p=null;function carga(){if(p)return p;p=fetch("cat-recursos.json?v="+V).then(function(r){if(!r.ok)throw new Error("HTTP "+r.status);return r.text()}).then(function(t){if(!t||t.charAt(0)!=="{"||t.length<1000)throw new Error("incompleto");document.getElementById("catAssets").textContent=t;return true}).catch(function(e){p=null;try{console.warn("recursos del catalogo",e)}catch(x){}return false});return p}window.mvCatRecursos=carga;function pronto(){setTimeout(carga,2500)}if(document.readyState==="complete")pronto();else window.addEventListener("load",pronto);/* si alguien pide el catálogo antes de que lleguen, se piden en ese momento */var k=0,t=setInterval(function(){if(typeof window.catAssets==="function"&&!window.catAssets.__mv){var o=window.catAssets;var n=function(){var r=o();if(!r){carga();try{if(typeof toast==="function")toast("Preparando los recursos del catálogo… vuelve a intentar en unos segundos",true)}catch(e){}}return r};n.__mv=true;window.catAssets=n;clearInterval(t)}else if(++k>200)clearInterval(t)},250)})();</script><script id="mv-ver-js">window.__mvVer="20261207d";</script>
+<script id="catAssets" type="application/json">null</script><script id="mv-cat-js">/* mvLigero: los recursos del catálogo PDF se bajan aparte, en segundo plano */(function(){var V="7a17d5503c",p=null;function carga(){if(p)return p;p=fetch("cat-recursos.json?v="+V).then(function(r){if(!r.ok)throw new Error("HTTP "+r.status);return r.text()}).then(function(t){if(!t||t.charAt(0)!=="{"||t.length<1000)throw new Error("incompleto");document.getElementById("catAssets").textContent=t;return true}).catch(function(e){p=null;try{console.warn("recursos del catalogo",e)}catch(x){}return false});return p}window.mvCatRecursos=carga;function pronto(){setTimeout(carga,2500)}if(document.readyState==="complete")pronto();else window.addEventListener("load",pronto);/* si alguien pide el catálogo antes de que lleguen, se piden en ese momento */var k=0,t=setInterval(function(){if(typeof window.catAssets==="function"&&!window.catAssets.__mv){var o=window.catAssets;var n=function(){var r=o();if(!r){carga();try{if(typeof toast==="function")toast("Preparando los recursos del catálogo… vuelve a intentar en unos segundos",true)}catch(e){}}return r};n.__mv=true;window.catAssets=n;clearInterval(t)}else if(++k>200)clearInterval(t)},250)})();</script><script id="mv-ver-js">window.__mvVer="20261207f";</script>
 <script src="jspdf.umd.min.js" defer></script>
 <script src="xlsx.full.min.js" defer></script>
 <style id="mv0711lista">
@@ -13047,7 +13132,7 @@ html.mvn-quieto,html.mvn-quieto body{overflow:hidden}
     [".mvl-tabla.cli",".mvl-fila","clientas"],
     [".mvl-tabla.lg",".mvl-lg","pedidos"],
     ["#enviosHost .lg-tabla tbody","tr","envíos"],
-    ["#grid.grid",".card","productos"],
+    /* Inventario (#grid): sin hojas, todos los productos hacia abajo (7-dic-2026, pedido de Diego) */
     [".mvrp-grid",".mvrp-card","productos"],
     [".mvrp-mlista","*","productos"],
     [".web-grid",".mvwl-row","productos"],
@@ -13079,14 +13164,17 @@ html.mvn-quieto,html.mvn-quieto body{overflow:hidden}
     const info=document.createElement("span"); info.className="mvpg-info"; info.textContent="Página "+p+" de "+pags+" · "+((p-1)*POR+1)+"–"+Math.min(n,p*POR)+" de "+n+" "+nombre;
     caja.replaceChildren(b("‹ Página anterior",p-1,"",p<=1),info,b("Ver siguiente página ›",p+1,"sig",p>=pags));
   }
-  let ocupado=false, t=0, falta=false;
+  let ocupado=false, t=0;
   function repasa(){ if(ocupado) return; ocupado=true;
     try{ for(const [c,sel,nombre] of LISTAS){ document.querySelectorAll(c).forEach((el,i)=>{ if(el.closest(".mvpg-no")) return; try{ aplica(el,sel,nombre,c+"#"+i); }catch(e){ console.warn("mvPG",e); } }); }
       document.querySelectorAll(".mvpg-pie").forEach(p=>{ const a=p.previousElementSibling; if(!a) p.remove(); }); }
-    finally{ setTimeout(()=>{ ocupado=false; if(falta){ falta=false; pide(); } },0); } } /* si algo se pintó mientras tanto, se repasa otra vez (cuando ya no hay cambios, se detiene sola) */
-  const pide=()=>{ clearTimeout(t); t=setTimeout(repasa,40); };
-  function arranca(){ try{ new MutationObserver(m=>{ if(ocupado){ falta=true; return; } for(const x of m){ if(x.type==="childList"&&!(x.target.classList&&x.target.classList.contains("mvpg-pie"))){ pide(); return; } } }).observe(document.body,{childList:true,subtree:true}); }catch(e){}
-    document.addEventListener("input",pide,true); document.addEventListener("change",pide,true); pide();
+    finally{ try{ mo&&mo.takeRecords(); }catch(e){} ocupado=false; } } /* lo que movió este repaso no cuenta como cambio nuevo */
+  /* 7-dic-2026: el corte a 10 se hace en el mismo instante en que la lista se pinta (antes tardaba 40 ms y se alcanzaba a
+     ver la lista completa: eso era parte del parpadeo). */
+  let mo=null;
+  const pide=()=>{ clearTimeout(t); t=setTimeout(repasa,0); };
+  function arranca(){ try{ mo=new MutationObserver(m=>{ if(ocupado) return; for(const x of m){ if(x.type==="childList"&&!(x.target.classList&&x.target.classList.contains("mvpg-pie"))){ repasa(); return; } } }); mo.observe(document.body,{childList:true,subtree:true}); }catch(e){}
+    document.addEventListener("input",pide,true); document.addEventListener("change",pide,true); repasa();
     setInterval(()=>{ try{ if(!document.hidden) repasa(); }catch(e){} },1200); /* repaso de seguridad: si algún cambio se escapó, en un segundo queda bien */ }
   if(document.body) arranca(); else document.addEventListener("DOMContentLoaded",arranca);
   window.mvPG={repasa,ir:(clave,k)=>{ pag.set(clave,k); repasa(); },por:POR};
@@ -15169,6 +15257,69 @@ body.vx-on>.mvux-menu:not(#_n0):not(#_n1):not(#_n2):not(#_n3):not(#_n4):not(#_n5
   W.mvDeMas={abrir,cerrar,puede,ofrecer,forzar,reciente,pendientes:()=>grupos(pendientes()).length,_estado:D,_texto:texto};
 })();
 </script>
+<script id="mv-fluido-js">
+/* ===== mvFluido · parte 2 (7-dic-2026) · que el sistema no parpadee ni se trabe al actualizarse =====
+   1) Cada cambio pinta UNA sola vez la pantalla que está a la vista (antes de 3 a 10 veces seguidas).
+   2) Todo lo que acompaña al pintado (hojas de 10, botones agrupados) se acomoda en ese mismo instante, antes de que se
+      alcance a ver: ya no se ve la lista completa un momento y luego el corte a 10.
+   3) La pantalla se queda en la altura donde estabas.
+   No cambia datos ni lo que hace cada pantalla. */
+(function(){
+  if(window.mvFluido) return; const L=window.mvLote; if(!L) return;
+  /* solo las pantallas grandes; los pintados chicos (categorías, contadores) siguen inmediatos */
+  const NOMBRES=["renderAll","renderGrid","renderVenta","renderLive","renderRapido","renderLogistica","renderEnvios","renderClientas","renderDash","renderCobro","renderWeb"];
+  const cuenta={junta:0,pinta:0}; let hechos=null; const dentro={};
+  function envuelve(n){ const f=window[n]; if(typeof f!=="function"||f.__mvFl) return;
+    const w=function(){
+      if(dentro[n]) return f.apply(this,arguments);   // la misma pantalla, llamada desde su propia cadena
+      if(arguments.length===0){
+        if(L.en>0&&!L.paso){ if(L.pend.indexOf(n)<0) L.pend.push(n); cuenta.junta++; return; }   // llegó un aviso: se anota y se pinta al final, una vez
+        if(hechos){ if(hechos.has(n)) return; hechos.add(n); } }
+      cuenta.pinta++; dentro[n]=1; try{ return f.apply(this,arguments); } finally{ dentro[n]=0; } };
+    w.__mvFl=true; w.__orig=f; try{ window[n]=w; }catch(e){} }
+  const envuelveTodo=()=>NOMBRES.forEach(envuelve);
+  function acomoda(){ try{ window.mvPG&&window.mvPG.repasa&&window.mvPG.repasa(); }catch(e){} try{ window.mvFijo&&window.mvFijo.retoca&&window.mvFijo.retoca(); }catch(e){} }
+  L.vaciar=function(){ if(!L.pend.length) return; const lista=L.pend.splice(0); const y=window.scrollY; const mio=!hechos; if(mio) hechos=new Set(); L.paso=true;
+    try{ for(const n of lista){ if(hechos.has(n)) continue; try{ const f=window[n]; if(typeof f==="function") f(); }catch(e){ console.error(e); } } }
+    finally{ L.paso=false; if(mio) hechos=null; }
+    acomoda();
+    try{ if(Math.abs(window.scrollY-y)>2&&!(typeof state!=="undefined"&&state&&state.__navegando)) window.scrollTo(0,y); }catch(e){} };
+  envuelveTodo(); let k=0; const t=setInterval(()=>{ envuelveTodo(); if(++k>40) clearInterval(t); },500);
+  window.mvFluido={cuenta,acomoda,envuelveTodo};
+})();
+</script>
+<script id="mv-fijo-js">
+/* ===== mvFijo (7-dic-2026) · que la pantalla no parpadee al actualizarse =====
+   Cada vez que llega un cambio de la nube (una venta en otro equipo, una foto que termina de cargar, un pago) el sistema
+   vuelve a pintar la lista que está a la vista. Las fotos se creaban de nuevo con carga «perezosa» y se quedaban en blanco
+   un instante antes de volver a aparecer: eso era el parpadeo.
+   Aquí se recuerda qué fotos ya se vieron en esta sesión; cuando una de esas vuelve a pintarse se muestra en el mismo
+   cuadro (carga inmediata y decodificación al momento), sin el hueco en blanco. Las fotos nuevas siguen cargando perezosas.
+   No toca datos ni la forma de pintar de cada pantalla. */
+(function(){
+  if(window.mvFijo) return;
+  const vistas=new Set(); const MAX=8000;
+  document.addEventListener("load",e=>{ const t=e.target; if(!t||t.tagName!=="IMG"||!(t.naturalWidth>0)) return;
+    const u=t.currentSrc||t.src||""; if(!u||u.startsWith("data:")) return; if(vistas.size>MAX) vistas.clear(); vistas.add(u); },true);
+  function fija(im){ try{ if(!im.getAttribute("src")||!vistas.has(im.src)) return; if(im.loading==="lazy") im.loading="eager"; if(im.decoding!=="sync") im.decoding="sync"; }catch(e){} }
+  function revisa(n){ if(!n||n.nodeType!==1) return; if(n.tagName==="IMG"){ fija(n); return; } if(!n.firstElementChild) return; const l=n.getElementsByTagName("img"); for(let i=0;i<l.length;i++) fija(l[i]); }
+  /* Retoques que antes corrían «cada tanto» (agrupar botones, etc.): ahora corren en el mismo instante en que la pantalla se
+     vuelve a pintar, antes de que se alcance a ver la versión sin retocar (eso hacía brincar los botones y la tabla). */
+  const retoques=[]; let corriendo=false;
+  function retoca(){ if(corriendo) return; corriendo=true;
+    try{ const U=window.mvUX; if(U){ try{ U.agrupa&&U.agrupa(); }catch(e){} try{ U.pintaCli&&U.pintaCli(); }catch(e){} }
+      for(const f of retoques){ try{ f(); }catch(e){} } }
+    finally{ try{ mo.takeRecords(); }catch(e){} corriendo=false; } }
+  const mo=new MutationObserver(ms=>{ let nuevo=false;
+    for(const m of ms){ if(m.type==="attributes"){ if(m.target.tagName==="IMG") fija(m.target); continue; }
+      for(const n of m.addedNodes){ if(n.nodeType===1){ nuevo=true; revisa(n); } } }
+    if(nuevo) retoca(); });
+  let puesto=false;
+  const arranca=()=>{ if(puesto||!document.documentElement) return; try{ mo.observe(document.documentElement,{childList:true,subtree:true,attributes:true,attributeFilter:["src"]}); puesto=true; }catch(e){} };
+  arranca(); if(!puesto){ document.addEventListener("readystatechange",arranca); document.addEventListener("DOMContentLoaded",arranca); }
+  window.mvFijo={ vistas, n:()=>vistas.size, retoca, alPintar:f=>{ if(typeof f==="function") retoques.push(f); } };
+})();
+</script>
 <style>
 /* Marvea Vende · iPhone / iPad · blanco + liquid glass */
 body.vx-on{background:#fff!important;overscroll-behavior-y:none}
@@ -16502,7 +16653,7 @@ body.vx-on #vxCamWrap{display:block!important}
 
 
   /* ===== mvMN · menú ☰, Reservas, Página y catálogo, deslizar para actualizar (20-nov-2026) ===== */
-  const VX_VER = "20261207d";
+  const VX_VER = "20261207f";
   const nPend = () => { try { return esAdmin() && window.mvNotas ? window.mvNotas.pendientes() : 0; } catch (e) { return 0; } };
   if (window.mvNotas) window.mvNotas.alCambiar(() => render());
   const nCamb = () => { try { return esAdmin() && window.mvCambio ? window.mvCambio.pendientes() : 0; } catch (e) { return 0; } }; /* mvCambio */
