@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-07T22:20:02.598Z",
+ "actualizado": "2026-12-07T22:35:02.594Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -495,30 +495,6 @@
    "notas": "",
    "foto": "fotos/415dd640309e3dbc13c6355e6dbf3a65.jpg",
    "creado": "2026-12-05T23:44:06.057Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ANI-00109",
-   "nombre": "Anillo Peras Dorado Ajustable",
-   "categoria": "ANI",
-   "material": "Oro Laminado",
-   "precio": 45,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/6b7b776ab1adca3cf60f5eaa4065ddc5.jpg",
-   "creado": "2026-12-05T23:47:01.947Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ANI-00110",
-   "nombre": "Anillo Peras Plata Ajustable",
-   "categoria": "ANI",
-   "material": "Baño de Rodio",
-   "precio": 45,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/08e328b32035273f704901739cec053c.jpg",
-   "creado": "2026-12-05T23:47:50.253Z",
    "disponible": true
   },
   {
@@ -1656,18 +1632,6 @@
    "notas": "",
    "foto": "fotos/89ac0393d4f8e312e0709d426a92bdd3.jpg",
    "creado": "2026-12-05T23:29:51.482Z",
-   "disponible": true
-  },
-  {
-   "codigo": "CAD-00004",
-   "nombre": "Cadena Eslabon 45cm",
-   "categoria": "CAD",
-   "material": "Oro Laminado",
-   "precio": 35,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/fb96bcac6bb1baaabfd06ba2b19364fd.jpg",
-   "creado": "2026-11-07T20:04:16.939Z",
    "disponible": true
   },
   {
