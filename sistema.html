@@ -7306,7 +7306,7 @@ body:has(.mvwl-back) .toast{z-index:96}
   document.addEventListener("click",e=>{ const b=e.target&&e.target.closest&&e.target.closest("nav.tabs [data-view=web]"); if(b) setTimeout(()=>{ try{ setView("web"); }catch(x){} },0); },true);
 })();
 </script>
-<script id="catAssets" type="application/json">null</script><script id="mv-cat-js">/* mvLigero: los recursos del catálogo PDF se bajan aparte, en segundo plano */(function(){var V="7a17d5503c",p=null;function carga(){if(p)return p;p=fetch("cat-recursos.json?v="+V).then(function(r){if(!r.ok)throw new Error("HTTP "+r.status);return r.text()}).then(function(t){if(!t||t.charAt(0)!=="{"||t.length<1000)throw new Error("incompleto");document.getElementById("catAssets").textContent=t;return true}).catch(function(e){p=null;try{console.warn("recursos del catalogo",e)}catch(x){}return false});return p}window.mvCatRecursos=carga;function pronto(){setTimeout(carga,2500)}if(document.readyState==="complete")pronto();else window.addEventListener("load",pronto);/* si alguien pide el catálogo antes de que lleguen, se piden en ese momento */var k=0,t=setInterval(function(){if(typeof window.catAssets==="function"&&!window.catAssets.__mv){var o=window.catAssets;var n=function(){var r=o();if(!r){carga();try{if(typeof toast==="function")toast("Preparando los recursos del catálogo… vuelve a intentar en unos segundos",true)}catch(e){}}return r};n.__mv=true;window.catAssets=n;clearInterval(t)}else if(++k>200)clearInterval(t)},250)})();</script><script id="mv-ver-js">window.__mvVer="20261205f";</script>
+<script id="catAssets" type="application/json">null</script><script id="mv-cat-js">/* mvLigero: los recursos del catálogo PDF se bajan aparte, en segundo plano */(function(){var V="7a17d5503c",p=null;function carga(){if(p)return p;p=fetch("cat-recursos.json?v="+V).then(function(r){if(!r.ok)throw new Error("HTTP "+r.status);return r.text()}).then(function(t){if(!t||t.charAt(0)!=="{"||t.length<1000)throw new Error("incompleto");document.getElementById("catAssets").textContent=t;return true}).catch(function(e){p=null;try{console.warn("recursos del catalogo",e)}catch(x){}return false});return p}window.mvCatRecursos=carga;function pronto(){setTimeout(carga,2500)}if(document.readyState==="complete")pronto();else window.addEventListener("load",pronto);/* si alguien pide el catálogo antes de que lleguen, se piden en ese momento */var k=0,t=setInterval(function(){if(typeof window.catAssets==="function"&&!window.catAssets.__mv){var o=window.catAssets;var n=function(){var r=o();if(!r){carga();try{if(typeof toast==="function")toast("Preparando los recursos del catálogo… vuelve a intentar en unos segundos",true)}catch(e){}}return r};n.__mv=true;window.catAssets=n;clearInterval(t)}else if(++k>200)clearInterval(t)},250)})();</script><script id="mv-ver-js">window.__mvVer="20261207d";</script>
 <script src="jspdf.umd.min.js" defer></script>
 <script src="xlsx.full.min.js" defer></script>
 <style id="mv0711lista">
@@ -7807,14 +7807,19 @@ button.dg-f.mvr-a{cursor:pointer}
   function envioEstandar(){ const l=((state.ship&&state.ship.length?state.ship:DEFAULT_SHIP)||[]).filter(o=>Number(o.precio)>0); if(!l.length) return null;
     return l.find(o=>o.id==="1-2kg")||l.slice().sort((a,b)=>Number(a.precio)-Number(b.precio))[0]; }
   function esPrimerPedido(c){ if(c.nueva) return true; if(!c.clienteId) return false; if(!state.logiFinal) return null;
-    const vistos=new Set([c.id]);
+    const vistos=new Set([c.id]); let ult=null;
     for(const src of [state.logiFinal,state.ventaCarts,state.ventaAbiertas,state.cartsAbiertos,state.carts,state.mvxCerr]) if(src&&typeof src.values==="function")
-      for(const x of src.values()){ if(!x||vistos.has(x.id)) continue; vistos.add(x.id); if(x.clienteId===c.clienteId&&x.estado!=="cancelado"&&(x.items||[]).length) return false; }
+      for(const x of src.values()){ if(!x||vistos.has(x.id)) continue; vistos.add(x.id); if(x.clienteId!==c.clienteId||x.estado==="cancelado"||!(x.items||[]).length) continue;
+        if(!(x.enviado||x.entregado)) return false;                       /* tiene otro pedido que aún no sale: este no es su «Pedido 1» */
+        if(!ult||String(x.creado||"")>String(ult.creado||"")) ult=x; }
+    /* 7-dic-2026: también cuenta como primer pedido cuando todos los anteriores ya se enviaron o entregaron (vuelve a ser «Pedido 1»
+       y hay que cobrar envío otra vez). Si su último pedido lo recogió en Monterrey no se carga: lo normal es que vuelva a recoger. */
+    if(ult&&ult.entregaMty) return false;
     return true; }
   function envioPrimerPedido(c){ if(!c||c.envioAuto||c.envio||c.estado!=="abierto"||c.origen==="web"||c.entregaMty||c.resguardo||!(c.items||[]).length) return;
     if(esPrimerPedido(c)!==true) return; const o=envioEstandar(); if(!o) return;
     c.envio={id:o.id,nombre:o.nombre,precio:Number(o.precio)}; c.envioAuto=true;
-    try{ toast((c.cliente||"Clienta")+": primer pedido · se cargó "+o.nombre+" ($"+fmtMoney(o.precio)+")"); }catch(e){} }
+    try{ toast((c.cliente||"Clienta")+": Pedido 1 · se cargó "+o.nombre+" ($"+fmtMoney(o.precio)+")"); }catch(e){} }
   { const sc=window.saveCart; if(typeof sc==="function"&&!sc.__mvSE){ const g=async function(c){ try{ envioPrimerPedido(c); }catch(e){} return sc.apply(this,arguments); }; g.__mvSE=true; window.saveCart=g; } }
 
 
@@ -11439,6 +11444,18 @@ nav.tabs [role=tab].mvlv-tab-on::after{content:"";position:absolute;top:7px;righ
     }).catch(e=>console.warn(e));
     pintar();
   }
+  /* mvDeMas (7-dic-2026): pieza registrada «de todos modos» (el sistema ya no tenía). Si el modelo está en un live reciente,
+     ese live se corrige: vendidas +n, congeladas +n y la pieza queda asignada al pedido (marca demas). No toca el inventario.
+     Se busca primero el live del que ese pedido ya trae piezas; si no, el live más nuevo (últimos 14 días) donde ese modelo se vendió. */
+  function liveDeMas(c,cod){ const ls=conPz().slice().reverse(); const lim=Date.now()-14*864e5; const tiene=l=>l.items.some(i=>i.codigo===cod);
+    return ls.find(l=>tiene(l)&&l.items.some(i=>i.asign.some(a=>!a.anulada&&a.carrito===c.id)))
+        ||ls.find(l=>l.items.some(i=>i.codigo===cod&&(n0(i.aplicado)>0||n0(i.vendidas)>0))&&(Date.parse(l.cerrado||l.creado||"")||0)>=lim)||null; }
+  window.mvLVDeMasInfo=(c,cod)=>{ try{ if(!c||!c.id) return null; const l=liveDeMas(c,cod); if(!l) return null; const it=l.items.find(i=>i.codigo===cod); return {id:l.id,nombre:l.nombre,vendidas:Math.max(n0(it.vendidas),n0(it.aplicado))}; }catch(e){ return null; } };
+  window.mvLVDeMas=(c,cod,n)=>enFila(async()=>{ n=n0(n); if(!c||!c.id||!n) return null; const l0=liveDeMas(c,cod); if(!l0) return null;
+    const l=await fresco(l0.id); if(!l) return null; const it=l.items.find(i=>i.codigo===cod); if(!it) return null;
+    const antes=Math.max(n0(it.vendidas),n0(it.aplicado)); it.vendidas=n0(it.vendidas)+n; it.aplicado=n0(it.aplicado)+n;
+    it.asign.push({id:"A"+Date.now().toString(36)+Math.random().toString(36).slice(2,5),carrito:c.id,cliente:String(c.cliente||""),cant:n,fecha:ahora(),por:yo(),demas:true});
+    await guardar(l); repintar(); return {id:l.id,nombre:l.nombre,antes,despues:antes+n}; });
   window.mvLV={pintar,registrar,iniciar,abrirConteo,guardarQuedaron,abrirFicha,cerrarFicha:()=>cerrarFichaG(),terminar,reabrir,archivar,pendiente:pendDe,lista:()=>lista(),textoWhats,catalogoPdf};
 })();
 </script>
@@ -11599,19 +11616,20 @@ body.vx-on .vx-topr>*{flex:none}
   function encolar(p,agregarFn,carrito){
     enFila++; if(enFila>1) aviso(null,"Agregando…",enFila+" lecturas en fila");
     const tarea=cola.then(async()=>{
-      const cod=p.codigo; let ok=false, falla="", delLv=null;
+      const cod=p.codigo; let ok=false, falla="", delLv=null, forz=false; /* mvDeMas */
       try{
         for(let intento=0;intento<3&&!ok;intento++){
           await libre();
           const c0=carrito&&carrito(); if(c0&&c0.estado==="abierto") await fresca(c0);
           const base=piezasDe(c0,cod), id0=c0&&c0.id;
           const q0=state.products.get(cod); if(!q0){ falla="Ya no está en el inventario"; break; }
-          if((Number(q0.existencia)||0)<=0&&!(window.mvLVPend&&window.mvLVPend(cod)>0)){ falla="Agotado · no se agregó"; break; } /* mvLV: piezas del live por asignar */
+          if((Number(q0.existencia)||0)<=0&&!(window.mvLVPend&&window.mvLVPend(cod)>0)&&!(window.mvDeMas&&window.mvDeMas.puede())){ falla="Agotado · no se agregó"; break; } /* mvLV: piezas del live por asignar · mvDeMas: un administrador puede registrarla de todos modos (pregunta al agregar) */
           const lv0=window.mvLVPend?window.mvLVPend(cod):0; /* mvLV */
           silencio++; try{ await agregarFn(state.products.get(cod)||q0); await libre(); } finally{ silencio--; }
           const lv1=window.mvLVPend?window.mvLVPend(cod):0; delLv=lv1<lv0?{quedan:lv1}:null; // siempre con el producto al día (existencia actual)
           const c1=carrito&&carrito(); const gan=piezasDe(c1,cod)-(c1&&c1.id===id0?base:0);
-          if(gan>0){ ok=true; break; }
+          if(gan>0){ ok=true; forz=!!(window.mvDeMas&&window.mvDeMas.reciente(cod)==="si"); break; }
+          if(window.mvDeMas&&window.mvDeMas.reciente(cod)==="no"){ falla="Agotado · no se agregó"; break; } /* mvDeMas: dijo que no */
           const q1=state.products.get(cod); if(!q1||((Number(q1.existencia)||0)<=0&&!(window.mvLVPend&&window.mvLVPend(cod)>0))){ falla="Agotado · se vendió en otro equipo"; break; }
           if(c1&&c1.estado&&c1.estado!=="abierto"){ falla="La venta está "+c1.estado+"; reábrela para agregar"; break; }
           falla="No se pudo agregar"; await espera(150);
@@ -11619,7 +11637,7 @@ body.vx-on .vx-topr>*{flex:none}
       }catch(e){ console.warn("mvPQ",e); falla="No se pudo agregar (¿hay internet?)"; }
       enFila=Math.max(0,enFila-1);
       const q=state.products.get(cod)||p; const quedan=Math.max(0,Number(q.existencia)||0); const c=carrito&&carrito();
-      if(ok){ bip(true); aviso(true,"+1 "+(q.nombre||cod),(delLv?"Del live · "+(delLv.quedan?delLv.quedan+" por asignar":"ya no quedan del live"):quedan<=0?"Era la última pieza":quedan===1?"Queda 1 pieza":"Quedan "+quedan)+(c?" · "+piezasDe(c,cod)+" en la venta":"")+(enFila?" · faltan "+enFila+" en fila":"")); }
+      if(ok){ bip(true); aviso(true,"+1 "+(q.nombre||cod),(forz?"Registrada de más · el sistema ya no tenía":delLv?"Del live · "+(delLv.quedan?delLv.quedan+" por asignar":"ya no quedan del live"):quedan<=0?"Era la última pieza":quedan===1?"Queda 1 pieza":"Quedan "+quedan)+(c?" · "+piezasDe(c,cod)+" en la venta":"")+(enFila?" · faltan "+enFila+" en fila":"")); }
       else { bip(false); aviso(false,(q.nombre||cod),falla); }
       return {ok,msg:ok?"+1 "+(q.palabra||q.nombre||cod)+" · quedan "+quedan:(q.palabra||q.nombre||cod)+" · "+falla,quedan};
     });
@@ -11645,12 +11663,15 @@ body.vx-on .vx-topr>*{flex:none}
     opts=opts||{}; if(!r) return;
     if(r.tipo==="pedido"){ cerrarFicha(); cerrarEsc(); if(window.mvTBEscaneo) window.mvTBEscaneo(r.cod); return; }
     if(r.tipo==="nada"){ bip(false); aviso(false,"No encontré «"+r.cod+"»","Revisa que esté registrado en Inventario"); return; }
+    if(window.mvConteo&&window.mvConteo.activo()&&(r.tipo==="producto"||r.tipo==="reserva")){ cerrarFicha(); cerrarEsc(); bip(true); window.mvConteo.registrar(r); return; } /* mvConteo: con el conteo físico abierto, cada lectura se cuenta */
     const ctx=(opts.ver||capaF||capaE)?{modo:"ver"}:contexto();
     if(ctx.modo==="live") return ctx.registrar(r); /* mvLV */
     if(r.tipo==="reserva"){ if(ctx.modo==="agregar"){
         const lvR=window.mvLVPend?window.mvLVPend(r.p.codigo):0; /* mvLVD: piezas vendidas en el live de un producto que sigue en Reservas */
         if(lvR>0&&window.mvLVDelRes){ const cR=ctx.carrito&&ctx.carrito(); if(!cR||cR.estado!=="abierto"){ bip(false); aviso(false,r.p.nombre||r.p.codigo,"Tiene "+lvR+" del live por asignar · primero abre la venta de la clienta"); return; }
           Promise.resolve(window.mvLVDelRes(cR,r.p)).then(ok=>{ const a1=window.mvLVPend(r.p.codigo); if(ok){ bip(true); aviso(true,"+1 "+(r.p.nombre||r.p.codigo),"Del live · "+(a1?a1+" por asignar":"ya no quedan del live")); } else { bip(false); aviso(false,r.p.nombre||r.p.codigo,"No se pudo agregar"); } }); return; }
+        const cM=ctx.carrito&&ctx.carrito(); /* mvDeMas: en Reservas y sin piezas del live: un administrador puede registrarla de todos modos */
+        if(window.mvDeMas&&window.mvDeMas.puede()&&cM&&cM.estado==="abierto"){ Promise.resolve(window.mvDeMas.ofrecer(cM,r.p,{reserva:true})).then(ok=>{ if(ok){ bip(true); aviso(true,"+1 "+(r.p.nombre||r.p.codigo),"Registrada de más · está en Reservas"); } else { bip(false); aviso(false,r.p.nombre||r.p.codigo,"No se agregó"); } }); return; }
         bip(false); aviso(false,r.p.nombre||r.p.codigo,"Está en Reservas: no se puede vender"); return; } bip(true); ficha(r.p,Object.assign({},opts,{reserva:true})); return; }
     if(ctx.modo==="agregar") return encolar(r.p,q=>ctx.agregar(q),ctx.carrito);
     bip(true); ficha(r.p,opts);
@@ -14191,6 +14212,9 @@ body.vx-on>.mvux-menu:not(#_n0):not(#_n1):not(#_n2):not(#_n3):not(#_n4):not(#_n5
   const esAdm=()=>rol()==="administrador";
   const yo=()=>String(perfil().usuario||"").toUpperCase();
   const enVende=()=>!!(document.body&&document.body.classList.contains("vx-on"));
+  /* 7-dic-2026: «hay una venta abierta» se lee de la venta misma. Antes se leía mvxVer, que se queda en "venta" después de cerrar
+     la venta: la lista ya estaba a la vista pero el tablero y el botón seguían quitados hasta recargar o picar «atrás». */
+  const ventaAbierta=st=>!!(st&&(st.ventaCartId||st.mvxVer==="nueva"));
   const aviso=(m,mal)=>{ try{ toast(m,!!mal); }catch(e){} };
   const ms=s=>{ const t=Date.parse(s||""); return isNaN(t)?0:t; };
   const dinero=n=>"$"+(Math.round((Number(n)||0)*100)/100).toLocaleString("es-MX",{minimumFractionDigits:0,maximumFractionDigits:2});
@@ -14317,7 +14341,7 @@ body.vx-on>.mvux-menu:not(#_n0):not(#_n1):not(#_n2):not(#_n3):not(#_n4):not(#_n5
     if(pend.length) t.append(H("div",{class:"mvcb-lista",tabindex:"0","aria-label":"Pedidos pagados por cambiar (desliza para ver más)"},pend.map(f=>fila(f,true)))); // todas: la lista se desliza hacia abajo
     return t; }
   function pinta(){ const adm=esAdm()&&C.sus; const {pend,hechas}=listas(); const listo=C.listoC&&C.listoM; let st=null; try{ st=state; }catch(e){}
-    const vista=st?st.view:""; const lista=!st||!st.mvxVer||st.mvxVer==="lista"; const vende=enVende();
+    const vista=st?st.view:""; const lista=!ventaAbierta(st); const vende=enVende();
     const firma=[adm,listo,vista,lista,vende,C.todosT,C.ocupado.size,pend.map(f=>f.id+f.dest.t+f.up.t).join(","),hechas.map(f=>f.id+f.hecho).join(",")].join("|");
     const ponV=adm&&listo&&!vende&&vista==="venta"&&lista, ponL=adm&&listo&&!vende&&vista==="logi";
     const faltaV=ponV&&!document.getElementById("mvCambioV"), faltaL=ponL&&!document.getElementById("mvCambioL");
@@ -14332,7 +14356,7 @@ body.vx-on>.mvux-menu:not(#_n0):not(#_n1):not(#_n2):not(#_n3):not(#_n4):not(#_n5
   /* ---------- botón flotante (cualquier pantalla y Marvea Vende) ---------- */
   let boton=null;
   function chip(ok,pend,yaALaVista){ let ocupada=false; // mientras se arma una venta no se pone encima de los botones de cobro
-    try{ ocupada=enVende()?(!document.querySelector(".vx-hamb")||!!document.querySelector(".vx-drawer")):(state.view==="venta"&&(state.mvxVer==="venta"||state.mvxVer==="nueva")); }catch(e){}
+    try{ ocupada=enVende()?(!document.querySelector(".vx-hamb")||!!document.querySelector(".vx-drawer")):(state.view==="venta"&&ventaAbierta(state)); }catch(e){}
     const ver=ok&&pend.length>0&&!yaALaVista&&!C.capa&&!ocupada;
     if(!ver){ if(boton) boton.style.setProperty("display","none","important"); return; }
     if(!boton){ boton=H("button",{type:"button",id:"mvCambioChip",onclick:()=>abrir("pend")}); document.body.append(boton); }
@@ -14554,6 +14578,595 @@ body.vx-on>.mvux-menu:not(#_n0):not(#_n1):not(#_n2):not(#_n3):not(#_n4):not(#_n5
   setInterval(()=>{ suscribir(); vigila(); ponBoton(); revisar(); },1500);
 
   window.mvBono={ nueva, lista, abrir:()=>lista("pend"), pendientes:()=>pendientes().length, alCambiar:f=>{ B.cbs.add(f); return ()=>B.cbs.delete(f); }, _estado:B, _revisar:revisar, _cargoEnvio:cargoEnvio };
+})();
+</script>
+<style id="mv-conteo-css">
+/* mvConteo (7-dic-2026) · Conteo físico */
+.mvct-btn{white-space:nowrap}
+.mvct-fondo{padding:4vh 14px}
+.mvct-caja{width:min(860px,100%);gap:12px;max-height:92vh;overflow:auto;font-size:14px}
+.mvct-cab{display:flex;justify-content:space-between;align-items:flex-start;gap:12px}
+.mvct-cab h3{margin:0;font-size:20px;color:#5A2748;line-height:1.2}
+.mvct-cab p{margin:3px 0 0;font-size:12.5px;color:#7a6872;max-width:520px}
+.mvct-cabacc{display:flex;gap:6px;align-items:center;flex-wrap:wrap;justify-content:flex-end}
+.mvct-atras{border:0;background:none;color:#5A2748;font:inherit;font-size:12.5px;padding:0 0 4px;cursor:pointer}
+.mvct-atras:hover{text-decoration:underline}
+.mvct-b{border:1px solid #E7DED6;background:#fff;color:#3b2733;border-radius:999px;padding:8px 14px;font:inherit;font-size:13px;font-weight:600;cursor:pointer;white-space:nowrap}
+.mvct-b:hover{background:#F8F3EF}
+.mvct-b.prim{background:#5A2748;border-color:#5A2748;color:#fff}
+.mvct-b.prim:hover{background:#4A1F3B}
+.mvct-b.suave{border-color:transparent;color:#8a6d7c;font-weight:500}
+.mvct-b:disabled{opacity:.55;cursor:default}
+.mvct-b:focus-visible,.mvct-r:focus-visible,.mvct-chipb:focus-visible,.mvct-pm:focus-visible,.mvct-mb:focus-visible{outline:2px solid #5A2748;outline-offset:2px}
+.mvct-res{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
+.mvct-k{background:#F4EFEA;border-radius:14px;padding:10px 12px;display:flex;flex-direction:column;gap:1px;min-width:0}
+.mvct-k small{font-size:11.5px;color:#7a6872}
+.mvct-k b{font-size:22px;line-height:1.1;color:#2a1a24;font-variant-numeric:tabular-nums}
+.mvct-k span{font-size:11.5px;color:#7a6872}
+.mvct-k.sobra b{color:#8a5a00}.mvct-k.falta b{color:#a3283a}
+.mvct-barra{display:flex;gap:8px;align-items:center}
+.mvct-in{flex:1;min-width:0;border:1.5px solid #E7DED6;border-radius:14px;padding:11px 14px;font:inherit;font-size:16px;background:#fff;color:#2a1a24}
+.mvct-in:focus{outline:none;border-color:#5A2748;box-shadow:0 0 0 3px rgba(90,39,72,.12)}
+.mvct-chips{display:flex;gap:6px;flex-wrap:wrap;align-items:center}
+.mvct-chipb{border:1px solid #E7DED6;background:#fff;border-radius:999px;padding:6px 11px;font:inherit;font-size:12.5px;color:#3b2733;cursor:pointer;display:inline-flex;gap:6px;align-items:center}
+.mvct-chipb em{font-style:normal;font-weight:700;font-variant-numeric:tabular-nums;color:#7a6872}
+.mvct-chipb.on{background:#5A2748;border-color:#5A2748;color:#fff}.mvct-chipb.on em{color:#fff}
+.mvct-cat{margin-left:auto;border:1px solid #E7DED6;border-radius:999px;padding:6px 10px;font:inherit;font-size:12.5px;background:#fff;color:#3b2733;max-width:190px}
+.mvct-lista{display:flex;flex-direction:column;gap:6px;min-height:120px}
+.mvct-caja>*,.mvct-lista>*{flex:none}
+.mvct-h{margin:6px 0 2px;font-size:12px;color:#7a6872;font-weight:600;text-transform:none}
+.mvct-fila{border:1px solid #E7DED6;border-radius:14px;overflow:hidden;background:#fff}
+.mvct-fila.ab{border-color:#cbb9c4}
+.mvct-r{display:grid;grid-template-columns:44px minmax(0,1fr) 64px 64px 92px;gap:10px;align-items:center;width:100%;border:0;background:#fff;padding:8px 12px;font:inherit;text-align:left;cursor:pointer;color:#2a1a24}
+.mvct-fila>.mvct-r:hover,.mvct-r.sin:hover,.mvct-r.cont:hover{background:#FBF8F5}
+.mvct-r.sin,.mvct-r.cont{border:1px solid #E7DED6;border-radius:14px}
+.mvct-r.sin{grid-template-columns:44px minmax(0,1fr) 64px 92px}
+.mvct-r.sin:not(:has(.mvct-rc)){grid-template-columns:44px minmax(0,1fr) 92px}
+.mvct-r.cont{grid-template-columns:minmax(0,1fr) 78px 78px 92px;padding:11px 14px}
+.mvct-r:disabled{cursor:default}
+.mvct-r .th{width:44px;height:44px;border-radius:10px;overflow:hidden;background:#F4EFEA;flex:none}
+.mvct-r .th img{width:100%;height:100%;object-fit:cover;display:block}
+.mvct-rn{display:flex;flex-direction:column;min-width:0}
+.mvct-rn b{font-size:14px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.mvct-rn small{font-size:12px;color:#7a6872;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.mvct-rc{display:flex;flex-direction:column;align-items:flex-end}
+.mvct-rc small{font-size:11px;color:#7a6872}
+.mvct-rc b{font-size:17px;font-variant-numeric:tabular-nums}
+.mvct-rd{display:flex;flex-direction:column;align-items:flex-end;border-radius:10px;padding:4px 9px;background:#F4EFEA}
+.mvct-rd b{font-size:17px;line-height:1.1;font-variant-numeric:tabular-nums}
+.mvct-rd small{font-size:11px;font-weight:600}
+.mvct-rd em{font-style:normal;font-size:10.5px;color:#1f6b4a;font-weight:700}
+.mvct-rd.ok{background:#E8F3EC;color:#1f6b4a}
+.mvct-rd.explica{background:#EAF0F7;color:#2c5282}
+.mvct-rd.sobra{background:#FBF0D9;color:#7a5200}
+.mvct-rd.falta{background:#FBE6E8;color:#96222f}
+.mvct-rd.sin{color:#5A2748}.mvct-rd.abierto{background:#5A2748;color:#fff}
+.mvct-r.aj{opacity:.72}
+.mvct-r.nuevo{animation:mvctNuevo 1.6s ease-out}
+@keyframes mvctNuevo{0%{background:#F1E6EE}100%{background:#fff}}
+.mvct-det{padding:4px 14px 12px;border-top:1px dashed #E7DED6;display:flex;flex-direction:column;gap:7px;font-size:13px;color:#3b2733}
+.mvct-det p{margin:6px 0 0;line-height:1.45}
+.mvct-pista{background:#F4EFEA;border-radius:10px;padding:8px 10px;margin:0!important}
+.mvct-pista.mov{background:#FBF0D9}
+.mvct-ok{color:#1f6b4a;font-weight:600}
+.mvct-mov{display:flex;flex-direction:column;gap:3px}
+.mvct-mov h5{margin:4px 0 2px;font-size:12px;color:#7a6872;font-weight:600}
+.mvct-m{display:grid;grid-template-columns:104px minmax(0,1fr) 34px 70px;gap:8px;font-size:12px;align-items:baseline}
+.mvct-m span:nth-child(2){white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.mvct-m b{text-align:right;font-variant-numeric:tabular-nums}.mvct-m b.mas{color:#1f6b4a}.mvct-m b.menos{color:#96222f}
+.mvct-m small{color:#7a6872;text-align:right}
+.mvct-acc{display:flex;gap:6px;flex-wrap:wrap;margin-top:4px}
+.mvct-conf{display:flex;gap:8px;align-items:center;flex-wrap:wrap;background:#F1E6EE;border-radius:12px;padding:8px 10px;width:100%}
+.mvct-conf span{flex:1;min-width:180px;font-weight:600}
+.mvct-vacio{padding:26px 12px;text-align:center;color:#7a6872;background:#F4EFEA;border-radius:14px}
+.mvct-nota{margin:0;font-size:12.5px;color:#7a6872}
+.mvct-nota.mal{background:#FBE6E8;color:#96222f;border-radius:10px;padding:8px 10px}
+.mvct-pie{margin:0;font-size:11.5px;color:#8a7a83}
+.mvct-nuevo{display:flex;flex-direction:column;gap:6px}
+.mvct-nuevo label{font-size:12.5px;font-weight:600;color:#3b2733}
+/* ventana de contar */
+.mvct-ffondo{position:fixed;inset:0;z-index:5;background:rgba(30,16,26,.45);display:flex;align-items:center;justify-content:center;padding:16px}
+.mvct-fcaja{background:#fff;border-radius:22px;box-shadow:0 24px 70px rgba(40,10,30,.32);width:min(420px,100%);padding:18px;display:flex;flex-direction:column;gap:12px;animation:mvpqIn .14s ease-out}
+.mvct-fcab{display:flex;gap:12px;align-items:center}
+.mvct-fcab .th{width:72px;height:72px;border-radius:14px;overflow:hidden;background:#F4EFEA;flex:none}
+.mvct-fcab .th img{width:100%;height:100%;object-fit:cover;display:block}
+.mvct-fnom{display:flex;flex-direction:column;gap:2px;min-width:0}
+.mvct-fnom b{font-size:17px;line-height:1.2;color:#2a1a24}
+.mvct-fnom small{font-size:12.5px;color:#7a6872}
+.mvct-chip.res{align-self:flex-start;font-style:normal;font-size:11px;font-weight:700;background:#FBF0D9;color:#7a5200;border-radius:999px;padding:2px 8px}
+.mvct-ya{margin:0;font-size:13px;background:#F4EFEA;border-radius:10px;padding:8px 10px}
+.mvct-modo{display:grid;grid-template-columns:1fr 1fr;gap:6px}
+.mvct-mb{border:1.5px solid #E7DED6;background:#fff;border-radius:12px;padding:8px 10px;font:inherit;text-align:left;cursor:pointer;display:flex;flex-direction:column}
+.mvct-mb b{font-size:13px}.mvct-mb small{font-size:11.5px;color:#7a6872}
+.mvct-mb.on{border-color:#5A2748;background:#F1E6EE}
+.mvct-preg{font-size:14px;font-weight:600;color:#3b2733;text-align:center}
+.mvct-step{display:grid;grid-template-columns:56px 1fr 56px;gap:8px;align-items:center}
+.mvct-pm{height:56px;border-radius:16px;border:1.5px solid #E7DED6;background:#fff;font-size:26px;line-height:1;color:#5A2748;cursor:pointer}
+.mvct-num{width:100%;height:64px;border:2px solid #5A2748;border-radius:16px;text-align:center;font:inherit;font-size:34px;font-weight:700;color:#2a1a24;font-variant-numeric:tabular-nums;background:#fff;min-width:0}
+.mvct-num:focus{outline:none;box-shadow:0 0 0 4px rgba(90,39,72,.14)}
+.mvct-num.mal{border-color:#a3283a}
+.mvct-fnota{margin:0;font-size:12px;color:#7a6872;text-align:center}
+.mvct-facc{display:grid;grid-template-columns:1fr 1.4fr;gap:8px}
+.mvct-facc .mvct-b{padding:12px 14px;font-size:15px}
+@media (max-width:720px){
+  .mvct-fondo{padding:0}
+  .mvct-caja{max-height:96vh}
+  .mvct-res{grid-template-columns:repeat(2,1fr)}
+  .mvct-cab{flex-direction:column}
+  .mvct-cabacc{width:100%;justify-content:flex-start}
+  .mvct-cabacc .mvct-x{position:absolute;right:14px;top:12px}
+  .mvct-r{grid-template-columns:40px minmax(0,1fr) 44px 48px 74px;gap:7px;padding:8px 9px}
+  .mvct-r.sin{grid-template-columns:40px minmax(0,1fr) 46px 70px}
+  .mvct-r.cont{grid-template-columns:minmax(0,1fr) 58px 66px 78px}
+  .mvct-r .th{width:40px;height:40px}
+  .mvct-rn b{white-space:normal;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical}
+  .mvct-cat{margin-left:0;max-width:100%}
+  .mvct-m{grid-template-columns:86px minmax(0,1fr) 30px}.mvct-m small{display:none}
+  .mvct-ffondo{align-items:flex-end;padding:0}
+  .mvct-fcaja{border-radius:22px 22px 0 0;width:100%;padding:16px 16px calc(18px + env(safe-area-inset-bottom,0px))}
+}
+@media (prefers-reduced-motion:reduce){.mvct-r.nuevo,.mvct-fcaja{animation:none}}
+</style>
+<script id="mv-conteo-js">
+/* ===== mvConteo (7-dic-2026) · CONTEO FÍSICO =====
+   Para encontrar los modelos donde lo que hay en la caja no coincide con el sistema.
+   1) Se escanea el QR del producto (lector de mano, cámara o buscándolo) y se escribe cuántas piezas hay en la mano.
+      Sirve igual para lo publicado y para Reservas.
+   2) Se compara contra «en la caja deberían estar» (disponibles + carritos de la tienda en línea + vendidas por poner en
+      bolsa), NO contra «disponible». Lo esperado se guarda en el momento de contar: si después se vende, no descuadra.
+   3) Resultado por modelo: cuadra · se explica (sobran, pero son piezas ya vendidas que pueden seguir en la caja: del live
+      por asignar o de pedidos finalizados sin palomita) · sobra · falta · sin contar.
+   4) NO corrige nada solo: cada diferencia se ajusta a mano con «Ajustar», y queda en el historial como
+      «Ajuste de existencia · Conteo físico · …» con número de operación (no se aplica dos veces).
+   Nube: colección «conteos». Encabezado id CT…: {tipo:"conteo",nombre,creado,por,estado,cerrado}.
+         Renglón id <conteo>~<código>: {tipo:"linea",conteo,codigo,nombre,cat,res,n,esp{},t,por,ajuste,quitado}. No se borra nada.
+   Solo administradores (la nube no deja escribir «conteos» a vendedores). */
+(function(){
+  if(window.mvConteo) return;
+  const W=window;
+  const C={docs:new Map(),sus:false,listo:false,capa:null,sel:null,filtro:"dif",cat:"",q:"",ficha:null,abierto:new Set(),conf:null,mov:{},ocupado:new Set(),
+    nuevo:false,verMas:60,ult:null,camOculta:false,deCamara:false,firma:""};
+  const H=(t,a,...k)=>{ const e=document.createElement(t); if(a) for(const [n,v] of Object.entries(a)){ if(v==null||v===false) continue; if(n==="class") e.className=v; else if(n.startsWith("on")) e.addEventListener(n.slice(2),v); else e.setAttribute(n,v===true?"":v); } for(const c of k.flat()) if(c!=null&&c!==false) e.append(c.nodeType?c:document.createTextNode(String(c))); return e; };
+  const n0=x=>Math.max(0,Math.floor(Number(x)||0));
+  const db=()=>{ try{ return state.db||null; }catch(e){ return null; } };
+  const sb=()=>{ try{ return (W.MarveaNube&&W.MarveaNube.sb)||null; }catch(e){ return null; } };
+  const perfil=()=>{ try{ return JSON.parse(localStorage.getItem("marvea.perfil")||"null")||{}; }catch(e){ return {}; } };
+  const rol=()=>{ try{ if(W.MarveaNube&&typeof W.MarveaNube.rol==="function"){ const r=W.MarveaNube.rol(); if(r) return r; } }catch(e){} return perfil().rol||""; };
+  const esAdm=()=>rol()==="administrador";
+  const yo=()=>String(perfil().usuario||"").toUpperCase();
+  const enVende=()=>!!(document.body&&document.body.classList.contains("vx-on"));
+  const aviso=(m,mal)=>{ try{ toast(m,!!mal); }catch(e){} };
+  const iso=()=>new Date().toISOString();
+  const fCorta=f=>{ const d=new Date(f); if(isNaN(d)) return ""; const hoy=new Date(); const h=d.toLocaleTimeString("es-MX",{hour:"numeric",minute:"2-digit"});
+    return d.toDateString()===hoy.toDateString()?"hoy "+h:d.toLocaleDateString("es-MX",{day:"numeric",month:"short"})+" "+h; };
+  const pz=n=>n+" pieza"+(n===1?"":"s");
+  const sig=n=>(n>0?"+":n<0?"−":"")+Math.abs(n);
+  const cat=p=>{ const c=String(p&&p.categoria||"")||String(p&&p.codigo||"").split("-")[0]; return c.toUpperCase(); };
+  const catTxt=c=>{ try{ if(typeof catName==="function"){ const t=catName(c); if(t) return t; } }catch(e){} return c||"Sin categoría"; };
+  function bip(ok){ try{ const A=W.AudioContext||W.webkitAudioContext; if(!A) return; const ac=bip.ac||(bip.ac=new A()); if(ac.state==="suspended") ac.resume().catch(()=>{});
+      const o=ac.createOscillator(), g=ac.createGain(), t=ac.currentTime, d=ok?0.11:0.3; o.type=ok?"sine":"square"; o.frequency.value=ok?1320:220;
+      g.gain.setValueAtTime(0.0001,t); g.gain.exponentialRampToValueAtTime(ok?0.16:0.08,t+0.01); g.gain.exponentialRampToValueAtTime(0.0001,t+d); o.connect(g); g.connect(ac.destination); o.start(t); o.stop(t+d+0.02); }catch(e){}
+    try{ if(navigator.vibrate) navigator.vibrate(ok?25:[70,50,70]); }catch(e){} }
+
+  /* ---------- datos ---------- */
+  function suscribir(){ const d=db(); if(C.sus||!d||!esAdm()) return; C.sus=true;
+    try{ d.collection("conteos").onSnapshot(s=>{ const m=new Map(); for(const x of s.docs){ const v=x.data(); if(v) m.set(x.id,Object.assign({id:x.id},v)); }
+        for(const id of C.ocupado) if(C.docs.has(id)) m.set(id,C.docs.get(id)); // lo que se está guardando en este momento manda
+        C.docs=m; C.listo=true; pinta(); },e=>{ console.warn("mvConteo",e); C.listo=true; pinta(); }); }
+    catch(e){ console.warn("mvConteo",e); C.sus=false; } }
+  const conteos=()=>[...C.docs.values()].filter(x=>x.tipo==="conteo").sort((a,b)=>String(b.creado).localeCompare(String(a.creado)));
+  const conteo=()=>C.sel?C.docs.get(C.sel)||null:null;
+  const lineas=id=>[...C.docs.values()].filter(x=>x.tipo==="linea"&&x.conteo===id&&!x.quitado);
+  const prod=(cod,res)=>{ try{ return res?(state.reservas&&state.reservas.get(cod))||state.products.get(cod)||null:state.products.get(cod)||(state.reservas&&state.reservas.get(cod))||null; }catch(e){ return null; } };
+  const enReservas=cod=>{ try{ return !state.products.has(cod)&&!!(state.reservas&&state.reservas.has(cod)); }catch(e){ return false; } };
+  /* lo que debería haber en la caja en este momento */
+  function esperado(cod){ let d={disp:0,web:0,porPoner:0,sinMarcar:0,live:0,caja:0,webOk:true};
+    try{ if(W.mvDonde){ const x=W.mvDonde(cod); d={disp:n0(x.disp),web:n0(x.web),porPoner:n0(x.porPoner),sinMarcar:n0(x.sinMarcar),live:n0(x.live),caja:0,webOk:x.webOk!==false}; }
+         else { const p=state.products.get(cod); d.disp=p?n0(p.existencia):0; try{ d.live=n0(W.mvLVPend?W.mvLVPend(cod):0); }catch(e){} } }catch(e){}
+    if(enReservas(cod)){ const r=state.reservas.get(cod); d.disp=r?n0(r.existencia):0; }
+    d.caja=d.disp+d.web+d.porPoner; return d; }
+  /* cómo quedó un renglón (con lo esperado que se guardó al contar) */
+  function juicio(l){ const e=l.esp||{}; const caja=n0(e.caja), extra=n0(e.live)+n0(e.sinMarcar); const dif=n0(l.n)-caja;
+    const k=dif===0?"ok":dif<0?"falta":dif<=extra?"explica":"sobra"; return {k,dif,caja,extra,live:n0(e.live),sinMarcar:n0(e.sinMarcar)}; }
+  function sinContar(id){ const ya=new Set(lineas(id).map(l=>l.codigo)); const out=[];
+    try{ for(const p of state.products.values()){ if(ya.has(p.codigo)) continue; const e=esperado(p.codigo); if(e.caja>0) out.push({p,e,res:false}); }
+         if(state.reservas) for(const p of state.reservas.values()){ if(ya.has(p.codigo)||state.products.has(p.codigo)) continue; const e=esperado(p.codigo); if(e.caja>0) out.push({p,e,res:true}); } }catch(e){}
+    out.sort((a,b)=>cat(a.p).localeCompare(cat(b.p))||String(a.p.codigo).localeCompare(String(b.p.codigo))); return out; }
+
+  /* ---------- guardar ---------- */
+  async function guarda(id,dato){ const d=db(); if(!d) throw new Error("sin nube"); const antes=C.docs.get(id); C.ocupado.add(id); C.docs.set(id,Object.assign({id},dato)); pinta();
+    try{ await d.doc("conteos/"+id).set(dato); }
+    catch(e){ if(antes) C.docs.set(id,antes); else C.docs.delete(id); throw e; }
+    finally{ C.ocupado.delete(id); pinta(); } }
+  const sinId=x=>{ const o=Object.assign({},x); delete o.id; return o; };
+  async function crear(nombre){ if(!esAdm()){ aviso("Solo un administrador puede hacer el conteo",true); return; }
+    const t=new Date(); const id="CT"+t.toISOString().replace(/\D/g,"").slice(0,14); const nom=String(nombre||"").trim()||"Conteo "+t.toLocaleDateString("es-MX",{day:"numeric",month:"short"});
+    try{ await guarda(id,{tipo:"conteo",nombre:nom.slice(0,60),creado:iso(),por:yo(),estado:"abierto",cerrado:"",actualizado:iso()}); C.sel=id; C.nuevo=false; C.filtro="dif"; pinta(); enfoca(); }
+    catch(e){ console.warn(e); aviso("No se pudo crear el conteo (¿hay internet?)",true); } }
+  async function estadoConteo(id,estado){ const c=C.docs.get(id); if(!c) return; try{ await guarda(id,Object.assign(sinId(c),{estado,cerrado:estado==="cerrado"?iso():"",actualizado:iso()})); }catch(e){ aviso("No se pudo guardar (¿hay internet?)",true); } }
+  async function contar(cod,n,modo){ const c=conteo(); if(!c||c.estado!=="abierto") return null; const res=enReservas(cod); const p=prod(cod,res); const id=c.id+"~"+cod; const prev=C.docs.get(id);
+    const tenia=prev&&!prev.quitado; const total=modo==="sumar"&&tenia?n0(prev.n)+n0(n):n0(n);
+    /* al sumar se conserva lo esperado del primer conteo de ese modelo; al contar de nuevo se toma lo de ahora */
+    const esp=modo==="sumar"&&tenia&&prev.esp?prev.esp:(e=>({disp:e.disp,web:e.web,porPoner:e.porPoner,sinMarcar:e.sinMarcar,live:e.live,caja:e.caja}))(esperado(cod));
+    const dato={tipo:"linea",conteo:c.id,codigo:cod,nombre:String(p&&p.nombre||cod),cat:cat(p||{codigo:cod}),res:!!res,n:total,esp,t:iso(),por:yo(),veces:(tenia?n0(prev.veces):0)+1,ajuste:null,quitado:false,actualizado:iso()};
+    if(tenia&&prev.ajuste&&modo!=="sumar") dato.ajusteAntes=prev.ajuste; // ya se había ajustado con el conteo anterior: queda anotado
+    await guarda(id,dato); return Object.assign({id},dato); }
+  async function quitar(l){ try{ await guarda(l.id,Object.assign(sinId(l),{quitado:true,actualizado:iso()})); }catch(e){ aviso("No se pudo quitar (¿hay internet?)",true); } }
+  async function ajustar(l){ if(!esAdm()){ aviso("Solo un administrador puede ajustar",true); return; } if(C.ocupado.has("aj"+l.id)) return; const j=juicio(l); if(!j.dif||l.ajuste) return;
+    const c=C.docs.get(l.conteo)||{}; const op="conteo:"+l.id+":"+String(l.t||""); const ref=("Conteo físico · "+(c.nombre||"")+" · contó "+l.n+", esperaba "+j.caja).slice(0,160);
+    C.ocupado.add("aj"+l.id); pinta(); let ap=null;
+    try{
+      if(l.res&&enReservas(l.codigo)){ const d=await db().doc("reservas/"+l.codigo).get(); if(!d||!d.exists) throw new Error("ya no está en Reservas"); const x=d.data()||{};
+        if(x.conteoOp===op) ap=Number(x.conteoOpAp)||0; else { const cur=n0(x.existencia), nx=Math.max(0,cur+j.dif); await db().doc("reservas/"+l.codigo).update({existencia:nx,actualizado:iso(),conteoOp:op,conteoOpAp:nx-cur}); ap=nx-cur; const r=state.reservas.get(l.codigo); if(r) r.existencia=nx; } }
+      else { if(!state.products.has(l.codigo)) throw new Error("el producto ya no existe"); const s=sb(); let hecho=false;
+        if(s&&!W.__mvSinMov){ const x=await s.rpc("marvea_stock_mov",{p_codigo:l.codigo,p_delta:j.dif,p_op:op,p_motivo:"ajuste",p_ref:ref,p_origen:"sistema"});
+          if(x.error){ if(!(x.error.code==="PGRST202"||x.error.code==="42883")) throw x.error; } else { hecho=true; ap=Number(x.data&&x.data.aplicado)||0; const p=state.products.get(l.codigo); if(p&&x.data) p.existencia=Number(x.data.existencia)||0; } }
+        if(!hecho){ const p=state.products.get(l.codigo); const a0=n0(p.existencia); const prev=W.__mvMov; W.__mvMov={motivo:"ajuste",ref};
+          try{ if(typeof state.db.stock==="function"){ const r=await state.db.stock(l.codigo,j.dif); p.existencia=Number(r.existencia)||0; } else { const nx=Math.max(0,a0+j.dif); await db().doc("productos/"+l.codigo).update({existencia:nx,actualizado:iso()}); p.existencia=nx; } }
+          finally{ W.__mvMov=prev||null; } ap=n0(p.existencia)-a0; } }
+      const act=C.docs.get(l.id)||l; await guarda(l.id,Object.assign(sinId(act),{ajuste:{t:iso(),por:yo(),delta:j.dif,aplicado:ap,op},actualizado:iso()}));
+      C.conf=null; delete C.mov[l.codigo]; aviso("Ajustado "+sig(ap)+" · "+(l.nombre||l.codigo)); try{ if(typeof renderAll==="function"&&!enVende()) renderAll(); }catch(e){}
+    }catch(e){ console.warn("mvConteo ajustar",e); aviso("No se pudo ajustar: "+String(e&&e.message||e).slice(0,80),true); }
+    finally{ C.ocupado.delete("aj"+l.id); pinta(); } }
+  async function cargarMov(cod){ const s=sb(); if(!s){ C.mov[cod]={error:1}; pinta(); return; }
+    try{ const {data,error}=await s.from("marvea_movimientos").select("fecha,motivo,aplicado,despues,usuario,ref").eq("codigo",cod).order("id",{ascending:false}).limit(6); C.mov[cod]=error?{error:1}:data||[]; }catch(e){ C.mov[cod]={error:1}; } pinta(); }
+
+  /* ---------- lo que llega del lector, la cámara o el buscador ---------- */
+  function activo(){ const c=conteo(); return !!(C.capa&&c&&c.estado==="abierto"); }
+  function registrar(r){ if(!activo()||!r||!r.p) return false; mostrarCapa(); cerrarFicha(true); abrirFicha(r.p.codigo); return true; }
+  function buscar(txt){ const t=String(txt||"").trim(); if(!t) return;
+    let r=null; try{ r=W.mvPQResolver?W.mvPQResolver(t):null; }catch(e){}
+    if(r&&r.tipo==="pedido"){ aviso("Ese QR es de un pedido: aquí se cuentan productos",true); bip(false); return; }
+    if(r&&r.p){ registrar(r); return; }
+    const q=norm(t); const l=todos().filter(p=>norm(p.codigo+" "+p.nombre+" "+(p.palabra||"")).includes(q));
+    if(l.length===1){ registrar({p:l[0]}); return; }
+    C.q=t; C.filtro="buscar"; pinta(); if(!l.length){ bip(false); } }
+  const norm=t=>String(t||"").normalize("NFD").replace(/[̀-ͯ]/g,"").toLowerCase().trim();
+  function todos(){ const o=[]; try{ for(const p of state.products.values()) o.push(p); if(state.reservas) for(const p of state.reservas.values()) if(!state.products.has(p.codigo)) o.push(p); }catch(e){} return o; }
+
+  /* ---------- ventana de contar un modelo ---------- */
+  function foto(p){ try{ if(typeof thumb==="function") return thumb(p||{}); }catch(e){} return H("div",{class:"th"}); }
+  function abrirFicha(cod){ const c=conteo(); if(!c||c.estado!=="abierto") return; const res=enReservas(cod); const p=prod(cod,res); if(!p){ aviso("No encontré ese producto",true); return; }
+    const prev=C.docs.get(c.id+"~"+cod); const tenia=prev&&!prev.quitado?prev:null;
+    const inp=H("input",{type:"text",inputmode:"numeric",pattern:"[0-9]*",class:"mvct-num",autocomplete:"off","aria-label":"Piezas contadas de "+(p.nombre||cod),placeholder:"0"});
+    const F={cod,inp,antes:"",t:0,modo:tenia?"reemplazar":"nuevo",capa:null};
+    inp.addEventListener("keydown",e=>{ const t=performance.now(); if(t-F.t>120) F.antes=inp.value; F.t=t; /* lector de mano: se regresa al número de antes */
+      if(e.key==="Enter"){ e.preventDefault(); e.stopPropagation(); cerrarFicha(true,true); } });
+    const paso=d=>{ const v=/^\d+$/.test(inp.value.trim())?Number(inp.value.trim()):0; inp.value=String(Math.max(0,v+d)); F.antes=inp.value; inp.focus(); };
+    const modoB=tenia?H("div",{class:"mvct-modo",role:"radiogroup","aria-label":"Qué hacer con lo ya contado"},
+      ...[["reemplazar","Contar de nuevo","sustituye las "+tenia.n],["sumar","Sumar a lo contado","encontré más en otro lado"]].map(([k,t,s])=>{ const b=H("button",{type:"button",role:"radio","aria-checked":k===F.modo?"true":"false",class:"mvct-mb"+(k===F.modo?" on":""),
+        onclick:()=>{ F.modo=k; modoB.querySelectorAll(".mvct-mb").forEach(x=>{ const on=x===b; x.classList.toggle("on",on); x.setAttribute("aria-checked",on?"true":"false"); }); inp.focus(); }},H("b",null,t),H("small",null,s)); return b; })):null;
+    const caja=H("div",{class:"mvct-fcaja",role:"dialog","aria-modal":"true","aria-label":"Contar "+(p.nombre||cod)},
+      H("div",{class:"mvct-fcab"},foto(p),H("div",{class:"mvct-fnom"},H("b",null,p.nombre||cod),H("small",null,[cod,p.palabra,catTxt(cat(p))].filter(Boolean).join(" · ")),res?H("em",{class:"mvct-chip res"},"En Reservas"):null)),
+      tenia?H("p",{class:"mvct-ya"},"Ya lo contaste: ",H("b",null,pz(n0(tenia.n)))," · "+fCorta(tenia.t)+(tenia.por?" · "+tenia.por:"")):null, modoB,
+      H("label",{class:"mvct-preg"},"¿Cuántas tienes en la mano?"),
+      H("div",{class:"mvct-step"},H("button",{type:"button",class:"mvct-pm","aria-label":"Una menos",onclick:()=>paso(-1)},"−"),inp,H("button",{type:"button",class:"mvct-pm","aria-label":"Una más",onclick:()=>paso(1)},"+")),
+      H("p",{class:"mvct-fnota"},"Cuenta solo lo que está en la caja (no lo que ya está en bolsas de clientas). El resultado sale al guardar."),
+      H("div",{class:"mvct-facc"},H("button",{type:"button",class:"mvct-b",onclick:()=>cerrarFicha(false)},"No contar"),H("button",{type:"button",class:"mvct-b prim",onclick:()=>cerrarFicha(true,true)},"Guardar")));
+    F.capa=H("div",{class:"mvct-ffondo",onclick:e=>{ if(e.target===F.capa) cerrarFicha(true); }},caja); C.ficha=F; C.capa.append(F.capa); setTimeout(()=>{ try{ inp.focus(); }catch(e){} },40); }
+  /* guardar=true: se guarda lo escrito (si es un número). exige=true: si no hay número, avisa y no cierra. */
+  function cerrarFicha(guardar,exige){ const F=C.ficha; if(!F) return;
+    let v=F.inp.value.trim(); if(performance.now()-F.t<120&&!/^\d+$/.test(v)) v=String(F.antes||"").trim(); // lo que tecleó el lector no cuenta
+    if(guardar&&!/^\d{1,4}$/.test(v)){ if(exige){ F.inp.classList.add("mal"); F.inp.focus(); aviso("Escribe cuántas piezas contaste (puede ser 0)",true); return; }
+      if(v===""){ const p=prod(F.cod,enReservas(F.cod)); aviso("«"+(p&&p.nombre||F.cod)+"» quedó sin contar",true); } guardar=false; }
+    try{ F.capa.remove(); }catch(e){} C.ficha=null;
+    if(guardar){ const cod=F.cod, modo=F.modo; contar(cod,Number(v),modo).then(l=>{ if(!l) return; const j=juicio(l); C.ult={id:l.id,t:Date.now()}; bip(j.k==="ok"||j.k==="explica"); pinta();
+        if(C.deCamara&&enVende()) setTimeout(camara,650); else enfoca(); }).catch(e=>{ console.warn(e); bip(false); aviso("No se guardó el conteo (¿hay internet?). Vuelve a contarlo.",true); }); }
+    else enfoca(); }
+  function enfoca(){ setTimeout(()=>{ try{ if(C.ficha||enVende()) return; const i=C.capa&&C.capa.querySelector(".mvct-in"); if(i) i.focus(); }catch(e){} },60); }
+  function camara(){ if(!activo()||C.ficha) return; C.deCamara=true; try{ if(W.mvPQEscanear){ if(enVende()){ C.camOculta=true; C.capa.style.setProperty("display","none","important"); } W.mvPQEscanear(true); } }catch(e){ console.warn(e); mostrarCapa(); } }
+  function mostrarCapa(){ if(C.capa&&C.camOculta){ C.camOculta=false; C.capa.style.removeProperty("display"); } }
+  setInterval(()=>{ if(C.camOculta&&!document.getElementById("vxCamWrap")){ mostrarCapa(); C.deCamara=false; } },500);
+
+  /* ---------- pantalla ---------- */
+  const ET={ok:"Cuadra",explica:"Se explica",sobra:"Sobra",falta:"Falta"};
+  function desglose(e){ const t=[e.disp+" disponibles"]; if(e.web) t.push(e.web+" en carritos de la tienda en línea"); if(e.porPoner) t.push(e.porPoner+" vendidas por poner en bolsa"); return t.join(" + "); }
+  function renglon(l,c){ const j=juicio(l); const p=prod(l.codigo,l.res)||{codigo:l.codigo,nombre:l.nombre}; const ab=C.abierto.has(l.id); const lectura=c.estado!=="abierto"; const oc=C.ocupado.has("aj"+l.id);
+    const ahora=esperado(l.codigo); const movio=!l.ajuste&&ahora.caja!==j.caja;
+    const cab=H("button",{type:"button",class:"mvct-r "+j.k+(l.ajuste?" aj":"")+(C.ult&&C.ult.id===l.id&&Date.now()-C.ult.t<6000?" nuevo":""),"aria-expanded":ab?"true":"false",onclick:()=>{ if(ab) C.abierto.delete(l.id); else { C.abierto.add(l.id); if(!l.res&&!(l.codigo in C.mov)){ C.mov[l.codigo]=null; cargarMov(l.codigo); } } C.conf=null; pinta(); }},
+      foto(p),H("span",{class:"mvct-rn"},H("b",null,p.nombre||l.nombre||l.codigo),H("small",null,[l.codigo,l.res?"Reservas":"",catTxt(l.cat)].filter(Boolean).join(" · "))),
+      H("span",{class:"mvct-rc"},H("small",null,"Sistema"),H("b",null,String(j.caja))),H("span",{class:"mvct-rc"},H("small",null,"Contaste"),H("b",null,String(n0(l.n)))),
+      H("span",{class:"mvct-rd "+j.k},l.ajuste?H("em",null,"Ajustado ✓"):null,H("b",null,j.dif?sig(j.dif):"✓"),H("small",null,ET[j.k])));
+    if(!ab) return H("div",{class:"mvct-fila","data-id":l.id},cab);
+    const e=l.esp||{}; const det=[H("p",null,H("b",null,"El sistema esperaba "+j.caja+" en la caja: "),desglose({disp:n0(e.disp),web:n0(e.web),porPoner:n0(e.porPoner)})+". Contaste "+n0(l.n)+" · "+fCorta(l.t)+(l.por?" · "+l.por:"")+".")];
+    if(j.dif>0&&j.extra>0) det.push(H("p",{class:"mvct-pista"},(j.k==="explica"?"Se explica: ":"Una parte se explica: ")+[j.live?j.live+" del live por asignar":"",j.sinMarcar?j.sinMarcar+" en pedidos finalizados sin palomita de «en bolsa»":""].filter(Boolean).join(" y ")+". Son piezas ya vendidas; si todavía no las pasas a su bolsa, siguen en la caja."+(j.k==="explica"?" No hay nada que ajustar.":" Sobran de verdad "+(j.dif-j.extra)+".")));
+    if(j.k==="falta") det.push(H("p",{class:"mvct-pista"},"Antes de ajustar, revisa si están en una bolsa de clienta sin palomear o en otra caja."));
+    if(movio) det.push(H("p",{class:"mvct-pista mov"},"Este modelo se movió después de contarlo (ahora el sistema espera "+ahora.caja+"). La diferencia de arriba es la del momento del conteo; si dudas, cuéntalo otra vez."));
+    if(l.ajuste) det.push(H("p",{class:"mvct-ok"},"Ajustado "+sig(n0(Math.abs(l.ajuste.aplicado))*(l.ajuste.aplicado<0?-1:1))+" · "+fCorta(l.ajuste.t)+(l.ajuste.por?" · "+l.ajuste.por:"")+". Quedó en el historial como «Conteo físico»."));
+    if(!l.res){ const mv=C.mov[l.codigo]; det.push(H("div",{class:"mvct-mov"},H("h5",null,"Últimos movimientos"),mv==null?H("small",null,"Cargando…"):mv.error?H("small",null,"No se pudo leer el historial."):!mv.length?H("small",null,"Sin movimientos."):
+      mv.map(m=>{ const ap=Number(m.aplicado)||0; return H("div",{class:"mvct-m"},H("span",null,fCorta(m.fecha)),H("span",null,[MOT[m.motivo]||m.motivo||"Movimiento",m.usuario,m.ref].filter(Boolean).join(" · ")),H("b",{class:ap>0?"mas":ap<0?"menos":""},m.motivo==="inicio"?String(m.despues):sig(ap)),H("small",null,"quedan "+m.despues)); }))); }
+    const acc=[];
+    if(!lectura){
+      if(j.dif&&j.k!=="explica"&&!l.ajuste){
+        if(C.conf===l.id) acc.push(H("div",{class:"mvct-conf"},H("span",null,"¿Ajustar "+(l.res?"Reservas":"el inventario")+" "+sig(j.dif)+"? Disponibles pasa de "+ahora.disp+" a "+Math.max(0,ahora.disp+j.dif)+"."),
+          H("button",{type:"button",class:"mvct-b prim",disabled:oc,onclick:()=>ajustar(l)},oc?"Ajustando…":"Sí, ajustar"),H("button",{type:"button",class:"mvct-b",onclick:()=>{ C.conf=null; pinta(); }},"No")));
+        else acc.push(H("button",{type:"button",class:"mvct-b prim",onclick:()=>{ C.conf=l.id; pinta(); }},"Ajustar a lo contado ("+sig(j.dif)+")")); }
+      acc.push(H("button",{type:"button",class:"mvct-b",onclick:()=>abrirFicha(l.codigo)},"Volver a contar"));
+      if(!l.ajuste) acc.push(H("button",{type:"button",class:"mvct-b suave",onclick:()=>quitar(l)},"Quitar del conteo")); }
+    if(!l.res&&!enVende()&&typeof W.abrirRevisionPiezas==="function") acc.push(H("button",{type:"button",class:"mvct-b",onclick:()=>{ cerrar(); W.abrirRevisionPiezas(l.codigo); }},"Rastrear el modelo"));
+    return H("div",{class:"mvct-fila ab","data-id":l.id},cab,H("div",{class:"mvct-det"},...det,H("div",{class:"mvct-acc"},...acc))); }
+  const MOT={carrito:"Agregada a un carrito",quitar:"Quitada de un carrito",cancelar:"Carrito cancelado",reabrir:"Carrito reabierto",borrar:"Carrito borrado","borrar-live":"Live borrado",ajuste:"Ajuste de existencia",restaurar:"Restaurado de la papelera",alta:"Producto dado de alta",baja:"Producto eliminado",inicio:"Punto de partida",live:"Live",
+    "web-apartar":"Apartada en la tienda en línea","web-quitar":"Quitada del carrito en línea","web-vencio":"Apartado en línea venció","web-liberar":"Vació su carrito en línea","web-no-pago":"Pago en línea no se completó","web-pago-tarde":"Pagó tarde",estado:"Cambio de estado"};
+  function texto(c){ const ls=lineas(c.id).map(l=>({l,j:juicio(l)})).filter(x=>x.j.dif); const g=k=>ls.filter(x=>x.j.k===k).sort((a,b)=>String(a.l.codigo).localeCompare(String(b.l.codigo)));
+    const f=x=>"• "+x.l.codigo+" "+(x.l.nombre||"")+": sistema "+x.j.caja+", físico "+n0(x.l.n)+" ("+sig(x.j.dif)+")"+(x.l.ajuste?" · ajustado":"");
+    const out=[c.nombre+" · diferencias"]; for(const [k,t] of [["sobra","SOBRAN"],["falta","FALTAN"],["explica","SE EXPLICAN (vendidas que siguen en la caja)"]]){ const a=g(k); if(a.length) out.push("",t+" ("+a.length+")",...a.map(f)); }
+    if(out.length===1) out.push("Todo lo contado cuadra."); return out.join("\n"); }
+  function vistaConteo(c){ const ls=lineas(c.id); const js=ls.map(l=>({l,j:juicio(l)})); const sc=sinContar(c.id); const lectura=c.estado!=="abierto";
+    const cats=[...new Set(ls.map(l=>l.cat).concat(sc.map(x=>cat(x.p))))].filter(Boolean).sort(); if(C.cat&&!cats.includes(C.cat)) C.cat="";
+    const enCat=x=>!C.cat||x===C.cat; const jc=js.filter(x=>enCat(x.l.cat)); const scc=sc.filter(x=>enCat(cat(x.p)));
+    const n=k=>jc.filter(x=>x.j.k===k).length; const suma=k=>jc.filter(x=>x.j.k===k).reduce((s,x)=>s+Math.abs(k==="sobra"?x.j.dif-x.j.extra:x.j.dif),0);
+    const chip=(k,t,num,cls)=>H("button",{type:"button",class:"mvct-chipb "+(cls||"")+(C.filtro===k?" on":""),"aria-pressed":C.filtro===k?"true":"false",onclick:()=>{ C.filtro=k; C.verMas=60; if(k!=="buscar") C.q=""; pinta(); }},t,H("em",null,String(num)));
+    const res=H("div",{class:"mvct-res"},
+      H("div",{class:"mvct-k"},H("small",null,"Modelos contados"),H("b",null,String(jc.length)),H("span",null,pz(jc.reduce((s,x)=>s+n0(x.l.n),0)))),
+      H("div",{class:"mvct-k sobra"},H("small",null,"Sobran"),H("b",null,String(n("sobra"))),H("span",null,n("sobra")?"+"+suma("sobra")+" pzas":"—")),
+      H("div",{class:"mvct-k falta"},H("small",null,"Faltan"),H("b",null,String(n("falta"))),H("span",null,n("falta")?"−"+suma("falta")+" pzas":"—")),
+      H("div",{class:"mvct-k"},H("small",null,"Sin contar"),H("b",null,String(scc.length)),H("span",null,"con piezas en la caja")));
+    const inp=H("input",{type:"search",class:"mvct-in",placeholder:lectura?"Buscar en este conteo":"Escanea el QR o escribe código, palabra clave o nombre",autocomplete:"off",autocapitalize:"off",spellcheck:"false",value:C.filtro==="buscar"?C.q:"","aria-label":"Escanear o buscar un producto"});
+    inp.addEventListener("keydown",e=>{ if(e.key==="Enter"){ e.preventDefault(); e.stopPropagation(); const v=inp.value.trim(); if(!v) return; if(lectura){ C.q=v; C.filtro="buscar"; pinta(); } else { inp.value=""; buscar(v); } } });
+    const barra=H("div",{class:"mvct-barra"},inp,lectura?null:H("button",{type:"button",class:"mvct-b prim",onclick:camara},"📷 Cámara"));
+    const chips=H("div",{class:"mvct-chips"},chip("dif","Diferencias",n("sobra")+n("falta")),chip("explica","Se explican",n("explica")),chip("ok","Cuadran",n("ok")),chip("todo","Todo lo contado",jc.length),chip("sin","Sin contar",scc.length),
+      cats.length>1?H("select",{class:"mvct-cat","aria-label":"Categoría (caja)",onchange:e=>{ C.cat=e.target.value; C.verMas=60; pinta(); }},H("option",{value:""},"Todas las cajas"),...cats.map(x=>H("option",{value:x,selected:C.cat===x},catTxt(x)))):null);
+    let cuerpo; const ord=(a,b)=>new Date(b.l.t)-new Date(a.l.t);
+    if(C.filtro==="sin"){ cuerpo=scc.length?[H("p",{class:"mvct-nota"},"Modelos que el sistema dice que tienen piezas en la caja y todavía no cuentas. Toca uno para contarlo sin escanear."),
+        ...scc.slice(0,C.verMas).map(x=>H("button",{type:"button",class:"mvct-r sin",disabled:lectura,onclick:()=>abrirFicha(x.p.codigo)},foto(x.p),H("span",{class:"mvct-rn"},H("b",null,x.p.nombre||x.p.codigo),H("small",null,[x.p.codigo,x.res?"Reservas":"",catTxt(cat(x.p))].filter(Boolean).join(" · "))),H("span",{class:"mvct-rc"},H("small",null,"Sistema"),H("b",null,String(x.e.caja))),H("span",{class:"mvct-rd sin"},H("small",null,lectura?"Sin contar":"Contar")))),
+        scc.length>C.verMas?H("button",{type:"button",class:"mvct-b",onclick:()=>{ C.verMas+=120; pinta(); }},"Ver más ("+(scc.length-C.verMas)+")"):null]
+        :[H("div",{class:"mvct-vacio"},"No queda nada sin contar"+(C.cat?" en esta caja":"")+".")]; }
+    else if(C.filtro==="buscar"){ const q=norm(C.q); const hits=todos().filter(p=>norm(p.codigo+" "+p.nombre+" "+(p.palabra||"")).includes(q)).slice(0,40); const mapa=new Map(js.map(x=>[x.l.codigo,x]));
+      cuerpo=hits.length?hits.map(p=>mapa.has(p.codigo)?renglon(mapa.get(p.codigo).l,c):H("button",{type:"button",class:"mvct-r sin",disabled:lectura,onclick:()=>abrirFicha(p.codigo)},foto(p),H("span",{class:"mvct-rn"},H("b",null,p.nombre||p.codigo),H("small",null,[p.codigo,enReservas(p.codigo)?"Reservas":"",catTxt(cat(p))].filter(Boolean).join(" · "))),H("span",{class:"mvct-rd sin"},H("small",null,lectura?"Sin contar":"Contar"))))
+        :[H("div",{class:"mvct-vacio"},"No encontré «"+C.q+"». Revisa que esté registrado en Inventario o en Reservas.")]; }
+    else { const fl=C.filtro==="dif"?jc.filter(x=>x.j.k==="sobra"||x.j.k==="falta"):C.filtro==="todo"?jc:jc.filter(x=>x.j.k===C.filtro); fl.sort(C.filtro==="dif"?(a,b)=>(a.l.ajuste?1:0)-(b.l.ajuste?1:0)||Math.abs(b.j.dif)-Math.abs(a.j.dif)||ord(a,b):ord);
+      cuerpo=fl.length?fl.map(x=>renglon(x.l,c)):[H("div",{class:"mvct-vacio"},!ls.length?(lectura?"Este conteo no tiene modelos.":"Escanea el primer producto para empezar. Cuenta una caja a la vez."):C.filtro==="dif"?"Sin diferencias: todo lo contado"+(C.cat?" en esta caja":"")+" cuadra o se explica.":"Nada aquí todavía.")]; }
+    let webOk=true; try{ webOk=!W.mvDonde||W.mvDonde("").webOk!==false; }catch(e){}
+    return [H("div",{class:"mvct-cab"},H("div",null,H("button",{type:"button",class:"mvct-atras",onclick:()=>{ C.sel=null; C.nuevo=false; pinta(); }},"‹ Conteos"),H("h3",null,c.nombre||"Conteo"),H("p",null,(lectura?"Terminado "+fCorta(c.cerrado):"Abierto")+" · empezó "+fCorta(c.creado)+(c.por?" · "+c.por:""))),
+        H("div",{class:"mvct-cabacc"},H("button",{type:"button",class:"mvct-b",onclick:()=>{ const t=texto(c); try{ navigator.clipboard.writeText(t).then(()=>aviso("Lista de diferencias copiada"),()=>aviso("No se pudo copiar",true)); }catch(e){ aviso("No se pudo copiar",true); } }},"Copiar diferencias"),
+          lectura?H("button",{type:"button",class:"mvct-b",onclick:()=>estadoConteo(c.id,"abierto")},"Reabrir"):H("button",{type:"button",class:"mvct-b",onclick:()=>estadoConteo(c.id,"cerrado")},"Terminar conteo"),
+          H("button",{type:"button",class:"mvpq-x mvct-x","aria-label":"Cerrar",onclick:cerrar},"×"))),
+      webOk?null:H("p",{class:"mvct-nota mal"},"No se pudo leer la tienda en línea: si hay piezas en carritos en línea, pueden salir como faltantes."),
+      res,barra,chips,H("div",{class:"mvct-lista"},...cuerpo.filter(Boolean)),
+      H("p",{class:"mvct-pie"},"El sistema compara contra lo que debería haber en la caja al momento de contar. Nada se corrige solo: cada diferencia se ajusta con su botón.")]; }
+  function vistaInicio(){ const cs=conteos(); const def="Conteo "+new Date().toLocaleDateString("es-MX",{day:"numeric",month:"short"});
+    const inp=H("input",{type:"text",class:"mvct-in",value:def,maxlength:"60","aria-label":"Nombre del conteo"}); inp.addEventListener("keydown",e=>{ if(e.key==="Enter"){ e.preventDefault(); e.stopPropagation(); crear(inp.value); } });
+    return [H("div",{class:"mvct-cab"},H("div",null,H("h3",null,"Conteo físico"),H("p",null,"Escanea cada producto, escribe cuántas piezas tienes en la mano y el sistema te dice cuáles no cuadran.")),H("button",{type:"button",class:"mvpq-x mvct-x","aria-label":"Cerrar",onclick:cerrar},"×")),
+      !C.listo?H("div",{class:"mvct-vacio"},"Cargando…"):null,
+      C.listo?H("div",{class:"mvct-nuevo"},H("label",null,"Nuevo conteo"),H("div",{class:"mvct-barra"},inp,H("button",{type:"button",class:"mvct-b prim",onclick:()=>crear(inp.value)},"Empezar"))):null,
+      C.listo&&cs.length?H("div",{class:"mvct-lista"},H("h5",{class:"mvct-h"},"Conteos"),...cs.map(c=>{ const js=lineas(c.id).map(juicio); const d=js.filter(j=>j.k==="sobra"||j.k==="falta").length;
+        return H("button",{type:"button",class:"mvct-r cont",onclick:()=>{ C.sel=c.id; C.filtro="dif"; C.cat=""; C.q=""; pinta(); enfoca(); }},H("span",{class:"mvct-rn"},H("b",null,c.nombre||"Conteo"),H("small",null,fCorta(c.creado)+(c.por?" · "+c.por:""))),
+          H("span",{class:"mvct-rc"},H("small",null,"Contados"),H("b",null,String(js.length))),H("span",{class:"mvct-rc"},H("small",null,"Diferencias"),H("b",null,String(d))),H("span",{class:"mvct-rd "+(c.estado==="abierto"?"abierto":"sin")},H("small",null,c.estado==="abierto"?"Abierto":"Terminado"))); })):null]; }
+  function pinta(){ if(!C.capa) return; const c=conteo(); const caja=C.capa.querySelector(".mvct-caja"); if(!caja) return;
+    const foco=document.activeElement&&document.activeElement.classList&&document.activeElement.classList.contains("mvct-in")&&caja.contains(document.activeElement)?document.activeElement:null; const val=foco?foco.value:null, pos=foco?foco.selectionStart:0;
+    const ls=caja.querySelector(".mvct-lista"); const y=ls?ls.scrollTop:0, y2=caja.scrollTop;
+    caja.replaceChildren(...(c?vistaConteo(c):vistaInicio()).filter(Boolean));
+    const l2=caja.querySelector(".mvct-lista"); if(l2) l2.scrollTop=y; caja.scrollTop=y2;
+    if(foco&&!C.ficha){ const i=caja.querySelector(".mvct-in"); if(i){ if(val!=null&&c&&i.value!==val) i.value=val; try{ i.focus(); i.setSelectionRange(pos,pos); }catch(e){} } } }
+  function esc(e){ if(e.key!=="Escape"||!C.capa||C.camOculta) return; if(document.querySelector(".mvpq-fondo:not(.mvct-fondo)")) return; e.stopPropagation(); e.preventDefault(); if(C.ficha) cerrarFicha(true); else cerrar(); }
+  function cerrar(){ if(C.ficha) cerrarFicha(true); if(C.capa){ C.capa.remove(); C.capa=null; document.removeEventListener("keydown",esc,true); document.body.classList.remove("mvpq-sinscroll"); } C.camOculta=false; C.deCamara=false; }
+  function abrir(){ if(!esAdm()){ aviso("El conteo físico es solo para administradores",true); return; } suscribir();
+    if(!C.capa){ C.capa=H("div",{class:"mvpq-fondo mvct-fondo",onclick:e=>{ if(e.target===C.capa) cerrar(); }},H("div",{class:"mvpq-caja mvct-caja",role:"dialog","aria-modal":"true","aria-label":"Conteo físico"})); document.body.append(C.capa); document.addEventListener("keydown",esc,true); document.body.classList.add("mvpq-sinscroll"); }
+    if(!C.sel||!C.docs.has(C.sel)){ const ab=conteos().filter(c=>c.estado==="abierto"); C.sel=ab.length===1?ab[0].id:null; }
+    pinta(); enfoca(); }
+  /* cuando cambian existencias o carritos, lo esperado de «sin contar» cambia: se repinta sin tocar lo que se está escribiendo */
+  setInterval(()=>{ suscribir(); if(C.capa&&!C.ficha&&!C.camOculta&&C.filtro==="sin"&&!(document.activeElement&&document.activeElement.classList.contains("mvct-in")&&document.activeElement.value)) pinta(); },4000);
+
+  /* botón en Inventario */
+  function boton(){ try{ const tb=document.querySelector("#view-inv .toolbar"); if(!tb||tb.querySelector(".mvct-btn")||!esAdm()) return;
+      tb.append(H("button",{class:"btn mvct-btn",type:"button",title:"Cuenta lo que hay en la caja y encuentra los modelos que no cuadran con el sistema",onclick:abrir},"📋 Conteo físico")); }catch(e){} }
+  setInterval(boton,1500); if(document.readyState==="loading") document.addEventListener("DOMContentLoaded",boton); else boton();
+
+  W.mvConteo={abrir,cerrar,activo,registrar,abiertos:()=>conteos().filter(c=>c.estado==="abierto").length,_estado:C,_juicio:juicio,_esperado:esperado,_contar:contar,_ajustar:ajustar,_lineas:lineas,_texto:texto};
+})();
+</script>
+<style id="mv-demas-css">
+/* mvDeMas (7-dic-2026) · «Registrar de todos modos» y lista «Vendidas de más» */
+.mvdm-btn.hay{border-color:#B7791F;color:#7a5200;background:#FBF0D9}
+.mvdm-b{border:1px solid #E7DED6;background:#fff;color:#3b2733;border-radius:999px;padding:9px 15px;font:inherit;font-size:13.5px;font-weight:600;cursor:pointer;white-space:nowrap}
+.mvdm-b:hover{background:#F8F3EF}
+.mvdm-b.prim{background:#5A2748;border-color:#5A2748;color:#fff}
+.mvdm-b.prim:hover{background:#4A1F3B}
+.mvdm-b:focus-visible,.mvdm-tab:focus-visible,.mvdm-xn:focus-visible{outline:2px solid #5A2748;outline-offset:2px}
+/* la pregunta */
+.mvdm-fondo{align-items:center;z-index:2147483200}
+.mvdm-preg{width:min(460px,100%);gap:12px}
+.mvdm-pcab h3{margin:2px 0 0;font-size:19px;line-height:1.25;color:#5A2748}
+.mvdm-eti{font-size:12px;font-weight:700;color:#7a5200;background:#FBF0D9;border-radius:999px;padding:2px 9px;display:inline-block}
+.mvdm-prod{display:flex;gap:12px;align-items:center;background:#F4EFEA;border-radius:14px;padding:10px}
+.mvdm-prod .th{width:60px;height:60px;border-radius:12px;overflow:hidden;background:#fff;flex:none}
+.mvdm-prod .th img{width:100%;height:100%;object-fit:cover;display:block}
+.mvdm-prod b{display:block;font-size:15.5px;line-height:1.2;color:#2a1a24}
+.mvdm-prod small{font-size:12.5px;color:#7a6872}
+.mvdm-pt{margin:0;font-size:13.5px;line-height:1.45;color:#3b2733}
+.mvdm-pl{margin:0;padding-left:18px;font-size:13px;line-height:1.5;color:#3b2733}
+.mvdm-pacc{display:grid;grid-template-columns:1fr 1.5fr;gap:8px}
+.mvdm-pacc .mvdm-b{padding:13px 12px;font-size:14.5px;white-space:normal}
+/* la lista */
+.mvdm-lfondo{padding:4vh 14px}
+.mvdm-caja{width:min(760px,100%);gap:12px;max-height:92vh;overflow:auto;font-size:14px}
+.mvdm-caja>*,.mvdm-lista>*{flex:none}
+.mvdm-cab{display:flex;justify-content:space-between;align-items:flex-start;gap:12px}
+.mvdm-cab h3{margin:0;font-size:20px;color:#5A2748}
+.mvdm-cab p{margin:3px 0 0;font-size:12.5px;color:#7a6872;max-width:470px}
+.mvdm-cabacc{display:flex;gap:6px;align-items:center}
+.mvdm-tabs{display:flex;gap:6px}
+.mvdm-tab{border:1px solid #E7DED6;background:#fff;border-radius:999px;padding:6px 12px;font:inherit;font-size:13px;color:#3b2733;cursor:pointer;display:inline-flex;gap:6px;align-items:center}
+.mvdm-tab em{font-style:normal;font-weight:700;color:#7a6872;font-variant-numeric:tabular-nums}
+.mvdm-tab.on{background:#5A2748;border-color:#5A2748;color:#fff}.mvdm-tab.on em{color:#fff}
+.mvdm-lista{display:flex;flex-direction:column;gap:8px;min-height:110px}
+.mvdm-vacio{padding:26px 12px;text-align:center;color:#7a6872;background:#F4EFEA;border-radius:14px}
+.mvdm-g{border:1px solid #E7DED6;border-radius:14px;padding:10px 12px;display:flex;flex-direction:column;gap:8px;background:#fff}
+.mvdm-gc{display:grid;grid-template-columns:44px minmax(0,1fr) auto;gap:10px;align-items:center}
+.mvdm-gc .th{width:44px;height:44px;border-radius:10px;overflow:hidden;background:#F4EFEA}
+.mvdm-gc .th img{width:100%;height:100%;object-fit:cover;display:block}
+.mvdm-gn{display:flex;flex-direction:column;min-width:0}
+.mvdm-gn b{font-size:14.5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.mvdm-gn small{font-size:12px;color:#7a6872}
+.mvdm-gt{display:flex;flex-direction:column;align-items:flex-end;background:#FBF0D9;color:#7a5200;border-radius:10px;padding:4px 10px}
+.mvdm-gt b{font-size:18px;line-height:1.1;font-variant-numeric:tabular-nums}.mvdm-gt small{font-size:11px;font-weight:600}
+.mvdm-xs{display:flex;flex-direction:column;border-top:1px dashed #E7DED6}
+.mvdm-x{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:10px;align-items:center;padding:7px 0;border-bottom:1px dashed #E7DED6}
+.mvdm-xn{border:0;background:none;padding:0;font:inherit;text-align:left;cursor:pointer;display:flex;flex-direction:column;min-width:0;color:#2a1a24}
+.mvdm-xn b{font-size:13.5px;text-decoration:underline;text-decoration-color:#d9c9d2;text-underline-offset:3px}
+.mvdm-xn small{font-size:12px;color:#7a6872}
+.mvdm-xl{display:flex;flex-direction:column;align-items:flex-end;gap:2px}
+.mvdm-xl em{font-style:normal;font-size:12px;color:#7a6872;text-align:right}
+.mvdm-xl em.lv{color:#5A2748;font-weight:600}
+.mvdm-xl em.ojo{color:#96222f;font-weight:600}
+.mvdm-ga{display:flex;gap:6px;flex-wrap:wrap}
+.mvdm-pie{margin:0;font-size:11.5px;color:#8a7a83}
+@media (max-width:720px){
+  .mvdm-fondo{align-items:flex-end}
+  .mvdm-lfondo{padding:0}
+  .mvdm-caja{max-height:96vh}
+  .mvdm-gn b{white-space:normal}
+  .mvdm-x{grid-template-columns:1fr}
+  .mvdm-xl{align-items:flex-start}.mvdm-xl em{text-align:left}
+  .mvdm-pacc{grid-template-columns:1fr}
+  .mvdm-pacc .mvdm-b.prim{order:-1}
+}
+</style>
+<script id="mv-demas-js">
+/* ===== mvDeMas (7-dic-2026) · «REGISTRAR DE TODOS MODOS» + lista «Vendidas de más» =====
+   Al registrar los carritos (sobre todo los del live) a veces la pieza ya está en la bolsa de la clienta pero el sistema
+   dice «Agotado»: se registraron 2 vendidas en el live y en realidad fueron 4. La venta es real; lo que está mal es el número.
+   1) Cuando se agrega una pieza a un pedido abierto y el sistema ya no tiene (0 disponibles y 0 del live por asignar),
+      en vez de solo «Sin existencia» pregunta: «¿Registrar de todos modos?». Mientras haya del live o disponibles, se toma
+      de ahí como siempre: esto solo entra cuando no hay de ningún lado.
+   2) La pieza entra al pedido con su precio normal. El inventario NO se toca (se queda en 0, nunca negativo).
+   3) Si ese modelo se registró en un live reciente (o el pedido ya trae piezas de un live), el live se corrige solo:
+      sus vendidas suben y la pieza queda asignada a ese pedido (window.mvLVDeMas, en sistema_live.js).
+   4) Cada pieza queda anotada en la nube, colección «demas»: modelo, pedido, clienta, cuántas, cuándo, quién y el live.
+      Esa es la lista «Vendidas de más» (Inventario y menú de Marvea Vende): el mapa de qué modelos tenían mal el número.
+   Solo administradores. No se borra nada: «Revisado» solo la pasa a la otra pestaña.
+   Si después la pieza se quita del pedido, sigue las reglas de siempre (regresa a «por asignar» del live o al inventario). */
+(function(){
+  if(window.mvDeMas) return;
+  const W=window;
+  const D={docs:new Map(),sus:false,listo:false,capa:null,tab:"pend",ult:null,carts:new Map(),cargando:false,firma:"",preg:null};
+  const H=(t,a,...k)=>{ const e=document.createElement(t); if(a) for(const [n,v] of Object.entries(a)){ if(v==null||v===false) continue; if(n==="class") e.className=v; else if(n.startsWith("on")) e.addEventListener(n.slice(2),v); else e.setAttribute(n,v===true?"":v); } for(const c of k.flat()) if(c!=null&&c!==false) e.append(c.nodeType?c:document.createTextNode(String(c))); return e; };
+  const n0=x=>Math.max(0,Math.floor(Number(x)||0));
+  const db=()=>{ try{ return state.db||null; }catch(e){ return null; } };
+  const perfil=()=>{ try{ return JSON.parse(localStorage.getItem("marvea.perfil")||"null")||{}; }catch(e){ return {}; } };
+  const rol=()=>{ try{ if(W.MarveaNube&&typeof W.MarveaNube.rol==="function"){ const r=W.MarveaNube.rol(); if(r) return r; } }catch(e){} return perfil().rol||""; };
+  const esAdm=()=>rol()==="administrador";
+  const yo=()=>String(perfil().usuario||"").toUpperCase();
+  const enVende=()=>!!(document.body&&document.body.classList.contains("vx-on"));
+  const aviso=(m,mal)=>{ try{ toast(m,!!mal); }catch(e){} };
+  const iso=()=>new Date().toISOString();
+  const espera=ms=>new Promise(r=>setTimeout(r,ms));
+  const pz=n=>n+" pieza"+(n===1?"":"s");
+  const fCorta=f=>{ const d=new Date(f); if(isNaN(d)) return ""; const hoy=new Date(); const h=d.toLocaleTimeString("es-MX",{hour:"numeric",minute:"2-digit"});
+    return d.toDateString()===hoy.toDateString()?"hoy "+h:d.toLocaleDateString("es-MX",{day:"numeric",month:"short"})+" "+h; };
+  const pend=cod=>{ try{ return n0(W.mvLVPend?W.mvLVPend(cod):0); }catch(e){ return 0; } };
+  const enInv=cod=>{ try{ return state.products.has(cod); }catch(e){ return false; } };
+  const exist=cod=>{ try{ const p=state.products.get(cod); return p?n0(p.existencia):0; }catch(e){ return 0; } };
+  const foto=p=>{ try{ if(typeof thumb==="function") return thumb(p||{}); }catch(e){} return H("div",{class:"th"}); };
+
+  /* ---------- datos ---------- */
+  function suscribir(){ const d=db(); if(D.sus||!d||!esAdm()) return; D.sus=true;
+    try{ d.collection("demas").onSnapshot(s=>{ const m=new Map(); for(const x of s.docs){ const v=x.data(); if(v) m.set(x.id,Object.assign({id:x.id},v)); } D.docs=m; D.listo=true; pinta(); boton(); },e=>{ console.warn("mvDeMas",e); D.listo=true; pinta(); }); }
+    catch(e){ console.warn("mvDeMas",e); D.sus=false; } }
+  const todas=()=>[...D.docs.values()].filter(x=>x&&x.codigo).sort((a,b)=>String(b.fecha).localeCompare(String(a.fecha)));
+  const pendientes=()=>todas().filter(x=>!x.revisado);
+
+  /* ---------- ¿se puede ofrecer? ---------- */
+  const puede=()=>esAdm()&&!!db();
+  const sinPiezas=cod=>exist(cod)<=0&&pend(cod)<=0;
+  async function libre(){ const t0=Date.now(); while(state.busy&&Date.now()-t0<15000) await espera(25); }
+
+  /* ---------- la pregunta ---------- */
+  function preguntar(c,p,n,opts){
+    return new Promise(res=>{ let listo=false; const lv=(()=>{ try{ return W.mvLVDeMasInfo?W.mvLVDeMasInfo(c,p.codigo):null; }catch(e){ return null; } })();
+      const fin=v=>{ if(listo) return; listo=true; document.removeEventListener("keydown",tecla,true); capa.remove(); D.preg=null; res(v); };
+      /* Enter NO confirma: el lector de mano termina cada lectura con Enter y registraría la pieza sin querer */
+      const tecla=e=>{ if(e.key==="Escape"){ e.preventDefault(); e.stopPropagation(); fin(false); } else if(e.key==="Enter"){ e.preventDefault(); e.stopPropagation(); } };
+      const bSi=H("button",{type:"button",class:"mvdm-b prim",onclick:()=>fin(true)},"Registrar de todos modos");
+      const caja=H("div",{class:"mvpq-caja mvdm-preg",role:"alertdialog","aria-modal":"true","aria-label":"El sistema ya no tiene piezas de este modelo"},
+        H("div",{class:"mvdm-pcab"},H("span",{class:"mvdm-eti"},"Pedido de "+(c.cliente||"la clienta")),H("h3",null,"El sistema ya no tiene piezas de este modelo")),
+        H("div",{class:"mvdm-prod"},foto(p),H("div",null,H("b",null,p.nombre||p.codigo),H("small",null,[p.palabra||"",p.codigo].filter(Boolean).join(" · ")))),
+        H("p",{class:"mvdm-pt"},opts&&opts.reserva?"Está en Reservas y no tiene piezas del live por asignar.":"Disponibles 0 · del live por asignar 0."," Si la pieza ya está en la bolsa de la clienta, regístrala: lo que está mal es el número del sistema."),
+        H("ul",{class:"mvdm-pl"},H("li",null,(n===1?"Entra ":"Entran "+n+" piezas ")+"al pedido con su precio normal."),
+          H("li",null,"El inventario no se mueve (se queda en 0)."),
+          lv?H("li",null,"El live «"+lv.nombre+"» pasa de "+lv.vendidas+" a "+(lv.vendidas+n)+" vendidas de este modelo."):null,
+          H("li",null,"Queda anotada en «Vendidas de más» para que sepas qué modelo tenía mal el número.")),
+        H("div",{class:"mvdm-pacc"},H("button",{type:"button",class:"mvdm-b",onclick:()=>fin(false)},"No agregar"),bSi));
+      const capa=H("div",{class:"mvpq-fondo mvdm-fondo"},caja); document.body.append(capa); document.addEventListener("keydown",tecla,true); D.preg=capa; setTimeout(()=>{ try{ bSi.focus(); }catch(e){} },40); }); }
+
+  /* ---------- registrar la pieza ---------- */
+  async function forzar(c,p,n,opts){ n=Math.max(1,n0(n)||1); await libre(); if(state.busy) return false; state.busy=true; const cod=p.codigo; let puesto=false;
+    try{
+      let it=c.items.find(i=>i.codigo===cod);
+      if(it){ it.cant+=n; it.precio=p.precio; it.costo=p.costo||0; it.nombre=p.nombre; } else { it={codigo:cod,nombre:p.nombre,palabra:p.palabra||"",precio:p.precio,costo:p.costo||0,cant:n}; c.items.push(it); }
+      try{ await saveCart(c); puesto=true; }
+      catch(e){ it.cant-=n; if(it.cant<=0) c.items=c.items.filter(i=>i!==it); throw e; }
+      let live=null; try{ if(W.mvLVDeMas) live=await W.mvLVDeMas(c,cod,n); }catch(e){ console.warn("mvDeMas live",e); }
+      const id="DM"+Date.now().toString(36)+Math.random().toString(36).slice(2,6);
+      const dato={codigo:cod,nombre:String(p.nombre||cod),cant:n,carrito:String(c.id||""),cliente:String(c.cliente||""),clienteId:String(c.clienteId||""),fecha:iso(),por:yo(),res:!!(opts&&opts.reserva)||!enInv(cod),live:live||null,revisado:"",revisadoPor:""};
+      D.docs.set(id,Object.assign({id},dato));
+      try{ await db().doc("demas/"+id).set(dato); }catch(e){ console.warn("mvDeMas anotar",e); aviso("La pieza sí entró al pedido, pero no se pudo anotar en «Vendidas de más» (¿hay internet?)",true); }
+      D.ult={cod,t:Date.now(),r:"si"};
+      aviso("+"+n+" "+(p.nombre||cod)+" · registrada de más"+(live?" · live «"+live.nombre+"»: "+live.despues+" vendidas":""));
+      return true;
+    }catch(e){ console.error("mvDeMas",e); aviso(puesto?"La pieza entró al pedido, pero algo falló al anotarla":"No se pudo agregar al pedido (¿hay internet?)",true); return puesto; }
+    finally{ state.busy=false; try{ renderAll(); }catch(e){} try{ if(typeof renderLive==="function") renderLive(); }catch(e){} pinta(); boton(); } }
+  /* true = se registró · false = dijo que no · null = no se ofreció (no es administrador, pedido cerrado…) */
+  async function ofrecer(c,p,opts){ opts=opts||{}; if(!puede()||!c||c.estado!=="abierto"||!p||!p.codigo) return null; if(D.preg) return false;
+    const n=Math.max(1,n0(opts.cant)||1); const si=await preguntar(c,p,n,opts);
+    if(!si){ D.ult={cod:p.codigo,t:Date.now(),r:"no"}; return false; }
+    if(!opts.reserva&&!sinPiezas(p.codigo)){ aviso("Ya hay piezas de ese modelo en el sistema: agrégala normal",true); D.ult={cod:p.codigo,t:Date.now(),r:"no"}; return false; } // llegaron mientras se preguntaba
+    return await forzar(c,p,n,opts); }
+  const reciente=cod=>D.ult&&D.ult.cod===cod&&Date.now()-D.ult.t<4000?D.ult.r:"";
+
+  /* ---------- gancho: agregar al pedido y botón «+» ---------- */
+  function envolver(){
+    try{ const o=W.addToCart; if(typeof o==="function"&&!o.__mvDM){ const g=async function(c,p,qty,unit){
+          try{ if(c&&p&&p.codigo&&!unit&&c.estado==="abierto"&&puede()&&enInv(p.codigo)&&sinPiezas(p.codigo)){ await libre(); if(sinPiezas(p.codigo)){ const r=await ofrecer(c,state.products.get(p.codigo)||p,{cant:1}); if(r!==null) return; } } }catch(e){ console.warn("mvDeMas",e); }
+          return o.apply(this,arguments); };
+        g.__mvDM=true; W.addToCart=g; } }catch(e){ console.warn("mvDeMas",e); }
+    try{ const o=W.changeItem; if(typeof o==="function"&&!o.__mvDM){ const g=async function(c,code,delta){
+          try{ if(c&&delta>0&&c.estado==="abierto"&&puede()&&sinPiezas(code)){ const it=c.items.find(i=>i.codigo===code);
+              if(it){ await libre(); if(sinPiezas(code)){ const p=state.products.get(code)||{codigo:code,nombre:it.nombre,palabra:it.palabra,precio:it.precio,costo:it.costo}; const r=await ofrecer(c,p,{cant:1,reserva:!enInv(code)}); if(r!==null) return; } } } }catch(e){ console.warn("mvDeMas",e); }
+          return o.apply(this,arguments); };
+        g.__mvDM=true; W.changeItem=g; } }catch(e){ console.warn("mvDeMas",e); } }
+  envolver(); setTimeout(envolver,3000);
+
+  /* ---------- lista «Vendidas de más» ---------- */
+  async function cargarCarts(){ const d=db(); if(!d||D.cargando) return; const ids=[...new Set(todas().map(x=>x.carrito).filter(Boolean))].filter(i=>!D.carts.has(i)).slice(0,80); if(!ids.length) return; D.cargando=true;
+    try{ for(const id of ids){ try{ const s=await d.doc("carritos/"+id).get(); D.carts.set(id,s&&s.exists?s.data():false); }catch(e){ D.carts.set(id,null); } } }finally{ D.cargando=false; D.firma=""; pinta(); } }
+  function estadoDe(x){ const c=D.carts.get(x.carrito); if(c===undefined||c===null) return ""; if(c===false) return "El pedido se borró"; if(c.estado==="cancelado") return "El pedido se canceló";
+    const it=(c.items||[]).find(i=>i&&i.codigo===x.codigo); if(!it||n0(it.cant)<=0) return "Ya no está en el pedido"; return ""; }
+  async function revisar(xs,si){ const d=db(); if(!d) return; const t=si?iso():""; for(const x of xs){ const dato=Object.assign({},x,{revisado:t,revisadoPor:si?yo():""}); delete dato.id; D.docs.set(x.id,Object.assign({id:x.id},dato)); try{ await d.doc("demas/"+x.id).set(dato); }catch(e){ D.docs.set(x.id,x); aviso("No se pudo guardar (¿hay internet?)",true); } } pinta(); boton(); }
+  async function abrirPedido(x){ try{ const s=await db().doc("carritos/"+x.carrito).get(); if(!s||!s.exists){ aviso("Ese pedido ya no existe",true); return; } const c=cartFromDoc(x.carrito,s.data()); cerrar();
+      if(enVende()&&W.mvVendeAbrirPedido&&W.mvVendeAbrirPedido(c)) return; if(W.mvTBAbrirPedido){ W.mvTBAbrirPedido(c); return; } if(W.mvIrACarrito) W.mvIrACarrito(c); }catch(e){ console.warn(e); aviso("No se pudo abrir el pedido",true); } }
+  function texto(){ const g=grupos(pendientes()); if(!g.length) return "Vendidas de más: nada por revisar."; return ["Vendidas de más · por revisar",...g.map(m=>"• "+m.codigo+" "+m.nombre+": "+pz(m.total)+" de más ("+m.xs.map(x=>(x.cliente||"sin nombre")+" "+x.cant).join(", ")+")")].join("\n"); }
+  function grupos(l){ const m=new Map(); for(const x of l){ let g=m.get(x.codigo); if(!g) m.set(x.codigo,g={codigo:x.codigo,nombre:x.nombre,total:0,xs:[],ult:""}); g.total+=n0(x.cant); g.xs.push(x); if(String(x.fecha)>g.ult) g.ult=String(x.fecha); } return [...m.values()].sort((a,b)=>b.ult.localeCompare(a.ult)); }
+  function vista(){ const pe=pendientes(), re=todas().filter(x=>x.revisado); const l=D.tab==="rev"?re:pe; const gs=grupos(l);
+    const tabB=(k,t,n)=>H("button",{type:"button",class:"mvdm-tab"+(D.tab===k?" on":""),role:"tab","aria-selected":D.tab===k?"true":"false",onclick:()=>{ D.tab=k; pinta(); }},t,H("em",null,String(n)));
+    return [H("div",{class:"mvdm-cab"},H("div",null,H("h3",null,"Vendidas de más"),H("p",null,"Piezas que registraste en un pedido cuando el sistema ya no tenía. Aquí ves qué modelos traían mal el número.")),
+        H("div",{class:"mvdm-cabacc"},H("button",{type:"button",class:"mvdm-b",onclick:()=>{ try{ navigator.clipboard.writeText(texto()).then(()=>aviso("Lista copiada"),()=>aviso("No se pudo copiar",true)); }catch(e){ aviso("No se pudo copiar",true); } }},"Copiar lista"),H("button",{type:"button",class:"mvpq-x","aria-label":"Cerrar",onclick:cerrar},"×"))),
+      H("div",{class:"mvdm-tabs",role:"tablist"},tabB("pend","Por revisar",grupos(pe).length),tabB("rev","Revisadas",grupos(re).length)),
+      H("div",{class:"mvdm-lista"},!D.listo?H("div",{class:"mvdm-vacio"},"Cargando…"):!gs.length?H("div",{class:"mvdm-vacio"},D.tab==="rev"?"Todavía no marcas ninguna como revisada.":"Nada por revisar. Cuando registres una pieza «de todos modos», aparece aquí."):
+        gs.map(g=>{ const p=(()=>{ try{ return state.products.get(g.codigo)||(state.reservas&&state.reservas.get(g.codigo))||null; }catch(e){ return null; } })()||{codigo:g.codigo,nombre:g.nombre}; const res=!enInv(g.codigo);
+          return H("div",{class:"mvdm-g","data-cod":g.codigo},
+            H("div",{class:"mvdm-gc"},foto(p),H("span",{class:"mvdm-gn"},H("b",null,p.nombre||g.nombre||g.codigo),H("small",null,[g.codigo,res?"Reservas":"","ahora en sistema: "+(res?n0(p.existencia):exist(g.codigo))+" disponibles"+(pend(g.codigo)?" · "+pend(g.codigo)+" del live por asignar":"")].filter(Boolean).join(" · "))),
+              H("span",{class:"mvdm-gt"},H("b",null,"+"+g.total),H("small",null,"de más"))),
+            H("div",{class:"mvdm-xs"},g.xs.map(x=>{ const e=estadoDe(x); return H("div",{class:"mvdm-x"},
+              H("button",{type:"button",class:"mvdm-xn",title:"Abrir el pedido",onclick:()=>abrirPedido(x)},H("b",null,x.cliente||"Sin nombre"),H("small",null,[pz(n0(x.cant)),fCorta(x.fecha),x.por].filter(Boolean).join(" · "))),
+              H("span",{class:"mvdm-xl"},x.live?H("em",{class:"lv"},"Live «"+x.live.nombre+"»: "+x.live.antes+" → "+x.live.despues+" vendidas"):H("em",null,"Sin live: solo quedó anotada"),e?H("em",{class:"ojo"},e):null)); })),
+            H("div",{class:"mvdm-ga"},D.tab==="rev"?H("button",{type:"button",class:"mvdm-b",onclick:()=>revisar(g.xs,false)},"Regresar a «Por revisar»"):H("button",{type:"button",class:"mvdm-b prim",onclick:()=>revisar(g.xs,true)},"✓ Revisado"),
+              !res&&!enVende()&&typeof W.abrirRevisionPiezas==="function"?H("button",{type:"button",class:"mvdm-b",onclick:()=>{ cerrar(); W.abrirRevisionPiezas(g.codigo); }},"Rastrear el modelo"):null)); })),
+      H("p",{class:"mvdm-pie"},"«Revisado» no cambia nada del inventario ni del pedido: solo la quita de pendientes. No se borra nada.")]; }
+  function pinta(){ if(!D.capa) return; const caja=D.capa.querySelector(".mvdm-caja"); if(!caja) return; const y=caja.scrollTop; caja.replaceChildren(...vista().filter(Boolean)); caja.scrollTop=y; }
+  function esc(e){ if(e.key==="Escape"&&D.capa&&!D.preg&&!document.querySelector(".mvpq-fondo:not(.mvdm-lfondo)")){ e.stopPropagation(); cerrar(); } }
+  function cerrar(){ if(D.capa){ D.capa.remove(); D.capa=null; document.removeEventListener("keydown",esc,true); document.body.classList.remove("mvpq-sinscroll"); } }
+  function abrir(){ if(!esAdm()){ aviso("Solo para administradores",true); return; } suscribir();
+    if(!D.capa){ D.capa=H("div",{class:"mvpq-fondo mvdm-lfondo",onclick:e=>{ if(e.target===D.capa) cerrar(); }},H("div",{class:"mvpq-caja mvdm-caja",role:"dialog","aria-modal":"true","aria-label":"Vendidas de más"})); document.body.append(D.capa); document.addEventListener("keydown",esc,true); document.body.classList.add("mvpq-sinscroll"); }
+    D.tab=pendientes().length||!todas().length?"pend":D.tab; pinta(); cargarCarts(); }
+
+  /* botón en Inventario (con el número de modelos por revisar) */
+  function boton(){ try{ const tb=document.querySelector("#view-inv .toolbar"); if(!tb||!esAdm()) return; let b=tb.querySelector(".mvdm-btn");
+      if(!b){ b=H("button",{class:"btn mvdm-btn",type:"button",title:"Piezas registradas en un pedido cuando el sistema ya no tenía: qué modelos traían mal el número",onclick:abrir}); tb.append(b); }
+      const n=grupos(pendientes()).length; const t="Vendidas de más"+(n?" ("+n+")":""); if(b.textContent!==t) b.textContent=t; b.classList.toggle("hay",n>0); }catch(e){} }
+  setInterval(()=>{ suscribir(); boton(); },1500); if(document.readyState==="loading") document.addEventListener("DOMContentLoaded",boton); else boton();
+
+  W.mvDeMas={abrir,cerrar,puede,ofrecer,forzar,reciente,pendientes:()=>grupos(pendientes()).length,_estado:D,_texto:texto};
 })();
 </script>
 </body></html>
