@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-07T03:00:03.059Z",
+ "actualizado": "2026-12-07T03:15:03.245Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -1737,7 +1737,7 @@
    "categoria": "COL",
    "material": "Yakli",
    "precio": 80,
-   "etiqueta": "",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/976803b49b730e6e78910e0a8b98c89b.jpg",
    "creado": "2026-10-20T18:59:12.568Z",
@@ -2314,18 +2314,6 @@
    "notas": "",
    "foto": "fotos/3132e4ab1cb208237724fa73ea06a177.jpg",
    "creado": "2026-10-19T01:49:15.049Z",
-   "disponible": true
-  },
-  {
-   "codigo": "PUL-00005",
-   "nombre": "Pulsera de Ojitos Rojos",
-   "categoria": "PUL",
-   "material": "Acero Inoxidable",
-   "precio": 30,
-   "etiqueta": "",
-   "notas": "",
-   "foto": "fotos/7ca344bd66848e1d9392f2013221f5ba.jpg",
-   "creado": "2026-10-19T02:12:52.203Z",
    "disponible": true
   },
   {
