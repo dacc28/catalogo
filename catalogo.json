@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-07T23:15:03.115Z",
+ "actualizado": "2026-12-07T23:30:03.881Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -503,7 +503,7 @@
    "categoria": "ANI",
    "material": "Acero Inoxidable",
    "precio": 30,
-   "etiqueta": "",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/f32137546996b9918c4c061db86d076c.jpg",
    "creado": "2026-12-05T23:54:49.589Z",
@@ -1501,24 +1501,12 @@
    "disponible": true
   },
   {
-   "codigo": "ARE-00165",
-   "nombre": "Aretes C plata",
-   "categoria": "ARE",
-   "material": "Acero Inoxidable",
-   "precio": 35,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/9c581c6cfcd0179e1bdaf98edea63e81.jpg",
-   "creado": "2026-12-02T00:23:23.793Z",
-   "disponible": true
-  },
-  {
    "codigo": "ARE-00166",
    "nombre": "Paquete 6 Violadores Chanel",
    "categoria": "ARE",
    "material": "Acero Inoxidable",
    "precio": 35,
-   "etiqueta": "",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/db095196203d4dede2bb6064fe745637.jpg",
    "creado": "2026-12-02T00:24:45.407Z",
@@ -2174,7 +2162,7 @@
    "categoria": "DIJ",
    "material": "Oro Laminado",
    "precio": 30,
-   "etiqueta": "En Tendencia",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/cf68fe9bb3d55697c658d235e6dddaf1.jpg",
    "creado": "2026-11-17T23:40:24.976Z",
