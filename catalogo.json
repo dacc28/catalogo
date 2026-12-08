@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-08T02:10:05.045Z",
+ "actualizado": "2026-12-08T02:25:03.774Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -280,12 +280,24 @@
    "disponible": true
   },
   {
+   "codigo": "ANI-00073",
+   "nombre": "Churumbela Completa Dorada Ajustable",
+   "categoria": "ANI",
+   "material": "Oro Laminado",
+   "precio": 35,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/f402e2c9bc25abcd218346c13792b9fd.jpg",
+   "creado": "2026-11-27T21:12:18.637Z",
+   "disponible": true
+  },
+  {
    "codigo": "ANI-00078",
    "nombre": "Anillo Doble Dorado Ajustable",
    "categoria": "ANI",
    "material": "Oro Laminado",
    "precio": 40,
-   "etiqueta": "Últimas piezas",
+   "etiqueta": "",
    "notas": "",
    "foto": "fotos/c0791eb7c26d8cc669a4ccc3397488d3.jpg",
    "creado": "2026-11-27T21:17:57.100Z",
@@ -491,7 +503,7 @@
    "categoria": "ANI",
    "material": "Acero Inoxidable",
    "precio": 30,
-   "etiqueta": "Últimas piezas",
+   "etiqueta": "",
    "notas": "",
    "foto": "fotos/f32137546996b9918c4c061db86d076c.jpg",
    "creado": "2026-12-05T23:54:49.589Z",
@@ -731,7 +743,7 @@
    "categoria": "ARE",
    "material": "Acero Inoxidable",
    "precio": 25,
-   "etiqueta": "Últimas piezas",
+   "etiqueta": "",
    "notas": "",
    "foto": "fotos/3381139ec490a66319471e67b736bc37.jpg",
    "creado": "2026-10-20T23:34:00.795Z",
@@ -915,6 +927,18 @@
    "notas": "",
    "foto": "fotos/05e4d1d1317d07b601990cfa1aa362dd.jpg",
    "creado": "2026-11-07T21:14:48.951Z",
+   "disponible": true
+  },
+  {
+   "codigo": "ARE-00085",
+   "nombre": "Aretes Corazon con Moño",
+   "categoria": "ARE",
+   "material": "acer",
+   "precio": 35,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/aeba3752d5389413558d608b62627df8.jpg",
+   "creado": "2026-11-07T21:17:52.684Z",
    "disponible": true
   },
   {
@@ -1156,6 +1180,18 @@
    "notas": "",
    "foto": "fotos/14fea444ff1c2ebf100b9ce3980e3f75.jpg",
    "creado": "2026-11-24T19:24:23.793Z",
+   "disponible": true
+  },
+  {
+   "codigo": "ARE-00123",
+   "nombre": "Arracadas con diseño grandes",
+   "categoria": "ARE",
+   "material": "Acero Inoxidable",
+   "precio": 15,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/014c0009feb657410feb3730f0261a9a.jpg",
+   "creado": "2026-11-24T19:28:47.262Z",
    "disponible": true
   },
   {
@@ -1586,6 +1622,18 @@
    "disponible": true
   },
   {
+   "codigo": "CAD-00014",
+   "nombre": "Cadena Bibiana Larga 60cm",
+   "categoria": "CAD",
+   "material": "Oro Laminado",
+   "precio": 45,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/8372c67ecd569a63ce367a8462df1bce.jpg",
+   "creado": "2026-11-07T20:26:02.349Z",
+   "disponible": true
+  },
+  {
    "codigo": "CAD-00015",
    "nombre": "Cadena Diseño 45cm",
    "categoria": "CAD",
@@ -1687,7 +1735,7 @@
    "categoria": "CAD",
    "material": "Oro Laminado",
    "precio": 40,
-   "etiqueta": "Últimas piezas",
+   "etiqueta": "",
    "notas": "",
    "foto": "fotos/8cdfcd265e808a582cfa2b422c59cc15.jpg",
    "creado": "2026-11-20T03:13:41.340Z",
@@ -2350,6 +2398,18 @@
    "disponible": true
   },
   {
+   "codigo": "JUE-00005",
+   "nombre": "Juego Xuping Flor Blanca",
+   "categoria": "JUE",
+   "material": "Acero Inoxidable",
+   "precio": 40,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/2816ce06ccfb90d85eaa143061ce501c.jpg",
+   "creado": "2026-10-20T23:45:49.520Z",
+   "disponible": true
+  },
+  {
    "codigo": "JUE-00013",
    "nombre": "Juego VanC rojo",
    "categoria": "JUE",
@@ -2638,6 +2698,18 @@
    "notas": "",
    "foto": "fotos/dae96b2ebaf38c69b409501754cec7bb.jpg",
    "creado": "2026-11-24T18:50:55.767Z",
+   "disponible": true
+  },
+  {
+   "codigo": "PUL-00087",
+   "nombre": "Trio de pulseras con corazon",
+   "categoria": "PUL",
+   "material": "Oro Laminado",
+   "precio": 75,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/43402845ca8da4cdeddae8d1b568e17a.jpg",
+   "creado": "2026-11-24T18:58:25.446Z",
    "disponible": true
   },
   {
