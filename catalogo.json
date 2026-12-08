@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-08T13:20:02.642Z",
+ "actualizado": "2026-12-08T13:35:03.237Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -280,6 +280,18 @@
    "disponible": true
   },
   {
+   "codigo": "ANI-00073",
+   "nombre": "Churumbela Completa Dorada Ajustable",
+   "categoria": "ANI",
+   "material": "Oro Laminado",
+   "precio": 35,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/f402e2c9bc25abcd218346c13792b9fd.jpg",
+   "creado": "2026-11-27T21:12:18.637Z",
+   "disponible": true
+  },
+  {
    "codigo": "ANI-00078",
    "nombre": "Anillo Doble Dorado Ajustable",
    "categoria": "ANI",
@@ -419,7 +431,7 @@
    "categoria": "ANI",
    "material": "Chapa De Oro",
    "precio": 30,
-   "etiqueta": "Últimas piezas",
+   "etiqueta": "",
    "notas": "",
    "foto": "fotos/bbac7907b928d30abd0cdaf00c6cd715.jpg",
    "creado": "2026-12-05T21:22:48.076Z",
@@ -491,7 +503,7 @@
    "categoria": "ANI",
    "material": "Acero Inoxidable",
    "precio": 30,
-   "etiqueta": "Últimas piezas",
+   "etiqueta": "",
    "notas": "",
    "foto": "fotos/f32137546996b9918c4c061db86d076c.jpg",
    "creado": "2026-12-05T23:54:49.589Z",
@@ -611,7 +623,7 @@
    "categoria": "ARE",
    "material": "Acero Inoxidable",
    "precio": 35,
-   "etiqueta": "Últimas piezas",
+   "etiqueta": "En Tendencia",
    "notas": "",
    "foto": "fotos/5fd8dbbbc4f34a1ef0209b8ca511ae76.jpg",
    "creado": "2026-10-19T02:09:50.151Z",
@@ -671,10 +683,22 @@
    "categoria": "ARE",
    "material": "Acero Inoxidable",
    "precio": 35,
-   "etiqueta": "Últimas piezas",
+   "etiqueta": "",
    "notas": "",
    "foto": "fotos/94d3d63f4edd45d5ab77226af5667dc1.jpg",
    "creado": "2026-10-20T23:11:59.577Z",
+   "disponible": true
+  },
+  {
+   "codigo": "ARE-00031",
+   "nombre": "Aretes Xuping  Elegante Negro",
+   "categoria": "ARE",
+   "material": "Acero Inoxidable",
+   "precio": 25,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/29d8cbc772da1facb51475fced7c262e.jpg",
+   "creado": "2026-10-20T23:12:55.345Z",
    "disponible": true
   },
   {
@@ -1131,6 +1155,19 @@
    "notas": "Cada par te sale en $22.50!",
    "foto": "fotos/cc9ec1aed719cdd8afcbc9aceccf403f.jpg",
    "creado": "2026-11-21T23:50:41.132Z",
+   "disponible": true
+  },
+  {
+   "codigo": "ARE-00119",
+   "nombre": "Paquete Duo Bvlgari - Dos pares (dorado y plateado)",
+   "categoria": "ARE",
+   "material": "Acero Inoxidable",
+   "precio": 45,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/8c8b355566d9a6378846e172d346480e.jpg",
+   "foto2": "fotos/9a41407ed6e912f790e82c977e175315.jpg",
+   "creado": "2026-11-24T19:08:59.729Z",
    "disponible": true
   },
   {
@@ -2562,6 +2599,18 @@
    "notas": "",
    "foto": "fotos/0dfe552cb26104cd3ab0d1e3faa0740a.jpg",
    "creado": "2026-11-21T20:23:35.486Z",
+   "disponible": true
+  },
+  {
+   "codigo": "PUL-00070",
+   "nombre": "Pulsera Diamantes Blanco",
+   "categoria": "PUL",
+   "material": "Oro Laminado",
+   "precio": 50,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/514d0a3ab3618c000da62987a0bfaf7d.jpg",
+   "creado": "2026-11-21T20:34:38.193Z",
    "disponible": true
   },
   {
