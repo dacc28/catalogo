@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-08T00:53:24.760Z",
+ "actualizado": "2026-12-08T01:55:04.078Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -743,7 +743,7 @@
    "categoria": "ARE",
    "material": "Acero Inoxidable",
    "precio": 25,
-   "etiqueta": "",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/3381139ec490a66319471e67b736bc37.jpg",
    "creado": "2026-10-20T23:34:00.795Z",
@@ -927,18 +927,6 @@
    "notas": "",
    "foto": "fotos/05e4d1d1317d07b601990cfa1aa362dd.jpg",
    "creado": "2026-11-07T21:14:48.951Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ARE-00085",
-   "nombre": "Aretes Corazon con Moño",
-   "categoria": "ARE",
-   "material": "acer",
-   "precio": 35,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/aeba3752d5389413558d608b62627df8.jpg",
-   "creado": "2026-11-07T21:17:52.684Z",
    "disponible": true
   },
   {
@@ -1180,18 +1168,6 @@
    "notas": "",
    "foto": "fotos/14fea444ff1c2ebf100b9ce3980e3f75.jpg",
    "creado": "2026-11-24T19:24:23.793Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ARE-00123",
-   "nombre": "Arracadas con diseño grandes",
-   "categoria": "ARE",
-   "material": "Acero Inoxidable",
-   "precio": 15,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/014c0009feb657410feb3730f0261a9a.jpg",
-   "creado": "2026-11-24T19:28:47.262Z",
    "disponible": true
   },
   {
@@ -2698,18 +2674,6 @@
    "notas": "",
    "foto": "fotos/dae96b2ebaf38c69b409501754cec7bb.jpg",
    "creado": "2026-11-24T18:50:55.767Z",
-   "disponible": true
-  },
-  {
-   "codigo": "PUL-00087",
-   "nombre": "Trio de pulseras con corazon",
-   "categoria": "PUL",
-   "material": "Oro Laminado",
-   "precio": 75,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/43402845ca8da4cdeddae8d1b568e17a.jpg",
-   "creado": "2026-11-24T18:58:25.446Z",
    "disponible": true
   },
   {
