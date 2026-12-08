@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-08T07:50:05.482Z",
+ "actualizado": "2026-12-08T08:05:03.420Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -147,6 +147,18 @@
    "disponible": true
   },
   {
+   "codigo": "ANI-00057",
+   "nombre": "Anillo Piedras Ajustable",
+   "categoria": "ANI",
+   "material": "Oro Laminado",
+   "precio": 35,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/943cbdac858a21919634890e1148b4a4.jpg",
+   "creado": "2026-11-21T22:17:54.357Z",
+   "disponible": true
+  },
+  {
    "codigo": "ANI-00059",
    "nombre": "Anillo Giratorio Mariposa Ajustable",
    "categoria": "ANI",
@@ -232,6 +244,18 @@
    "disponible": true
   },
   {
+   "codigo": "ANI-00070",
+   "nombre": "Media Churumbela Fina Ajustable",
+   "categoria": "ANI",
+   "material": "Oro Laminado",
+   "precio": 30,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/639a53e772b94ac6bb263790d8c04c73.jpg",
+   "creado": "2026-11-27T21:09:22.378Z",
+   "disponible": true
+  },
+  {
    "codigo": "ANI-00071",
    "nombre": "Anillo Marquesa Ajustable",
    "categoria": "ANI",
@@ -253,6 +277,18 @@
    "notas": "",
    "foto": "fotos/cd08be813b6ccca01251a88f892ec2aa.jpg",
    "creado": "2026-11-27T21:11:36.727Z",
+   "disponible": true
+  },
+  {
+   "codigo": "ANI-00073",
+   "nombre": "Churumbela Completa Dorada Ajustable",
+   "categoria": "ANI",
+   "material": "Oro Laminado",
+   "precio": 35,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/f402e2c9bc25abcd218346c13792b9fd.jpg",
+   "creado": "2026-11-27T21:12:18.637Z",
    "disponible": true
   },
   {
@@ -474,6 +510,18 @@
    "disponible": true
   },
   {
+   "codigo": "ANI-00114",
+   "nombre": "Anillo Cadena Ajustable",
+   "categoria": "ANI",
+   "material": "Acero Inoxidable",
+   "precio": 30,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/80316d3e4be9165fed89bf50c7a12879.jpg",
+   "creado": "2026-12-05T23:57:00.154Z",
+   "disponible": true
+  },
+  {
    "codigo": "ANI-00117",
    "nombre": "Anillo Cadena con Blanco",
    "categoria": "ANI",
@@ -483,6 +531,18 @@
    "notas": "",
    "foto": "fotos/8550fbcdf96307bca0bd52963a82bc75.jpg",
    "creado": "2026-12-06T00:09:16.748Z",
+   "disponible": true
+  },
+  {
+   "codigo": "ANI-00119",
+   "nombre": "Anillo Hojas Ajustable",
+   "categoria": "ANI",
+   "material": "Acero Inoxidable",
+   "precio": 30,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/1a27fd04f9737eafb6bec93c8941a2d7.jpg",
+   "creado": "2026-12-06T00:15:50.831Z",
    "disponible": true
   },
   {
@@ -563,7 +623,7 @@
    "categoria": "ARE",
    "material": "Acero Inoxidable",
    "precio": 35,
-   "etiqueta": "Últimas piezas",
+   "etiqueta": "En Tendencia",
    "notas": "",
    "foto": "fotos/5fd8dbbbc4f34a1ef0209b8ca511ae76.jpg",
    "creado": "2026-10-19T02:09:50.151Z",
@@ -839,7 +899,7 @@
    "categoria": "ARE",
    "material": "cero",
    "precio": 35,
-   "etiqueta": "Últimas piezas",
+   "etiqueta": "",
    "notas": "",
    "foto": "fotos/10471cdc49b5e2380b46b3706fe7be98.jpg",
    "creado": "2026-11-07T21:13:21.343Z",
@@ -887,7 +947,7 @@
    "categoria": "ARE",
    "material": "Acero Inoxidable",
    "precio": 35,
-   "etiqueta": "Últimas piezas",
+   "etiqueta": "",
    "notas": "",
    "foto": "fotos/ee65c06eb23aec79149a654b06ca0e45.jpg",
    "creado": "2026-11-07T21:20:38.433Z",
@@ -959,7 +1019,7 @@
    "categoria": "ARE",
    "material": "Acero Inoxidable",
    "precio": 35,
-   "etiqueta": "Últimas piezas",
+   "etiqueta": "",
    "notas": "",
    "foto": "fotos/70d30cbc064b5a2e2cbb1562fe64b3cc.jpg",
    "creado": "2026-11-07T21:41:09.711Z",
@@ -999,6 +1059,18 @@
    "notas": "",
    "foto": "fotos/d872c201e14c5d3e1d58524aa80cdf5e.jpg",
    "creado": "2026-11-17T20:21:41.345Z",
+   "disponible": true
+  },
+  {
+   "codigo": "ARE-00100",
+   "nombre": "Huggies Corazones",
+   "categoria": "ARE",
+   "material": "Chapa de oRO",
+   "precio": 40,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/242d0a2ba8b21b81161c3465978a2c9d.jpg",
+   "creado": "2026-11-17T20:23:48.666Z",
    "disponible": true
   },
   {
@@ -1490,6 +1562,18 @@
    "disponible": true
   },
   {
+   "codigo": "ARE-00185",
+   "nombre": "Aretes Ferr lisos",
+   "categoria": "ARE",
+   "material": "Acero Inoxidable",
+   "precio": 35,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/89ac0393d4f8e312e0709d426a92bdd3.jpg",
+   "creado": "2026-12-05T23:29:51.482Z",
+   "disponible": true
+  },
+  {
    "codigo": "CAD-00005",
    "nombre": "Cadena Espejo con estrella 60cm",
    "categoria": "CAD",
@@ -1535,6 +1619,18 @@
    "notas": "",
    "foto": "fotos/7dcd8c905ee7d3ed8f787fa2cc18a98d.jpg",
    "creado": "2026-11-07T20:25:11.922Z",
+   "disponible": true
+  },
+  {
+   "codigo": "CAD-00014",
+   "nombre": "Cadena Bibiana Larga 60cm",
+   "categoria": "CAD",
+   "material": "Oro Laminado",
+   "precio": 45,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/8372c67ecd569a63ce367a8462df1bce.jpg",
+   "creado": "2026-11-07T20:26:02.349Z",
    "disponible": true
   },
   {
@@ -2338,6 +2434,18 @@
    "disponible": true
   },
   {
+   "codigo": "PUL-00003",
+   "nombre": "Pulsera de Ojitos de Colores",
+   "categoria": "PUL",
+   "material": "Acero Inoxidable",
+   "precio": 30,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/3132e4ab1cb208237724fa73ea06a177.jpg",
+   "creado": "2026-10-19T01:49:15.049Z",
+   "disponible": true
+  },
+  {
    "codigo": "PUL-00006",
    "nombre": "Pulsera de Piedra Natural",
    "categoria": "PUL",
@@ -2391,7 +2499,7 @@
    "categoria": "PUL",
    "material": "Oro Laminado",
    "precio": 75,
-   "etiqueta": "Últimas piezas",
+   "etiqueta": "New in",
    "notas": "",
    "foto": "fotos/25957caa0773ea114908fde3253ff26d.jpg",
    "creado": "2026-11-17T19:58:22.171Z",
