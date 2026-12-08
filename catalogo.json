@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-08T02:25:03.774Z",
+ "actualizado": "2026-12-08T02:40:03.954Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -831,18 +831,6 @@
    "notas": "",
    "foto": "fotos/9a4bf4a6aebc5191c7c57df2a79acfa1.jpg",
    "creado": "2026-11-07T21:05:28.204Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ARE-00073",
-   "nombre": "Arete Espiral",
-   "categoria": "ARE",
-   "material": "Acero Inoxidable",
-   "precio": 35,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/607445a6c6b9e74e4120c0911ea4009b.jpg",
-   "creado": "2026-11-07T21:06:19.973Z",
    "disponible": true
   },
   {
@@ -1886,18 +1874,6 @@
    "disponible": true
   },
   {
-   "codigo": "COL-00063",
-   "nombre": "Collar colgante piedras pasteles",
-   "categoria": "COL",
-   "material": "Acero Inoxidable",
-   "precio": 100,
-   "etiqueta": "Favoritos del Live",
-   "notas": "",
-   "foto": "fotos/031e0c1612b353c50877c2116a047278.jpg",
-   "creado": "2026-11-17T20:06:10.658Z",
-   "disponible": true
-  },
-  {
    "codigo": "COL-00066",
    "nombre": "Collar Conchita",
    "categoria": "COL",
@@ -2126,7 +2102,7 @@
    "categoria": "DIJ",
    "material": "Oro Laminado",
    "precio": 30,
-   "etiqueta": "",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/5e4f080c9f6f98d9f417d0e67ef9b702.jpg",
    "creado": "2026-11-17T23:41:21.402Z",
@@ -2499,22 +2475,10 @@
    "categoria": "PUL",
    "material": "Oro Laminado",
    "precio": 75,
-   "etiqueta": "New in",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/25957caa0773ea114908fde3253ff26d.jpg",
    "creado": "2026-11-17T19:58:22.171Z",
-   "disponible": true
-  },
-  {
-   "codigo": "PUL-00048",
-   "nombre": "Pulsera Planchada 3 oros",
-   "categoria": "PUL",
-   "material": "Oro Laminado",
-   "precio": 100,
-   "etiqueta": "En Tendencia",
-   "notas": "",
-   "foto": "fotos/163887e8877875adbbde9ef557d323cf.jpg",
-   "creado": "2026-11-17T20:01:06.620Z",
    "disponible": true
   },
   {
@@ -2886,54 +2850,6 @@
    "disponible": true
   },
   {
-   "codigo": "PUL-00107",
-   "nombre": "Semanario Bolitas",
-   "categoria": "PUL",
-   "material": "Acero Inoxidable",
-   "precio": 90,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/beb2becdbb1577d481710b9160a591d4.jpg",
-   "creado": "2026-11-27T21:48:36.293Z",
-   "disponible": true
-  },
-  {
-   "codigo": "PUL-00108",
-   "nombre": "Semanario Brillante",
-   "categoria": "PUL",
-   "material": "Acero Inoxidable",
-   "precio": 90,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/e52a1109147cebd633bbc71f0635dce2.jpg",
-   "creado": "2026-11-27T21:49:39.444Z",
-   "disponible": true
-  },
-  {
-   "codigo": "PUL-00109",
-   "nombre": "Semanario Lisa",
-   "categoria": "PUL",
-   "material": "Acero Inoxidable",
-   "precio": 90,
-   "etiqueta": "",
-   "notas": "",
-   "foto": "fotos/0c40dde8cc790a0ef1f643b9bd9efb4e.jpg",
-   "creado": "2026-11-27T21:50:28.184Z",
-   "disponible": true
-  },
-  {
-   "codigo": "PUL-00110",
-   "nombre": "Semanario Cartie",
-   "categoria": "PUL",
-   "material": "Acero Inoxidable",
-   "precio": 90,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/cae510c86dadbe2645bf5cfe09cb7450.jpg",
-   "creado": "2026-11-27T21:52:36.708Z",
-   "disponible": true
-  },
-  {
    "codigo": "PUL-00111",
    "nombre": "Brazalete Trebol VanC",
    "categoria": "PUL",
@@ -3064,18 +2980,6 @@
    "notas": "",
    "foto": "fotos/2483a8c3e42262f3fc4517fafffed293.jpg",
    "creado": "2026-12-02T01:08:15.478Z",
-   "disponible": true
-  },
-  {
-   "codigo": "PUL-00123",
-   "nombre": "Pulsera Brillante Virgencita",
-   "categoria": "PUL",
-   "material": "Oro Laminado",
-   "precio": 60,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/88d24f042972ddb131f20a9614905e4b.jpg",
-   "creado": "2026-12-02T01:09:53.461Z",
    "disponible": true
   },
   {
