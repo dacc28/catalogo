@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-08T01:55:04.078Z",
+ "actualizado": "2026-12-08T02:10:05.045Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -280,24 +280,12 @@
    "disponible": true
   },
   {
-   "codigo": "ANI-00073",
-   "nombre": "Churumbela Completa Dorada Ajustable",
-   "categoria": "ANI",
-   "material": "Oro Laminado",
-   "precio": 35,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/f402e2c9bc25abcd218346c13792b9fd.jpg",
-   "creado": "2026-11-27T21:12:18.637Z",
-   "disponible": true
-  },
-  {
    "codigo": "ANI-00078",
    "nombre": "Anillo Doble Dorado Ajustable",
    "categoria": "ANI",
    "material": "Oro Laminado",
    "precio": 40,
-   "etiqueta": "",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/c0791eb7c26d8cc669a4ccc3397488d3.jpg",
    "creado": "2026-11-27T21:17:57.100Z",
@@ -503,7 +491,7 @@
    "categoria": "ANI",
    "material": "Acero Inoxidable",
    "precio": 30,
-   "etiqueta": "",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/f32137546996b9918c4c061db86d076c.jpg",
    "creado": "2026-12-05T23:54:49.589Z",
@@ -1598,18 +1586,6 @@
    "disponible": true
   },
   {
-   "codigo": "CAD-00014",
-   "nombre": "Cadena Bibiana Larga 60cm",
-   "categoria": "CAD",
-   "material": "Oro Laminado",
-   "precio": 45,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/8372c67ecd569a63ce367a8462df1bce.jpg",
-   "creado": "2026-11-07T20:26:02.349Z",
-   "disponible": true
-  },
-  {
    "codigo": "CAD-00015",
    "nombre": "Cadena Diseño 45cm",
    "categoria": "CAD",
@@ -1711,7 +1687,7 @@
    "categoria": "CAD",
    "material": "Oro Laminado",
    "precio": 40,
-   "etiqueta": "",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/8cdfcd265e808a582cfa2b422c59cc15.jpg",
    "creado": "2026-11-20T03:13:41.340Z",
@@ -2371,18 +2347,6 @@
    "notas": "",
    "foto": "fotos/1b3aae853f9cbd3bcb6b295e165a19a7.jpg",
    "creado": "2026-10-20T23:45:10.703Z",
-   "disponible": true
-  },
-  {
-   "codigo": "JUE-00005",
-   "nombre": "Juego Xuping Flor Blanca",
-   "categoria": "JUE",
-   "material": "Acero Inoxidable",
-   "precio": 40,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/2816ce06ccfb90d85eaa143061ce501c.jpg",
-   "creado": "2026-10-20T23:45:49.520Z",
    "disponible": true
   },
   {
