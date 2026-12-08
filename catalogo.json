@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-07T23:45:03.482Z",
+ "actualizado": "2026-12-08T00:00:05.358Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -515,7 +515,7 @@
    "categoria": "ANI",
    "material": "Acero Inoxidable",
    "precio": 30,
-   "etiqueta": "",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/80316d3e4be9165fed89bf50c7a12879.jpg",
    "creado": "2026-12-05T23:57:00.154Z",
@@ -755,7 +755,7 @@
    "categoria": "ARE",
    "material": "Acero Inoxidable",
    "precio": 25,
-   "etiqueta": "",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/69ef185dce151cb9e3596ac3a7b4c7a3.jpg",
    "creado": "2026-10-20T23:34:37.725Z",
@@ -990,18 +990,6 @@
    "disponible": true
   },
   {
-   "codigo": "ARE-00090",
-   "nombre": "Aretes Brillitos",
-   "categoria": "ARE",
-   "material": "Acero Inoxidable",
-   "precio": 35,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/fe2d664c7e8521f46978b91a6ee496f4.jpg",
-   "creado": "2026-11-07T21:33:01.553Z",
-   "disponible": true
-  },
-  {
    "codigo": "ARE-00092",
    "nombre": "Huggies colores",
    "categoria": "ARE",
@@ -1167,19 +1155,6 @@
    "notas": "Cada par te sale en $22.50!",
    "foto": "fotos/cc9ec1aed719cdd8afcbc9aceccf403f.jpg",
    "creado": "2026-11-21T23:50:41.132Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ARE-00114",
-   "nombre": "Arete Violador Colores",
-   "categoria": "ARE",
-   "material": "Oro Laminado",
-   "precio": 35,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/2e3fa8b9b21c667b87fdd0c4a407a8e1.jpg",
-   "foto2": "fotos/ceab2112819b2a780b7ab8db7827175d.jpg",
-   "creado": "2026-11-24T18:34:22.135Z",
    "disponible": true
   },
   {
@@ -1844,7 +1819,7 @@
    "categoria": "COL",
    "material": "Yakli",
    "precio": 60,
-   "etiqueta": "Más Vendido",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/18177cbdd1e1807fde3e8028d590f257.jpg",
    "creado": "2026-10-20T16:31:38.009Z",
@@ -2071,18 +2046,6 @@
    "notas": "",
    "foto": "fotos/94c420a2116376d6dd8cb074b9c87bee.jpg",
    "creado": "2026-12-05T22:03:19.618Z",
-   "disponible": true
-  },
-  {
-   "codigo": "COL-00111",
-   "nombre": "Collar CD",
-   "categoria": "COL",
-   "material": "Acero Inoxidable",
-   "precio": 40,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/bbb90911786d854ebcae8f08598a8aa7.jpg",
-   "creado": "2026-12-05T22:48:34.527Z",
    "disponible": true
   },
   {
