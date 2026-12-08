@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-08T16:20:03.451Z",
+ "actualizado": "2026-12-08T19:50:03.120Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -1470,7 +1470,7 @@
    "categoria": "ARE",
    "material": "Acero Inoxidable",
    "precio": 35,
-   "etiqueta": "Últimas piezas",
+   "etiqueta": "",
    "notas": "",
    "foto": "fotos/db095196203d4dede2bb6064fe745637.jpg",
    "creado": "2026-12-02T00:24:45.407Z",
@@ -1482,7 +1482,7 @@
    "categoria": "ARE",
    "material": "Acero Inoxidable",
    "precio": 35,
-   "etiqueta": "Últimas piezas",
+   "etiqueta": "",
    "notas": "",
    "foto": "fotos/db4f0aab250590ef4bb7954e4f8ecd72.jpg",
    "creado": "2026-12-02T00:25:55.538Z",
@@ -2018,7 +2018,7 @@
    "categoria": "DIJ",
    "material": "Chapa de oro",
    "precio": 35,
-   "etiqueta": "Últimas piezas",
+   "etiqueta": "",
    "notas": "",
    "foto": "fotos/121e1865c279e4dbe3a343eb22e0f25f.jpg",
    "creado": "2026-11-17T19:16:11.934Z",
@@ -2034,6 +2034,18 @@
    "notas": "",
    "foto": "fotos/72e1d37213ea81fbf7e417ea53e654c7.jpg",
    "creado": "2026-11-17T19:16:49.068Z",
+   "disponible": true
+  },
+  {
+   "codigo": "DIJ-00010",
+   "nombre": "relicario cruz",
+   "categoria": "DIJ",
+   "material": "Chapa de oro",
+   "precio": 35,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/b32e4aec2e61714505e2c01a8775cec2.jpg",
+   "creado": "2026-11-17T19:17:39.879Z",
    "disponible": true
   },
   {
@@ -2874,6 +2886,18 @@
    "disponible": true
   },
   {
+   "codigo": "PUL-00108",
+   "nombre": "Semanario Brillante",
+   "categoria": "PUL",
+   "material": "Acero Inoxidable",
+   "precio": 90,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/e52a1109147cebd633bbc71f0635dce2.jpg",
+   "creado": "2026-11-27T21:49:39.444Z",
+   "disponible": true
+  },
+  {
    "codigo": "PUL-00109",
    "nombre": "Semanario Lisa",
    "categoria": "PUL",
@@ -2883,6 +2907,18 @@
    "notas": "",
    "foto": "fotos/0c40dde8cc790a0ef1f643b9bd9efb4e.jpg",
    "creado": "2026-11-27T21:50:28.184Z",
+   "disponible": true
+  },
+  {
+   "codigo": "PUL-00110",
+   "nombre": "Semanario Cartie",
+   "categoria": "PUL",
+   "material": "Acero Inoxidable",
+   "precio": 90,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/cae510c86dadbe2645bf5cfe09cb7450.jpg",
+   "creado": "2026-11-27T21:52:36.708Z",
    "disponible": true
   },
   {
@@ -3024,7 +3060,7 @@
    "categoria": "PUL",
    "material": "Oro Laminado",
    "precio": 60,
-   "etiqueta": "Últimas piezas",
+   "etiqueta": "",
    "notas": "",
    "foto": "fotos/88d24f042972ddb131f20a9614905e4b.jpg",
    "creado": "2026-12-02T01:09:53.461Z",
