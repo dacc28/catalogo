@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-08T20:45:04.409Z",
+ "actualizado": "2026-12-08T21:00:05.336Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -503,7 +503,7 @@
    "categoria": "ANI",
    "material": "Acero Inoxidable",
    "precio": 30,
-   "etiqueta": "Últimas piezas",
+   "etiqueta": "",
    "notas": "",
    "foto": "fotos/f32137546996b9918c4c061db86d076c.jpg",
    "creado": "2026-12-05T23:54:49.589Z",
@@ -611,7 +611,7 @@
    "categoria": "ARE",
    "material": "Acero Inoxidable",
    "precio": 55,
-   "etiqueta": "Últimas piezas",
+   "etiqueta": "En Tendencia",
    "notas": "",
    "foto": "fotos/a5debac664f188ea1a64b42f06beb857.jpg",
    "creado": "2026-10-19T01:50:35.213Z",
@@ -623,7 +623,7 @@
    "categoria": "ARE",
    "material": "Acero Inoxidable",
    "precio": 35,
-   "etiqueta": "Últimas piezas",
+   "etiqueta": "En Tendencia",
    "notas": "",
    "foto": "fotos/5fd8dbbbc4f34a1ef0209b8ca511ae76.jpg",
    "creado": "2026-10-19T02:09:50.151Z",
@@ -899,7 +899,7 @@
    "categoria": "ARE",
    "material": "cero",
    "precio": 35,
-   "etiqueta": "Últimas piezas",
+   "etiqueta": "",
    "notas": "",
    "foto": "fotos/10471cdc49b5e2380b46b3706fe7be98.jpg",
    "creado": "2026-11-07T21:13:21.343Z",
@@ -947,7 +947,7 @@
    "categoria": "ARE",
    "material": "Acero Inoxidable",
    "precio": 35,
-   "etiqueta": "Últimas piezas",
+   "etiqueta": "",
    "notas": "",
    "foto": "fotos/ee65c06eb23aec79149a654b06ca0e45.jpg",
    "creado": "2026-11-07T21:20:38.433Z",
@@ -2883,6 +2883,18 @@
    "notas": "",
    "foto": "fotos/beb2becdbb1577d481710b9160a591d4.jpg",
    "creado": "2026-11-27T21:48:36.293Z",
+   "disponible": true
+  },
+  {
+   "codigo": "PUL-00108",
+   "nombre": "Semanario Brillante",
+   "categoria": "PUL",
+   "material": "Acero Inoxidable",
+   "precio": 90,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/e52a1109147cebd633bbc71f0635dce2.jpg",
+   "creado": "2026-11-27T21:49:39.444Z",
    "disponible": true
   },
   {
