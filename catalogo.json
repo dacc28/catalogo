@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-08T04:45:03.821Z",
+ "actualizado": "2026-12-08T07:35:02.190Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -244,18 +244,6 @@
    "disponible": true
   },
   {
-   "codigo": "ANI-00070",
-   "nombre": "Media Churumbela Fina Ajustable",
-   "categoria": "ANI",
-   "material": "Oro Laminado",
-   "precio": 30,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/639a53e772b94ac6bb263790d8c04c73.jpg",
-   "creado": "2026-11-27T21:09:22.378Z",
-   "disponible": true
-  },
-  {
    "codigo": "ANI-00071",
    "nombre": "Anillo Marquesa Ajustable",
    "categoria": "ANI",
@@ -277,18 +265,6 @@
    "notas": "",
    "foto": "fotos/cd08be813b6ccca01251a88f892ec2aa.jpg",
    "creado": "2026-11-27T21:11:36.727Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ANI-00073",
-   "nombre": "Churumbela Completa Dorada Ajustable",
-   "categoria": "ANI",
-   "material": "Oro Laminado",
-   "precio": 35,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/f402e2c9bc25abcd218346c13792b9fd.jpg",
-   "creado": "2026-11-27T21:12:18.637Z",
    "disponible": true
   },
   {
@@ -510,18 +486,6 @@
    "disponible": true
   },
   {
-   "codigo": "ANI-00114",
-   "nombre": "Anillo Cadena Ajustable",
-   "categoria": "ANI",
-   "material": "Acero Inoxidable",
-   "precio": 30,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/80316d3e4be9165fed89bf50c7a12879.jpg",
-   "creado": "2026-12-05T23:57:00.154Z",
-   "disponible": true
-  },
-  {
    "codigo": "ANI-00117",
    "nombre": "Anillo Cadena con Blanco",
    "categoria": "ANI",
@@ -531,18 +495,6 @@
    "notas": "",
    "foto": "fotos/8550fbcdf96307bca0bd52963a82bc75.jpg",
    "creado": "2026-12-06T00:09:16.748Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ANI-00119",
-   "nombre": "Anillo Hojas Ajustable",
-   "categoria": "ANI",
-   "material": "Acero Inoxidable",
-   "precio": 30,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/1a27fd04f9737eafb6bec93c8941a2d7.jpg",
-   "creado": "2026-12-06T00:15:50.831Z",
    "disponible": true
   },
   {
