@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-08T13:35:03.237Z",
+ "actualizado": "2026-12-08T15:20:02.409Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -635,7 +635,7 @@
    "categoria": "ARE",
    "material": "Acero Inoxidable",
    "precio": 25,
-   "etiqueta": "",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/d0f74768f08a10e1721efd0f75841208.jpg",
    "creado": "2026-10-20T23:05:34.760Z",
@@ -683,7 +683,7 @@
    "categoria": "ARE",
    "material": "Acero Inoxidable",
    "precio": 35,
-   "etiqueta": "",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/94d3d63f4edd45d5ab77226af5667dc1.jpg",
    "creado": "2026-10-20T23:11:59.577Z",
@@ -831,18 +831,6 @@
    "notas": "",
    "foto": "fotos/9a4bf4a6aebc5191c7c57df2a79acfa1.jpg",
    "creado": "2026-11-07T21:05:28.204Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ARE-00073",
-   "nombre": "Arete Espiral",
-   "categoria": "ARE",
-   "material": "Acero Inoxidable",
-   "precio": 35,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/607445a6c6b9e74e4120c0911ea4009b.jpg",
-   "creado": "2026-11-07T21:06:19.973Z",
    "disponible": true
   },
   {
