@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-08T00:45:02.095Z",
+ "actualizado": "2026-12-08T00:53:24.760Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -47,7 +47,7 @@
    "p": "ROS"
   }
  ],
- "piezas": 1325,
+ "piezas": 1222,
  "productos": [
   {
    "codigo": "ANI-00002",
@@ -523,7 +523,7 @@
   },
   {
    "codigo": "ANI-00117",
-   "nombre": "Arete Cadena con Blanco",
+   "nombre": "Anillo Cadena con Blanco",
    "categoria": "ANI",
    "material": "Acero Inoxidable",
    "precio": 30,
@@ -535,7 +535,7 @@
   },
   {
    "codigo": "ANI-00119",
-   "nombre": "Arete Hojas Ajustable",
+   "nombre": "Anillo Hojas Ajustable",
    "categoria": "ANI",
    "material": "Acero Inoxidable",
    "precio": 30,
@@ -1320,18 +1320,6 @@
    "disponible": true
   },
   {
-   "codigo": "ARE-00147",
-   "nombre": "Aretes Gota Colores",
-   "categoria": "ARE",
-   "material": "Acero Inoxidable",
-   "precio": 35,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/4636df1d2da587b9f9fb9343364c34b7.jpg",
-   "creado": "2026-11-28T22:21:07.059Z",
-   "disponible": true
-  },
-  {
    "codigo": "ARE-00148",
    "nombre": "Aretes Diamante V",
    "categoria": "ARE",
@@ -1341,18 +1329,6 @@
    "notas": "",
    "foto": "fotos/e2edd3a482bbfb1f009e320fe59c681d.jpg",
    "creado": "2026-11-30T18:05:47.850Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ARE-00150",
-   "nombre": "Aretes largos V",
-   "categoria": "ARE",
-   "material": "Acero Inoxidable",
-   "precio": 35,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/a73515ff68709726849436a8df6072e8.jpg",
-   "creado": "2026-12-02T00:07:52.748Z",
    "disponible": true
   },
   {
