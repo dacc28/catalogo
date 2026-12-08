@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-08T16:05:02.629Z",
+ "actualizado": "2026-12-08T16:20:03.451Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -1062,18 +1062,6 @@
    "disponible": true
   },
   {
-   "codigo": "ARE-00100",
-   "nombre": "Huggies Corazones",
-   "categoria": "ARE",
-   "material": "Chapa de oRO",
-   "precio": 40,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/242d0a2ba8b21b81161c3465978a2c9d.jpg",
-   "creado": "2026-11-17T20:23:48.666Z",
-   "disponible": true
-  },
-  {
    "codigo": "ARE-00102",
    "nombre": "Anillo Cartie plata Talla7",
    "categoria": "ANI",
@@ -2046,18 +2034,6 @@
    "notas": "",
    "foto": "fotos/72e1d37213ea81fbf7e417ea53e654c7.jpg",
    "creado": "2026-11-17T19:16:49.068Z",
-   "disponible": true
-  },
-  {
-   "codigo": "DIJ-00010",
-   "nombre": "relicario cruz",
-   "categoria": "DIJ",
-   "material": "Chapa de oro",
-   "precio": 35,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/b32e4aec2e61714505e2c01a8775cec2.jpg",
-   "creado": "2026-11-17T19:17:39.879Z",
    "disponible": true
   },
   {
