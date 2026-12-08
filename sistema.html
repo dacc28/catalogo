@@ -12121,6 +12121,7 @@ body.vx-on .vx-topr>*{flex:none}
     showMenu(e.clientX,e.clientY,p.codigo+" · "+p.nombre,[
       {label:"Integrar al catálogo",run:()=>{ R.conf={tipo:"uno",cod:p.codigo}; pintarRes(); }},
       {label:"Editar",run:()=>editar(p.codigo)},
+      {label:"🏷️ Imprimir etiqueta",run:()=>imprimir([p],p.codigo)}, /* mvEtqRes */
       ...(p.fotoId?[{label:"Ver foto en grande",run:()=>openLightbox(p,0)}]:[]),
       "-",
       {label:"Eliminar…",danger:true,confirm:`¿Eliminar ${p.codigo} de Reservas? Se va a la Papelera (de ahí se puede restaurar).`,options:[{label:"Sí, eliminar",run:()=>borrar(p.codigo)}]}]); }
@@ -12167,6 +12168,7 @@ body.vx-on .vx-topr>*{flex:none}
           :confB?h("div",{class:"mvrp-conf mini"},h("span",null,`¿Eliminar ${p.codigo}? Se va a la Papelera.`),h("button",{type:"button",class:"btn sm danger",onclick:async()=>{ R.conf=null; await borrar(p.codigo); pintarRes(); }},"Sí, eliminar"),h("button",{type:"button",class:"btn sm ghost",onclick:()=>{ R.conf=null; pintarRes(); }},"No"))
           :h("div",{class:"mvrp-acc"},h("button",{type:"button",class:"btn sm mvrp-int",onclick:()=>{ R.conf={tipo:"uno",cod:p.codigo}; pintarRes(); }},"Integrar al catálogo"),
             h("button",{type:"button",class:"btn sm ghost",onclick:()=>editar(p.codigo)},"Editar"),
+            h("button",{type:"button",class:"btn sm ghost mvrp-etq",title:"Imprimir su etiqueta 40 × 30 con QR",disabled:!!E.ocupado,onclick:()=>imprimir([p],p.codigo)},E.ocupado===p.codigo?"Imprimiendo…":"🏷️ Etiqueta"), /* mvEtqRes 8-dic */
             h("button",{type:"button",class:"btn sm ghost mvrp-del",onclick:()=>{ R.conf={tipo:"borrar",cod:p.codigo}; pintarRes(); }},"Eliminar"))):null);
     };
     host.replaceChildren(...[
