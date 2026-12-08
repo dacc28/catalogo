@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-08T15:20:02.409Z",
+ "actualizado": "2026-12-08T15:35:03.506Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -2371,30 +2371,6 @@
    "notas": "",
    "foto": "fotos/52bb18e76073c368115dbc2a49f14221.jpg",
    "creado": "2026-10-20T23:43:41.837Z",
-   "disponible": true
-  },
-  {
-   "codigo": "JUE-00004",
-   "nombre": "Juego Xuping Flor Negra",
-   "categoria": "JUE",
-   "material": "Acero Inoxidable",
-   "precio": 40,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/1b3aae853f9cbd3bcb6b295e165a19a7.jpg",
-   "creado": "2026-10-20T23:45:10.703Z",
-   "disponible": true
-  },
-  {
-   "codigo": "JUE-00005",
-   "nombre": "Juego Xuping Flor Blanca",
-   "categoria": "JUE",
-   "material": "Acero Inoxidable",
-   "precio": 40,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/2816ce06ccfb90d85eaa143061ce501c.jpg",
-   "creado": "2026-10-20T23:45:49.520Z",
    "disponible": true
   },
   {
