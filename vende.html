@@ -7393,7 +7393,7 @@ body:has(.mvwl-back) .toast{z-index:96}
   document.addEventListener("click",e=>{ const b=e.target&&e.target.closest&&e.target.closest("nav.tabs [data-view=web]"); if(b) setTimeout(()=>{ try{ setView("web"); }catch(x){} },0); },true);
 })();
 </script>
-<script id="catAssets" type="application/json">null</script><script id="mv-cat-js">/* mvLigero: los recursos del catálogo PDF se bajan aparte, en segundo plano */(function(){var V="7a17d5503c",p=null;function carga(){if(p)return p;p=fetch("cat-recursos.json?v="+V).then(function(r){if(!r.ok)throw new Error("HTTP "+r.status);return r.text()}).then(function(t){if(!t||t.charAt(0)!=="{"||t.length<1000)throw new Error("incompleto");document.getElementById("catAssets").textContent=t;return true}).catch(function(e){p=null;try{console.warn("recursos del catalogo",e)}catch(x){}return false});return p}window.mvCatRecursos=carga;function pronto(){setTimeout(carga,2500)}if(document.readyState==="complete")pronto();else window.addEventListener("load",pronto);/* si alguien pide el catálogo antes de que lleguen, se piden en ese momento */var k=0,t=setInterval(function(){if(typeof window.catAssets==="function"&&!window.catAssets.__mv){var o=window.catAssets;var n=function(){var r=o();if(!r){carga();try{if(typeof toast==="function")toast("Preparando los recursos del catálogo… vuelve a intentar en unos segundos",true)}catch(e){}}return r};n.__mv=true;window.catAssets=n;clearInterval(t)}else if(++k>200)clearInterval(t)},250)})();</script><script id="mv-ver-js">window.__mvVer="20261208a";</script>
+<script id="catAssets" type="application/json">null</script><script id="mv-cat-js">/* mvLigero: los recursos del catálogo PDF se bajan aparte, en segundo plano */(function(){var V="7a17d5503c",p=null;function carga(){if(p)return p;p=fetch("cat-recursos.json?v="+V).then(function(r){if(!r.ok)throw new Error("HTTP "+r.status);return r.text()}).then(function(t){if(!t||t.charAt(0)!=="{"||t.length<1000)throw new Error("incompleto");document.getElementById("catAssets").textContent=t;return true}).catch(function(e){p=null;try{console.warn("recursos del catalogo",e)}catch(x){}return false});return p}window.mvCatRecursos=carga;function pronto(){setTimeout(carga,2500)}if(document.readyState==="complete")pronto();else window.addEventListener("load",pronto);/* si alguien pide el catálogo antes de que lleguen, se piden en ese momento */var k=0,t=setInterval(function(){if(typeof window.catAssets==="function"&&!window.catAssets.__mv){var o=window.catAssets;var n=function(){var r=o();if(!r){carga();try{if(typeof toast==="function")toast("Preparando los recursos del catálogo… vuelve a intentar en unos segundos",true)}catch(e){}}return r};n.__mv=true;window.catAssets=n;clearInterval(t)}else if(++k>200)clearInterval(t)},250)})();</script><script id="mv-ver-js">window.__mvVer="20261208b";</script>
 <script src="jspdf.umd.min.js" defer></script>
 <script src="xlsx.full.min.js" defer></script>
 <style id="mv0711lista">
@@ -12121,6 +12121,7 @@ body.vx-on .vx-topr>*{flex:none}
     showMenu(e.clientX,e.clientY,p.codigo+" · "+p.nombre,[
       {label:"Integrar al catálogo",run:()=>{ R.conf={tipo:"uno",cod:p.codigo}; pintarRes(); }},
       {label:"Editar",run:()=>editar(p.codigo)},
+      {label:"🏷️ Imprimir etiqueta",run:()=>imprimir([p],p.codigo)}, /* mvEtqRes */
       ...(p.fotoId?[{label:"Ver foto en grande",run:()=>openLightbox(p,0)}]:[]),
       "-",
       {label:"Eliminar…",danger:true,confirm:`¿Eliminar ${p.codigo} de Reservas? Se va a la Papelera (de ahí se puede restaurar).`,options:[{label:"Sí, eliminar",run:()=>borrar(p.codigo)}]}]); }
@@ -12167,6 +12168,7 @@ body.vx-on .vx-topr>*{flex:none}
           :confB?h("div",{class:"mvrp-conf mini"},h("span",null,`¿Eliminar ${p.codigo}? Se va a la Papelera.`),h("button",{type:"button",class:"btn sm danger",onclick:async()=>{ R.conf=null; await borrar(p.codigo); pintarRes(); }},"Sí, eliminar"),h("button",{type:"button",class:"btn sm ghost",onclick:()=>{ R.conf=null; pintarRes(); }},"No"))
           :h("div",{class:"mvrp-acc"},h("button",{type:"button",class:"btn sm mvrp-int",onclick:()=>{ R.conf={tipo:"uno",cod:p.codigo}; pintarRes(); }},"Integrar al catálogo"),
             h("button",{type:"button",class:"btn sm ghost",onclick:()=>editar(p.codigo)},"Editar"),
+            h("button",{type:"button",class:"btn sm ghost mvrp-etq",title:"Imprimir su etiqueta 40 × 30 con QR",disabled:!!E.ocupado,onclick:()=>imprimir([p],p.codigo)},E.ocupado===p.codigo?"Imprimiendo…":"🏷️ Etiqueta"), /* mvEtqRes 8-dic */
             h("button",{type:"button",class:"btn sm ghost mvrp-del",onclick:()=>{ R.conf={tipo:"borrar",cod:p.codigo}; pintarRes(); }},"Eliminar"))):null);
     };
     host.replaceChildren(...[
@@ -12687,7 +12689,7 @@ html.mvn-quieto,html.mvn-quieto body{overflow:hidden}
   function pintarBoton(){ if(document.body&&document.body.classList.contains("vx-on")){ if(boton) boton.hidden=true; return; }
     if(!esAdmin()||!db()){ if(boton) boton.hidden=true; return; }
     if(!boton){ boton=document.createElement("button"); boton.type="button"; boton.id="mvNotasBtn"; boton.setAttribute("aria-label","Notas"); boton.onclick=abrir; document.body.append(boton); }
-    const n=ordenadas().pend.length; boton.hidden=false; boton.innerHTML='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6h11M9 12h11M9 18h11"/><circle cx="4.5" cy="6" r="1.5"/><circle cx="4.5" cy="12" r="1.5"/><circle cx="4.5" cy="18" r="1.5"/></svg><span>Notas</span>'+(n?'<b>'+n+'</b>':''); }
+    const n=ordenadas().pend.length; if(boton.hidden) boton.hidden=false; if(boton.dataset.n===String(n)) return; boton.dataset.n=String(n); /* 8-dic-2026: solo se vuelve a armar si cambió el número (antes cada 1.5 s) */ boton.innerHTML='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6h11M9 12h11M9 18h11"/><circle cx="4.5" cy="6" r="1.5"/><circle cx="4.5" cy="12" r="1.5"/><circle cx="4.5" cy="18" r="1.5"/></svg><span>Notas</span>'+(n?'<b>'+n+'</b>':''); }
   setInterval(pintarBoton,1500);
 
   window.mvNotas={ abrir, cerrar, agregar, alternar, borrar, abierta:()=>N.abierta, pendientes:()=>ordenadas().pend.length, lista:()=>ordenadas(), alCambiar:f=>{ N.cbs.add(f); return ()=>N.cbs.delete(f); } };
@@ -14238,7 +14240,8 @@ body.vx-on>.mvux-menu:not(#_n0):not(#_n1):not(#_n2):not(#_n3):not(#_n4):not(#_n5
 .mvcb-card.v2 .mvcb-lista,.mvcb-caja .mvcb-lista{display:flex;flex-direction:column;gap:0;max-height:134px;overflow-y:auto;overscroll-behavior:contain;-webkit-overflow-scrolling:touch;scrollbar-width:thin;border:1px solid #EDE5DF;border-radius:12px;padding:0;background:#fff}
 .mvcb-caja .mvcb-lista{max-height:min(56vh,520px)}
 .mvcb-caja .mvcb-lista>.mvcb-thead{position:sticky;top:0;background:#FAF6F3;padding:8px 10px;border-bottom:1px solid #EDE5DF;z-index:1}
-.mvcb-card.v2 .mvcb-fila,.mvcb-caja .mvcb-fila{padding:0 10px;min-height:38px;border:0;border-bottom:1px solid #F3EDE8;border-radius:0;background:#fff;animation:mvcbIn .25s ease-out}
+.mvcb-card.v2 .mvcb-fila,.mvcb-caja .mvcb-fila{padding:0 10px;min-height:38px;border:0;border-bottom:1px solid #F3EDE8;border-radius:0;background:#fff}
+.mvcb-fila.nueva{animation:mvcbIn .35s ease-out}
 .mvcb-card.v2 .mvcb-fila:nth-child(even),.mvcb-caja .mvcb-fila:nth-child(odd){background:#FCFAF8}
 .mvcb-card.v2 .mvcb-fila:last-child,.mvcb-caja .mvcb-fila:last-child{border-bottom:0}
 .mvcb-card.v2 .mvcb-fila:hover,.mvcb-caja .mvcb-fila:hover{background:#F6FBF8}
@@ -14383,8 +14386,15 @@ body.vx-on>.mvux-menu:not(#_n0):not(#_n1):not(#_n2):not(#_n3):not(#_n4):not(#_n5
     if(r.resguardo) return {t:"En resguardo",k:"res"}; if(r.entregaMty) return {t:"Por entregar",k:"por"};
     if(r.envio&&!r.envioAuto&&r.envio.id!=="dif-resguardo") return {t:"Por enviar",k:"por"};
     return {t:"Pendiente",k:"pen"}; }
+  /* 8-dic-2026: el número de pedido sale de inmediato: con la lista completa de carritos (C.todos), o con la que el sistema ya tiene
+     cargada (state.allCarts), o con el último número que este equipo vio (memoria local). Antes salía vacío hasta cargar todo. */
+  const NUMS_LS="marvea.cambio.nums"; let numsLS=null;
+  const numsMem=()=>{ if(numsLS) return numsLS; try{ numsLS=JSON.parse(localStorage.getItem(NUMS_LS)||"{}")||{}; }catch(e){ numsLS={}; } return numsLS; };
   function numeros(o){ if(C.nums.has(o.id)) return C.nums.get(o.id); const n={ped:0,res:0};
-    if(C.todos){ try{ if(window.mvPedidoNumEn) n.ped=window.mvPedidoNumEn(o.c,C.todos)||0; }catch(e){} try{ if(o.raw.resguardo&&window.mvResguardoNumEn) n.res=window.mvResguardoNumEn(o.c,C.todos)||0; }catch(e){} C.nums.set(o.id,n); }
+    let todos=C.todos; try{ if(!todos&&Array.isArray(state.allCarts)&&state.allCarts.length) todos=state.allCarts; }catch(e){}
+    if(todos){ try{ if(window.mvPedidoNumEn) n.ped=window.mvPedidoNumEn(o.c,todos)||0; }catch(e){} try{ if(o.raw.resguardo&&window.mvResguardoNumEn) n.res=window.mvResguardoNumEn(o.c,todos)||0; }catch(e){}
+      if(C.todos) C.nums.set(o.id,n); if(n.ped){ const m=numsMem(); if(m[o.id]!==n.ped){ m[o.id]=n.ped; try{ localStorage.setItem(NUMS_LS,JSON.stringify(m)); }catch(e){} } } }
+    else { const v=numsMem()[o.id]; if(v) n.ped=v; }
     return n; }
   function listas(){ const pend=[], hechas=[]; if(!C.listoC||!C.listoM) return {pend,hechas};
     const lim=Date.now()-DIAS*864e5;
@@ -14446,10 +14456,10 @@ body.vx-on>.mvux-menu:not(#_n0):not(#_n1):not(#_n2):not(#_n3):not(#_n4):not(#_n5
   /* ---------- piezas de pantalla ---------- */
   const PALOMA='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>';
   const ICONO='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 8.5 12 4l8.5 4.5v7L12 20l-8.5-4.5z"/><path d="M3.5 8.5 12 13l8.5-4.5M12 13v7"/></svg>';
-  function fila(f,corta){ const x=f.o.c, r=f.r; const n=numeros(f.o); let pzs=0; try{ pzs=cartPieces(x); }catch(e){ pzs=(r.items||[]).reduce((s,i)=>s+(Number(i.cant)||0),0); }
+  function fila(f,corta){ const x=f.o.c, r=f.r; const n=f._n!=null?{ped:f._n,res:0}:numeros(f.o); let pzs=0; try{ pzs=cartPieces(x); }catch(e){ pzs=(r.items||[]).reduce((s,i)=>s+(Number(i.cant)||0),0); }
     let total=Number(r.total)||0; try{ total=cartGrand(x); }catch(e){}
     const hecha=!!f.hecho; const ocup=C.ocupado.has(f.id);
-    const chk=H("button",{type:"button",class:"mvcb-chk"+(hecha?" on":""),role:"checkbox","aria-checked":hecha?"true":"false",disabled:ocup||f.auto,
+    const chk=H("button",{type:"button",class:"mvcb-chk"+(hecha?" on":""),role:"checkbox","aria-checked":hecha?"true":"false",disabled:ocup||f.auto||f._n!=null,
       "aria-label":hecha?"Quitar la palomita de "+(x.cliente||"este pedido"):"Ya cambié el pedido de "+(x.cliente||"esta clienta"),
       title:f.auto?"Ya se envió":hecha?"Quitar la palomita (regresa a «Por cambiar»)":"Palomear: ya lo cambié de caja",
       onclick:e=>{ e.stopPropagation(); marcar(f.id,!hecha); }}); chk.innerHTML=PALOMA;
@@ -14458,8 +14468,9 @@ body.vx-on>.mvux-menu:not(#_n0):not(#_n1):not(#_n2):not(#_n3):not(#_n4):not(#_n5
     /* 8-dic-2026 (v2): un pedido por renglón, en columnas fijas con encabezado: palomita · clienta · pedido · pagó · forma · esperando.
        Solo lo que trae la etiqueta QR del pedido (nombre y número) y lo del pago; sin piezas ni montos. */
     const esp=hecha?"":espera(f.up.t); const tarde=!hecha&&Date.now()-f.up.t>2*864e5;
-    return H("div",{class:"mvcb-fila"+(hecha?" hecha":"")+(tarde?" tarde":""),"data-id":f.id,role:"row"},chk,
-      H("button",{type:"button",class:"mvcb-info",title:"Abrir el pedido",onclick:()=>abrirPedido(f)},H("b",null,x.cliente||"Sin nombre"),
+    const nueva=C.filasVistas&&!C.filasVistas.has(f.id); (C.filasVistas||(C.filasVistas=new Set())).add(f.id);
+    return H("div",{class:"mvcb-fila"+(hecha?" hecha":"")+(tarde?" tarde":"")+(nueva?" nueva":""),"data-id":f.id,role:"row"},chk,
+      H("button",{type:"button",class:"mvcb-info",title:"Abrir el pedido",onclick:()=>{ if(f._n==null) abrirPedido(f); }},H("b",null,x.cliente||"Sin nombre"),
         H("small",{class:"mvcb-sub"},(n.ped?"Pedido "+n.ped+" · ":"")+(hecha?(f.auto?"Ya salió":"Cambiada "+cuando(f.hecho)):"Pagó "+cuando(f.up.t))+(!hecha&&f.up.medio?" · "+f.up.medio:""))),
       H("span",{class:"mvcb-ped"+(n.ped?"":" sin")},n.ped?"Pedido "+n.ped:"Pedido"),
       H("span",{class:"mvcb-cuando"},hecha?H("small",null,f.auto?"Ya salió":"Cambiada"+(f.por?" · "+f.por:"")):H("small",null,"Pagó"),H("b",null,cuando(hecha&&!f.auto?f.hecho:f.up.t))),
@@ -14497,17 +14508,26 @@ body.vx-on>.mvux-menu:not(#_n0):not(#_n1):not(#_n2):not(#_n3):not(#_n4):not(#_n5
       H("button",{type:"button",class:"mvcb-link",onclick:()=>abrir("hechas")},"Ya cambiadas"+(hechas.length?" ("+hechas.length+")":""))));
     if(pend.length) t.append(encabezado(false),H("div",{class:"mvcb-lista",tabindex:"0",role:"table","aria-label":"Pedidos pagados por cambiar (desliza para ver más)"},pend.map(f=>fila(f,true)))); // todas: la lista se desliza hacia abajo
     return t; }
+  const CACHE_LS="marvea.cambio.tarjeta";
+  function guardaCache(pend,hechas){ try{ const x=JSON.stringify({p:pend.map(f=>{ const n=numeros(f.o); return {id:f.id,c:String(f.o.c.cliente||""),n:n.ped||0,t:f.up.t,m:f.up.medio||""}; }),h:hechas.length});
+      if(x!==C.cacheTxt){ C.cacheTxt=x; localStorage.setItem(CACHE_LS,x); } }catch(e){} }
+  function leeCache(){ try{ return JSON.parse(localStorage.getItem(CACHE_LS)||"null"); }catch(e){ return null; } }
+  /* mientras llega la nube (primeros segundos al abrir) se pinta lo último que este equipo vio, igual de alto: ya no «aparece cuando quiere» */
+  function tarjetaCache(id,x){ const pend=(x&&x.p||[]).map(r=>({id:r.id,o:{c:{cliente:r.c},raw:{}},r:{},up:{t:r.t,medio:r.m},dest:{t:""},_n:r.n}));
+    const t=tarjeta(id,pend,new Array((x&&x.h)||0).fill(null),true); t.dataset.cache="1"; return t; }
   function pinta(){ const adm=esAdm()&&C.sus; const {pend,hechas}=listas(); const listo=C.listoC&&C.listoM; let st=null; try{ st=state; }catch(e){}
+    if(listo&&adm) guardaCache(pend,hechas);
     const vista=st?st.view:""; const lista=!ventaAbierta(st); const vende=enVende();
     const firma=[adm,listo,vista,lista,vende,C.todosT,C.ocupado.size,pend.map(f=>f.id+f.dest.t+f.up.t).join(","),hechas.map(f=>f.id+f.hecho).join(",")].join("|");
-    const ponV=adm&&listo&&!vende&&vista==="venta"&&lista, ponL=adm&&listo&&!vende&&vista==="logi";
+    const cache=!listo&&esAdm()?leeCache():null; const ok=(adm&&listo)||!!cache;
+    const ponV=ok&&!vende&&vista==="venta"&&lista, ponL=ok&&!vende&&vista==="logi";
     const faltaV=ponV&&!document.getElementById("mvCambioV"), faltaL=ponL&&!document.getElementById("mvCambioL");
     if(firma===C.firma&&!faltaV&&!faltaL){ chip(adm&&listo,pend,ponV||ponL); return; } C.firma=firma;
     for(const [id,host,pon] of [["mvCambioV","ventaHost",ponV],["mvCambioL","logiHost",ponL]]){ const vieja=document.getElementById(id); const h=document.getElementById(host);
       if(!pon||!h||!h.parentNode){ if(vieja) vieja.remove(); continue; }
       const lv=vieja&&vieja.querySelector(".mvcb-lista"); const y=lv?lv.scrollTop:0;
       const r0=vieja?vieja.getBoundingClientRect():null; const sy=window.scrollY;
-      const nueva=tarjeta(id,pend,hechas); if(vieja) vieja.replaceWith(nueva); else h.parentNode.insertBefore(nueva,h);
+      const nueva=listo?tarjeta(id,pend,hechas):tarjetaCache(id,cache); if(vieja) vieja.replaceWith(nueva); else h.parentNode.insertBefore(nueva,h);
       const ln=nueva.querySelector(".mvcb-lista"); if(ln&&y) ln.scrollTop=y;
       /* 8-dic-2026: si la tarjeta ya quedó arriba, fuera de la vista, y cambia de alto (llegó o se palomeó un pago), la pantalla se
          compensa para que la tabla de abajo no se mueva */
@@ -14526,6 +14546,7 @@ body.vx-on>.mvux-menu:not(#_n0):not(#_n1):not(#_n2):not(#_n3):not(#_n4):not(#_n5
     boton.classList.toggle("vende",enVende()); boton.style.setProperty("display","flex","important"); }
 
   setInterval(()=>{ suscribir(); pinta(); },1200);
+  { const arr=setInterval(()=>{ try{ suscribir(); pinta(); if(C.sus&&C.listoC&&C.listoM) clearInterval(arr); }catch(e){} },100); setTimeout(()=>clearInterval(arr),20000); } /* al abrir: se suscribe y pinta en cuanto hay nube (antes esperaba 1.2 s) */
   /* 8-dic-2026: al regresar a la lista de Ventas (o a Logística) la tarjeta se pone de inmediato, antes de que la pantalla regrese a donde
      estabas; si llegaba un segundo después, empujaba la tabla hacia abajo */
   setInterval(()=>{ try{ if(!C.sus||!C.listoC||!C.listoM||enVende()) return; const v=state.view;
@@ -15357,7 +15378,7 @@ body.vx-on>.mvux-menu:not(#_n0):not(#_n1):not(#_n2):not(#_n3):not(#_n4):not(#_n5
 .mvad-navb.on{background:var(--p);color:#fff}
 .mvad-ico{display:inline-flex;width:18px;height:18px}.mvad-ico svg{width:18px;height:18px}
 .mvad-navb.on .mvad-ico{color:#FFB39E}
-.mvad-sec{display:flex;flex-direction:column;gap:16px;animation:mvadIn .22s ease-out}
+.mvad-sec{display:flex;flex-direction:column;gap:16px}.mvad-sec.entra{animation:mvadIn .22s ease-out}
 @keyframes mvadIn{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
 .mvad-sech{display:flex;justify-content:space-between;align-items:flex-end;gap:12px;flex-wrap:wrap}
 .mvad-sech h3{margin:0;font-size:21px;letter-spacing:-.01em}
@@ -15627,9 +15648,13 @@ nav.tabs #tab-admin[hidden]{display:none!important}
   .mvad-ff .mvad-ffr{flex-direction:column}
 }
 @media (prefers-reduced-motion:reduce){.mvad-sec,.mvad-capa{animation:none}.mvad-grc i{transition:none}}
-/* con la pestaña Administración son 9: se compactan un poco para que quepan todas en la compu */
+/* con Administración (y Ajustes) son 9–10 pestañas: se compactan por pasos (clases mvfit1–4 que pone ajustaNav) para que quepan todas */
 @media (min-width:721px){
-  html body nav.tabs:has(#tab-admin:not([hidden])) [role=tab]{padding-left:8px!important;padding-right:8px!important;font-size:14px!important;gap:6px!important}
+  html body nav.tabs.mvfit1 [role=tab]{padding-left:9px!important;padding-right:9px!important;gap:6px!important}
+  html body nav.tabs.mvfit2 #tab-ajustes:has(svg){font-size:0!important;gap:0!important;padding-left:10px!important;padding-right:10px!important}
+  html body nav.tabs.mvfit2 #tab-ajustes svg{width:18px!important;height:18px!important}
+  html body nav.tabs.mvfit3 [role=tab]{font-size:13.5px!important;padding-left:7px!important;padding-right:7px!important}
+  html body nav.tabs.mvfit4 [role=tab]:not(#tab-ajustes)>span:first-child{display:none!important}
 }
 @media (max-width:720px){
   .mvad-cabacc{gap:6px}.mvad-cabacc .mvad-b,.mvad-cabacc .mvad-activo{font-size:12.5px;padding:7px 12px}
@@ -16171,7 +16196,12 @@ nav.tabs #tab-admin[hidden]{display:none!important}
   function repinta(ya,mantenerFoco){ if(!ya){ clearTimeout(pend); pend=setTimeout(()=>repinta(true),120); return; } const h=host(); if(!h) return;
     const ae=document.activeElement; const foco=ae&&h.contains(ae)&&ae.matches("input[type=search],input.mvad-in")?{cls:ae.className,ph:ae.placeholder,v:ae.value,s:ae.selectionStart}:null;
     if(!ya&&foco) return; const sc=A.capa?A.capa:document.scrollingElement; const y=sc?sc.scrollTop:0;
-    h.replaceChildren(...contenido().filter(Boolean));
+    const nuevos=contenido().filter(Boolean);
+    /* si lo que se va a pintar es idéntico a lo que ya está en pantalla, no se toca nada (sin parpadeo) */
+    const tmp=document.createElement("div"); tmp.append(...nuevos.map(n=>n)); const html=tmp.innerHTML;
+    if(html===h.__mvHtml&&h.childElementCount) return; h.__mvHtml=html;
+    const entra=A.secVista!==A.sec; A.secVista=A.sec;
+    h.replaceChildren(...tmp.childNodes); const sec=h.querySelector(".mvad-sec"); if(sec&&entra) sec.classList.add("entra"); // la animación solo al cambiar de sección
     if(sc&&sc.scrollTop!==y) sc.scrollTop=y;
     if(foco){ const i=[...h.querySelectorAll("input")].find(x=>x.placeholder===foco.ph); if(i){ try{ i.focus(); i.setSelectionRange(foco.s,foco.s); }catch(e){} } } }
 
@@ -16183,10 +16213,24 @@ nav.tabs #tab-admin[hidden]{display:none!important}
         tab.addEventListener("click",()=>{ try{ (W.setView||setView)("admin"); }catch(e){} }); }
       tab.hidden=!esAdm();
       if(!document.getElementById("view-admin")){ const ref=document.getElementById("view-inv"); if(ref){ const s=H("section",{class:"view",id:"view-admin",hidden:true},H("div",{id:"adminHost",class:"mvad"})); ref.parentNode.insertBefore(s,ref); } }
-      envolverVista(); envolverDb(); campoForm(); enFicha();
+      envolverVista(); envolverDb(); campoForm(); enFicha(); ajustaNav();
     }catch(e){ console.warn("mvAdmin montar",e); } }
-  function envolverVista(){ const o=W.setView; if(typeof o!=="function"||o.__mvAD) return; const n=function(v){ if(v==="admin"&&!esAdm()) v="venta"; const r=o.apply(this,arguments); try{ if(v==="admin"){ suscribir(); asegurarCarritos(); repinta(true); } }catch(e){ console.warn(e); } return r; };
+  /* se envuelve UNA sola vez: otras partes del sistema envuelven setView después sin copiar la marca; volver a envolver hacía que
+     cada segundo se llamara setView("admin") y la pantalla se volviera a armar (parpadeo, 8-dic-2026) */
+  function envolverVista(){ const o=W.setView; if(typeof o!=="function"||o.__mvAD||W.__mvADVista) return; W.__mvADVista=true; const n=function(v){ if(v==="admin"&&!esAdm()) v="venta"; const r=o.apply(this,arguments); try{ if(v==="admin"){ suscribir(); asegurarCarritos(); repinta(true); } }catch(e){ console.warn(e); } return r; };
     n.__mvAD=true; Object.keys(o).forEach(k=>{ try{ n[k]=o[k]; }catch(e){} }); W.setView=n; try{ if(state.view==="admin"||localStorage.getItem("marvea.view")==="admin") setTimeout(()=>W.setView("admin"),50); }catch(e){} }
+
+  /* ---------- que todas las pestañas quepan en un renglón (8-dic-2026) ----------
+     Con Administración (y Ajustes) ya no cabían: se compactan por pasos solo lo necesario. 1: menos espacio entre pestañas ·
+     2: Ajustes solo con su ícono · 3: letra un poco más chica · 4: sin íconos. Se recalcula solo si cambia el ancho o las pestañas. */
+  let navFirma="";
+  function ajustaNav(){ try{ const nav=document.querySelector("nav.tabs"); if(!nav||enVende()) return; if(window.matchMedia("(max-width:720px)").matches){ if(nav.dataset.mvfit){ nav.classList.remove("mvfit1","mvfit2","mvfit3","mvfit4"); delete nav.dataset.mvfit; navFirma=""; } return; }
+      const vis=[...nav.querySelectorAll("[role=tab]")].filter(b=>!b.hidden&&getComputedStyle(b).display!=="none");
+      const firma=nav.clientWidth+"|"+vis.map(b=>b.id).join(); if(firma===navFirma) return; navFirma=firma;
+      const cls=["mvfit1","mvfit2","mvfit3","mvfit4"]; nav.classList.remove(...cls); let k=0;
+      while(nav.scrollWidth>nav.clientWidth+1&&k<cls.length){ nav.classList.add(cls[k]); k++; }
+      nav.dataset.mvfit=String(k); }catch(e){} }
+  window.addEventListener("resize",()=>{ navFirma=""; ajustaNav(); });
 
   /* ---------- ventana completa (Marvea Vende) ---------- */
   function esc(e){ if(e.key==="Escape"&&A.capa&&!A.dlg){ e.preventDefault(); e.stopPropagation(); cerrar(); } }
@@ -17599,7 +17643,7 @@ body.vx-on #vxCamWrap{display:block!important}
 
 
   /* ===== mvMN · menú ☰, Reservas, Página y catálogo, deslizar para actualizar (20-nov-2026) ===== */
-  const VX_VER = "20261208a";
+  const VX_VER = "20261208b";
   const nPend = () => { try { return esAdmin() && window.mvNotas ? window.mvNotas.pendientes() : 0; } catch (e) { return 0; } };
   if (window.mvNotas) window.mvNotas.alCambiar(() => render());
   const nCamb = () => { try { return esAdmin() && window.mvCambio ? window.mvCambio.pendientes() : 0; } catch (e) { return 0; } }; /* mvCambio */
