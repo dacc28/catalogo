@@ -7393,7 +7393,7 @@ body:has(.mvwl-back) .toast{z-index:96}
   document.addEventListener("click",e=>{ const b=e.target&&e.target.closest&&e.target.closest("nav.tabs [data-view=web]"); if(b) setTimeout(()=>{ try{ setView("web"); }catch(x){} },0); },true);
 })();
 </script>
-<script id="catAssets" type="application/json">null</script><script id="mv-cat-js">/* mvLigero: los recursos del catálogo PDF se bajan aparte, en segundo plano */(function(){var V="7a17d5503c",p=null;function carga(){if(p)return p;p=fetch("cat-recursos.json?v="+V).then(function(r){if(!r.ok)throw new Error("HTTP "+r.status);return r.text()}).then(function(t){if(!t||t.charAt(0)!=="{"||t.length<1000)throw new Error("incompleto");document.getElementById("catAssets").textContent=t;return true}).catch(function(e){p=null;try{console.warn("recursos del catalogo",e)}catch(x){}return false});return p}window.mvCatRecursos=carga;function pronto(){setTimeout(carga,2500)}if(document.readyState==="complete")pronto();else window.addEventListener("load",pronto);/* si alguien pide el catálogo antes de que lleguen, se piden en ese momento */var k=0,t=setInterval(function(){if(typeof window.catAssets==="function"&&!window.catAssets.__mv){var o=window.catAssets;var n=function(){var r=o();if(!r){carga();try{if(typeof toast==="function")toast("Preparando los recursos del catálogo… vuelve a intentar en unos segundos",true)}catch(e){}}return r};n.__mv=true;window.catAssets=n;clearInterval(t)}else if(++k>200)clearInterval(t)},250)})();</script><script id="mv-ver-js">window.__mvVer="20261208c";</script>
+<script id="catAssets" type="application/json">null</script><script id="mv-cat-js">/* mvLigero: los recursos del catálogo PDF se bajan aparte, en segundo plano */(function(){var V="7a17d5503c",p=null;function carga(){if(p)return p;p=fetch("cat-recursos.json?v="+V).then(function(r){if(!r.ok)throw new Error("HTTP "+r.status);return r.text()}).then(function(t){if(!t||t.charAt(0)!=="{"||t.length<1000)throw new Error("incompleto");document.getElementById("catAssets").textContent=t;return true}).catch(function(e){p=null;try{console.warn("recursos del catalogo",e)}catch(x){}return false});return p}window.mvCatRecursos=carga;function pronto(){setTimeout(carga,2500)}if(document.readyState==="complete")pronto();else window.addEventListener("load",pronto);/* si alguien pide el catálogo antes de que lleguen, se piden en ese momento */var k=0,t=setInterval(function(){if(typeof window.catAssets==="function"&&!window.catAssets.__mv){var o=window.catAssets;var n=function(){var r=o();if(!r){carga();try{if(typeof toast==="function")toast("Preparando los recursos del catálogo… vuelve a intentar en unos segundos",true)}catch(e){}}return r};n.__mv=true;window.catAssets=n;clearInterval(t)}else if(++k>200)clearInterval(t)},250)})();</script><script id="mv-ver-js">window.__mvVer="20261208d";</script>
 <script src="jspdf.umd.min.js" defer></script>
 <script src="xlsx.full.min.js" defer></script>
 <style id="mv0711lista">
@@ -12122,6 +12122,7 @@ body.vx-on .vx-topr>*{flex:none}
       {label:"Integrar al catálogo",run:()=>{ R.conf={tipo:"uno",cod:p.codigo}; pintarRes(); }},
       {label:"Editar",run:()=>editar(p.codigo)},
       {label:"🏷️ Imprimir etiqueta",run:()=>imprimir([p],p.codigo)}, /* mvEtqRes */
+      ...(window.mvDrive&&window.mvDrive.elegir?[{label:"📸 Elegir fotos de Marvea Estudio",run:()=>window.mvDrive.elegir(p.codigo)}]:[]),
       ...(p.fotoId?[{label:"Ver foto en grande",run:()=>openLightbox(p,0)}]:[]),
       "-",
       {label:"Eliminar…",danger:true,confirm:`¿Eliminar ${p.codigo} de Reservas? Se va a la Papelera (de ahí se puede restaurar).`,options:[{label:"Sí, eliminar",run:()=>borrar(p.codigo)}]}]); }
@@ -12153,7 +12154,7 @@ body.vx-on .vx-topr>*{flex:none}
         h("button",{type:"button",class:"btn sm ghost",onclick:()=>{ R.conf=null; pintarRes(); }},"No")); }
     const tarjeta=p=>{
       const chk=h("input",{type:"checkbox","aria-label":"Seleccionar "+p.codigo}); chk.checked=R.sel.has(p.codigo); chk.addEventListener("change",()=>{ if(chk.checked) R.sel.add(p.codigo); else R.sel.delete(p.codigo); pintarRes(); });
-      const foto=h("button",{type:"button",class:"mvrp-foto",title:p.fotoId?"Ver foto en grande":"Sin foto",onclick:()=>{ if(p.fotoId) openLightbox(p,0); }},imgOrPh(p));
+      const foto=h("button",{type:"button",class:"mvrp-foto",title:p.fotoId?"Ver foto en grande":"Sin foto",onclick:()=>{ if(p.fotoId) openLightbox(p,0); else if(window.mvDrive&&window.mvDrive.elegir&&esAdmin()) window.mvDrive.elegir(p.codigo); }},imgOrPh(p));
       const conf=R.conf&&R.conf.tipo==="uno"&&R.conf.cod===p.codigo;
       const confB=R.conf&&R.conf.tipo==="borrar"&&R.conf.cod===p.codigo;
       return h("div",{class:"mvrp-card"+(R.sel.has(p.codigo)?" on":""),oncontextmenu:e=>menuRes(e,p),title:"Clic derecho (dos dedos) para más opciones"},
@@ -12168,6 +12169,7 @@ body.vx-on .vx-topr>*{flex:none}
           :confB?h("div",{class:"mvrp-conf mini"},h("span",null,`¿Eliminar ${p.codigo}? Se va a la Papelera.`),h("button",{type:"button",class:"btn sm danger",onclick:async()=>{ R.conf=null; await borrar(p.codigo); pintarRes(); }},"Sí, eliminar"),h("button",{type:"button",class:"btn sm ghost",onclick:()=>{ R.conf=null; pintarRes(); }},"No"))
           :h("div",{class:"mvrp-acc"},h("button",{type:"button",class:"btn sm mvrp-int",onclick:()=>{ R.conf={tipo:"uno",cod:p.codigo}; pintarRes(); }},"Integrar al catálogo"),
             h("button",{type:"button",class:"btn sm ghost",onclick:()=>editar(p.codigo)},"Editar"),
+            window.mvDrive&&window.mvDrive.elegir?h("button",{type:"button",class:"btn sm ghost mvrp-drv",title:"Elegir sus fotos de Marvea Estudio (Drive)",onclick:()=>window.mvDrive.elegir(p.codigo)},"📸 Fotos"):null, /* mvDrive elegir 8-dic */
             h("button",{type:"button",class:"btn sm ghost mvrp-etq",title:"Imprimir su etiqueta 40 × 30 con QR",disabled:!!E.ocupado,onclick:()=>imprimir([p],p.codigo)},E.ocupado===p.codigo?"Imprimiendo…":"🏷️ Etiqueta"), /* mvEtqRes 8-dic */
             h("button",{type:"button",class:"btn sm ghost mvrp-del",onclick:()=>{ R.conf={tipo:"borrar",cod:p.codigo}; pintarRes(); }},"Eliminar"))):null);
     };
@@ -13652,6 +13654,28 @@ body.vx-on>.mvux-menu:not(#_n0):not(#_n1):not(#_n2):not(#_n3):not(#_n4):not(#_n5
 @media (max-width:640px){.mvdr-fila .btn{flex:1}.mvdr-pie .btn{width:100%}}
 .mvdr-sug{border:1.5px solid #F2C9BB;background:#FFF6F2;border-radius:14px;padding:10px 12px;margin-bottom:10px;display:grid;gap:8px}.mvdr-sug>b{font-size:13.5px;color:#B5401F}
 .mvdr-sg{display:flex;gap:8px;flex-wrap:wrap;align-items:center;justify-content:space-between;font-size:13px}.mvdr-sg i{color:#7A6872;font-style:normal}.mvdr-sg small{color:#7A6872}.mvdr-sgb{display:flex;gap:6px}
+
+/* 8-dic · «📸 Fotos»: elegir las fotos de una pieza */
+.mvdre-caja{max-width:760px}
+.mvdre-tit{display:flex;flex-direction:column;min-width:0}.mvdre-tit b{font-size:17px;color:#5A2748}.mvdre-tit small{font-size:13px;color:#7A6872}
+.mvdre-act{display:flex;gap:8px;align-items:center;flex-wrap:wrap;background:#F8F4F1;border-radius:14px;padding:8px 10px}.mvdre-act small{font-size:12.5px;color:#7A6872;font-weight:700}
+.mvdre-act img{width:54px;height:54px;object-fit:cover;border-radius:10px;background:#EFE6E0}
+.mvdre-sec{margin:2px 0 -4px;font-size:13.5px;font-weight:800;color:#5A2748}.mvdre-sec.mal{color:#B5401F}.mvdre-sec.suave{color:#7A6872;font-weight:700}
+.mvdre-q{flex:none;width:100%;box-sizing:border-box}
+.mvdre-g{border:1px solid #EFE6E0;border-radius:16px;padding:10px;display:grid;gap:8px}.mvdre-g.coincide{border:2px solid #5A2748;background:#FBF7FA}
+.mvdre-gt{display:flex;justify-content:space-between;align-items:center;gap:8px}.mvdre-gt>div{display:flex;flex-direction:column;min-width:0}.mvdre-gt b{font-size:14px;color:#2a1a24;word-break:break-word}.mvdre-gt small{font-size:12px;color:#7A6872}
+.mvdre-fotos{display:grid;grid-template-columns:repeat(auto-fill,minmax(120px,1fr));gap:8px}
+.mvdre-f{position:relative;border:2px solid transparent;border-radius:14px;padding:0;background:#F4EFEA;cursor:pointer;overflow:hidden;display:flex;flex-direction:column;font:inherit;text-align:left}
+.mvdre-f img{width:100%;aspect-ratio:1/1;object-fit:cover;display:block;background:#EFE6E0}.mvdre-f img.mal{opacity:.25}
+.mvdre-f.on{border-color:#F2653F;box-shadow:0 0 0 3px rgba(242,101,63,.22)}
+.mvdre-n{position:absolute;top:6px;left:6px;width:26px;height:26px;border-radius:99px;background:#F2653F;color:#fff;font-weight:800;font-size:14px;display:grid;place-items:center}
+.mvdre-fn{font-size:11.5px;color:#4a3a44;padding:4px 7px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.mvdre-ya{position:absolute;top:6px;right:6px;font-size:10.5px;font-weight:700;background:rgba(255,255,255,.92);color:#B5401F;border-radius:99px;padding:2px 7px}
+.mvdre-pie{position:sticky;bottom:-18px;background:#fff;padding:10px 0 4px;border-top:1px solid #EFE6E0;display:grid;gap:8px}
+.mvdre-pie .mvdr-pie{margin:0;justify-content:flex-end}
+.mvdre-modos{display:flex;gap:6px 16px;flex-wrap:wrap}.mvdre-modo{display:flex;gap:7px;align-items:center;font-size:13.5px;cursor:pointer}.mvdre-modo.dis{opacity:.45;cursor:default}.mvdre-modo input{accent-color:#5A2748;width:17px;height:17px}
+.mvdr-dbox .btn{margin-top:4px}
+@media (max-width:640px){.mvdre-fotos{grid-template-columns:repeat(3,1fr)}.mvdre-pie{bottom:calc(-16px - env(safe-area-inset-bottom,0px))}}
 </style>
 <script id="mv-f3-js">
 /* ===== mvF3 (4-dic-2026) · hasta 3 fotos por producto + ajustar la foto (acercar, alejar, mover) antes de guardarla =====
@@ -13946,14 +13970,14 @@ body.vx-on>.mvux-menu:not(#_n0):not(#_n1):not(#_n2):not(#_n3):not(#_n4):not(#_n5
     if(!r.ok){ let j=null; try{ j=await r.json(); }catch(e){} throw new Error(errorDrive(r.status,j)); } return r; }
   async function listarUna(carpeta){ const out=[]; let tok="";
     for(let i=0;i<20;i++){ const q=encodeURIComponent("'"+carpeta+"' in parents and trashed=false");
-      const u=API+"?q="+q+"&fields="+encodeURIComponent("nextPageToken,files(id,name,mimeType,size,modifiedTime)")+"&pageSize=1000&orderBy=name&supportsAllDrives=true&includeItemsFromAllDrives=true"+(tok?"&pageToken="+encodeURIComponent(tok):"")+"&key="+encodeURIComponent(D.llave);
+      const u=API+"?q="+q+"&fields="+encodeURIComponent("nextPageToken,files(id,name,mimeType,size,modifiedTime,thumbnailLink)")+"&pageSize=1000&orderBy=name&supportsAllDrives=true&includeItemsFromAllDrives=true"+(tok?"&pageToken="+encodeURIComponent(tok):"")+"&key="+encodeURIComponent(D.llave);
       const j=await (await pide(u)).json(); for(const f of j.files||[]) out.push(f); tok=j.nextPageToken||""; if(!tok) break; }
     return out; }
   /* Marvea Estudio guarda cada sesión como  Sesión / <Producto> / <Producto>_1.jpg, _2, _3 : se entra a las carpetas de cada producto (y un nivel más, por si se pega la carpeta general) */
   async function listar(carpeta){ const raiz=await listarUna(carpeta); const out=[]; const esC=f=>f.mimeType==="application/vnd.google-apps.folder"; const omite=f=>/^[_.]/.test(f.name||"")||/^(papelera|descartadas)$/i.test(f.name||"");
-    async function entra(lista,nivel,ruta){ const carps=[]; for(const f of lista){ if(esC(f)){ if(!omite(f)&&nivel<2) carps.push(f); else if(nivel>=2&&!omite(f)) out.push(Object.assign({},f,{carpeta:ruta})); } else out.push(Object.assign({},f,{carpeta:ruta})); }
-      for(let i=0;i<carps.length;i+=4){ const tanda=carps.slice(i,i+4); const rs=await Promise.all(tanda.map(c=>listarUna(c.id))); for(let j=0;j<tanda.length;j++) await entra(rs[j],nivel+1,tanda[j].name||""); if(D.ocupado&&!D.prog){ D.msg="Leyendo la carpeta… "+Math.min(carps.length,i+4)+" de "+carps.length+" productos"; pinta(); } } }
-    await entra(raiz,0,""); return out; }
+    async function entra(lista,nivel,ruta,ses){ const carps=[]; for(const f of lista){ if(esC(f)){ if(!omite(f)&&nivel<2) carps.push(f); else if(nivel>=2&&!omite(f)) out.push(Object.assign({},f,{carpeta:ruta,sesion:ses||""})); } else out.push(Object.assign({},f,{carpeta:ruta,sesion:ses||""})); }
+      for(let i=0;i<carps.length;i+=4){ const tanda=carps.slice(i,i+4); const rs=await Promise.all(tanda.map(c=>listarUna(c.id))); for(let j=0;j<tanda.length;j++) await entra(rs[j],nivel+1,tanda[j].name||"",nivel===0?(tanda[j].name||""):(ses||ruta||"")); if(D.ocupado&&!D.prog){ D.msg="Leyendo la carpeta… "+Math.min(carps.length,i+4)+" de "+carps.length+" productos"; pinta(); } } }
+    await entra(raiz,0,"",""); return out; }
   async function baja(id){ const r=await pide(API+"/"+encodeURIComponent(id)+"?alt=media&supportsAllDrives=true&key="+encodeURIComponent(D.llave)); const b=await r.blob(); if(!b||!b.size) throw new Error("La foto llegó vacía"); return b; }
 
   /* ---------- plan: qué foto va a qué producto ---------- */
@@ -14065,7 +14089,92 @@ body.vx-on>.mvux-menu:not(#_n0):not(#_n1):not(#_n2):not(#_n3):not(#_n4):not(#_n5
       if(visible&&!document.getElementById("mvDrive")) pinta();
       tic++; if(D.auto&&D.llave&&carpetaDe(D.liga)&&!D.ocupado&&tic%60===0&&!document.hidden&&navigator.onLine!==false) revisar(true); // con el sistema abierto en cualquier pantalla
     }catch(e){ console.warn("mvDrive",e); } },1000);
-  window.mvDrive={D,norm,parteNombre,carpetaDe,parecido,armaPlan,revisar,cargar,pinta,pedirLlave};
+
+  /* ---------- 8-dic: «📸 Fotos» en cada pieza: escoger ahí mismo sus fotos de Marvea Estudio ----------
+     Busca primero las que se llaman con su código (así las guarda Marvea Estudio: Sesión / ARE-00198 / ARE-00198_1.jpg)
+     o con su nombre; también se puede buscar en las demás. Se escogen hasta 3 (el orden en que las tocas = foto 1, 2, 3)
+     y se cambian por las de ahora o se agregan. Sirve para Reservas y para el Inventario. */
+  const esFoto=f=>(/^image\//.test(f.mimeType||"")&&!/heic|heif|tiff|raw|x-/.test(f.mimeType||""))||/\.(jpe?g|png|webp)$/i.test(f.name||"");
+  let cacheArch=null, cacheT=0, cargandoArch=null;
+  async function archivos(forzar){ if(!forzar&&cacheArch&&Date.now()-cacheT<90000) return cacheArch; if(cargandoArch) return cargandoArch;
+    cargandoArch=(async()=>{ if(!D.llave||!carpetaDe(D.liga)) await cargaLlave();
+      if(!D.llave) throw new Error("Falta la llave de Google: Registro de productos › Reservas › «Fotos de Marvea Estudio» › Llave.");
+      const c=carpetaDe(D.liga); if(!c) throw new Error("Falta la liga de la carpeta de Marvea Estudio: Registro de productos › Reservas › «Fotos de Marvea Estudio».");
+      const a=await listar(c); cacheArch=a; cacheT=Date.now(); return a; })();
+    try{ return await cargandoArch; } finally{ cargandoArch=null; } }
+  function agrupa(arch){ const m=new Map(); for(const f of arch){ if(!esFoto(f)) continue; const k=(f.sesion||"")+"/"+(f.carpeta||parteNombre(f.name).clave); if(!m.has(k)) m.set(k,{k,sesion:f.sesion||"",carpeta:f.carpeta||String(f.name||"").replace(/[\s_\-]*\d?\.[a-z0-9]{2,5}$/i,""),fs:[]}); m.get(k).fs.push(f); }
+    const gs=[...m.values()]; for(const g of gs) g.fs.sort((a,b)=>(parteNombre(a.name).n||1)-(parteNombre(b.name).n||1)||String(a.name).localeCompare(String(b.name),"es",{numeric:true}));
+    gs.sort((a,b)=>b.sesion.localeCompare(a.sesion)||a.carpeta.localeCompare(b.carpeta,"es")); return gs; }
+  function coincide(g,p){ const kc=norm(p.codigo), kn=norm(p.nombre), c=norm(g.carpeta);
+    if(c&&(c===kc||c===kn)) return 3; for(const f of g.fs){ const a=parteNombre(f.name); if(a.clave===kc||a.completo===kc||(kn&&(a.clave===kn||a.completo===kn))) return 3; }
+    if(c&&kn.length>=4&&parecido(c,kn)>=0.72) return 1; return 0; }
+  function pieza(cod){ const r=state.reservas&&state.reservas.get(cod); if(r) return {p:r,res:true}; const q=state.products&&state.products.get(cod); if(q) return {p:q,res:false}; return null; }
+  const blobs=new Map(), urls=new Map(), imgs=new Map(); let activos=0; const cola=[];
+  const enCola=fn=>new Promise((ok,mal)=>{ cola.push({fn,ok,mal}); sigue(); });
+  function sigue(){ while(activos<3&&cola.length){ const t=cola.shift(); activos++; t.fn().then(t.ok,t.mal).finally(()=>{ activos--; sigue(); }); } }
+  async function bajaGuarda(f){ let b=blobs.get(f.id); if(!b){ b=await enCola(()=>baja(f.id)); blobs.set(f.id,b); if(blobs.size>40){ const k=blobs.keys().next().value; blobs.delete(k); } } return b; }
+  function imgDrive(f){ if(imgs.has(f.id)) return imgs.get(f.id); const im=H("img",{alt:"",loading:"lazy",decoding:"async"});
+    const respaldo=async()=>{ if(im.__r) return; im.__r=1; try{ let u=urls.get(f.id); if(!u){ u=URL.createObjectURL(await bajaGuarda(f)); urls.set(f.id,u); } im.src=u; }catch(e){ im.classList.add("mal"); im.alt="Sin vista previa"; } };
+    im.addEventListener("error",respaldo); if(f.thumbnailLink) im.src=String(f.thumbnailLink).replace(/=s\d+[^/]*$/,"=s400"); else setTimeout(respaldo,0); imgs.set(f.id,im); return im; }
+  async function ponerFotos(cod,sel,modo,prog){ const z=pieza(cod); if(!z) throw new Error(cod+" ya no está en el sistema"); if(!state.assets) throw new Error("Tu usuario no puede subir fotos");
+    const nuevos=[]; for(let i=0;i<sel.length;i++){ const f=sel[i]; prog("Subiendo foto "+(i+1)+" de "+sel.length+"…");
+      const b=await bajaGuarda(f); const arch=new File([b],f.name||"foto.jpg",{type:b.type||f.mimeType||"image/jpeg"}); const chica=await compressImage(arch,1800); const up=await state.assets.upload(chica,{type:"image/jpeg"}); nuevos.push(up.id); }
+    prog("Guardando…"); const ruta=(z.res?"reservas/":"productos/")+cod; let cr=null; try{ const d=await state.db.doc(ruta).get(); cr=d&&d.exists?d.data():null; }catch(e){}
+    if(!cr&&z.res&&window.mvRPCrudo) cr=window.mvRPCrudo(cod); if(!cr) throw new Error(cod+" ya no está "+(z.res?"en Reservas":"en el inventario"));
+    const viejos=modo==="agregar"?[cr.fotoId,cr.fotoId2,cr.fotoId3].filter(Boolean):[]; const ids=[...viejos,...nuevos].slice(0,3);
+    const data=Object.assign({},cr,{codigo:cod,fotoId:ids[0]||null,actualizado:new Date().toISOString()}); if(ids[1]) data.fotoId2=ids[1]; else delete data.fotoId2; if(ids[2]) data.fotoId3=ids[2]; else delete data.fotoId3;
+    await state.db.doc(ruta).set(data);
+    const loc=z.res?state.reservas.get(cod):state.products.get(cod); if(loc){ loc.fotoId=data.fotoId; if(data.fotoId2) loc.fotoId2=data.fotoId2; else delete loc.fotoId2; if(data.fotoId3) loc.fotoId3=data.fotoId3; else delete loc.fotoId3; }
+    for(const f of sel) D.hechos[f.id]=cod+"|"+(f.modifiedTime||""); try{ await guardaCfg(); }catch(e){ console.warn("mvDrive",e); }
+    try{ if(typeof renderAll==="function") renderAll(); }catch(e){} return {fotos:ids.length,res:z.res}; }
+  function elegir(cod){ if(!esAdm()){ aviso("Solo un administrador puede cambiar las fotos",true); return; } if(!pieza(cod)){ aviso("No encontré "+cod,true); return; }
+    const S={sel:[],modo:"reemplazar",q:"",cargando:true,err:"",grupos:[],ocupado:false,txt:""};
+    const caja=H("div",{class:"mvpq-caja mvdre-caja",role:"dialog","aria-label":"Fotos de "+cod});
+    const fondo=H("div",{class:"mvpq-fondo mvdre-fondo",onclick:e=>{ if(e.target===fondo&&!S.ocupado) cerrar(); }},caja);
+    const esc=e=>{ if(e.key==="Escape"&&!S.ocupado) cerrar(); };
+    function cerrar(){ fondo.remove(); document.removeEventListener("keydown",esc); }
+    const buscar=H("input",{type:"search",class:"mvdr-inp mvdre-q",placeholder:"Buscar otras fotos por nombre de carpeta o fecha…",autocomplete:"off",spellcheck:"false"});
+    buscar.addEventListener("input",()=>{ S.q=buscar.value; pinta2(); });
+    const toca=f=>{ if(S.ocupado) return; const i=S.sel.findIndex(x=>x.id===f.id); if(i>=0) S.sel.splice(i,1); else if(S.sel.length>=3){ aviso("Máximo 3 fotos por pieza",true); return; } else S.sel.push(f); pinta2(); };
+    const tile=f=>{ const i=S.sel.findIndex(x=>x.id===f.id); const otro=D.hechos[f.id]&&String(D.hechos[f.id]).split("|")[0]; const n=parteNombre(f.name).n;
+      return H("button",{type:"button",class:"mvdre-f"+(i>=0?" on":""),title:f.name,onclick:()=>toca(f)},imgDrive(f),i>=0?H("span",{class:"mvdre-n"},String(i+1)):null,
+        H("small",{class:"mvdre-fn"},n?"Foto "+n:String(f.name||"").replace(/\.[a-z0-9]{2,5}$/i,"")),otro&&otro!==cod?H("small",{class:"mvdre-ya"},"ya en "+otro):null); };
+    const grupo=(g,marca)=>H("div",{class:"mvdre-g"+(marca?" coincide":"")},H("div",{class:"mvdre-gt"},H("div",null,H("b",null,g.carpeta||"(sin carpeta)"),H("small",null,g.sesion||"")),
+        H("button",{type:"button",class:"btn sm",disabled:S.ocupado,onclick:()=>{ S.sel=g.fs.slice(0,3); pinta2(); }},g.fs.length>1?"Elegir "+Math.min(3,g.fs.length):"Elegir")),
+      H("div",{class:"mvdre-fotos"},g.fs.map(tile)));
+    function pinta2(){ const z=pieza(cod); if(!z){ cerrar(); return; } const p=z.p; const sy=caja.scrollTop, sf=fondo.scrollTop; const foco=document.activeElement===buscar;
+      const act=[p.fotoId,p.fotoId2,p.fotoId3].filter(Boolean); if(S.modo==="agregar"&&act.length+S.sel.length>3) S.modo="reemplazar";
+      const k=[H("div",{class:"mvdr-cab"},H("div",{class:"mvdre-tit"},H("b",null,"📸 Fotos de Marvea Estudio"),H("small",null,cod+" · "+p.nombre+(z.res?" · en Reservas":" · en el inventario"))),H("button",{type:"button",class:"mvpq-x","aria-label":"Cerrar",disabled:S.ocupado,onclick:cerrar},"×"))];
+      k.push(H("div",{class:"mvdre-act"},H("small",null,act.length?"Tiene ahora:":"Ahora no tiene foto"),act.map(id=>{ const im=H("img",{alt:"",loading:"lazy",decoding:"async"}); try{ im.src=typeof miniUrl==="function"?miniUrl(id):blobUrl(id); }catch(e){} return im; })));
+      if(S.cargando) k.push(H("p",{class:"mvdr-msg"},"Buscando sus fotos en Drive…"));
+      if(S.err) k.push(H("p",{class:"mvdr-err",role:"alert"},S.err));
+      if(!S.cargando&&!S.err){ const sc=S.grupos.map(g=>({g,v:coincide(g,p)})); const si=sc.filter(x=>x.v>0).sort((a,b)=>b.v-a.v||b.g.sesion.localeCompare(a.g.sesion)); const ya=new Set(si.map(x=>x.g.k));
+        if(si.length){ k.push(H("p",{class:"mvdre-sec"},si.some(x=>x.v===3)?"Coinciden con "+cod+":":"Nombre parecido:")); for(const x of si.slice(0,6)) k.push(grupo(x.g,true)); }
+        else k.push(H("p",{class:"mvdre-sec mal"},"No encontré fotos con el código "+cod+" ni con su nombre. Búscalas abajo."));
+        k.push(buscar); const q=norm(S.q); let otros=S.grupos.filter(g=>!ya.has(g.k));
+        if(q) otros=otros.filter(g=>norm(g.carpeta+" "+g.sesion).includes(q)); else { const ult=otros.length?otros[0].sesion:""; otros=otros.filter(g=>g.sesion===ult); }
+        if(!q&&otros.length) k.push(H("p",{class:"mvdre-sec suave"},"Última sesión ("+(otros[0].sesion||"")+"):"));
+        if(otros.length) for(const g of otros.slice(0,12)) k.push(grupo(g,false)); else if(q) k.push(H("p",{class:"mvdr-nota"},"Nada con «"+S.q+"»."));
+        if(otros.length>12) k.push(H("p",{class:"mvdr-nota"},"… y "+(otros.length-12)+" carpetas más: escribe para buscar.")); }
+      const pie=H("div",{class:"mvdre-pie"});
+      if(act.length&&S.sel.length){ const r=(v,t,dis)=>{ const i=H("input",{type:"radio",name:"mvdre-modo",value:v,disabled:dis||S.ocupado}); i.checked=S.modo===v; i.addEventListener("change",()=>{ S.modo=v; pinta2(); }); return H("label",{class:"mvdre-modo"+(dis?" dis":"")},i,H("span",null,t)); };
+        pie.append(H("div",{class:"mvdre-modos"},r("reemplazar","Cambiar las fotos de ahora por estas"),r("agregar","Agregarlas a las que ya tiene",act.length+S.sel.length>3))); }
+      if(S.txt) pie.append(H("p",{class:"mvdr-msg"},S.txt));
+      pie.append(H("div",{class:"mvdr-pie"},H("button",{type:"button",class:"btn",disabled:S.ocupado,onclick:cerrar},"Cancelar"),
+        H("button",{type:"button",class:"btn primary",disabled:S.ocupado||!S.sel.length,onclick:async()=>{ S.ocupado=true; S.txt=""; pinta2();
+          try{ const r=await ponerFotos(cod,S.sel.slice(),act.length?S.modo:"reemplazar",t=>{ S.txt=t; pinta2(); }); aviso("Listo: "+cod+" ya tiene "+r.fotos+(r.fotos===1?" foto":" fotos")+(r.res?"":" · para la tienda, publica el catálogo")); S.ocupado=false; cerrar();
+            try{ if(!z.res&&document.querySelector("#drawerHost aside.drawer")&&typeof openDrawer==="function") openDrawer(cod); }catch(e){} }
+          catch(e){ console.error(e); S.ocupado=false; S.txt=""; S.err=(e&&e.message)||String(e); pinta2(); } }},S.ocupado?"Poniendo…":S.sel.length?"Poner "+S.sel.length+(S.sel.length===1?" foto":" fotos"):"Toca las fotos que son de esta pieza")));
+      k.push(pie); caja.replaceChildren(...k); caja.scrollTop=sy; fondo.scrollTop=sf; if(foco){ buscar.focus(); } }
+    document.body.append(fondo); document.addEventListener("keydown",esc); pinta2();
+    archivos(false).then(a=>{ S.grupos=agrupa(a); },e=>{ S.err=(e&&e.message)||String(e); }).finally(()=>{ S.cargando=false; if(fondo.isConnected) pinta2(); }); }
+  /* ficha del producto del inventario: botón «📸 Elegir fotos» */
+  function envolverFicha(){ if(typeof window.openDrawer!=="function"||window.openDrawer.__mvDR) return; const o=window.openDrawer;
+    const n=function(code){ const r=o.apply(this,arguments); try{ if(esAdm()&&state.products&&state.products.get(code)){ const d=document.querySelector("#drawerHost aside.drawer"); if(d&&!d.querySelector(".mvdr-dbox"))
+        d.append(H("div",{class:"section mvdr-dbox"},H("h4",null,"Fotos de Marvea Estudio"),H("p",{class:"mvdr-nota"},"Escoge en Drive las fotos que le tomaste a esta pieza."),H("button",{type:"button",class:"btn",onclick:()=>elegir(code)},"📸 Elegir fotos"))); } }catch(e){ console.warn("mvDrive",e); } return r; };
+    for(const k of Object.keys(o)) n[k]=o[k]; n.__mvDR=true; window.openDrawer=n; }
+  setInterval(envolverFicha,1500);
+  window.mvDrive={D,norm,parteNombre,carpetaDe,parecido,armaPlan,revisar,cargar,pinta,pedirLlave,elegir,agrupa,coincide,archivos};
 })();
 </script>
 <style id="mv-cambio-css">
@@ -16753,7 +16862,7 @@ body.vx-on #vxCamWrap{display:block!important}
 
 
   /* ===== mvMN · menú ☰, Reservas, Página y catálogo, deslizar para actualizar (20-nov-2026) ===== */
-  const VX_VER = "20261208c";
+  const VX_VER = "20261208d";
   const nPend = () => { try { return esAdmin() && window.mvNotas ? window.mvNotas.pendientes() : 0; } catch (e) { return 0; } };
   if (window.mvNotas) window.mvNotas.alCambiar(() => render());
   const nCamb = () => { try { return esAdmin() && window.mvCambio ? window.mvCambio.pendientes() : 0; } catch (e) { return 0; } }; /* mvCambio */
