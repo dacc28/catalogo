@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-09T04:00:06.489Z",
+ "actualizado": "2026-12-09T04:15:05.430Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -3144,6 +3144,18 @@
    "disponible": true
   },
   {
+   "codigo": "PUL-00045",
+   "nombre": "Pulsera Monaco Lisadu",
+   "categoria": "PUL",
+   "material": "Chapa de oro",
+   "precio": 70,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/127b8655607b796301e7f8b7d409f72f.jpg",
+   "creado": "2026-11-17T18:51:04.356Z",
+   "disponible": true
+  },
+  {
    "codigo": "PUL-00047",
    "nombre": "Pulsera Rigida Oro Florentino",
    "categoria": "PUL",
@@ -3521,6 +3533,18 @@
    "notas": "",
    "foto": "fotos/beb2becdbb1577d481710b9160a591d4.jpg",
    "creado": "2026-11-27T21:48:36.293Z",
+   "disponible": true
+  },
+  {
+   "codigo": "PUL-00108",
+   "nombre": "Semanario Brillante",
+   "categoria": "PUL",
+   "material": "Acero Inoxidable",
+   "precio": 90,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/e52a1109147cebd633bbc71f0635dce2.jpg",
+   "creado": "2026-11-27T21:49:39.444Z",
    "disponible": true
   },
   {
