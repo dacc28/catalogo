@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-09T22:55:03.844Z",
+ "actualizado": "2026-12-09T23:10:03.018Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -431,7 +431,7 @@
    "categoria": "ANI",
    "material": "Chapa De Oro",
    "precio": 30,
-   "etiqueta": "",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/bbac7907b928d30abd0cdaf00c6cd715.jpg",
    "creado": "2026-12-05T21:22:48.076Z",
@@ -467,7 +467,7 @@
    "categoria": "ANI",
    "material": "Acero Inoxidable",
    "precio": 30,
-   "etiqueta": "",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/412a3edd0e5e7b2e3f0a9a70bce3ffbc.jpg",
    "creado": "2026-12-05T23:39:58.218Z",
