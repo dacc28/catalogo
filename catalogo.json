@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-09T15:35:03.191Z",
+ "actualizado": "2026-12-09T15:50:04.346Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -1091,6 +1091,18 @@
    "disponible": true
   },
   {
+   "codigo": "ARE-00074",
+   "nombre": "Arracadas Con Zirconia",
+   "categoria": "ARE",
+   "material": "Acero Inoxidable",
+   "precio": 35,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/a27f24ebc077f44e7ee24db996fd91b0.jpg",
+   "creado": "2026-11-07T21:07:16.006Z",
+   "disponible": true
+  },
+  {
    "codigo": "ARE-00077",
    "nombre": "Arracadas Craqueleadas",
    "categoria": "ARE",
@@ -1163,12 +1175,24 @@
    "disponible": true
   },
   {
+   "codigo": "ARE-00085",
+   "nombre": "Aretes Corazon con Moño",
+   "categoria": "ARE",
+   "material": "acer",
+   "precio": 35,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/aeba3752d5389413558d608b62627df8.jpg",
+   "creado": "2026-11-07T21:17:52.684Z",
+   "disponible": true
+  },
+  {
    "codigo": "ARE-00086",
    "nombre": "Aretes Moño",
    "categoria": "ARE",
    "material": "Acero Inoxidable",
    "precio": 35,
-   "etiqueta": "Últimas piezas",
+   "etiqueta": "",
    "notas": "",
    "foto": "fotos/ee65c06eb23aec79149a654b06ca0e45.jpg",
    "creado": "2026-11-07T21:20:38.433Z",
@@ -1256,6 +1280,18 @@
    "notas": "",
    "foto": "fotos/db00969dca4979a4371ccc2acc536be3.jpg",
    "creado": "2026-11-07T21:43:50.581Z",
+   "disponible": true
+  },
+  {
+   "codigo": "ARE-00096",
+   "nombre": "Trio de Arracadas Tiff",
+   "categoria": "ARE",
+   "material": "Acero Inoxidable",
+   "precio": 35,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/b89334e15ce3f3ba67bb195bccf35827.jpg",
+   "creado": "2026-11-07T21:46:00.691Z",
    "disponible": true
   },
   {
@@ -1578,6 +1614,18 @@
    "disponible": true
   },
   {
+   "codigo": "ARE-00156",
+   "nombre": "Aretes Fiesta Brillos",
+   "categoria": "ARE",
+   "material": "Oro Laminado",
+   "precio": 35,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/0ba0be660361198ecdd0f659550c4314.jpg",
+   "creado": "2026-12-02T00:15:00.476Z",
+   "disponible": true
+  },
+  {
    "codigo": "ARE-00157",
    "nombre": "Aretes Dobles Osito",
    "categoria": "ARE",
@@ -1679,7 +1727,7 @@
    "categoria": "ARE",
    "material": "Acero Inoxidable",
    "precio": 35,
-   "etiqueta": "Últimas piezas",
+   "etiqueta": "",
    "notas": "",
    "foto": "fotos/db4f0aab250590ef4bb7954e4f8ecd72.jpg",
    "creado": "2026-12-02T00:25:55.538Z",
@@ -3141,6 +3189,18 @@
    "notas": "",
    "foto": "fotos/163887e8877875adbbde9ef557d323cf.jpg",
    "creado": "2026-11-17T20:01:06.620Z",
+   "disponible": true
+  },
+  {
+   "codigo": "PUL-00050",
+   "nombre": "Pulsera VanC Blanca",
+   "categoria": "PUL",
+   "material": "",
+   "precio": 35,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/148243256640db80b114e7f73e5e9b2f.jpg",
+   "creado": "2026-11-17T20:10:35.492Z",
    "disponible": true
   },
   {
