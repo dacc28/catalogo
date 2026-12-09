@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-09T17:55:03.110Z",
+ "actualizado": "2026-12-09T20:20:02.794Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -3105,18 +3105,6 @@
    "notas": "",
    "foto": "fotos/e7354c88519a669d52b6b178469b1f4e.jpg",
    "creado": "2026-11-01T21:06:01.761Z",
-   "disponible": true
-  },
-  {
-   "codigo": "PUL-00045",
-   "nombre": "Pulsera Monaco Lisadu",
-   "categoria": "PUL",
-   "material": "Chapa de oro",
-   "precio": 70,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/127b8655607b796301e7f8b7d409f72f.jpg",
-   "creado": "2026-11-17T18:51:04.356Z",
    "disponible": true
   },
   {
