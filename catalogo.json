@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-09T03:15:04.161Z",
+ "actualizado": "2026-12-09T03:30:03.328Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -443,7 +443,7 @@
    "categoria": "ANI",
    "material": "Acero Inoxidable",
    "precio": 35,
-   "etiqueta": "Dupe Alert",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/ca34f9fc45411243cb774d57ecd96888.jpg",
    "creado": "2026-12-05T21:41:15.188Z",
@@ -2329,7 +2329,7 @@
    "categoria": "COL",
    "material": "Acero Inoxidable",
    "precio": 55,
-   "etiqueta": "Dupe Alert",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/4fd85e6f900409f62ddff21b24fe7b50.jpg",
    "foto2": "fotos/3c919d45806c6b634c3e114771175aef.jpg",
