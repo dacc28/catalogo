@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-09T01:01:00.849Z",
+ "actualizado": "2026-12-09T01:07:52.889Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -47,7 +47,7 @@
    "p": "ROS"
   }
  ],
- "piezas": 2066,
+ "piezas": 2065,
  "productos": [
   {
    "codigo": "ANI-00002",
@@ -2444,18 +2444,6 @@
    "notas": "",
    "foto": "fotos/e3e588b2ce49f83bd8c7ca37d525b7df.jpg",
    "creado": "2026-12-05T20:24:36.768Z",
-   "disponible": true
-  },
-  {
-   "codigo": "COL-00097",
-   "nombre": "Collar Gota Roja",
-   "categoria": "COL",
-   "material": "Baño de Rodio",
-   "precio": 35,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/2d1b2b87521d7753a6b835f85a73dbf4.jpg",
-   "creado": "2026-12-05T21:02:22.000Z",
    "disponible": true
   },
   {
