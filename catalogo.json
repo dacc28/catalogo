@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-09T23:25:04.511Z",
+ "actualizado": "2026-12-09T23:40:04.152Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -176,7 +176,7 @@
    "categoria": "ANI",
    "material": "Chapa De Oro",
    "precio": 45,
-   "etiqueta": "",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/66d50daddc93936483d37b5cdb37b0eb.jpg",
    "foto2": "fotos/9b369609a3fb9e812b4749dd1f219378.jpg",
@@ -1526,18 +1526,6 @@
    "notas": "",
    "foto": "fotos/210569a9662871b6f9a511fe5ce5c36c.jpg",
    "creado": "2026-12-02T00:14:12.460Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ARE-00156",
-   "nombre": "Aretes Fiesta Brillos",
-   "categoria": "ARE",
-   "material": "Oro Laminado",
-   "precio": 35,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/0ba0be660361198ecdd0f659550c4314.jpg",
-   "creado": "2026-12-02T00:15:00.476Z",
    "disponible": true
   },
   {
@@ -2987,18 +2975,6 @@
    "disponible": true
   },
   {
-   "codigo": "PUL-00016",
-   "nombre": "Pulsera de Perlitas",
-   "categoria": "PUL",
-   "material": "Acero Inoxidable",
-   "precio": 30,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/fa87673bce4b44879affc2bc8a68a737.jpg",
-   "creado": "2026-10-20T18:05:28.659Z",
-   "disponible": true
-  },
-  {
    "codigo": "PUL-00032",
    "nombre": "Brazalete 3 Hilos",
    "categoria": "PUL",
@@ -3064,7 +3040,7 @@
    "categoria": "PUL",
    "material": "",
    "precio": 60,
-   "etiqueta": "",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/208e0c307eeafa5d791b382aa3073d11.jpg",
    "creado": "2026-11-17T20:17:59.541Z",
@@ -3217,19 +3193,6 @@
    "notas": "",
    "foto": "fotos/3cf34fdaf6d82ddd82956bcf6ca30bbd.jpg",
    "creado": "2026-11-24T19:17:36.542Z",
-   "disponible": true
-  },
-  {
-   "codigo": "PUL-00095",
-   "nombre": "Pulsera VanC Piedra y Lisa",
-   "categoria": "PUL",
-   "material": "",
-   "precio": 48,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/7184d9d7e2ec1d7589a741f6914097cb.jpg",
-   "foto2": "fotos/9b3fb97cef474b7f46bd3c83dbd4fc6a.jpg",
-   "creado": "2026-11-24T19:18:54.029Z",
    "disponible": true
   },
   {
@@ -3468,7 +3431,7 @@
    "categoria": "PUL",
    "material": "Acero Inoxidable",
    "precio": 60,
-   "etiqueta": "DUP",
+   "etiqueta": "Últimas piezas",
    "notas": "ESPECIFICAR COLOR",
    "foto": "fotos/7beb025e2703d9aa0027225534d38ad3.jpg",
    "creado": "2026-12-02T01:03:34.539Z",
@@ -3617,18 +3580,6 @@
    "notas": "",
    "foto": "fotos/627e798b0cea5c0d3a4311eb06182eac.jpg",
    "creado": "2026-12-08T21:04:28.121Z",
-   "disponible": true
-  },
-  {
-   "codigo": "PUL-00134",
-   "nombre": "Pulsera de Cuentas Plata",
-   "categoria": "PUL",
-   "material": "Acero Inoxidable",
-   "precio": 30,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/f2689b9904909954fc252ca50db16a35.jpg",
-   "creado": "2026-12-08T21:31:46.055Z",
    "disponible": true
   },
   {
