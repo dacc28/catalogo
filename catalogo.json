@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-09T22:10:04.610Z",
+ "actualizado": "2026-12-09T22:25:03.250Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -1055,18 +1055,6 @@
    "disponible": true
   },
   {
-   "codigo": "ARE-00073",
-   "nombre": "Arete Espiral",
-   "categoria": "ARE",
-   "material": "Acero Inoxidable",
-   "precio": 35,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/607445a6c6b9e74e4120c0911ea4009b.jpg",
-   "creado": "2026-11-07T21:06:19.973Z",
-   "disponible": true
-  },
-  {
    "codigo": "ARE-00077",
    "nombre": "Arracadas Craqueleadas",
    "categoria": "ARE",
@@ -1232,18 +1220,6 @@
    "notas": "",
    "foto": "fotos/db00969dca4979a4371ccc2acc536be3.jpg",
    "creado": "2026-11-07T21:43:50.581Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ARE-00096",
-   "nombre": "Trio de Arracadas Tiff",
-   "categoria": "ARE",
-   "material": "Acero Inoxidable",
-   "precio": 35,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/b89334e15ce3f3ba67bb195bccf35827.jpg",
-   "creado": "2026-11-07T21:46:00.691Z",
    "disponible": true
   },
   {
@@ -1468,18 +1444,6 @@
    "disponible": true
   },
   {
-   "codigo": "ARE-00148",
-   "nombre": "Aretes Diamante V",
-   "categoria": "ARE",
-   "material": "Oro Laminado",
-   "precio": 40,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/e2edd3a482bbfb1f009e320fe59c681d.jpg",
-   "creado": "2026-11-30T18:05:47.850Z",
-   "disponible": true
-  },
-  {
    "codigo": "ARE-00151",
    "nombre": "Aretes fiesta Espacial",
    "categoria": "ARE",
@@ -1526,18 +1490,6 @@
    "notas": "",
    "foto": "fotos/210569a9662871b6f9a511fe5ce5c36c.jpg",
    "creado": "2026-12-02T00:14:12.460Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ARE-00156",
-   "nombre": "Aretes Fiesta Brillos",
-   "categoria": "ARE",
-   "material": "Oro Laminado",
-   "precio": 35,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/0ba0be660361198ecdd0f659550c4314.jpg",
-   "creado": "2026-12-02T00:15:00.476Z",
    "disponible": true
   },
   {
@@ -1613,24 +1565,12 @@
    "disponible": true
   },
   {
-   "codigo": "ARE-00164",
-   "nombre": "Trio Arracadas Brillantes",
-   "categoria": "ARE",
-   "material": "Oro Laminado",
-   "precio": 35,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/005195765d8c0c6d5bad4673fb34e717.jpg",
-   "creado": "2026-12-02T00:22:51.630Z",
-   "disponible": true
-  },
-  {
    "codigo": "ARE-00166",
    "nombre": "Paquete 6 Violadores Chanel",
    "categoria": "ARE",
    "material": "Acero Inoxidable",
    "precio": 35,
-   "etiqueta": "",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/db095196203d4dede2bb6064fe745637.jpg",
    "creado": "2026-12-02T00:24:45.407Z",
@@ -1683,18 +1623,6 @@
    "notas": "",
    "foto": "fotos/a28ed9e67d9526e9d9c5750b1e684fc9.jpg",
    "creado": "2026-12-05T22:50:27.115Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ARE-00185",
-   "nombre": "Aretes Ferr lisos",
-   "categoria": "ARE",
-   "material": "Acero Inoxidable",
-   "precio": 35,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/89ac0393d4f8e312e0709d426a92bdd3.jpg",
-   "creado": "2026-12-05T23:29:51.482Z",
    "disponible": true
   },
   {
@@ -2415,7 +2343,7 @@
    "categoria": "COL",
    "material": "Acero Inoxidable",
    "precio": 45,
-   "etiqueta": "",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/35552262cc17dfc433f0e5b587faff9d.jpg",
    "creado": "2026-12-08T20:35:35.812Z",
@@ -2467,18 +2395,6 @@
    "notas": "",
    "foto": "fotos/8c9a5882aaa7ecd02afe2868ade8a30d.jpg",
    "creado": "2026-12-08T20:50:54.229Z",
-   "disponible": true
-  },
-  {
-   "codigo": "COL-00124",
-   "nombre": "Corbatin Bolitas Plata",
-   "categoria": "COL",
-   "material": "Acero Inoxidable",
-   "precio": 40,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/bdf13dc21e771f03e7f720d672904c26.jpg",
-   "creado": "2026-12-08T20:57:55.537Z",
    "disponible": true
   },
   {
@@ -3211,7 +3127,7 @@
    "categoria": "PUL",
    "material": "Acero Inoxidable",
    "precio": 35,
-   "etiqueta": "Dupe Alert",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/78638205d5d84f2edb9fc264474c56ac.jpg",
    "foto2": "fotos/ea2d120914d951f8f18d82b4543e2a88.jpg",
@@ -3261,7 +3177,7 @@
    "categoria": "PUL",
    "material": "",
    "precio": 48,
-   "etiqueta": "Dupe Alert",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/7184d9d7e2ec1d7589a741f6914097cb.jpg",
    "foto2": "fotos/9b3fb97cef474b7f46bd3c83dbd4fc6a.jpg",
