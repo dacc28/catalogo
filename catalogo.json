@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-09T10:00:03.882Z",
+ "actualizado": "2026-12-09T10:15:04.430Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -503,7 +503,7 @@
    "categoria": "ANI",
    "material": "Acero Inoxidable",
    "precio": 30,
-   "etiqueta": "",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/f32137546996b9918c4c061db86d076c.jpg",
    "creado": "2026-12-05T23:54:49.589Z",
@@ -2005,18 +2005,6 @@
    "notas": "",
    "foto": "fotos/7dcd8c905ee7d3ed8f787fa2cc18a98d.jpg",
    "creado": "2026-11-07T20:25:11.922Z",
-   "disponible": true
-  },
-  {
-   "codigo": "CAD-00014",
-   "nombre": "Cadena Bibiana Larga 60cm",
-   "categoria": "CAD",
-   "material": "Oro Laminado",
-   "precio": 45,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/8372c67ecd569a63ce367a8462df1bce.jpg",
-   "creado": "2026-11-07T20:26:02.349Z",
    "disponible": true
   },
   {
@@ -3560,18 +3548,6 @@
    "disponible": true
   },
   {
-   "codigo": "PUL-00107",
-   "nombre": "Semanario Bolitas",
-   "categoria": "PUL",
-   "material": "Acero Inoxidable",
-   "precio": 90,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/beb2becdbb1577d481710b9160a591d4.jpg",
-   "creado": "2026-11-27T21:48:36.293Z",
-   "disponible": true
-  },
-  {
    "codigo": "PUL-00108",
    "nombre": "Semanario Brillante",
    "categoria": "PUL",
@@ -3593,18 +3569,6 @@
    "notas": "",
    "foto": "fotos/0c40dde8cc790a0ef1f643b9bd9efb4e.jpg",
    "creado": "2026-11-27T21:50:28.184Z",
-   "disponible": true
-  },
-  {
-   "codigo": "PUL-00110",
-   "nombre": "Semanario Cartie",
-   "categoria": "PUL",
-   "material": "Acero Inoxidable",
-   "precio": 90,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/cae510c86dadbe2645bf5cfe09cb7450.jpg",
-   "creado": "2026-11-27T21:52:36.708Z",
    "disponible": true
   },
   {
