@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-09T05:50:03.961Z",
+ "actualizado": "2026-12-09T06:05:04.365Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -1969,6 +1969,18 @@
    "notas": "",
    "foto": "fotos/7dcd8c905ee7d3ed8f787fa2cc18a98d.jpg",
    "creado": "2026-11-07T20:25:11.922Z",
+   "disponible": true
+  },
+  {
+   "codigo": "CAD-00014",
+   "nombre": "Cadena Bibiana Larga 60cm",
+   "categoria": "CAD",
+   "material": "Oro Laminado",
+   "precio": 45,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/8372c67ecd569a63ce367a8462df1bce.jpg",
+   "creado": "2026-11-07T20:26:02.349Z",
    "disponible": true
   },
   {
