@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-09T07:25:03.513Z",
+ "actualizado": "2026-12-09T07:40:03.699Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -2828,18 +2828,6 @@
    "notas": "",
    "foto": "fotos/eb0ab25a619981eadaf6536ede0c54ab.jpg",
    "creado": "2026-11-21T20:07:26.204Z",
-   "disponible": true
-  },
-  {
-   "codigo": "DIJ-00029",
-   "nombre": "Dije Brillante",
-   "categoria": "DIJ",
-   "material": "Oro Laminado",
-   "precio": 35,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/eadf6d88c418d5753ba0fe4f798d365d.jpg",
-   "creado": "2026-12-01T22:20:03.706Z",
    "disponible": true
   },
   {
