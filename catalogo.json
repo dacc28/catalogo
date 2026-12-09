@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-09T22:40:05.151Z",
+ "actualizado": "2026-12-09T22:55:03.844Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -2422,18 +2422,6 @@
    "disponible": true
   },
   {
-   "codigo": "COL-00119",
-   "nombre": "Corbatin Plata con Dorado",
-   "categoria": "COL",
-   "material": "Acero Inoxidable",
-   "precio": 45,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/35552262cc17dfc433f0e5b587faff9d.jpg",
-   "creado": "2026-12-08T20:35:35.812Z",
-   "disponible": true
-  },
-  {
    "codigo": "COL-00120",
    "nombre": "Collar Corazon Bicolor",
    "categoria": "COL",
@@ -3064,7 +3052,7 @@
    "categoria": "PUL",
    "material": "Chapa De Oro",
    "precio": 35,
-   "etiqueta": "Dupe Alert",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/6f64c21219a2cb20b16b8b8bb30809fd.jpg",
    "creado": "2026-11-17T20:12:14.223Z",
@@ -3661,7 +3649,7 @@
    "categoria": "PUL",
    "material": "Acero Inoxidable",
    "precio": 30,
-   "etiqueta": "",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/f2689b9904909954fc252ca50db16a35.jpg",
    "creado": "2026-12-08T21:31:46.055Z",
