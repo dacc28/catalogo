@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-09T21:40:04.309Z",
+ "actualizado": "2026-12-09T21:55:03.108Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -868,7 +868,7 @@
    "categoria": "ARE",
    "material": "Acero Inoxidable",
    "precio": 25,
-   "etiqueta": "",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/d0f74768f08a10e1721efd0f75841208.jpg",
    "creado": "2026-10-20T23:05:34.760Z",
@@ -1343,19 +1343,6 @@
    "disponible": true
   },
   {
-   "codigo": "ARE-00119",
-   "nombre": "Paquete Duo Bvlgari - Dos pares (dorado y plateado)",
-   "categoria": "ARE",
-   "material": "Acero Inoxidable",
-   "precio": 45,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/8c8b355566d9a6378846e172d346480e.jpg",
-   "foto2": "fotos/9a41407ed6e912f790e82c977e175315.jpg",
-   "creado": "2026-11-24T19:08:59.729Z",
-   "disponible": true
-  },
-  {
    "codigo": "ARE-00121",
    "nombre": "Arracadas lisas medianas",
    "categoria": "ARE",
@@ -1365,18 +1352,6 @@
    "notas": "",
    "foto": "fotos/14fea444ff1c2ebf100b9ce3980e3f75.jpg",
    "creado": "2026-11-24T19:24:23.793Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ARE-00123",
-   "nombre": "Arracadas con diseño grandes",
-   "categoria": "ARE",
-   "material": "Acero Inoxidable",
-   "precio": 15,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/014c0009feb657410feb3730f0261a9a.jpg",
-   "creado": "2026-11-24T19:28:47.262Z",
    "disponible": true
   },
   {
@@ -1686,18 +1661,6 @@
    "disponible": true
   },
   {
-   "codigo": "ARE-00169",
-   "nombre": "Aretes de Fiesta Tornasol",
-   "categoria": "ARE",
-   "material": "Acero Inoxidable",
-   "precio": 35,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/fee6a22fdd6343a666af727703dbeec6.jpg",
-   "creado": "2026-12-02T00:27:16.165Z",
-   "disponible": true
-  },
-  {
    "codigo": "ARE-00170",
    "nombre": "Huggies lisas con Piedras",
    "categoria": "ARE",
@@ -1720,18 +1683,6 @@
    "foto": "fotos/a97d09ef65bc690a93bb6399623a7628.jpg",
    "foto2": "fotos/ab2dc244b18924ff9315a0dbe305bead.jpg",
    "creado": "2026-12-02T00:32:23.533Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ARE-00177",
-   "nombre": "Aretes H blanco",
-   "categoria": "ARE",
-   "material": "Acero Inoxidable",
-   "precio": 35,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/12c76adaaaba08945426bcdea6a16ecc.jpg",
-   "creado": "2026-12-05T21:37:15.173Z",
    "disponible": true
   },
   {
@@ -2536,7 +2487,7 @@
    "categoria": "COL",
    "material": "Acero Inoxidable",
    "precio": 40,
-   "etiqueta": "",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/bdf13dc21e771f03e7f720d672904c26.jpg",
    "creado": "2026-12-08T20:57:55.537Z",
@@ -3137,7 +3088,7 @@
    "categoria": "PUL",
    "material": "Oro Laminado",
    "precio": 60,
-   "etiqueta": "",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/d259f8b025d95107639261e7cad6d986.jpg",
    "creado": "2026-11-17T20:16:49.028Z",
@@ -3264,42 +3215,6 @@
    "notas": "",
    "foto": "fotos/9b2939695dbc33a58fc838a136297cf2.jpg",
    "creado": "2026-11-21T23:18:36.853Z",
-   "disponible": true
-  },
-  {
-   "codigo": "PUL-00082",
-   "nombre": "Pulsera de caucho grecas",
-   "categoria": "PUL",
-   "material": "Acero Inoxidable",
-   "precio": 25,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/e989ff65498ffc433573b07676a35cc9.jpg",
-   "creado": "2026-11-21T23:24:31.112Z",
-   "disponible": true
-  },
-  {
-   "codigo": "PUL-00086",
-   "nombre": "Pulsera Fancy Diamonds",
-   "categoria": "PUL",
-   "material": "",
-   "precio": 70,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/dae96b2ebaf38c69b409501754cec7bb.jpg",
-   "creado": "2026-11-24T18:50:55.767Z",
-   "disponible": true
-  },
-  {
-   "codigo": "PUL-00087",
-   "nombre": "Trio de pulseras con corazon",
-   "categoria": "PUL",
-   "material": "Oro Laminado",
-   "precio": 75,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/43402845ca8da4cdeddae8d1b568e17a.jpg",
-   "creado": "2026-11-24T18:58:25.446Z",
    "disponible": true
   },
   {
