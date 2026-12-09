@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-09T23:10:03.018Z",
+ "actualizado": "2026-12-09T23:25:04.511Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -495,18 +495,6 @@
    "notas": "",
    "foto": "fotos/415dd640309e3dbc13c6355e6dbf3a65.jpg",
    "creado": "2026-12-05T23:44:06.057Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ANI-00113",
-   "nombre": "Anillo Corazones Ajustablea",
-   "categoria": "ANI",
-   "material": "Acero Inoxidable",
-   "precio": 30,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/f32137546996b9918c4c061db86d076c.jpg",
-   "creado": "2026-12-05T23:54:49.589Z",
    "disponible": true
   },
   {
@@ -3217,18 +3205,6 @@
    "foto": "fotos/d3a296285782f0c9ddff896de5c9b60e.jpg",
    "foto2": "fotos/8dbeb3dabb1d0a8b4a9bafa3d23a2aec.jpg",
    "creado": "2026-11-24T19:16:04.493Z",
-   "disponible": true
-  },
-  {
-   "codigo": "PUL-00093",
-   "nombre": "Pulsera VanC Noche",
-   "categoria": "PUL",
-   "material": "Acero Inoxidable",
-   "precio": 45,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/d5cc98fc1843cf8f1244acb54f8ed9ba.jpg",
-   "creado": "2026-11-24T19:16:38.576Z",
    "disponible": true
   },
   {
