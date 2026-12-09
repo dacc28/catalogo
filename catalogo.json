@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-09T16:40:04.329Z",
+ "actualizado": "2026-12-09T16:55:03.122Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -67,7 +67,7 @@
    "categoria": "ANI",
    "material": "Acero Inoxidable",
    "precio": 35,
-   "etiqueta": "Dupe Alert",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/0cea7a46c4415de7defb1685bc8f6a51.jpg",
    "creado": "2026-11-17T23:29:26.247Z",
@@ -213,7 +213,7 @@
    "categoria": "ANI",
    "material": "Oro Laminado",
    "precio": 40,
-   "etiqueta": "",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/532f9370bfc2b7dd3a4c374ad4b629e6.jpg",
    "creado": "2026-11-27T21:02:48.257Z",
@@ -277,18 +277,6 @@
    "notas": "",
    "foto": "fotos/cd08be813b6ccca01251a88f892ec2aa.jpg",
    "creado": "2026-11-27T21:11:36.727Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ANI-00073",
-   "nombre": "Churumbela Completa Dorada Ajustable",
-   "categoria": "ANI",
-   "material": "Oro Laminado",
-   "precio": 35,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/f402e2c9bc25abcd218346c13792b9fd.jpg",
-   "creado": "2026-11-27T21:12:18.637Z",
    "disponible": true
   },
   {
@@ -880,7 +868,7 @@
    "categoria": "ARE",
    "material": "Acero Inoxidable",
    "precio": 25,
-   "etiqueta": "Últimas piezas",
+   "etiqueta": "",
    "notas": "",
    "foto": "fotos/d0f74768f08a10e1721efd0f75841208.jpg",
    "creado": "2026-10-20T23:05:34.760Z",
@@ -932,6 +920,18 @@
    "notas": "",
    "foto": "fotos/94d3d63f4edd45d5ab77226af5667dc1.jpg",
    "creado": "2026-10-20T23:11:59.577Z",
+   "disponible": true
+  },
+  {
+   "codigo": "ARE-00031",
+   "nombre": "Aretes Xuping  Elegante Negro",
+   "categoria": "ARE",
+   "material": "Acero Inoxidable",
+   "precio": 25,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/29d8cbc772da1facb51475fced7c262e.jpg",
+   "creado": "2026-10-20T23:12:55.345Z",
    "disponible": true
   },
   {
@@ -3533,6 +3533,18 @@
    "notas": "",
    "foto": "fotos/c977fb5619dade99643a464de01e146f.jpg",
    "creado": "2026-11-27T21:31:04.828Z",
+   "disponible": true
+  },
+  {
+   "codigo": "PUL-00107",
+   "nombre": "Semanario Bolitas",
+   "categoria": "PUL",
+   "material": "Acero Inoxidable",
+   "precio": 90,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/beb2becdbb1577d481710b9160a591d4.jpg",
+   "creado": "2026-11-27T21:48:36.293Z",
    "disponible": true
   },
   {
