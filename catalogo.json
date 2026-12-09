@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-09T05:05:03.927Z",
+ "actualizado": "2026-12-09T05:20:04.019Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -244,18 +244,6 @@
    "disponible": true
   },
   {
-   "codigo": "ANI-00070",
-   "nombre": "Media Churumbela Fina Ajustable",
-   "categoria": "ANI",
-   "material": "Oro Laminado",
-   "precio": 30,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/639a53e772b94ac6bb263790d8c04c73.jpg",
-   "creado": "2026-11-27T21:09:22.378Z",
-   "disponible": true
-  },
-  {
    "codigo": "ANI-00071",
    "nombre": "Anillo Marquesa Ajustable",
    "categoria": "ANI",
@@ -285,7 +273,7 @@
    "categoria": "ANI",
    "material": "Oro Laminado",
    "precio": 40,
-   "etiqueta": "",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/c0791eb7c26d8cc669a4ccc3397488d3.jpg",
    "creado": "2026-11-27T21:17:57.100Z",
@@ -3557,18 +3545,6 @@
    "notas": "",
    "foto": "fotos/beb2becdbb1577d481710b9160a591d4.jpg",
    "creado": "2026-11-27T21:48:36.293Z",
-   "disponible": true
-  },
-  {
-   "codigo": "PUL-00108",
-   "nombre": "Semanario Brillante",
-   "categoria": "PUL",
-   "material": "Acero Inoxidable",
-   "precio": 90,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/e52a1109147cebd633bbc71f0635dce2.jpg",
-   "creado": "2026-11-27T21:49:39.444Z",
    "disponible": true
   },
   {
