@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-09T21:55:03.108Z",
+ "actualizado": "2026-12-09T22:10:04.610Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -923,18 +923,6 @@
    "disponible": true
   },
   {
-   "codigo": "ARE-00031",
-   "nombre": "Aretes Xuping  Elegante Negro",
-   "categoria": "ARE",
-   "material": "Acero Inoxidable",
-   "precio": 25,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/29d8cbc772da1facb51475fced7c262e.jpg",
-   "creado": "2026-10-20T23:12:55.345Z",
-   "disponible": true
-  },
-  {
    "codigo": "ARE-00036",
    "nombre": "Aretes Xuping  Colgante Aqua",
    "categoria": "ARE",
@@ -1336,7 +1324,7 @@
    "categoria": "ARE",
    "material": "Chapa De Oro",
    "precio": 135,
-   "etiqueta": "",
+   "etiqueta": "Últimas piezas",
    "notas": "Cada par te sale en $22.50!",
    "foto": "fotos/cc9ec1aed719cdd8afcbc9aceccf403f.jpg",
    "creado": "2026-11-21T23:50:41.132Z",
