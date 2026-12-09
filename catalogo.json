@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-09T20:20:02.794Z",
+ "actualizado": "2026-12-09T21:15:04.442Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -503,22 +503,10 @@
    "categoria": "ANI",
    "material": "Acero Inoxidable",
    "precio": 30,
-   "etiqueta": "",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/f32137546996b9918c4c061db86d076c.jpg",
    "creado": "2026-12-05T23:54:49.589Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ANI-00114",
-   "nombre": "Anillo Cadena Ajustable",
-   "categoria": "ANI",
-   "material": "Acero Inoxidable",
-   "precio": 30,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/80316d3e4be9165fed89bf50c7a12879.jpg",
-   "creado": "2026-12-05T23:57:00.154Z",
    "disponible": true
   },
   {
@@ -1691,7 +1679,7 @@
    "categoria": "ARE",
    "material": "Acero Inoxidable",
    "precio": 35,
-   "etiqueta": "",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/db4f0aab250590ef4bb7954e4f8ecd72.jpg",
    "creado": "2026-12-02T00:25:55.538Z",
@@ -2824,7 +2812,7 @@
    "categoria": "DIJ",
    "material": "Oro Laminado",
    "precio": 45,
-   "etiqueta": "",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/eb0ab25a619981eadaf6536ede0c54ab.jpg",
    "creado": "2026-11-21T20:07:26.204Z",
