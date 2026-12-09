@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-09T04:15:05.430Z",
+ "actualizado": "2026-12-09T04:30:05.389Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -241,6 +241,18 @@
    "notas": "",
    "foto": "fotos/a2452db38a6b13fabe62406b49d71215.jpg",
    "creado": "2026-11-27T21:06:59.126Z",
+   "disponible": true
+  },
+  {
+   "codigo": "ANI-00070",
+   "nombre": "Media Churumbela Fina Ajustable",
+   "categoria": "ANI",
+   "material": "Oro Laminado",
+   "precio": 30,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/639a53e772b94ac6bb263790d8c04c73.jpg",
+   "creado": "2026-11-27T21:09:22.378Z",
    "disponible": true
   },
   {
@@ -1180,7 +1192,7 @@
    "categoria": "ARE",
    "material": "Acero Inoxidable",
    "precio": 35,
-   "etiqueta": "Últimas piezas",
+   "etiqueta": "",
    "notas": "",
    "foto": "fotos/ee65c06eb23aec79149a654b06ca0e45.jpg",
    "creado": "2026-11-07T21:20:38.433Z",
@@ -3180,6 +3192,18 @@
    "disponible": true
   },
   {
+   "codigo": "PUL-00050",
+   "nombre": "Pulsera VanC Blanca",
+   "categoria": "PUL",
+   "material": "",
+   "precio": 35,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/148243256640db80b114e7f73e5e9b2f.jpg",
+   "creado": "2026-11-17T20:10:35.492Z",
+   "disponible": true
+  },
+  {
    "codigo": "PUL-00051",
    "nombre": "Pulsera VanC Verde",
    "categoria": "PUL",
@@ -3348,6 +3372,18 @@
    "notas": "",
    "foto": "fotos/dae96b2ebaf38c69b409501754cec7bb.jpg",
    "creado": "2026-11-24T18:50:55.767Z",
+   "disponible": true
+  },
+  {
+   "codigo": "PUL-00087",
+   "nombre": "Trio de pulseras con corazon",
+   "categoria": "PUL",
+   "material": "Oro Laminado",
+   "precio": 75,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/43402845ca8da4cdeddae8d1b568e17a.jpg",
+   "creado": "2026-11-24T18:58:25.446Z",
    "disponible": true
   },
   {
