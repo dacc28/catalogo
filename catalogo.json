@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-09T17:40:03.611Z",
+ "actualizado": "2026-12-09T17:55:03.110Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -1088,18 +1088,6 @@
    "notas": "",
    "foto": "fotos/607445a6c6b9e74e4120c0911ea4009b.jpg",
    "creado": "2026-11-07T21:06:19.973Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ARE-00074",
-   "nombre": "Arracadas Con Zirconia",
-   "categoria": "ARE",
-   "material": "Acero Inoxidable",
-   "precio": 35,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/a27f24ebc077f44e7ee24db996fd91b0.jpg",
-   "creado": "2026-11-07T21:07:16.006Z",
    "disponible": true
   },
   {
