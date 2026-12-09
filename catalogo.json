@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-09T01:55:03.382Z",
+ "actualizado": "2026-12-09T02:25:03.588Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -860,6 +860,18 @@
    "notas": "",
    "foto": "fotos/a5debac664f188ea1a64b42f06beb857.jpg",
    "creado": "2026-10-19T01:50:35.213Z",
+   "disponible": true
+  },
+  {
+   "codigo": "ARE-00013",
+   "nombre": "Arracadas Bicolor",
+   "categoria": "ARE",
+   "material": "Acero Inoxidable",
+   "precio": 35,
+   "etiqueta": "En Tendencia",
+   "notas": "",
+   "foto": "fotos/5fd8dbbbc4f34a1ef0209b8ca511ae76.jpg",
+   "creado": "2026-10-19T02:09:50.151Z",
    "disponible": true
   },
   {
@@ -1759,6 +1771,18 @@
    "disponible": true
   },
   {
+   "codigo": "ARE-00177",
+   "nombre": "Aretes H blanco",
+   "categoria": "ARE",
+   "material": "Acero Inoxidable",
+   "precio": 35,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/12c76adaaaba08945426bcdea6a16ecc.jpg",
+   "creado": "2026-12-05T21:37:15.173Z",
+   "disponible": true
+  },
+  {
    "codigo": "ARE-00182",
    "nombre": "Aretes CD",
    "categoria": "ARE",
@@ -2128,6 +2152,18 @@
    "disponible": true
   },
   {
+   "codigo": "COL-00005",
+   "nombre": "Collar Yakli Azul",
+   "categoria": "COL",
+   "material": "Yakli con Acero Inoxidable",
+   "precio": 45,
+   "etiqueta": "En Tendencia",
+   "notas": "",
+   "foto": "fotos/5d9c078db8e30f32ea9249cc76180c63.jpg",
+   "creado": "2026-10-19T01:04:03.209Z",
+   "disponible": true
+  },
+  {
    "codigo": "COL-00021",
    "nombre": "Cadena Cartier",
    "categoria": "CAD",
@@ -2149,6 +2185,30 @@
    "notas": "",
    "foto": "fotos/18177cbdd1e1807fde3e8028d590f257.jpg",
    "creado": "2026-10-20T16:31:38.009Z",
+   "disponible": true
+  },
+  {
+   "codigo": "COL-00044",
+   "nombre": "Collar de Chicle Crema",
+   "categoria": "COL",
+   "material": "Yakli",
+   "precio": 60,
+   "etiqueta": "Más Vendido",
+   "notas": "",
+   "foto": "fotos/d6c6ef9c82544a016fe6528c23088aa6.jpg",
+   "creado": "2026-10-20T16:33:21.277Z",
+   "disponible": true
+  },
+  {
+   "codigo": "COL-00045",
+   "nombre": "Collar de Chicle Amarillo",
+   "categoria": "COL",
+   "material": "Yakli",
+   "precio": 60,
+   "etiqueta": "Más Vendido",
+   "notas": "",
+   "foto": "fotos/67e9cfb8071fcbdab64cd4180946deb6.jpg",
+   "creado": "2026-10-20T16:33:54.094Z",
    "disponible": true
   },
   {
