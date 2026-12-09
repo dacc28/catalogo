@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-09T16:20:04.074Z",
+ "actualizado": "2026-12-09T16:40:04.329Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -1064,6 +1064,18 @@
    "notas": "",
    "foto": "fotos/9a4bf4a6aebc5191c7c57df2a79acfa1.jpg",
    "creado": "2026-11-07T21:05:28.204Z",
+   "disponible": true
+  },
+  {
+   "codigo": "ARE-00073",
+   "nombre": "Arete Espiral",
+   "categoria": "ARE",
+   "material": "Acero Inoxidable",
+   "precio": 35,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/607445a6c6b9e74e4120c0911ea4009b.jpg",
+   "creado": "2026-11-07T21:06:19.973Z",
    "disponible": true
   },
   {
@@ -2879,18 +2891,6 @@
    "disponible": true
   },
   {
-   "codigo": "DIJ-00032",
-   "nombre": "Dije Gota Doble",
-   "categoria": "DIJ",
-   "material": "Oro Laminado",
-   "precio": 45,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/fb8cff48db953a72bd9a39bcdb00d191.jpg",
-   "creado": "2026-12-01T22:24:37.782Z",
-   "disponible": true
-  },
-  {
    "codigo": "DIJ-00034",
    "nombre": "Dije Corazon con Tortuga",
    "categoria": "DIJ",
@@ -3533,18 +3533,6 @@
    "notas": "",
    "foto": "fotos/c977fb5619dade99643a464de01e146f.jpg",
    "creado": "2026-11-27T21:31:04.828Z",
-   "disponible": true
-  },
-  {
-   "codigo": "PUL-00107",
-   "nombre": "Semanario Bolitas",
-   "categoria": "PUL",
-   "material": "Acero Inoxidable",
-   "precio": 90,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/beb2becdbb1577d481710b9160a591d4.jpg",
-   "creado": "2026-11-27T21:48:36.293Z",
    "disponible": true
   },
   {
