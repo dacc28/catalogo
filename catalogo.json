@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-09T03:30:03.328Z",
+ "actualizado": "2026-12-09T03:45:10.436Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -67,7 +67,7 @@
    "categoria": "ANI",
    "material": "Acero Inoxidable",
    "precio": 35,
-   "etiqueta": "Dupe Alert",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/0cea7a46c4415de7defb1685bc8f6a51.jpg",
    "creado": "2026-11-17T23:29:26.247Z",
@@ -213,7 +213,7 @@
    "categoria": "ANI",
    "material": "Oro Laminado",
    "precio": 40,
-   "etiqueta": "",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/532f9370bfc2b7dd3a4c374ad4b629e6.jpg",
    "creado": "2026-11-27T21:02:48.257Z",
@@ -277,18 +277,6 @@
    "notas": "",
    "foto": "fotos/cd08be813b6ccca01251a88f892ec2aa.jpg",
    "creado": "2026-11-27T21:11:36.727Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ANI-00073",
-   "nombre": "Churumbela Completa Dorada Ajustable",
-   "categoria": "ANI",
-   "material": "Oro Laminado",
-   "precio": 35,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/f402e2c9bc25abcd218346c13792b9fd.jpg",
-   "creado": "2026-11-27T21:12:18.637Z",
    "disponible": true
   },
   {
@@ -435,18 +423,6 @@
    "notas": "",
    "foto": "fotos/bbac7907b928d30abd0cdaf00c6cd715.jpg",
    "creado": "2026-12-05T21:22:48.076Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ANI-00099",
-   "nombre": "Anillo Cartie con brillo #7",
-   "categoria": "ANI",
-   "material": "Acero Inoxidable",
-   "precio": 35,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/ca34f9fc45411243cb774d57ecd96888.jpg",
-   "creado": "2026-12-05T21:41:15.188Z",
    "disponible": true
   },
   {
@@ -1175,24 +1151,12 @@
    "disponible": true
   },
   {
-   "codigo": "ARE-00085",
-   "nombre": "Aretes Corazon con Moño",
-   "categoria": "ARE",
-   "material": "acer",
-   "precio": 35,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/aeba3752d5389413558d608b62627df8.jpg",
-   "creado": "2026-11-07T21:17:52.684Z",
-   "disponible": true
-  },
-  {
    "codigo": "ARE-00086",
    "nombre": "Aretes Moño",
    "categoria": "ARE",
    "material": "Acero Inoxidable",
    "precio": 35,
-   "etiqueta": "",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/ee65c06eb23aec79149a654b06ca0e45.jpg",
    "creado": "2026-11-07T21:20:38.433Z",
@@ -1614,18 +1578,6 @@
    "disponible": true
   },
   {
-   "codigo": "ARE-00156",
-   "nombre": "Aretes Fiesta Brillos",
-   "categoria": "ARE",
-   "material": "Oro Laminado",
-   "precio": 35,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/0ba0be660361198ecdd0f659550c4314.jpg",
-   "creado": "2026-12-02T00:15:00.476Z",
-   "disponible": true
-  },
-  {
    "codigo": "ARE-00157",
    "nombre": "Aretes Dobles Osito",
    "categoria": "ARE",
@@ -1731,18 +1683,6 @@
    "notas": "",
    "foto": "fotos/db4f0aab250590ef4bb7954e4f8ecd72.jpg",
    "creado": "2026-12-02T00:25:55.538Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ARE-00169",
-   "nombre": "Aretes de Fiesta Tornasol",
-   "categoria": "ARE",
-   "material": "Acero Inoxidable",
-   "precio": 35,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/fee6a22fdd6343a666af727703dbeec6.jpg",
-   "creado": "2026-12-02T00:27:16.165Z",
    "disponible": true
   },
   {
@@ -1977,7 +1917,7 @@
    "categoria": "CAD",
    "material": "Oro Laminado",
    "precio": 45,
-   "etiqueta": "Últimas piezas",
+   "etiqueta": "",
    "notas": "",
    "foto": "fotos/03490ffb2e9838a9e4bc35d450bda731.jpg",
    "creado": "2026-11-07T20:21:44.468Z",
@@ -2065,6 +2005,18 @@
    "notas": "",
    "foto": "fotos/8ae10d1dc231a454531c8d914a6d1b82.jpg",
    "creado": "2026-11-07T20:37:01.164Z",
+   "disponible": true
+  },
+  {
+   "codigo": "CAD-00020",
+   "nombre": "Cadena Barbada Mini 45cm",
+   "categoria": "CAD",
+   "material": "Oro Laminado",
+   "precio": 40,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/054361c2c5e97d2c21d8b4a675e14573.jpg",
+   "creado": "2026-11-07T20:38:34.240Z",
    "disponible": true
   },
   {
@@ -2342,7 +2294,7 @@
    "categoria": "COL",
    "material": "Acero Inoxidable",
    "precio": 55,
-   "etiqueta": "Últimas piezas",
+   "etiqueta": "Dupe Alert",
    "notas": "",
    "foto": "fotos/43fed7c5a4fae633b16219b479b412ee.jpg",
    "foto2": "fotos/e71c48e42a1961628f5fd9ab4aa5d615.jpg",
@@ -3144,18 +3096,6 @@
    "disponible": true
   },
   {
-   "codigo": "PUL-00045",
-   "nombre": "Pulsera Monaco Lisadu",
-   "categoria": "PUL",
-   "material": "Chapa de oro",
-   "precio": 70,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/127b8655607b796301e7f8b7d409f72f.jpg",
-   "creado": "2026-11-17T18:51:04.356Z",
-   "disponible": true
-  },
-  {
    "codigo": "PUL-00047",
    "nombre": "Pulsera Rigida Oro Florentino",
    "categoria": "PUL",
@@ -3173,7 +3113,7 @@
    "categoria": "PUL",
    "material": "Oro Laminado",
    "precio": 100,
-   "etiqueta": "En Tendencia",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/163887e8877875adbbde9ef557d323cf.jpg",
    "creado": "2026-11-17T20:01:06.620Z",
@@ -3557,18 +3497,6 @@
    "notas": "",
    "foto": "fotos/beb2becdbb1577d481710b9160a591d4.jpg",
    "creado": "2026-11-27T21:48:36.293Z",
-   "disponible": true
-  },
-  {
-   "codigo": "PUL-00108",
-   "nombre": "Semanario Brillante",
-   "categoria": "PUL",
-   "material": "Acero Inoxidable",
-   "precio": 90,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/e52a1109147cebd633bbc71f0635dce2.jpg",
-   "creado": "2026-11-27T21:49:39.444Z",
    "disponible": true
   },
   {
