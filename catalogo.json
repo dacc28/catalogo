@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-10T18:15:03.947Z",
+ "actualizado": "2026-12-10T18:45:03.657Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -2739,18 +2739,6 @@
    "foto": "fotos/d3a296285782f0c9ddff896de5c9b60e.jpg",
    "foto2": "fotos/8dbeb3dabb1d0a8b4a9bafa3d23a2aec.jpg",
    "creado": "2026-11-24T19:16:04.493Z",
-   "disponible": true
-  },
-  {
-   "codigo": "PUL-00094",
-   "nombre": "Pulsera VanC blanca",
-   "categoria": "PUL",
-   "material": "Acero Inoxidable",
-   "precio": 45,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/3cf34fdaf6d82ddd82956bcf6ca30bbd.jpg",
-   "creado": "2026-11-24T19:17:36.542Z",
    "disponible": true
   },
   {
