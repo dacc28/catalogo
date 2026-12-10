@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-10T02:55:03.942Z",
+ "actualizado": "2026-12-10T03:10:04.133Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -2319,18 +2319,6 @@
    "notas": "",
    "foto": "fotos/1ac8c28b25d0160fcc8c5222c22795eb.jpg",
    "creado": "2026-12-08T20:29:29.452Z",
-   "disponible": true
-  },
-  {
-   "codigo": "COL-00121",
-   "nombre": "Collar Chakiras con Perla",
-   "categoria": "COL",
-   "material": "",
-   "precio": 40,
-   "etiqueta": "Favoritos del Live",
-   "notas": "",
-   "foto": "fotos/7d4bd89d1068fdecf52b78c55f58b15f.jpg",
-   "creado": "2026-12-08T20:40:16.690Z",
    "disponible": true
   },
   {
