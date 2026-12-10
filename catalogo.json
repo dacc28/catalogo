@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-10T23:10:05.487Z",
+ "actualizado": "2026-12-10T23:25:04.286Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -2104,7 +2104,7 @@
    "categoria": "COL",
    "material": "Acero Inoxidable",
    "precio": 35,
-   "etiqueta": "",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/5c5ce7464c3263596ced9f46b5ec2fae.jpg",
    "creado": "2026-12-08T20:59:38.317Z",
@@ -2787,6 +2787,18 @@
    "notas": "",
    "foto": "fotos/c977fb5619dade99643a464de01e146f.jpg",
    "creado": "2026-11-27T21:31:04.828Z",
+   "disponible": true
+  },
+  {
+   "codigo": "PUL-00108",
+   "nombre": "Semanario Brillante",
+   "categoria": "PUL",
+   "material": "Acero Inoxidable",
+   "precio": 90,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/e52a1109147cebd633bbc71f0635dce2.jpg",
+   "creado": "2026-11-27T21:49:39.444Z",
    "disponible": true
   },
   {
