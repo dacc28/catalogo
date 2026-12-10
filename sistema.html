@@ -15686,4 +15686,99 @@ body.vx-on>.mvux-menu:not(#_n0):not(#_n1):not(#_n2):not(#_n3):not(#_n4):not(#_n5
   window.mvFijo={ vistas, n:()=>vistas.size, retoca, alPintar:f=>{ if(typeof f==="function") retoques.push(f); } };
 })();
 </script>
+<script id="mv-club-js">
+/* 10-dic-2026 · Botón «Contraseña Business Club» en la ficha de la clienta (sistema en línea).
+   Muestra usuario y contraseña del Club, genera una contraseña temporal (solo administradores, función marvea_club_restablecer)
+   y deja listo el mensaje para mandárselo por WhatsApp. */
+(function () {
+  if (window.__clubAcceso && window.__clubAcceso.mvWeb) return;
+  const sb = () => (window.MarveaNube && window.MarveaNube.sb) || null;
+  const esc = s => String(s == null ? "" : s).replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+  const aviso = (m, mal) => { try { if (typeof window.toast === "function") window.toast(m, mal); } catch (e) {} };
+  const esAdmin = () => { try { if (document.body.classList.contains("rol-vendedor")) return false; const r = window.MarveaNube && typeof window.MarveaNube.rol === "function" ? String(window.MarveaNube.rol() || "") : ""; return r.toLowerCase() !== "vendedor"; } catch (e) { return true; } };
+  const fecha = s => { try { return new Date(s).toLocaleString("es-MX", { day: "numeric", month: "short", hour: "numeric", minute: "2-digit" }); } catch (e) { return ""; } };
+  const ficha = id => { try { return (typeof state !== "undefined" && state.clientas && state.clientas.get(id)) || null; } catch (e) { return null; } };
+  const digitos = v => { const d = String(v || "").replace(/\D/g, ""); return d.length >= 10 ? d.slice(-10) : ""; };
+  async function copiar(t, ok) { try { await navigator.clipboard.writeText(t); aviso(ok); } catch (e) { window.prompt("Copia el texto:", t); } }
+  function boton(txt, fn, tipo) {
+    const b = document.createElement("button"); b.type = "button"; b.textContent = txt;
+    b.style.cssText = "border:0;border-radius:999px;padding:10px 16px;font:600 14px Urbanist,system-ui,sans-serif;cursor:pointer;" +
+      (tipo === "primary" ? "background:#5A2748;color:#fff" : tipo === "coral" ? "background:#F2653F;color:#fff" : "background:#F1E9E1;color:#2B1A26");
+    b.onclick = fn; return b;
+  }
+  function fila(k, v, mono) {
+    const d = document.createElement("div");
+    d.style.cssText = "display:flex;justify-content:space-between;align-items:center;gap:12px;padding:12px 14px;border:1px solid #E8DDD0;border-radius:12px;background:#fff";
+    d.innerHTML = '<span style="color:#6B5664;font-size:13px">' + esc(k) + '</span><b style="font-size:' + (mono ? "18px;font-family:ui-monospace,Menlo,monospace;letter-spacing:.02em" : "14px") + ';color:#5A2748;text-align:right">' + esc(v) + "</b>";
+    return d;
+  }
+  function mensaje(nombre, usuario, pass, nueva) {
+    const n = String(nombre || "").trim().split(/\s+/)[0] || "";
+    return (nueva ? "¡Hola " + n + "! Te restablecimos tu acceso al Marvea Business Club 💛" : "¡Hola " + n + "! Aquí está tu acceso al Marvea Business Club 💛") +
+      "\n\nEntra en https://www.marveamayoreo.com/club.html\nUsuario: " + usuario + "\nContraseña" + (nueva ? " temporal" : "") + ": " + pass +
+      "\n\nAl entrar, ve a Mi perfil y pon tu propia contraseña.";
+  }
+  const abrir = async (id, nombre) => {
+    const S = sb(); if (!S) { aviso("Sin conexión con la nube", true); return; }
+    const fondo = document.createElement("div");
+    fondo.style.cssText = "position:fixed;inset:0;z-index:100001;background:rgba(43,26,38,.32);display:flex;align-items:center;justify-content:center;padding:16px";
+    const caja = document.createElement("div");
+    caja.style.cssText = "width:min(460px,100%);max-height:90vh;overflow:auto;background:#FBF7F3;border-radius:20px;padding:20px;box-shadow:0 20px 60px rgba(43,26,38,.25);font:14px Urbanist,system-ui,sans-serif;color:#2B1A26;display:flex;flex-direction:column;gap:12px";
+    const tit = document.createElement("h3"); tit.style.cssText = "margin:0;font:700 19px Fraunces,Georgia,serif;color:#5A2748"; tit.textContent = "Business Club · " + (nombre || "");
+    const cuerpo = document.createElement("div"); cuerpo.style.cssText = "display:flex;flex-direction:column;gap:10px";
+    caja.append(tit, cuerpo); fondo.append(caja); document.body.append(fondo);
+    const cerrar = () => { fondo.remove(); document.removeEventListener("keydown", tecla, true); };
+    const tecla = e => { if (e.key === "Escape") { e.stopPropagation(); cerrar(); } };
+    document.addEventListener("keydown", tecla, true);
+    fondo.addEventListener("mousedown", e => { if (e.target === fondo) cerrar(); });
+    const k = ficha(id); const waFicha = digitos(k && k.whatsapp);
+    let recien = null; // contraseña generada en esta ventana
+    const pintar = async () => {
+      cuerpo.innerHTML = '<div style="color:#6B5664">Cargando…</div>';
+      let a = null; try { const r = await S.from("marvea_club_accesos").select("usuario,pass,propia,enviado,actualizado").eq("clienta_id", id).maybeSingle(); a = r.data || null; } catch (e) {}
+      cuerpo.replaceChildren();
+      const acc = document.createElement("div"); acc.style.cssText = "display:flex;gap:8px;flex-wrap:wrap;justify-content:flex-end;margin-top:4px";
+      const usuario = (recien && recien.usuario) || (a && a.usuario) || waFicha;
+      const pass = (recien && recien.pass) || (a && !a.propia && a.pass) || "";
+      if (!a && !recien) {
+        cuerpo.innerHTML = '<div style="color:#6B5664;line-height:1.45">Todavía no tiene acceso al Business Club. Se crea solo cuando compra o se registra en la página (la nube lo revisa cada 2 minutos).</div>';
+      } else {
+        cuerpo.append(fila("Usuario (su WhatsApp)", usuario || "—", true));
+        cuerpo.append(fila("Contraseña", pass ? pass : (a && a.propia ? "La eligió ella (no se puede ver)" : "—"), !!pass));
+        const st = document.createElement("div"); st.style.cssText = "font-size:12.5px;line-height:1.4";
+        st.innerHTML = recien ? '<span style="color:#B5401E;font-weight:700">Contraseña nueva lista · mándasela</span>'
+          : a && a.propia ? '<span style="color:#6B5664">Si la olvidó, toca «Nueva contraseña» para darle una temporal.</span>'
+          : a && a.enviado ? '<span style="color:#1F6B3A">Acceso enviado ' + esc(fecha(a.enviado)) + "</span>" : '<span style="color:#B5401E;font-weight:700">Acceso por enviar</span>';
+        cuerpo.append(st);
+        if (pass) {
+          const msg = mensaje(nombre, usuario, pass, !!recien || (a && !a.enviado));
+          const wa = digitos(usuario) || waFicha;
+          acc.append(boton("Copiar contraseña", () => copiar(pass, "Contraseña copiada")), boton("Copiar mensaje", () => copiar(msg, "Mensaje copiado")));
+          if (wa) acc.append(boton("Enviar por WhatsApp", async () => {
+            window.open("https://wa.me/52" + wa + "?text=" + encodeURIComponent(msg), "_blank", "noopener");
+            try { await S.from("marvea_club_accesos").update({ enviado: new Date().toISOString() }).eq("clienta_id", id); } catch (e) {}
+            recien = null; pintar();
+          }, "primary"));
+        }
+      }
+      if (a || recien) acc.append(boton("Nueva contraseña", async (e) => {
+        if (!esAdmin()) { aviso("Solo un administrador puede cambiar contraseñas", true); return; }
+        if (!confirm("¿Generar una contraseña nueva para " + (nombre || "esta clienta") + "?\nLa que tiene ahora deja de funcionar.")) return;
+        const b = e.currentTarget; b.disabled = true; b.textContent = "Generando…";
+        const { data, error } = await S.rpc("marvea_club_restablecer", { p_clienta_id: id });
+        if (error) {
+          b.disabled = false; b.textContent = "Nueva contraseña";
+          aviso(error.code === "PGRST202" || /schema cache|does not exist/i.test(error.message || "") ? "Falta instalar club_restablecer.sql en Supabase" : "No se pudo: " + (error.message || error), true);
+          return;
+        }
+        recien = data || null; aviso("Contraseña nueva lista"); pintar();
+      }, "coral"));
+      acc.append(boton("Cerrar", cerrar)); cuerpo.append(acc);
+    };
+    pintar();
+  };
+  abrir.mvWeb = true;
+  window.__clubAcceso = abrir;
+})();
+</script>
 </body></html>
