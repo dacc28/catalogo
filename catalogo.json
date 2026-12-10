@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-10T22:55:04.185Z",
+ "actualizado": "2026-12-10T23:10:05.487Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -559,19 +559,6 @@
    "disponible": true
   },
   {
-   "codigo": "ANI-00130",
-   "nombre": "Anillo Serpiente Bvlgar Ajustable",
-   "categoria": "ANI",
-   "material": "Oro Laminado",
-   "precio": 40,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/94909bffc36f20ac26aea88c65a5adf9.jpg",
-   "foto2": "fotos/f0b29b194d5221ee6d6e8609526fc332.jpg",
-   "creado": "2026-12-08T23:08:18.842Z",
-   "disponible": true
-  },
-  {
    "codigo": "ANI-00131",
    "nombre": "Anillo Lineas Plata Ajustable",
    "categoria": "ANI",
@@ -655,7 +642,7 @@
    "categoria": "ANI",
    "material": "Oro Laminado",
    "precio": 40,
-   "etiqueta": "",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/f6325a498f0c9f29a7cf8c7973cf5957.jpg",
    "creado": "2026-12-08T23:38:33.128Z",
@@ -2533,18 +2520,6 @@
    "disponible": true
   },
   {
-   "codigo": "PUL-00047",
-   "nombre": "Pulsera Rigida Oro Florentino",
-   "categoria": "PUL",
-   "material": "Oro Laminado",
-   "precio": 75,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/25957caa0773ea114908fde3253ff26d.jpg",
-   "creado": "2026-11-17T19:58:22.171Z",
-   "disponible": true
-  },
-  {
    "codigo": "PUL-00048",
    "nombre": "Pulsera Planchada 3 oros",
    "categoria": "PUL",
@@ -2598,7 +2573,7 @@
    "categoria": "PUL",
    "material": "oro laminado",
    "precio": 60,
-   "etiqueta": "",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/e919260706470dc42a69ba837d4496db.jpg",
    "creado": "2026-11-17T20:19:27.054Z",
@@ -2610,7 +2585,7 @@
    "categoria": "PUL",
    "material": "Oro Laminado",
    "precio": 60,
-   "etiqueta": "",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/4b78f88b80e55a64f07447f4be519abb.jpg",
    "creado": "2026-11-17T20:20:22.564Z",
@@ -2660,7 +2635,7 @@
    "categoria": "PUL",
    "material": "Acero Inoxidable",
    "precio": 50,
-   "etiqueta": "",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/eae0cdc782f79ad67d6372bb77446402.jpg",
    "creado": "2026-11-21T23:16:21.133Z",
@@ -2685,7 +2660,7 @@
    "categoria": "PUL",
    "material": "Acero Inoxidable",
    "precio": 30,
-   "etiqueta": "",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/9b2939695dbc33a58fc838a136297cf2.jpg",
    "creado": "2026-11-21T23:18:36.853Z",
@@ -2820,7 +2795,7 @@
    "categoria": "PUL",
    "material": "Acero Inoxidable",
    "precio": 90,
-   "etiqueta": "",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/0c40dde8cc790a0ef1f643b9bd9efb4e.jpg",
    "creado": "2026-11-27T21:50:28.184Z",
