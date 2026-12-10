@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-10T19:40:04.064Z",
+ "actualizado": "2026-12-10T20:05:03.119Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -265,6 +265,18 @@
    "notas": "",
    "foto": "fotos/cd08be813b6ccca01251a88f892ec2aa.jpg",
    "creado": "2026-11-27T21:11:36.727Z",
+   "disponible": true
+  },
+  {
+   "codigo": "ANI-00073",
+   "nombre": "Churumbela Completa Dorada Ajustable",
+   "categoria": "ANI",
+   "material": "Oro Laminado",
+   "precio": 35,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/f402e2c9bc25abcd218346c13792b9fd.jpg",
+   "creado": "2026-11-27T21:12:18.637Z",
    "disponible": true
   },
   {
@@ -2074,6 +2086,18 @@
    "notas": "",
    "foto": "fotos/20ebfac707cc40bbc3c293888297cbb3.jpg",
    "creado": "2026-12-08T20:14:58.517Z",
+   "disponible": true
+  },
+  {
+   "codigo": "COL-00115",
+   "nombre": "Corbatin Bolitas",
+   "categoria": "COL",
+   "material": "Acero Inoxidable",
+   "precio": 40,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/997dabc3f169cf47ed35faaecb2c78a8.jpg",
+   "creado": "2026-12-08T20:18:00.183Z",
    "disponible": true
   },
   {
