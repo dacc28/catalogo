@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-10T01:40:04.216Z",
+ "actualizado": "2026-12-10T01:55:03.747Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -3493,30 +3493,6 @@
    "notas": "",
    "foto": "fotos/d4e664394811e278265ea3db3cdf4905.jpg",
    "creado": "2026-12-08T20:11:43.050Z",
-   "disponible": true
-  },
-  {
-   "codigo": "PUL-00131",
-   "nombre": "Pulsera Tenis Plata",
-   "categoria": "PUL",
-   "material": "Acero Inoxidable",
-   "precio": 35,
-   "etiqueta": "",
-   "notas": "",
-   "foto": "fotos/623b3503116b53f07138b99faeb1dfb7.jpg",
-   "creado": "2026-12-08T20:31:15.206Z",
-   "disponible": true
-  },
-  {
-   "codigo": "PUL-00132",
-   "nombre": "Pulsera Panda",
-   "categoria": "PUL",
-   "material": "Acero Inoxidable",
-   "precio": 45,
-   "etiqueta": "",
-   "notas": "",
-   "foto": "fotos/cb8d5c5166682c48ac936dbff7b0c788.jpg",
-   "creado": "2026-12-08T20:55:16.123Z",
    "disponible": true
   },
   {
