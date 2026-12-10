@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-10T02:40:04.271Z",
+ "actualizado": "2026-12-10T02:55:03.942Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -1104,7 +1104,7 @@
    "categoria": "ARE",
    "material": "Acero Inoxidable",
    "precio": 35,
-   "etiqueta": "En Tendencia",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/dc5b9637b2a393f35f6f44c166c4faea.jpg",
    "creado": "2026-11-07T21:22:26.865Z",
@@ -2310,18 +2310,6 @@
    "disponible": true
   },
   {
-   "codigo": "COL-00117",
-   "nombre": "Collar Corazon Plata",
-   "categoria": "COL",
-   "material": "Acero Inoxidable",
-   "precio": 30,
-   "etiqueta": "",
-   "notas": "",
-   "foto": "fotos/059323db7cafa6fed87ed474aae0665b.jpg",
-   "creado": "2026-12-08T20:28:10.204Z",
-   "disponible": true
-  },
-  {
    "codigo": "COL-00118",
    "nombre": "Collar Cruz Plata",
    "categoria": "COL",
@@ -2331,18 +2319,6 @@
    "notas": "",
    "foto": "fotos/1ac8c28b25d0160fcc8c5222c22795eb.jpg",
    "creado": "2026-12-08T20:29:29.452Z",
-   "disponible": true
-  },
-  {
-   "codigo": "COL-00120",
-   "nombre": "Collar Corazon Bicolor",
-   "categoria": "COL",
-   "material": "Acero Inoxidable",
-   "precio": 45,
-   "etiqueta": "",
-   "notas": "",
-   "foto": "fotos/e814ea97231a7e13f8e74de96920bb90.jpg",
-   "creado": "2026-12-08T20:38:25.632Z",
    "disponible": true
   },
   {
