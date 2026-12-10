@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-10T01:55:03.747Z",
+ "actualizado": "2026-12-10T02:10:04.318Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -2383,18 +2383,6 @@
    "disponible": true
   },
   {
-   "codigo": "COL-00122",
-   "nombre": "Collar Diamante",
-   "categoria": "COL",
-   "material": "Acero Inoxidable",
-   "precio": 45,
-   "etiqueta": "",
-   "notas": "",
-   "foto": "fotos/01cb65a1a7298ebf1c8802d7782d7bb2.jpg",
-   "creado": "2026-12-08T20:43:12.479Z",
-   "disponible": true
-  },
-  {
    "codigo": "COL-00123",
    "nombre": "Corbatin Tory",
    "categoria": "COL",
@@ -2488,18 +2476,6 @@
    "notas": "",
    "foto": "fotos/0b49b1ae8e3e0ffe37b850c7c549f3ec.jpg",
    "creado": "2026-12-08T21:41:22.156Z",
-   "disponible": true
-  },
-  {
-   "codigo": "COL-00132",
-   "nombre": "Collar Estrella Plateada",
-   "categoria": "COL",
-   "material": "Acero Inoxidable",
-   "precio": 35,
-   "etiqueta": "",
-   "notas": "",
-   "foto": "fotos/87d68905a90c3fb2105af0662f277137.jpg",
-   "creado": "2026-12-08T21:43:05.487Z",
    "disponible": true
   },
   {
