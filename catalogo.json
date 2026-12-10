@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-10T05:25:03.674Z",
+ "actualizado": "2026-12-10T05:40:03.129Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -1675,18 +1675,6 @@
    "disponible": true
   },
   {
-   "codigo": "CAD-00016",
-   "nombre": "Cadena Barbada 45cm",
-   "categoria": "CAD",
-   "material": "Oro Laminado",
-   "precio": 45,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/d7717972eca12dfd873984ba82b99014.jpg",
-   "creado": "2026-11-07T20:28:26.089Z",
-   "disponible": true
-  },
-  {
    "codigo": "CAD-00017",
    "nombre": "Cadena espejo punto y coma 60cm",
    "categoria": "CAD",
@@ -2527,7 +2515,7 @@
    "categoria": "JUE",
    "material": "Acero Inoxidable",
    "precio": 35,
-   "etiqueta": "Dupe Alert",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/a6786ccd4f2b82597d71774a4345a4e2.jpg",
    "creado": "2026-11-17T19:54:05.562Z",
