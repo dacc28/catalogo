@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-10T20:55:03.191Z",
+ "actualizado": "2026-12-10T21:15:07.937Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -2812,18 +2812,6 @@
    "notas": "",
    "foto": "fotos/0c40dde8cc790a0ef1f643b9bd9efb4e.jpg",
    "creado": "2026-11-27T21:50:28.184Z",
-   "disponible": true
-  },
-  {
-   "codigo": "PUL-00110",
-   "nombre": "Semanario Cartie",
-   "categoria": "PUL",
-   "material": "Acero Inoxidable",
-   "precio": 90,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/cae510c86dadbe2645bf5cfe09cb7450.jpg",
-   "creado": "2026-11-27T21:52:36.708Z",
    "disponible": true
   },
   {
