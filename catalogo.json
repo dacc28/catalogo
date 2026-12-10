@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-10T03:25:02.945Z",
+ "actualizado": "2026-12-10T03:40:04.293Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -626,7 +626,7 @@
    "categoria": "ANI",
    "material": "Baño de Rodio",
    "precio": 35,
-   "etiqueta": "",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/45a2a04043bf9bbdc3f81ef9d52b2897.jpg",
    "foto2": "fotos/2cd5bcda0f05bca5ad1d908986aa1e93.jpg",
@@ -652,7 +652,7 @@
    "categoria": "ANI",
    "material": "Baño de Rodio",
    "precio": 35,
-   "etiqueta": "",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/6eb975a4431398d0dd053a49df5dc122.jpg",
    "foto2": "fotos/06975a99e69c16321cdf03607842a2b9.jpg",
@@ -678,7 +678,7 @@
    "categoria": "ANI",
    "material": "Oro Laminado",
    "precio": 35,
-   "etiqueta": "",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/7f90000fa2b3f48595f255812afd1750.jpg",
    "foto2": "fotos/a8a7ea01e8d55b9c2602ad6888826ebc.jpg",
@@ -742,7 +742,7 @@
    "categoria": "ANI",
    "material": "Oro Laminado",
    "precio": 35,
-   "etiqueta": "",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/545cc5ce711f22c049fe8278381d27de.jpg",
    "creado": "2026-12-08T23:39:52.197Z",
