@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-10T01:25:03.828Z",
+ "actualizado": "2026-12-10T01:40:04.216Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -579,19 +579,6 @@
    "notas": "",
    "foto": "fotos/f39bfc2e3f2d2d4e91620b732f77d2e6.jpg",
    "creado": "2026-12-06T00:26:27.282Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ANI-00125",
-   "nombre": "Anillo Marquesa Plata Ajustable",
-   "categoria": "ANI",
-   "material": "Baño de Rodio",
-   "precio": 40,
-   "etiqueta": "",
-   "notas": "",
-   "foto": "fotos/80a240d269f38261a4bf86159fc7379e.jpg",
-   "foto2": "fotos/63510d0e3f9f57c63832102d375ae58d.jpg",
-   "creado": "2026-12-08T22:47:14.718Z",
    "disponible": true
   },
   {
