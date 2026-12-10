@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-10T20:20:04.488Z",
+ "actualizado": "2026-12-10T20:35:03.925Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -2076,18 +2076,6 @@
    "disponible": true
   },
   {
-   "codigo": "COL-00115",
-   "nombre": "Corbatin Bolitas",
-   "categoria": "COL",
-   "material": "Acero Inoxidable",
-   "precio": 40,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/997dabc3f169cf47ed35faaecb2c78a8.jpg",
-   "creado": "2026-12-08T20:18:00.183Z",
-   "disponible": true
-  },
-  {
    "codigo": "COL-00116",
    "nombre": "Collar Corazon",
    "categoria": "COL",
@@ -2836,18 +2824,6 @@
    "notas": "",
    "foto": "fotos/c977fb5619dade99643a464de01e146f.jpg",
    "creado": "2026-11-27T21:31:04.828Z",
-   "disponible": true
-  },
-  {
-   "codigo": "PUL-00107",
-   "nombre": "Semanario Bolitas",
-   "categoria": "PUL",
-   "material": "Acero Inoxidable",
-   "precio": 90,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/beb2becdbb1577d481710b9160a591d4.jpg",
-   "creado": "2026-11-27T21:48:36.293Z",
    "disponible": true
   },
   {
