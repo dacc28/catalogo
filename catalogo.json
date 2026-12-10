@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-10T20:35:03.925Z",
+ "actualizado": "2026-12-10T20:55:03.191Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -1698,18 +1698,6 @@
    "disponible": true
   },
   {
-   "codigo": "CAD-00020",
-   "nombre": "Cadena Barbada Mini 45cm",
-   "categoria": "CAD",
-   "material": "Oro Laminado",
-   "precio": 40,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/054361c2c5e97d2c21d8b4a675e14573.jpg",
-   "creado": "2026-11-07T20:38:34.240Z",
-   "disponible": true
-  },
-  {
    "codigo": "CAD-00021",
    "nombre": "Cadena Torzal Brillosa 45cm",
    "categoria": "CAD",
@@ -2205,18 +2193,6 @@
    "notas": "",
    "foto": "fotos/72e1d37213ea81fbf7e417ea53e654c7.jpg",
    "creado": "2026-11-17T19:16:49.068Z",
-   "disponible": true
-  },
-  {
-   "codigo": "DIJ-00010",
-   "nombre": "relicario cruz",
-   "categoria": "DIJ",
-   "material": "Chapa de oro",
-   "precio": 35,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/b32e4aec2e61714505e2c01a8775cec2.jpg",
-   "creado": "2026-11-17T19:17:39.879Z",
    "disponible": true
   },
   {
