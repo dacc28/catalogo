@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-10T04:10:03.614Z",
+ "actualizado": "2026-12-10T04:25:03.481Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -692,7 +692,7 @@
    "categoria": "ARE",
    "material": "Acero Inoxidable",
    "precio": 55,
-   "etiqueta": "Últimas piezas",
+   "etiqueta": "En Tendencia",
    "notas": "",
    "foto": "fotos/a5debac664f188ea1a64b42f06beb857.jpg",
    "creado": "2026-10-19T01:50:35.213Z",
@@ -932,7 +932,7 @@
    "categoria": "ARE",
    "material": "Acero Inoxidable",
    "precio": 35,
-   "etiqueta": "Últimas piezas",
+   "etiqueta": "",
    "notas": "",
    "foto": "fotos/c18dff5fbd2048f35e297f54337cb8c7.jpg",
    "creado": "2026-11-07T21:11:38.121Z",
@@ -944,7 +944,7 @@
    "categoria": "ARE",
    "material": "cero",
    "precio": 35,
-   "etiqueta": "Últimas piezas",
+   "etiqueta": "",
    "notas": "",
    "foto": "fotos/10471cdc49b5e2380b46b3706fe7be98.jpg",
    "creado": "2026-11-07T21:13:21.343Z",
@@ -1148,7 +1148,7 @@
    "categoria": "ARE",
    "material": "Chapa De Oro",
    "precio": 135,
-   "etiqueta": "Últimas piezas",
+   "etiqueta": "",
    "notas": "Cada par te sale en $22.50!",
    "foto": "fotos/cc9ec1aed719cdd8afcbc9aceccf403f.jpg",
    "creado": "2026-11-21T23:50:41.132Z",
@@ -1663,6 +1663,18 @@
    "disponible": true
   },
   {
+   "codigo": "CAD-00014",
+   "nombre": "Cadena Bibiana Larga 60cm",
+   "categoria": "CAD",
+   "material": "Oro Laminado",
+   "precio": 45,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/8372c67ecd569a63ce367a8462df1bce.jpg",
+   "creado": "2026-11-07T20:26:02.349Z",
+   "disponible": true
+  },
+  {
    "codigo": "CAD-00015",
    "nombre": "Cadena Diseño 45cm",
    "categoria": "CAD",
@@ -1672,6 +1684,18 @@
    "notas": "",
    "foto": "fotos/cbb13247c0a53f341d38b6b0d4cec126.jpg",
    "creado": "2026-11-07T20:27:31.336Z",
+   "disponible": true
+  },
+  {
+   "codigo": "CAD-00016",
+   "nombre": "Cadena Barbada 45cm",
+   "categoria": "CAD",
+   "material": "Oro Laminado",
+   "precio": 45,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/d7717972eca12dfd873984ba82b99014.jpg",
+   "creado": "2026-11-07T20:28:26.089Z",
    "disponible": true
   },
   {
@@ -1843,6 +1867,18 @@
    "disponible": true
   },
   {
+   "codigo": "COL-00049",
+   "nombre": "Collar de Chicle Bicolor blanco con azul",
+   "categoria": "COL",
+   "material": "Yakli",
+   "precio": 45,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/1b64aa612442fcca56d89b8b027ecbe2.jpg",
+   "creado": "2026-10-20T18:55:11.991Z",
+   "disponible": true
+  },
+  {
    "codigo": "COL-00050",
    "nombre": "Collar de Chicle Bicolor Rosa y Rojo",
    "categoria": "COL",
@@ -1998,7 +2034,7 @@
    "categoria": "COL",
    "material": "Acero Inoxidable",
    "precio": 55,
-   "etiqueta": "Últimas piezas",
+   "etiqueta": "",
    "notas": "",
    "foto": "fotos/b2b1f943d9a6ab398c30f3101db59ba4.jpg",
    "creado": "2026-11-25T19:16:02.849Z",
@@ -2070,7 +2106,7 @@
    "categoria": "COL",
    "material": "Acero Inoxidable",
    "precio": 40,
-   "etiqueta": "Últimas piezas",
+   "etiqueta": "",
    "notas": "",
    "foto": "fotos/997dabc3f169cf47ed35faaecb2c78a8.jpg",
    "creado": "2026-12-08T20:18:00.183Z",
@@ -2094,7 +2130,7 @@
    "categoria": "COL",
    "material": "Acero Inoxidable",
    "precio": 30,
-   "etiqueta": "Últimas piezas",
+   "etiqueta": "",
    "notas": "",
    "foto": "fotos/1ac8c28b25d0160fcc8c5222c22795eb.jpg",
    "creado": "2026-12-08T20:29:29.452Z",
@@ -2498,18 +2534,6 @@
    "disponible": true
   },
   {
-   "codigo": "JUE-00005",
-   "nombre": "Juego Xuping Flor Blanca",
-   "categoria": "JUE",
-   "material": "Acero Inoxidable",
-   "precio": 40,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/2816ce06ccfb90d85eaa143061ce501c.jpg",
-   "creado": "2026-10-20T23:45:49.520Z",
-   "disponible": true
-  },
-  {
    "codigo": "JUE-00013",
    "nombre": "Juego VanC rojo",
    "categoria": "JUE",
@@ -2685,7 +2709,7 @@
    "categoria": "PUL",
    "material": "Acero Inoxidable",
    "precio": 50,
-   "etiqueta": "Últimas piezas",
+   "etiqueta": "",
    "notas": "",
    "foto": "fotos/eae0cdc782f79ad67d6372bb77446402.jpg",
    "creado": "2026-11-21T23:16:21.133Z",
@@ -2710,10 +2734,23 @@
    "categoria": "PUL",
    "material": "Acero Inoxidable",
    "precio": 30,
-   "etiqueta": "Últimas piezas",
+   "etiqueta": "",
    "notas": "",
    "foto": "fotos/9b2939695dbc33a58fc838a136297cf2.jpg",
    "creado": "2026-11-21T23:18:36.853Z",
+   "disponible": true
+  },
+  {
+   "codigo": "PUL-00092",
+   "nombre": "Pulsera VanC Rosa",
+   "categoria": "PUL",
+   "material": "Acero Inoxidable",
+   "precio": 45,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/d3a296285782f0c9ddff896de5c9b60e.jpg",
+   "foto2": "fotos/8dbeb3dabb1d0a8b4a9bafa3d23a2aec.jpg",
+   "creado": "2026-11-24T19:16:04.493Z",
    "disponible": true
   },
   {
@@ -2839,6 +2876,30 @@
    "disponible": true
   },
   {
+   "codigo": "PUL-00107",
+   "nombre": "Semanario Bolitas",
+   "categoria": "PUL",
+   "material": "Acero Inoxidable",
+   "precio": 90,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/beb2becdbb1577d481710b9160a591d4.jpg",
+   "creado": "2026-11-27T21:48:36.293Z",
+   "disponible": true
+  },
+  {
+   "codigo": "PUL-00108",
+   "nombre": "Semanario Brillante",
+   "categoria": "PUL",
+   "material": "Acero Inoxidable",
+   "precio": 90,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/e52a1109147cebd633bbc71f0635dce2.jpg",
+   "creado": "2026-11-27T21:49:39.444Z",
+   "disponible": true
+  },
+  {
    "codigo": "PUL-00109",
    "nombre": "Semanario Lisa",
    "categoria": "PUL",
@@ -2860,18 +2921,6 @@
    "notas": "",
    "foto": "fotos/cae510c86dadbe2645bf5cfe09cb7450.jpg",
    "creado": "2026-11-27T21:52:36.708Z",
-   "disponible": true
-  },
-  {
-   "codigo": "PUL-00111",
-   "nombre": "Brazalete Trebol VanC",
-   "categoria": "PUL",
-   "material": "Oro Laminado",
-   "precio": 50,
-   "etiqueta": "Dupe Alert",
-   "notas": "",
-   "foto": "fotos/a2817d0e29224af5cb5730272a3de42c.jpg",
-   "creado": "2026-12-02T00:50:29.824Z",
    "disponible": true
   },
   {
@@ -2911,18 +2960,6 @@
    "disponible": true
   },
   {
-   "codigo": "PUL-00115",
-   "nombre": "Pulsera Ajustable VanC Cristal",
-   "categoria": "PUL",
-   "material": "Oro Laminado",
-   "precio": 50,
-   "etiqueta": "Dupe Alert",
-   "notas": "",
-   "foto": "fotos/4d7fdb2a0a3fe2ca59390cc62def7f50.jpg",
-   "creado": "2026-12-02T00:57:21.653Z",
-   "disponible": true
-  },
-  {
    "codigo": "PUL-00116",
    "nombre": "Pulsera Cristal Corazon Ajustable",
    "categoria": "PUL",
@@ -2932,6 +2969,18 @@
    "notas": "",
    "foto": "fotos/2b1972dd118d7ffe8cf105b38ea829c8.jpg",
    "creado": "2026-12-02T00:58:57.481Z",
+   "disponible": true
+  },
+  {
+   "codigo": "PUL-00117",
+   "nombre": "Brazalete H blanco/rojo/negro",
+   "categoria": "PUL",
+   "material": "Acero Inoxidable",
+   "precio": 60,
+   "etiqueta": "Últimas piezas",
+   "notas": "ESPECIFICAR COLOR",
+   "foto": "fotos/7beb025e2703d9aa0027225534d38ad3.jpg",
+   "creado": "2026-12-02T01:03:34.539Z",
    "disponible": true
   },
   {
