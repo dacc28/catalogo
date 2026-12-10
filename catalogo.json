@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-10T20:05:03.119Z",
+ "actualizado": "2026-12-10T20:20:04.488Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -131,19 +131,6 @@
    "notas": "",
    "foto": "fotos/04ec6feb2cf2bfbfcf1f7abb5779cf92.jpg",
    "creado": "2026-11-18T20:57:07.772Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ANI-00047",
-   "nombre": "Anillo Pera Acostado Dorado Ajustable",
-   "categoria": "ANI",
-   "material": "Oro Laminado",
-   "precio": 40,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/2fabd4769560ba479cedfc80d75dcbf1.jpg",
-   "foto2": "fotos/18fd708736d033aa31c6c37708ffecce.jpg",
-   "creado": "2026-11-21T22:01:39.239Z",
    "disponible": true
   },
   {
