@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-10T02:25:03.857Z",
+ "actualizado": "2026-12-10T02:40:04.271Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -592,19 +592,6 @@
    "foto": "fotos/3ce1dac536a7826fc090caf73c4741be.jpg",
    "foto2": "fotos/1f262167a2275e28fbf1cc324c051703.jpg",
    "creado": "2026-12-08T22:51:02.578Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ANI-00127",
-   "nombre": "Churumbela Oval Plata #7",
-   "categoria": "ANI",
-   "material": "Oro Laminado",
-   "precio": 40,
-   "etiqueta": "",
-   "notas": "",
-   "foto": "fotos/13546b067cbc18debfb1f67b1be73b8d.jpg",
-   "foto2": "fotos/d8eb9d392ae332634df725a41da35ea9.jpg",
-   "creado": "2026-12-08T22:54:50.522Z",
    "disponible": true
   },
   {
@@ -1671,18 +1658,6 @@
    "disponible": true
   },
   {
-   "codigo": "ARE-00189",
-   "nombre": "Par de Broqueles Diamante Cuadrado 6mm",
-   "categoria": "ARE",
-   "material": "Acero Inoxidable",
-   "precio": 25,
-   "etiqueta": "Más Vendido",
-   "notas": "",
-   "foto": "fotos/b81c526fb734a200422b165687d434d1.jpg",
-   "creado": "2026-12-08T21:39:38.398Z",
-   "disponible": true
-  },
-  {
    "codigo": "ARE-00191",
    "nombre": "Arete Trebol",
    "categoria": "ARE",
@@ -2428,18 +2403,6 @@
    "notas": "",
    "foto": "fotos/7e339e5ff3358ad6abb67a138de66325.jpg",
    "creado": "2026-12-08T21:18:26.839Z",
-   "disponible": true
-  },
-  {
-   "codigo": "COL-00128",
-   "nombre": "Collar Figura",
-   "categoria": "COL",
-   "material": "Acero Inoxidable",
-   "precio": 55.03,
-   "etiqueta": "",
-   "notas": "",
-   "foto": "fotos/a8bb896466aa0255dd81e0b6ab6640d3.jpg",
-   "creado": "2026-12-08T21:21:38.240Z",
    "disponible": true
   },
   {
