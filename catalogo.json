@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-10T23:25:04.286Z",
+ "actualizado": "2026-12-10T23:40:05.269Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -538,7 +538,7 @@
    "categoria": "ANI",
    "material": "Oro Laminado",
    "precio": 40,
-   "etiqueta": "",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/2aaae304f6c9de5163986bd4c1248a77.jpg",
    "foto2": "fotos/26c992f336baab18d9b098ee21d192e0.jpg",
@@ -634,18 +634,6 @@
    "foto": "fotos/d18743f2c553d86d958a909802ada8f7.jpg",
    "foto2": "fotos/c04408949f3f1842d73257a9c77572be.jpg",
    "creado": "2026-12-08T23:37:30.330Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ANI-00140",
-   "nombre": "Churumbela Completa Esmeralda #7",
-   "categoria": "ANI",
-   "material": "Oro Laminado",
-   "precio": 40,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/f6325a498f0c9f29a7cf8c7973cf5957.jpg",
-   "creado": "2026-12-08T23:38:33.128Z",
    "disponible": true
   },
   {
