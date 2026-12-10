@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-10T23:40:05.269Z",
+ "actualizado": "2026-12-10T23:55:04.208Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -585,19 +585,6 @@
    "disponible": true
   },
   {
-   "codigo": "ANI-00135",
-   "nombre": "Churumbela Ovales Acostados Dorado Ajustable",
-   "categoria": "ANI",
-   "material": "Oro Laminado",
-   "precio": 35,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/7f90000fa2b3f48595f255812afd1750.jpg",
-   "foto2": "fotos/a8a7ea01e8d55b9c2602ad6888826ebc.jpg",
-   "creado": "2026-12-08T23:29:32.854Z",
-   "disponible": true
-  },
-  {
    "codigo": "ANI-00137",
    "nombre": "Media Churumbela Cuadrados Ajustable",
    "categoria": "ANI",
@@ -690,7 +677,7 @@
    "categoria": "ARE",
    "material": "Acero Inoxidable",
    "precio": 25,
-   "etiqueta": "",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/5feed9707890ac67c83d2085fad5b4c0.jpg",
    "creado": "2026-10-20T23:10:20.995Z",
@@ -2152,7 +2139,7 @@
    "categoria": "COL",
    "material": "Acero Inoxidable",
    "precio": 35,
-   "etiqueta": "",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/0b49b1ae8e3e0ffe37b850c7c549f3ec.jpg",
    "creado": "2026-12-08T21:41:22.156Z",
