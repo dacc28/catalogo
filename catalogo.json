@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-10T03:40:04.293Z",
+ "actualizado": "2026-12-10T03:55:02.819Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -660,19 +660,6 @@
    "disponible": true
   },
   {
-   "codigo": "ANI-00134",
-   "nombre": "Anillo Oval Dorado Ajustable",
-   "categoria": "ANI",
-   "material": "",
-   "precio": 30,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/d90df4d785a472678ce4b98ea47b703e.jpg",
-   "foto2": "fotos/a11f77e7c7bb1877a6db974f66048d18.jpg",
-   "creado": "2026-12-08T23:26:07.908Z",
-   "disponible": true
-  },
-  {
    "codigo": "ANI-00135",
    "nombre": "Churumbela Ovales Acostados Dorado Ajustable",
    "categoria": "ANI",
@@ -754,7 +741,7 @@
    "categoria": "ARE",
    "material": "Acero Inoxidable",
    "precio": 55,
-   "etiqueta": "En Tendencia",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/a5debac664f188ea1a64b42f06beb857.jpg",
    "creado": "2026-10-19T01:50:35.213Z",
@@ -770,18 +757,6 @@
    "notas": "",
    "foto": "fotos/5fd8dbbbc4f34a1ef0209b8ca511ae76.jpg",
    "creado": "2026-10-19T02:09:50.151Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ARE-00022",
-   "nombre": "Aretes Xuping  triangulo blanco",
-   "categoria": "ARE",
-   "material": "Acero Inoxidable",
-   "precio": 25,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/d0f74768f08a10e1721efd0f75841208.jpg",
-   "creado": "2026-10-20T23:05:34.760Z",
    "disponible": true
   },
   {
@@ -830,18 +805,6 @@
    "notas": "",
    "foto": "fotos/94d3d63f4edd45d5ab77226af5667dc1.jpg",
    "creado": "2026-10-20T23:11:59.577Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ARE-00031",
-   "nombre": "Aretes Xuping  Elegante Negro",
-   "categoria": "ARE",
-   "material": "Acero Inoxidable",
-   "precio": 25,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/29d8cbc772da1facb51475fced7c262e.jpg",
-   "creado": "2026-10-20T23:12:55.345Z",
    "disponible": true
   },
   {
@@ -1018,7 +981,7 @@
    "categoria": "ARE",
    "material": "Acero Inoxidable",
    "precio": 35,
-   "etiqueta": "",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/c18dff5fbd2048f35e297f54337cb8c7.jpg",
    "creado": "2026-11-07T21:11:38.121Z",
@@ -1030,7 +993,7 @@
    "categoria": "ARE",
    "material": "cero",
    "precio": 35,
-   "etiqueta": "",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/10471cdc49b5e2380b46b3706fe7be98.jpg",
    "creado": "2026-11-07T21:13:21.343Z",
@@ -1246,7 +1209,7 @@
    "categoria": "ARE",
    "material": "Chapa De Oro",
    "precio": 135,
-   "etiqueta": "",
+   "etiqueta": "Últimas piezas",
    "notas": "Cada par te sale en $22.50!",
    "foto": "fotos/cc9ec1aed719cdd8afcbc9aceccf403f.jpg",
    "creado": "2026-11-21T23:50:41.132Z",
@@ -1749,18 +1712,6 @@
    "disponible": true
   },
   {
-   "codigo": "CAD-00005",
-   "nombre": "Cadena Espejo con estrella 60cm",
-   "categoria": "CAD",
-   "material": "Oro laminado",
-   "precio": 55,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/35420d576c46aa9fa7def06819d2ff30.jpg",
-   "creado": "2026-11-07T20:06:10.353Z",
-   "disponible": true
-  },
-  {
    "codigo": "CAD-00010",
    "nombre": "Cadena eslabon mini 45cm",
    "categoria": "CAD",
@@ -1797,18 +1748,6 @@
    "disponible": true
   },
   {
-   "codigo": "CAD-00014",
-   "nombre": "Cadena Bibiana Larga 60cm",
-   "categoria": "CAD",
-   "material": "Oro Laminado",
-   "precio": 45,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/8372c67ecd569a63ce367a8462df1bce.jpg",
-   "creado": "2026-11-07T20:26:02.349Z",
-   "disponible": true
-  },
-  {
    "codigo": "CAD-00015",
    "nombre": "Cadena Diseño 45cm",
    "categoria": "CAD",
@@ -1818,18 +1757,6 @@
    "notas": "",
    "foto": "fotos/cbb13247c0a53f341d38b6b0d4cec126.jpg",
    "creado": "2026-11-07T20:27:31.336Z",
-   "disponible": true
-  },
-  {
-   "codigo": "CAD-00016",
-   "nombre": "Cadena Barbada 45cm",
-   "categoria": "CAD",
-   "material": "Oro Laminado",
-   "precio": 45,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/d7717972eca12dfd873984ba82b99014.jpg",
-   "creado": "2026-11-07T20:28:26.089Z",
    "disponible": true
   },
   {
@@ -2013,18 +1940,6 @@
    "disponible": true
   },
   {
-   "codigo": "COL-00049",
-   "nombre": "Collar de Chicle Bicolor blanco con azul",
-   "categoria": "COL",
-   "material": "Yakli",
-   "precio": 45,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/1b64aa612442fcca56d89b8b027ecbe2.jpg",
-   "creado": "2026-10-20T18:55:11.991Z",
-   "disponible": true
-  },
-  {
    "codigo": "COL-00050",
    "nombre": "Collar de Chicle Bicolor Rosa y Rojo",
    "categoria": "COL",
@@ -2151,19 +2066,6 @@
    "disponible": true
   },
   {
-   "codigo": "COL-00076",
-   "nombre": "Collar Cisne Swarov",
-   "categoria": "COL",
-   "material": "Oro Laminado",
-   "precio": 50,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/3af04be0fcfcce71e55e8f54f3b7e0c4.jpg",
-   "foto2": "fotos/b890a482f621e02e1dc68228dc4704f9.jpg",
-   "creado": "2026-11-24T18:49:13.889Z",
-   "disponible": true
-  },
-  {
    "codigo": "COL-00081",
    "nombre": "Corbatin de nudo",
    "categoria": "COL",
@@ -2193,7 +2095,7 @@
    "categoria": "COL",
    "material": "Acero Inoxidable",
    "precio": 55,
-   "etiqueta": "",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/b2b1f943d9a6ab398c30f3101db59ba4.jpg",
    "creado": "2026-11-25T19:16:02.849Z",
@@ -2265,7 +2167,7 @@
    "categoria": "COL",
    "material": "Acero Inoxidable",
    "precio": 40,
-   "etiqueta": "",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/997dabc3f169cf47ed35faaecb2c78a8.jpg",
    "creado": "2026-12-08T20:18:00.183Z",
@@ -2289,7 +2191,7 @@
    "categoria": "COL",
    "material": "Acero Inoxidable",
    "precio": 30,
-   "etiqueta": "",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/1ac8c28b25d0160fcc8c5222c22795eb.jpg",
    "creado": "2026-12-08T20:29:29.452Z",
@@ -2909,18 +2811,6 @@
    "disponible": true
   },
   {
-   "codigo": "PUL-00070",
-   "nombre": "Pulsera Diamantes Blanco",
-   "categoria": "PUL",
-   "material": "Oro Laminado",
-   "precio": 50,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/514d0a3ab3618c000da62987a0bfaf7d.jpg",
-   "creado": "2026-11-21T20:34:38.193Z",
-   "disponible": true
-  },
-  {
    "codigo": "PUL-00071",
    "nombre": "Pulsera Diamantes con Zafiro",
    "categoria": "PUL",
@@ -2952,7 +2842,7 @@
    "categoria": "PUL",
    "material": "Acero Inoxidable",
    "precio": 50,
-   "etiqueta": "",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/eae0cdc782f79ad67d6372bb77446402.jpg",
    "creado": "2026-11-21T23:16:21.133Z",
@@ -2977,7 +2867,7 @@
    "categoria": "PUL",
    "material": "Acero Inoxidable",
    "precio": 30,
-   "etiqueta": "",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/9b2939695dbc33a58fc838a136297cf2.jpg",
    "creado": "2026-11-21T23:18:36.853Z",
@@ -2997,25 +2887,12 @@
    "disponible": true
   },
   {
-   "codigo": "PUL-00092",
-   "nombre": "Pulsera VanC Rosa",
-   "categoria": "PUL",
-   "material": "Acero Inoxidable",
-   "precio": 45,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/d3a296285782f0c9ddff896de5c9b60e.jpg",
-   "foto2": "fotos/8dbeb3dabb1d0a8b4a9bafa3d23a2aec.jpg",
-   "creado": "2026-11-24T19:16:04.493Z",
-   "disponible": true
-  },
-  {
    "codigo": "PUL-00094",
    "nombre": "Pulsera VanC blanca",
    "categoria": "PUL",
    "material": "Acero Inoxidable",
    "precio": 45,
-   "etiqueta": "Dupe Alert",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/3cf34fdaf6d82ddd82956bcf6ca30bbd.jpg",
    "creado": "2026-11-24T19:17:36.542Z",
@@ -3132,30 +3009,6 @@
    "disponible": true
   },
   {
-   "codigo": "PUL-00107",
-   "nombre": "Semanario Bolitas",
-   "categoria": "PUL",
-   "material": "Acero Inoxidable",
-   "precio": 90,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/beb2becdbb1577d481710b9160a591d4.jpg",
-   "creado": "2026-11-27T21:48:36.293Z",
-   "disponible": true
-  },
-  {
-   "codigo": "PUL-00108",
-   "nombre": "Semanario Brillante",
-   "categoria": "PUL",
-   "material": "Acero Inoxidable",
-   "precio": 90,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/e52a1109147cebd633bbc71f0635dce2.jpg",
-   "creado": "2026-11-27T21:49:39.444Z",
-   "disponible": true
-  },
-  {
    "codigo": "PUL-00109",
    "nombre": "Semanario Lisa",
    "categoria": "PUL",
@@ -3249,18 +3102,6 @@
    "notas": "",
    "foto": "fotos/2b1972dd118d7ffe8cf105b38ea829c8.jpg",
    "creado": "2026-12-02T00:58:57.481Z",
-   "disponible": true
-  },
-  {
-   "codigo": "PUL-00117",
-   "nombre": "Brazalete H blanco/rojo/negro",
-   "categoria": "PUL",
-   "material": "Acero Inoxidable",
-   "precio": 60,
-   "etiqueta": "Últimas piezas",
-   "notas": "ESPECIFICAR COLOR",
-   "foto": "fotos/7beb025e2703d9aa0027225534d38ad3.jpg",
-   "creado": "2026-12-02T01:03:34.539Z",
    "disponible": true
   },
   {
