@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-10T03:10:04.133Z",
+ "actualizado": "2026-12-10T03:25:02.945Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -582,19 +582,6 @@
    "disponible": true
   },
   {
-   "codigo": "ANI-00126",
-   "nombre": "Anillo Marquesa Dorado Ajustable",
-   "categoria": "ANI",
-   "material": "",
-   "precio": 40,
-   "etiqueta": "",
-   "notas": "",
-   "foto": "fotos/3ce1dac536a7826fc090caf73c4741be.jpg",
-   "foto2": "fotos/1f262167a2275e28fbf1cc324c051703.jpg",
-   "creado": "2026-12-08T22:51:02.578Z",
-   "disponible": true
-  },
-  {
    "codigo": "ANI-00128",
    "nombre": "Churumbela Oval Dorada #7",
    "categoria": "ANI",
@@ -626,7 +613,7 @@
    "categoria": "ANI",
    "material": "Oro Laminado",
    "precio": 40,
-   "etiqueta": "",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/94909bffc36f20ac26aea88c65a5adf9.jpg",
    "foto2": "fotos/f0b29b194d5221ee6d6e8609526fc332.jpg",
@@ -678,7 +665,7 @@
    "categoria": "ANI",
    "material": "",
    "precio": 30,
-   "etiqueta": "",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/d90df4d785a472678ce4b98ea47b703e.jpg",
    "foto2": "fotos/a11f77e7c7bb1877a6db974f66048d18.jpg",
@@ -696,19 +683,6 @@
    "foto": "fotos/7f90000fa2b3f48595f255812afd1750.jpg",
    "foto2": "fotos/a8a7ea01e8d55b9c2602ad6888826ebc.jpg",
    "creado": "2026-12-08T23:29:32.854Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ANI-00136",
-   "nombre": "Anillo Chunky Ajustable",
-   "categoria": "ANI",
-   "material": "Oro Laminado",
-   "precio": 35,
-   "etiqueta": "",
-   "notas": "",
-   "foto": "fotos/4924c01274de0d56bcb33bf8a6eb56ec.jpg",
-   "foto2": "fotos/d330d46d7689c49ea47f3b3085068642.jpg",
-   "creado": "2026-12-08T23:32:50.759Z",
    "disponible": true
   },
   {
@@ -1104,7 +1078,7 @@
    "categoria": "ARE",
    "material": "Acero Inoxidable",
    "precio": 35,
-   "etiqueta": "Últimas piezas",
+   "etiqueta": "En Tendencia",
    "notas": "",
    "foto": "fotos/dc5b9637b2a393f35f6f44c166c4faea.jpg",
    "creado": "2026-11-07T21:22:26.865Z",
