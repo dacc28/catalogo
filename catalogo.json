@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-10T04:25:03.481Z",
+ "actualizado": "2026-12-10T05:25:03.674Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -213,7 +213,7 @@
    "categoria": "ANI",
    "material": "Oro Laminado",
    "precio": 40,
-   "etiqueta": "",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/532f9370bfc2b7dd3a4c374ad4b629e6.jpg",
    "creado": "2026-11-27T21:02:48.257Z",
@@ -265,18 +265,6 @@
    "notas": "",
    "foto": "fotos/cd08be813b6ccca01251a88f892ec2aa.jpg",
    "creado": "2026-11-27T21:11:36.727Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ANI-00073",
-   "nombre": "Churumbela Completa Dorada Ajustable",
-   "categoria": "ANI",
-   "material": "Oro Laminado",
-   "precio": 35,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/f402e2c9bc25abcd218346c13792b9fd.jpg",
-   "creado": "2026-11-27T21:12:18.637Z",
    "disponible": true
   },
   {
@@ -2618,18 +2606,6 @@
    "disponible": true
   },
   {
-   "codigo": "PUL-00053",
-   "nombre": "Pulsera 3 oros Dije Libelula",
-   "categoria": "PUL",
-   "material": "Oro Laminado",
-   "precio": 60,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/d259f8b025d95107639261e7cad6d986.jpg",
-   "creado": "2026-11-17T20:16:49.028Z",
-   "disponible": true
-  },
-  {
    "codigo": "PUL-00054",
    "nombre": "Pulsera Dije Cuadrado",
    "categoria": "PUL",
@@ -2885,18 +2861,6 @@
    "notas": "",
    "foto": "fotos/beb2becdbb1577d481710b9160a591d4.jpg",
    "creado": "2026-11-27T21:48:36.293Z",
-   "disponible": true
-  },
-  {
-   "codigo": "PUL-00108",
-   "nombre": "Semanario Brillante",
-   "categoria": "PUL",
-   "material": "Acero Inoxidable",
-   "precio": 90,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/e52a1109147cebd633bbc71f0635dce2.jpg",
-   "creado": "2026-11-27T21:49:39.444Z",
    "disponible": true
   },
   {
