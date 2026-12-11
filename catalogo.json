@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-11T04:50:04.184Z",
+ "actualizado": "2026-12-11T05:55:03.405Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -660,18 +660,6 @@
    "disponible": true
   },
   {
-   "codigo": "ARE-00022",
-   "nombre": "Aretes Xuping  triangulo blanco",
-   "categoria": "ARE",
-   "material": "Acero Inoxidable",
-   "precio": 25,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/d0f74768f08a10e1721efd0f75841208.jpg",
-   "creado": "2026-10-20T23:05:34.760Z",
-   "disponible": true
-  },
-  {
    "codigo": "ARE-00026",
    "nombre": "Aretes Xuping  Corazón Negro",
    "categoria": "ARE",
@@ -1126,18 +1114,6 @@
    "notas": "",
    "foto": "fotos/14fea444ff1c2ebf100b9ce3980e3f75.jpg",
    "creado": "2026-11-24T19:24:23.793Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ARE-00123",
-   "nombre": "Arracadas con diseño grandes",
-   "categoria": "ARE",
-   "material": "Acero Inoxidable",
-   "precio": 15,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/014c0009feb657410feb3730f0261a9a.jpg",
-   "creado": "2026-11-24T19:28:47.262Z",
    "disponible": true
   },
   {
@@ -1616,7 +1592,7 @@
    "categoria": "ARE",
    "material": "Oro Laminado",
    "precio": 35,
-   "etiqueta": "",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/cefa87fabfdb94e36f4dfb04ce37fa4b.jpg",
    "foto2": "fotos/12b4971b447b2fdb7ee523facd55d9a0.jpg",
@@ -2168,18 +2144,6 @@
    "notas": "",
    "foto": "fotos/8c9a5882aaa7ecd02afe2868ade8a30d.jpg",
    "creado": "2026-12-08T20:50:54.229Z",
-   "disponible": true
-  },
-  {
-   "codigo": "COL-00124",
-   "nombre": "Corbatin Bolitas Plata",
-   "categoria": "COL",
-   "material": "Acero Inoxidable",
-   "precio": 40,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/bdf13dc21e771f03e7f720d672904c26.jpg",
-   "creado": "2026-12-08T20:57:55.537Z",
    "disponible": true
   },
   {
