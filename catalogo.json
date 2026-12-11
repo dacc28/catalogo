@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-11T19:35:04.412Z",
+ "actualizado": "2026-12-11T19:55:03.571Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -1425,18 +1425,6 @@
    "disponible": true
   },
   {
-   "codigo": "ARE-00167",
-   "nombre": "Aretes Pera Rosa",
-   "categoria": "ARE",
-   "material": "Acero Inoxidable",
-   "precio": 35,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/db4f0aab250590ef4bb7954e4f8ecd72.jpg",
-   "creado": "2026-12-02T00:25:55.538Z",
-   "disponible": true
-  },
-  {
    "codigo": "ARE-00169",
    "nombre": "Aretes de Fiesta Tornasol",
    "categoria": "ARE",
@@ -1474,18 +1462,6 @@
    "disponible": true
   },
   {
-   "codigo": "ARE-00177",
-   "nombre": "Aretes H blanco",
-   "categoria": "ARE",
-   "material": "Acero Inoxidable",
-   "precio": 35,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/12c76adaaaba08945426bcdea6a16ecc.jpg",
-   "creado": "2026-12-05T21:37:15.173Z",
-   "disponible": true
-  },
-  {
    "codigo": "ARE-00182",
    "nombre": "Aretes CD",
    "categoria": "ARE",
@@ -1495,18 +1471,6 @@
    "notas": "",
    "foto": "fotos/a28ed9e67d9526e9d9c5750b1e684fc9.jpg",
    "creado": "2026-12-05T22:50:27.115Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ARE-00185",
-   "nombre": "Aretes Ferr lisos",
-   "categoria": "ARE",
-   "material": "Acero Inoxidable",
-   "precio": 35,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/89ac0393d4f8e312e0709d426a92bdd3.jpg",
-   "creado": "2026-12-05T23:29:51.482Z",
    "disponible": true
   },
   {
