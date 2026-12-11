@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-10T23:55:04.208Z",
+ "actualizado": "2026-12-11T00:10:04.952Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -924,18 +924,6 @@
    "disponible": true
   },
   {
-   "codigo": "ARE-00086",
-   "nombre": "Aretes Moño",
-   "categoria": "ARE",
-   "material": "Acero Inoxidable",
-   "precio": 35,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/ee65c06eb23aec79149a654b06ca0e45.jpg",
-   "creado": "2026-11-07T21:20:38.433Z",
-   "disponible": true
-  },
-  {
    "codigo": "ARE-00087",
    "nombre": "Arracadas plata con rosa",
    "categoria": "ARE",
@@ -1432,18 +1420,6 @@
    "notas": "",
    "foto": "fotos/a28ed9e67d9526e9d9c5750b1e684fc9.jpg",
    "creado": "2026-12-05T22:50:27.115Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ARE-00185",
-   "nombre": "Aretes Ferr lisos",
-   "categoria": "ARE",
-   "material": "Acero Inoxidable",
-   "precio": 35,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/89ac0393d4f8e312e0709d426a92bdd3.jpg",
-   "creado": "2026-12-05T23:29:51.482Z",
    "disponible": true
   },
   {
@@ -2519,30 +2495,6 @@
    "disponible": true
   },
   {
-   "codigo": "PUL-00053",
-   "nombre": "Pulsera 3 oros Dije Libelula",
-   "categoria": "PUL",
-   "material": "Oro Laminado",
-   "precio": 60,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/d259f8b025d95107639261e7cad6d986.jpg",
-   "creado": "2026-11-17T20:16:49.028Z",
-   "disponible": true
-  },
-  {
-   "codigo": "PUL-00054",
-   "nombre": "Pulsera Dije Cuadrado",
-   "categoria": "PUL",
-   "material": "",
-   "precio": 60,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/208e0c307eeafa5d791b382aa3073d11.jpg",
-   "creado": "2026-11-17T20:17:59.541Z",
-   "disponible": true
-  },
-  {
    "codigo": "PUL-00055",
    "nombre": "Pulsera 3 oros elefante",
    "categoria": "PUL",
@@ -2572,7 +2524,7 @@
    "categoria": "PUL",
    "material": "Oro Laminado",
    "precio": 50,
-   "etiqueta": "",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/0dfe552cb26104cd3ab0d1e3faa0740a.jpg",
    "creado": "2026-11-21T20:23:35.486Z",
@@ -2639,19 +2591,6 @@
    "notas": "",
    "foto": "fotos/9b2939695dbc33a58fc838a136297cf2.jpg",
    "creado": "2026-11-21T23:18:36.853Z",
-   "disponible": true
-  },
-  {
-   "codigo": "PUL-00092",
-   "nombre": "Pulsera VanC Rosa",
-   "categoria": "PUL",
-   "material": "Acero Inoxidable",
-   "precio": 45,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/d3a296285782f0c9ddff896de5c9b60e.jpg",
-   "foto2": "fotos/8dbeb3dabb1d0a8b4a9bafa3d23a2aec.jpg",
-   "creado": "2026-11-24T19:16:04.493Z",
    "disponible": true
   },
   {
@@ -2915,7 +2854,7 @@
    "categoria": "PUL",
    "material": "Oro Laminado",
    "precio": 60,
-   "etiqueta": "",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/54257dcc0b00a21fa5c51cdd2f373158.jpg",
    "creado": "2026-12-02T01:11:03.655Z",
