@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-11T19:05:03.792Z",
+ "actualizado": "2026-12-11T19:20:04.639Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -437,18 +437,6 @@
    "disponible": true
   },
   {
-   "codigo": "ANI-00106",
-   "nombre": "Anillo Placa Ajustable",
-   "categoria": "ANI",
-   "material": "Acero Inoxidable",
-   "precio": 30,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/412a3edd0e5e7b2e3f0a9a70bce3ffbc.jpg",
-   "creado": "2026-12-05T23:39:58.218Z",
-   "disponible": true
-  },
-  {
    "codigo": "ANI-00107",
    "nombre": "Anillo Cristal #7",
    "categoria": "ANI",
@@ -521,28 +509,16 @@
    "disponible": true
   },
   {
-   "codigo": "ANI-00124",
-   "nombre": "Anillo Circulos Ajustable",
-   "categoria": "ANI",
-   "material": "Acero Inoxidable",
-   "precio": 30,
-   "etiqueta": "",
-   "notas": "",
-   "foto": "fotos/f39bfc2e3f2d2d4e91620b732f77d2e6.jpg",
-   "creado": "2026-12-06T00:26:27.282Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ANI-00128",
-   "nombre": "Churumbela Oval Dorada #7",
+   "codigo": "ANI-00127",
+   "nombre": "Churumbela Oval Plata #7",
    "categoria": "ANI",
    "material": "Oro Laminado",
    "precio": 40,
    "etiqueta": "Últimas piezas",
    "notas": "",
-   "foto": "fotos/2aaae304f6c9de5163986bd4c1248a77.jpg",
-   "foto2": "fotos/26c992f336baab18d9b098ee21d192e0.jpg",
-   "creado": "2026-12-08T22:57:18.208Z",
+   "foto": "fotos/13546b067cbc18debfb1f67b1be73b8d.jpg",
+   "foto2": "fotos/d8eb9d392ae332634df725a41da35ea9.jpg",
+   "creado": "2026-12-08T22:54:50.522Z",
    "disponible": true
   },
   {
@@ -556,6 +532,19 @@
    "foto": "fotos/d4b87f9bc3101a89a03cf2caee67aad5.jpg",
    "foto2": "fotos/23a2ccfe032613347ac3a44e50e08a14.jpg",
    "creado": "2026-12-08T23:04:54.294Z",
+   "disponible": true
+  },
+  {
+   "codigo": "ANI-00130",
+   "nombre": "Anillo Serpiente Bvlgar Ajustable",
+   "categoria": "ANI",
+   "material": "Oro Laminado",
+   "precio": 40,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/94909bffc36f20ac26aea88c65a5adf9.jpg",
+   "foto2": "fotos/f0b29b194d5221ee6d6e8609526fc332.jpg",
+   "creado": "2026-12-08T23:08:18.842Z",
    "disponible": true
   },
   {
@@ -585,16 +574,29 @@
    "disponible": true
   },
   {
-   "codigo": "ANI-00137",
-   "nombre": "Media Churumbela Cuadrados Ajustable",
+   "codigo": "ANI-00133",
+   "nombre": "Anillo Plata Esmeralda Ajustable",
    "categoria": "ANI",
-   "material": "Oro Laminado",
+   "material": "Baño de Rodio",
+   "precio": 35,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/6eb975a4431398d0dd053a49df5dc122.jpg",
+   "foto2": "fotos/06975a99e69c16321cdf03607842a2b9.jpg",
+   "creado": "2026-12-08T23:23:34.257Z",
+   "disponible": true
+  },
+  {
+   "codigo": "ANI-00134",
+   "nombre": "Anillo Oval Dorado Ajustable",
+   "categoria": "ANI",
+   "material": "",
    "precio": 30,
    "etiqueta": "Últimas piezas",
    "notas": "",
-   "foto": "fotos/8560d1892c29c6f80602b0ee9e586f59.jpg",
-   "foto2": "fotos/b4e2a0b68ad61859f3dabb0b027ad5a8.jpg",
-   "creado": "2026-12-08T23:35:22.062Z",
+   "foto": "fotos/d90df4d785a472678ce4b98ea47b703e.jpg",
+   "foto2": "fotos/a11f77e7c7bb1877a6db974f66048d18.jpg",
+   "creado": "2026-12-08T23:26:07.908Z",
    "disponible": true
   },
   {
@@ -616,11 +618,23 @@
    "categoria": "ANI",
    "material": "Oro Laminado",
    "precio": 40,
-   "etiqueta": "Últimas piezas",
+   "etiqueta": "",
    "notas": "",
    "foto": "fotos/d18743f2c553d86d958a909802ada8f7.jpg",
    "foto2": "fotos/c04408949f3f1842d73257a9c77572be.jpg",
    "creado": "2026-12-08T23:37:30.330Z",
+   "disponible": true
+  },
+  {
+   "codigo": "ANI-00140",
+   "nombre": "Churumbela Completa Esmeralda #7",
+   "categoria": "ANI",
+   "material": "Oro Laminado",
+   "precio": 40,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/f6325a498f0c9f29a7cf8c7973cf5957.jpg",
+   "creado": "2026-12-08T23:38:33.128Z",
    "disponible": true
   },
   {
