@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-11T00:50:04.577Z",
+ "actualizado": "2026-12-11T01:05:02.674Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -103,7 +103,7 @@
    "categoria": "ANI",
    "material": "Acero Inoxidable",
    "precio": 35,
-   "etiqueta": "Dupe Alert",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/980ced2ee8daa06fce7fdf2b5e9d6091.jpg",
    "creado": "2026-11-17T23:32:24.987Z",
@@ -200,7 +200,7 @@
    "categoria": "ANI",
    "material": "Oro Laminado",
    "precio": 40,
-   "etiqueta": "",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/532f9370bfc2b7dd3a4c374ad4b629e6.jpg",
    "creado": "2026-11-27T21:02:48.257Z",
@@ -252,18 +252,6 @@
    "notas": "",
    "foto": "fotos/cd08be813b6ccca01251a88f892ec2aa.jpg",
    "creado": "2026-11-27T21:11:36.727Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ANI-00073",
-   "nombre": "Churumbela Completa Dorada Ajustable",
-   "categoria": "ANI",
-   "material": "Oro Laminado",
-   "precio": 35,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/f402e2c9bc25abcd218346c13792b9fd.jpg",
-   "creado": "2026-11-27T21:12:18.637Z",
    "disponible": true
   },
   {
@@ -446,18 +434,6 @@
    "notas": "",
    "foto": "fotos/412a3edd0e5e7b2e3f0a9a70bce3ffbc.jpg",
    "creado": "2026-12-05T23:39:58.218Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ANI-00107",
-   "nombre": "Anillo Cristal #7",
-   "categoria": "ANI",
-   "material": "Oro Laminado",
-   "precio": 30,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/8e7e9f32752df16313154a60dd5d41c9.jpg",
-   "creado": "2026-12-05T23:42:51.349Z",
    "disponible": true
   },
   {
@@ -2959,18 +2935,6 @@
    "disponible": true
   },
   {
-   "codigo": "PUL-00108",
-   "nombre": "Semanario Brillante",
-   "categoria": "PUL",
-   "material": "Acero Inoxidable",
-   "precio": 90,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/e52a1109147cebd633bbc71f0635dce2.jpg",
-   "creado": "2026-11-27T21:49:39.444Z",
-   "disponible": true
-  },
-  {
    "codigo": "PUL-00109",
    "nombre": "Semanario Lisa",
    "categoria": "PUL",
@@ -3016,18 +2980,6 @@
    "notas": "",
    "foto": "fotos/656a8291d9ca16e3b76e35da41311b77.jpg",
    "creado": "2026-12-02T00:56:20.441Z",
-   "disponible": true
-  },
-  {
-   "codigo": "PUL-00115",
-   "nombre": "Pulsera Ajustable VanC Cristal",
-   "categoria": "PUL",
-   "material": "Oro Laminado",
-   "precio": 50,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/4d7fdb2a0a3fe2ca59390cc62def7f50.jpg",
-   "creado": "2026-12-02T00:57:21.653Z",
    "disponible": true
   },
   {
