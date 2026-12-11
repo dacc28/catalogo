@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-11T00:10:04.952Z",
+ "actualizado": "2026-12-11T00:25:03.676Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -616,7 +616,7 @@
    "categoria": "ANI",
    "material": "Oro Laminado",
    "precio": 40,
-   "etiqueta": "",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/d18743f2c553d86d958a909802ada8f7.jpg",
    "foto2": "fotos/c04408949f3f1842d73257a9c77572be.jpg",
@@ -657,6 +657,18 @@
    "notas": "",
    "foto": "fotos/5fd8dbbbc4f34a1ef0209b8ca511ae76.jpg",
    "creado": "2026-10-19T02:09:50.151Z",
+   "disponible": true
+  },
+  {
+   "codigo": "ARE-00022",
+   "nombre": "Aretes Xuping  triangulo blanco",
+   "categoria": "ARE",
+   "material": "Acero Inoxidable",
+   "precio": 25,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/d0f74768f08a10e1721efd0f75841208.jpg",
+   "creado": "2026-10-20T23:05:34.760Z",
    "disponible": true
   },
   {
@@ -1092,6 +1104,19 @@
    "disponible": true
   },
   {
+   "codigo": "ARE-00119",
+   "nombre": "Paquete Duo Bvlgari - Dos pares (dorado y plateado)",
+   "categoria": "ARE",
+   "material": "Acero Inoxidable",
+   "precio": 45,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/8c8b355566d9a6378846e172d346480e.jpg",
+   "foto2": "fotos/9a41407ed6e912f790e82c977e175315.jpg",
+   "creado": "2026-11-24T19:08:59.729Z",
+   "disponible": true
+  },
+  {
    "codigo": "ARE-00121",
    "nombre": "Arracadas lisas medianas",
    "categoria": "ARE",
@@ -1101,6 +1126,18 @@
    "notas": "",
    "foto": "fotos/14fea444ff1c2ebf100b9ce3980e3f75.jpg",
    "creado": "2026-11-24T19:24:23.793Z",
+   "disponible": true
+  },
+  {
+   "codigo": "ARE-00123",
+   "nombre": "Arracadas con diseño grandes",
+   "categoria": "ARE",
+   "material": "Acero Inoxidable",
+   "precio": 15,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/014c0009feb657410feb3730f0261a9a.jpg",
+   "creado": "2026-11-24T19:28:47.262Z",
    "disponible": true
   },
   {
@@ -1386,6 +1423,18 @@
    "disponible": true
   },
   {
+   "codigo": "ARE-00169",
+   "nombre": "Aretes de Fiesta Tornasol",
+   "categoria": "ARE",
+   "material": "Acero Inoxidable",
+   "precio": 35,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/fee6a22fdd6343a666af727703dbeec6.jpg",
+   "creado": "2026-12-02T00:27:16.165Z",
+   "disponible": true
+  },
+  {
    "codigo": "ARE-00170",
    "nombre": "Huggies lisas con Piedras",
    "categoria": "ARE",
@@ -1411,6 +1460,18 @@
    "disponible": true
   },
   {
+   "codigo": "ARE-00177",
+   "nombre": "Aretes H blanco",
+   "categoria": "ARE",
+   "material": "Acero Inoxidable",
+   "precio": 35,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/12c76adaaaba08945426bcdea6a16ecc.jpg",
+   "creado": "2026-12-05T21:37:15.173Z",
+   "disponible": true
+  },
+  {
    "codigo": "ARE-00182",
    "nombre": "Aretes CD",
    "categoria": "ARE",
@@ -1423,12 +1484,24 @@
    "disponible": true
   },
   {
+   "codigo": "ARE-00185",
+   "nombre": "Aretes Ferr lisos",
+   "categoria": "ARE",
+   "material": "Acero Inoxidable",
+   "precio": 35,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/89ac0393d4f8e312e0709d426a92bdd3.jpg",
+   "creado": "2026-12-05T23:29:51.482Z",
+   "disponible": true
+  },
+  {
    "codigo": "ARE-00187",
    "nombre": "Mini arracadas doradas",
    "categoria": "ARE",
    "material": "Acero Inoxidable",
    "precio": 30,
-   "etiqueta": "",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/8cfcd394e5427b5180eb308b01c7b5cb.jpg",
    "creado": "2026-12-08T20:26:20.711Z",
@@ -1556,7 +1629,7 @@
    "categoria": "ARE",
    "material": "Oro Laminado",
    "precio": 35,
-   "etiqueta": "",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/79e1f7b37824568d820a029dd5e20e68.jpg",
    "foto2": "fotos/594548da26749775d5598b63982027ff.jpg",
@@ -1983,7 +2056,7 @@
    "categoria": "COL",
    "material": "Acero Inoxidable",
    "precio": 35,
-   "etiqueta": "Dupe Alert",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/e3e588b2ce49f83bd8c7ca37d525b7df.jpg",
    "creado": "2026-12-05T20:24:36.768Z",
@@ -2014,6 +2087,18 @@
    "disponible": true
   },
   {
+   "codigo": "COL-00115",
+   "nombre": "Corbatin Bolitas",
+   "categoria": "COL",
+   "material": "Acero Inoxidable",
+   "precio": 40,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/997dabc3f169cf47ed35faaecb2c78a8.jpg",
+   "creado": "2026-12-08T20:18:00.183Z",
+   "disponible": true
+  },
+  {
    "codigo": "COL-00116",
    "nombre": "Collar Corazon",
    "categoria": "COL",
@@ -2023,6 +2108,18 @@
    "notas": "",
    "foto": "fotos/ff6f8b2532a83a2203888b7fce80abb4.jpg",
    "creado": "2026-12-08T20:23:44.672Z",
+   "disponible": true
+  },
+  {
+   "codigo": "COL-00117",
+   "nombre": "Collar Corazon Plata",
+   "categoria": "COL",
+   "material": "Acero Inoxidable",
+   "precio": 30,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/059323db7cafa6fed87ed474aae0665b.jpg",
+   "creado": "2026-12-08T20:28:10.204Z",
    "disponible": true
   },
   {
@@ -2038,6 +2135,30 @@
    "disponible": true
   },
   {
+   "codigo": "COL-00120",
+   "nombre": "Collar Corazon Bicolor",
+   "categoria": "COL",
+   "material": "Acero Inoxidable",
+   "precio": 45,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/e814ea97231a7e13f8e74de96920bb90.jpg",
+   "creado": "2026-12-08T20:38:25.632Z",
+   "disponible": true
+  },
+  {
+   "codigo": "COL-00122",
+   "nombre": "Collar Diamante",
+   "categoria": "COL",
+   "material": "Acero Inoxidable",
+   "precio": 45,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/01cb65a1a7298ebf1c8802d7782d7bb2.jpg",
+   "creado": "2026-12-08T20:43:12.479Z",
+   "disponible": true
+  },
+  {
    "codigo": "COL-00123",
    "nombre": "Corbatin Tory",
    "categoria": "COL",
@@ -2047,6 +2168,18 @@
    "notas": "",
    "foto": "fotos/8c9a5882aaa7ecd02afe2868ade8a30d.jpg",
    "creado": "2026-12-08T20:50:54.229Z",
+   "disponible": true
+  },
+  {
+   "codigo": "COL-00124",
+   "nombre": "Corbatin Bolitas Plata",
+   "categoria": "COL",
+   "material": "Acero Inoxidable",
+   "precio": 40,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/bdf13dc21e771f03e7f720d672904c26.jpg",
+   "creado": "2026-12-08T20:57:55.537Z",
    "disponible": true
   },
   {
@@ -2083,6 +2216,18 @@
    "notas": "",
    "foto": "fotos/7e339e5ff3358ad6abb67a138de66325.jpg",
    "creado": "2026-12-08T21:18:26.839Z",
+   "disponible": true
+  },
+  {
+   "codigo": "COL-00128",
+   "nombre": "Collar Figura",
+   "categoria": "COL",
+   "material": "Acero Inoxidable",
+   "precio": 55.03,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/a8bb896466aa0255dd81e0b6ab6640d3.jpg",
+   "creado": "2026-12-08T21:21:38.240Z",
    "disponible": true
   },
   {
@@ -2471,6 +2616,18 @@
    "disponible": true
   },
   {
+   "codigo": "PUL-00016",
+   "nombre": "Pulsera de Perlitas",
+   "categoria": "PUL",
+   "material": "Acero Inoxidable",
+   "precio": 30,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/fa87673bce4b44879affc2bc8a68a737.jpg",
+   "creado": "2026-10-20T18:05:28.659Z",
+   "disponible": true
+  },
+  {
    "codigo": "PUL-00048",
    "nombre": "Pulsera Planchada 3 oros",
    "categoria": "PUL",
@@ -2492,6 +2649,30 @@
    "notas": "",
    "foto": "fotos/6f64c21219a2cb20b16b8b8bb30809fd.jpg",
    "creado": "2026-11-17T20:12:14.223Z",
+   "disponible": true
+  },
+  {
+   "codigo": "PUL-00053",
+   "nombre": "Pulsera 3 oros Dije Libelula",
+   "categoria": "PUL",
+   "material": "Oro Laminado",
+   "precio": 60,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/d259f8b025d95107639261e7cad6d986.jpg",
+   "creado": "2026-11-17T20:16:49.028Z",
+   "disponible": true
+  },
+  {
+   "codigo": "PUL-00054",
+   "nombre": "Pulsera Dije Cuadrado",
+   "categoria": "PUL",
+   "material": "",
+   "precio": 60,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/208e0c307eeafa5d791b382aa3073d11.jpg",
+   "creado": "2026-11-17T20:17:59.541Z",
    "disponible": true
   },
   {
@@ -2591,6 +2772,92 @@
    "notas": "",
    "foto": "fotos/9b2939695dbc33a58fc838a136297cf2.jpg",
    "creado": "2026-11-21T23:18:36.853Z",
+   "disponible": true
+  },
+  {
+   "codigo": "PUL-00082",
+   "nombre": "Pulsera de caucho grecas",
+   "categoria": "PUL",
+   "material": "Acero Inoxidable",
+   "precio": 25,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/e989ff65498ffc433573b07676a35cc9.jpg",
+   "creado": "2026-11-21T23:24:31.112Z",
+   "disponible": true
+  },
+  {
+   "codigo": "PUL-00086",
+   "nombre": "Pulsera Fancy Diamonds",
+   "categoria": "PUL",
+   "material": "",
+   "precio": 70,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/dae96b2ebaf38c69b409501754cec7bb.jpg",
+   "creado": "2026-11-24T18:50:55.767Z",
+   "disponible": true
+  },
+  {
+   "codigo": "PUL-00087",
+   "nombre": "Trio de pulseras con corazon",
+   "categoria": "PUL",
+   "material": "Oro Laminado",
+   "precio": 75,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/43402845ca8da4cdeddae8d1b568e17a.jpg",
+   "creado": "2026-11-24T18:58:25.446Z",
+   "disponible": true
+  },
+  {
+   "codigo": "PUL-00092",
+   "nombre": "Pulsera VanC Rosa",
+   "categoria": "PUL",
+   "material": "Acero Inoxidable",
+   "precio": 45,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/d3a296285782f0c9ddff896de5c9b60e.jpg",
+   "foto2": "fotos/8dbeb3dabb1d0a8b4a9bafa3d23a2aec.jpg",
+   "creado": "2026-11-24T19:16:04.493Z",
+   "disponible": true
+  },
+  {
+   "codigo": "PUL-00093",
+   "nombre": "Pulsera VanC Noche",
+   "categoria": "PUL",
+   "material": "Acero Inoxidable",
+   "precio": 45,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/d5cc98fc1843cf8f1244acb54f8ed9ba.jpg",
+   "creado": "2026-11-24T19:16:38.576Z",
+   "disponible": true
+  },
+  {
+   "codigo": "PUL-00094",
+   "nombre": "Pulsera VanC blanca",
+   "categoria": "PUL",
+   "material": "Acero Inoxidable",
+   "precio": 45,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/3cf34fdaf6d82ddd82956bcf6ca30bbd.jpg",
+   "creado": "2026-11-24T19:17:36.542Z",
+   "disponible": true
+  },
+  {
+   "codigo": "PUL-00095",
+   "nombre": "Pulsera VanC Piedra y Lisa",
+   "categoria": "PUL",
+   "material": "",
+   "precio": 48,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/7184d9d7e2ec1d7589a741f6914097cb.jpg",
+   "foto2": "fotos/9b3fb97cef474b7f46bd3c83dbd4fc6a.jpg",
+   "creado": "2026-11-24T19:18:54.029Z",
    "disponible": true
   },
   {
@@ -2764,6 +3031,18 @@
    "disponible": true
   },
   {
+   "codigo": "PUL-00115",
+   "nombre": "Pulsera Ajustable VanC Cristal",
+   "categoria": "PUL",
+   "material": "Oro Laminado",
+   "precio": 50,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/4d7fdb2a0a3fe2ca59390cc62def7f50.jpg",
+   "creado": "2026-12-02T00:57:21.653Z",
+   "disponible": true
+  },
+  {
    "codigo": "PUL-00116",
    "nombre": "Pulsera Cristal Corazon Ajustable",
    "categoria": "PUL",
@@ -2854,7 +3133,7 @@
    "categoria": "PUL",
    "material": "Oro Laminado",
    "precio": 60,
-   "etiqueta": "Últimas piezas",
+   "etiqueta": "",
    "notas": "",
    "foto": "fotos/54257dcc0b00a21fa5c51cdd2f373158.jpg",
    "creado": "2026-12-02T01:11:03.655Z",
@@ -2897,6 +3176,30 @@
    "disponible": true
   },
   {
+   "codigo": "PUL-00131",
+   "nombre": "Pulsera Tenis Plata",
+   "categoria": "PUL",
+   "material": "Acero Inoxidable",
+   "precio": 35,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/623b3503116b53f07138b99faeb1dfb7.jpg",
+   "creado": "2026-12-08T20:31:15.206Z",
+   "disponible": true
+  },
+  {
+   "codigo": "PUL-00132",
+   "nombre": "Pulsera Panda",
+   "categoria": "PUL",
+   "material": "Acero Inoxidable",
+   "precio": 45,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/cb8d5c5166682c48ac936dbff7b0c788.jpg",
+   "creado": "2026-12-08T20:55:16.123Z",
+   "disponible": true
+  },
+  {
    "codigo": "PUL-00133",
    "nombre": "Pulsera Panda Corazon",
    "categoria": "PUL",
@@ -2906,6 +3209,18 @@
    "notas": "",
    "foto": "fotos/627e798b0cea5c0d3a4311eb06182eac.jpg",
    "creado": "2026-12-08T21:04:28.121Z",
+   "disponible": true
+  },
+  {
+   "codigo": "PUL-00134",
+   "nombre": "Pulsera de Cuentas Plata",
+   "categoria": "PUL",
+   "material": "Acero Inoxidable",
+   "precio": 30,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/f2689b9904909954fc252ca50db16a35.jpg",
+   "creado": "2026-12-08T21:31:46.055Z",
    "disponible": true
   },
   {
