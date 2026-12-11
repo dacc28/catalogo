@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-11T19:55:03.571Z",
+ "actualizado": "2026-12-11T20:15:04.955Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -134,18 +134,6 @@
    "disponible": true
   },
   {
-   "codigo": "ANI-00057",
-   "nombre": "Anillo Piedras Ajustable",
-   "categoria": "ANI",
-   "material": "Oro Laminado",
-   "precio": 35,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/943cbdac858a21919634890e1148b4a4.jpg",
-   "creado": "2026-11-21T22:17:54.357Z",
-   "disponible": true
-  },
-  {
    "codigo": "ANI-00059",
    "nombre": "Anillo Giratorio Mariposa Ajustable",
    "categoria": "ANI",
@@ -228,18 +216,6 @@
    "notas": "",
    "foto": "fotos/a2452db38a6b13fabe62406b49d71215.jpg",
    "creado": "2026-11-27T21:06:59.126Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ANI-00071",
-   "nombre": "Anillo Marquesa Ajustable",
-   "categoria": "ANI",
-   "material": "Oro Laminado",
-   "precio": 35,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/368b33905174c156a84532547f0e5fe3.jpg",
-   "creado": "2026-11-27T21:10:22.917Z",
    "disponible": true
   },
   {
@@ -521,19 +497,6 @@
    "disponible": true
   },
   {
-   "codigo": "ANI-00127",
-   "nombre": "Churumbela Oval Plata #7",
-   "categoria": "ANI",
-   "material": "Oro Laminado",
-   "precio": 40,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/13546b067cbc18debfb1f67b1be73b8d.jpg",
-   "foto2": "fotos/d8eb9d392ae332634df725a41da35ea9.jpg",
-   "creado": "2026-12-08T22:54:50.522Z",
-   "disponible": true
-  },
-  {
    "codigo": "ANI-00129",
    "nombre": "Anillo Cushion Doble Ajustable",
    "categoria": "ANI",
@@ -544,19 +507,6 @@
    "foto": "fotos/d4b87f9bc3101a89a03cf2caee67aad5.jpg",
    "foto2": "fotos/23a2ccfe032613347ac3a44e50e08a14.jpg",
    "creado": "2026-12-08T23:04:54.294Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ANI-00130",
-   "nombre": "Anillo Serpiente Bvlgar Ajustable",
-   "categoria": "ANI",
-   "material": "Oro Laminado",
-   "precio": 40,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/94909bffc36f20ac26aea88c65a5adf9.jpg",
-   "foto2": "fotos/f0b29b194d5221ee6d6e8609526fc332.jpg",
-   "creado": "2026-12-08T23:08:18.842Z",
    "disponible": true
   },
   {
@@ -647,18 +597,6 @@
    "notas": "",
    "foto": "fotos/f6325a498f0c9f29a7cf8c7973cf5957.jpg",
    "creado": "2026-12-08T23:38:33.128Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ANI-00141",
-   "nombre": "Media Churumbela Multishape Ajustable",
-   "categoria": "ANI",
-   "material": "Oro Laminado",
-   "precio": 35,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/545cc5ce711f22c049fe8278381d27de.jpg",
-   "creado": "2026-12-08T23:39:52.197Z",
    "disponible": true
   },
   {
