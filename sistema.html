@@ -7393,7 +7393,7 @@ body:has(.mvwl-back) .toast{z-index:96}
   document.addEventListener("click",e=>{ const b=e.target&&e.target.closest&&e.target.closest("nav.tabs [data-view=web]"); if(b) setTimeout(()=>{ try{ setView("web"); }catch(x){} },0); },true);
 })();
 </script>
-<script id="catAssets" type="application/json">null</script><script id="mv-cat-js">/* mvLigero: los recursos del catálogo PDF se bajan aparte, en segundo plano */(function(){var V="7a17d5503c",p=null;function carga(){if(p)return p;p=fetch("cat-recursos.json?v="+V).then(function(r){if(!r.ok)throw new Error("HTTP "+r.status);return r.text()}).then(function(t){if(!t||t.charAt(0)!=="{"||t.length<1000)throw new Error("incompleto");document.getElementById("catAssets").textContent=t;return true}).catch(function(e){p=null;try{console.warn("recursos del catalogo",e)}catch(x){}return false});return p}window.mvCatRecursos=carga;function pronto(){setTimeout(carga,2500)}if(document.readyState==="complete")pronto();else window.addEventListener("load",pronto);/* si alguien pide el catálogo antes de que lleguen, se piden en ese momento */var k=0,t=setInterval(function(){if(typeof window.catAssets==="function"&&!window.catAssets.__mv){var o=window.catAssets;var n=function(){var r=o();if(!r){carga();try{if(typeof toast==="function")toast("Preparando los recursos del catálogo… vuelve a intentar en unos segundos",true)}catch(e){}}return r};n.__mv=true;window.catAssets=n;clearInterval(t)}else if(++k>200)clearInterval(t)},250)})();</script><script id="mv-ver-js">window.__mvVer="20261208g";</script>
+<script id="catAssets" type="application/json">null</script><script id="mv-cat-js">/* mvLigero: los recursos del catálogo PDF se bajan aparte, en segundo plano */(function(){var V="7a17d5503c",p=null;function carga(){if(p)return p;p=fetch("cat-recursos.json?v="+V).then(function(r){if(!r.ok)throw new Error("HTTP "+r.status);return r.text()}).then(function(t){if(!t||t.charAt(0)!=="{"||t.length<1000)throw new Error("incompleto");document.getElementById("catAssets").textContent=t;return true}).catch(function(e){p=null;try{console.warn("recursos del catalogo",e)}catch(x){}return false});return p}window.mvCatRecursos=carga;function pronto(){setTimeout(carga,2500)}if(document.readyState==="complete")pronto();else window.addEventListener("load",pronto);/* si alguien pide el catálogo antes de que lleguen, se piden en ese momento */var k=0,t=setInterval(function(){if(typeof window.catAssets==="function"&&!window.catAssets.__mv){var o=window.catAssets;var n=function(){var r=o();if(!r){carga();try{if(typeof toast==="function")toast("Preparando los recursos del catálogo… vuelve a intentar en unos segundos",true)}catch(e){}}return r};n.__mv=true;window.catAssets=n;clearInterval(t)}else if(++k>200)clearInterval(t)},250)})();</script><script id="mv-ver-js">window.__mvVer="20261210a";</script>
 <script src="jspdf.umd.min.js" defer></script>
 <script src="xlsx.full.min.js" defer></script>
 <style id="mv0711lista">
@@ -7951,9 +7951,17 @@ button.dg-f.mvr-a{cursor:pointer}
         info.avisado?h("span",{class:"mvl-muted"},"Avisada "+fechaC(info.avisado)+(info.dif!=null?" · diferencia "+money(info.dif):"")):h("span",{class:"mvl-muted"},"Aún no se le avisa")));
   }
   /* ---------------- LOGÍSTICA: lista con filtros ---------------- */
-  const ESTADOS_LG={envio:["Por enviar","env"],mty:["Entrega Mty","mty"],resguardo:["Resguardo","res"],debe:["Debe","debe"],enviado:["Enviado","envd"],entregado:["Entregado","ent"]};
+  const ESTADOS_LG={envio:["Por enviar","env"],mty:["Entrega Mty","mty"],resguardo:["Resguardo","res"],debe:["Debe","debe"],enviado:["Enviado","envd"],entregado:["Entregado","ent"],pend:["Pendiente","pen"],espera:["Pagado · espera","esp"]}; /* mvEST2 */
   function estadoDe(c){ if(c.enviado) return c.entregado?"entregado":"enviado"; if(cartSaldo(c)>0.005) return "debe"; if(c.resguardo) return "resguardo"; return esMty(c)?"mty":"envio"; }
-  async function moverA(c,dest){ await limpiaFijo(c); return moverBase(c,dest); } /* mvSE 23-nov */
+  /* mvEST2 (10-dic-2026): «Mover a…» envío / Monterrey / resguardo cambia TODOS los pedidos activos de la clienta y deja el estatus igual en Ventas */
+  const DEST_T={envio:"Por enviar",mty:"Por entregar",resguardo:"En resguardo"};
+  async function moverA(c,dest){ const t=DEST_T[dest]; if(!t){ await limpiaFijo(c); return moverBase(c,dest); } /* mvSE 23-nov */
+    let otros=[]; try{ otros=typeof window.mvHermanos==="function"?window.mvHermanos(c):[]; }catch(e){}
+    const fecha=new Date().toISOString(); const val={t,fecha};
+    for(const y of [c,...otros]){ y.estatusFijo=val; try{ await state.db.doc("carritos/"+y.id).update({estatusFijo:val,actualizado:fecha}); }catch(e){}
+      window.__mvSincFijo=true; try{ await moverBase(y,dest); }catch(e){ console.warn("mvEST2",e); } finally{ window.__mvSincFijo=false; } }
+    if(otros.length) toast(t+" · también sus otros "+otros.length+" pedido"+(otros.length===1?"":"s"));
+    window.renderLogistica(); }
   async function moverBase(c,dest){
     if(dest==="enviado"){ await yaSalio(c); return; }
     if(dest==="entregado"){ await marcarEntregado(c,true); window.renderLogistica(); return; }
@@ -7987,12 +7995,12 @@ button.dg-f.mvr-a{cursor:pointer}
           enPaquete?null:(extra||null))));
   }
   function fila(c,opts){ opts=opts||{}; const est=opts.estado||estadoDe(c); const [et,ecl]=ESTADOS_LG[est]; const saldo=cartSaldo(c); const abierto=state.lgAbierto===c.id; const cobrando=state.logiCobro===c.id; const k=clienteDe(c);
-    const info=[ "#"+numPedido(c), cartPieces(c)+" pzas", c.estado==="final"?fechaC(c.finalizado):"abierta", c.envio?c.envio.nombre.replace(/^Envío\s*/i,""):"sin envío", k&&k.ciudad?k.ciudad:"", c.items.some(i=>Number(i.live)>0)?"Live":"", c.guia?(c.paqueteria||"DHL")+" "+c.guia:"" ].filter(Boolean).join(" · ");
+    const info=[ "#"+numPedido(c), cartPieces(c)+" pzas", c.estado==="final"?fechaC(c.finalizado):"abierta", c.envio?c.envio.nombre.replace(/^Envío\s*/i,""):"sin envío", k&&k.ciudad?k.ciudad:"", c.items.some(i=>Number(i.live)>0)?"Live":"", c.guia?(c.paqueteria||"DHL")+" "+c.guia:"", opts.nota||"" ].filter(Boolean).join(" · ");
     const toggle=()=>{ state.lgAbierto=abierto?null:c.id; window.renderLogistica(); };
     return h("div",{class:"mvl-lg"+(abierto?" abierto":"")+" e-"+ecl,"data-id":c.id},
       h("div",{class:"mvl-lg-f",onclick:toggle},
         h("span",{class:"mvl-pill "+ecl},est==="debe"?"Debe "+money(saldo):et),
-        h("span",{class:"mvl-lg-n"},h("b",null,c.cliente||"Sin nombre",(()=>{ const n=lgCuenta.get(logiClave(c))||0; if(n<2||opts.sinMas) return null; const filtrada=normaliza(state.logiQ||"")===normaliza(c.cliente||""); return h("button",{type:"button",class:"mvl-mas"+(filtrada?" on":""),title:filtrada?"Ver todas las clientas":"Ver solo sus "+n+" pedidos",onclick:e=>{ e.stopPropagation(); state.logiQ=filtrada?"":(c.cliente||""); window.renderLogistica(); }},filtrada?"✕ "+n+" pedidos":n+" pedidos"); })()),h("small",null,opts.info||info)),
+        h("span",{class:"mvl-lg-n"},h("b",null,c.cliente||"Sin nombre",(()=>{ const n=npLg?npLg(c):0; return n?h("span",{class:"mvl-np",title:"Pedido "+n+" de "+(c.cliente||"la clienta")}," "+n):null; })(),(()=>{ const n=lgCuenta.get(logiClave(c))||0; if(n<2||opts.sinMas) return null; const filtrada=normaliza(state.logiQ||"")===normaliza(c.cliente||""); return h("button",{type:"button",class:"mvl-mas"+(filtrada?" on":""),title:filtrada?"Ver todas las clientas":"Ver solo sus "+n+" pedidos",onclick:e=>{ e.stopPropagation(); state.logiQ=filtrada?"":(c.cliente||""); window.renderLogistica(); }},filtrada?"✕ "+n+" pedidos":n+" pedidos"); })()),h("small",null,opts.info||info)),
         h("b",{class:"mvl-lg-t"},money(opts.total!=null?opts.total:cartGrand(c))),
         h("span",{class:"mvl-acc",onclick:e=>e.stopPropagation()},
           saldo>0.005&&!cobrando?h("button",{type:"button",class:"mvl-b cobrar",onclick:()=>{ state.logiCobro=c.id; state.lgAbierto=c.id; window.renderLogistica(); }},"$ Cobrar"):null,
@@ -8003,7 +8011,7 @@ button.dg-f.mvr-a{cursor:pointer}
       cobrando?h("div",{class:"mvl-cobro"},h("span",null,"Registrar pago de "+(c.cliente||"")+":"),logiCobroForm(c)):null,
       abierto?detalle(c,opts.extra,opts.ver):null);
   }
-  let lgCuenta=new Map();
+  let lgCuenta=new Map(); let npLg=null; /* mvEST2: número de pedido de la clienta (el de la etiqueta) */
   window.renderLogistica=function(){ const __y=window.scrollY; try{ return __rl.apply(this,arguments); } finally { if(Math.abs(window.scrollY-__y)>2&&!state.__navegando) window.scrollTo(0,__y); } };
   function __rl(){
     const host=(state.logiHostEl&&document.body.contains(state.logiHostEl))?state.logiHostEl:$("#logiHost"); if(!host) return;
@@ -8017,10 +8025,21 @@ button.dg-f.mvr-a{cursor:pointer}
     const cerr=todosFinal.filter(c=>visible(c)&&!c.enviado);
     const abiertos=[...(state.cartsAbiertos||new Map()).values()].filter(c=>c.estado==="abierto"&&c.items.length);
     lgCuenta=new Map(); for(const c of todosFinal) if(!c.enviado&&c.items.length){ const k=logiClave(c); if(k) lgCuenta.set(k,(lgCuenta.get(k)||0)+1); }
-    const deuda=c=>cartSaldo(c)>0.005; const porFecha=(a,b)=>String(a.finalizado).localeCompare(String(b.finalizado));
-    const pendientes=cerr.filter(deuda).sort(porFecha);
+    const deuda=c=>cartSaldo(c)>0.005;
+    /* mvEST2: agrupado por clienta y en orden de su número de pedido (Rosa Natividad 1, Rosa Natividad 2, Arely Bringas 1…) */
+    const todosNum=todosFinal.concat(abiertos); const npC=new Map();
+    npLg=c=>{ if(!npC.has(c.id)){ let n=0; try{ n=window.mvPedidoNumEn?(window.mvPedidoNumEn(c,todosNum)||0):0; }catch(e){} npC.set(c.id,n); } return npC.get(c.id); };
+    const porFecha=(a,b)=>normaliza(a.cliente||"").localeCompare(normaliza(b.cliente||""))||String(logiClave(a)).localeCompare(String(logiClave(b)))||(npLg(a)-npLg(b))||String(a.creado||"").localeCompare(String(b.creado||""));
+    let deu=new Map(); try{ if(typeof window.mvDeudoras==="function") deu=window.mvDeudoras().m; }catch(e){}
+    const estB=c=>{ try{ return typeof window.mvEstatusBase==="function"?window.mvEstatusBase(c):null; }catch(e){ return null; } };
     const envioTodos=cerr.filter(c=>!deuda(c)&&!c.resguardo).sort(porFecha);
-    const envio=envioTodos.filter(c=>!esMty(c)), mty=envioTodos.filter(esMty);
+    const mty=envioTodos.filter(esMty), restoEnv=envioTodos.filter(c=>!esMty(c));
+    const pend=restoEnv.filter(c=>{ const z=estB(c); return !!z&&z.t==="Pendiente"; });                 /* sin estatus elegido */
+    const espera=restoEnv.filter(c=>!pend.includes(c)&&deu.has(logiClave(c)));                          /* pagado, pero la clienta debe otro pedido */
+    const envio=restoEnv.filter(c=>!pend.includes(c)&&!espera.includes(c));
+    const pendientes=cerr.filter(deuda).concat(espera).sort(porFecha);
+    const notaEspera=c=>{ const d=(deu.get(logiClave(c))||[]).filter(y=>y.id!==c.id); const ns=d.map(y=>npLg(y)).filter(Boolean).sort((a,b)=>a-b); return "espera que pague "+(ns.length?"Pedido "+ns.join(" y "):"su otro pedido"); };
+    const filaP=c=>espera.includes(c)?fila(c,{estado:"espera",nota:notaEspera(c)}):fila(c);
     const grupos=new Map(); for(const c of cerr.filter(c=>!deuda(c)&&c.resguardo)){ const k=logiClave(c); if(!grupos.has(k)) grupos.set(k,{pagados:[],nuevos:[]}); grupos.get(k).pagados.push(c); }
     for(const g of grupos.values()){ const k=logiClave(g.pagados[0]); g.pagados.sort((a,b)=>String(a.creado).localeCompare(String(b.creado)));
       g.nuevos=[...abiertos.filter(c=>logiClave(c)===k),...todosFinal.filter(c=>!c.enviado&&(c.items.length||esDifEnvio(c))&&deuda(c)&&logiClave(c)===k)].sort((a,b)=>String(a.creado).localeCompare(String(b.creado))); }
@@ -8029,8 +8048,8 @@ button.dg-f.mvr-a{cursor:pointer}
     const hace=new Date(Date.now()-45*864e5).toISOString();
     const enviados=todosFinal.filter(c=>c.enviado&&c.items.length&&visible(c)&&String(c.enviado)>=hace).sort((a,b)=>String(b.enviado).localeCompare(String(a.enviado)));
     const F=state.lgF||"activos";
-    const filtros=[["activos","Por resolver",envio.length+mty.length+gs.length+pendientes.length],["envio","Por enviar",envio.length],["mty","Entrega Mty",mty.length],["resguardo","Resguardo",gs.length],["debe","Pendiente de pago",pendientes.length],["enviados","Enviados",enviados.length]];
-    const chips=h("div",{class:"mvl-chips"},...filtros.map(([v,t,n])=>h("button",{type:"button",class:"mvl-chip"+(F===v?" on":"")+(v==="debe"&&n?" rojo":""),onclick:()=>{ state.lgF=v; window.renderLogistica(); }},t,h("span",null,String(n)))));
+    const filtros=[["activos","Por resolver",envio.length+mty.length+gs.length+pendientes.length+pend.length],["pend","Pendiente",pend.length],["envio","Por enviar",envio.length],["mty","Entrega Mty",mty.length],["resguardo","Resguardo",gs.length],["debe","Pendiente de pago",pendientes.length],["enviados","Enviados",enviados.length]];
+    const chips=h("div",{class:"mvl-chips"},...filtros.map(([v,t,n])=>h("button",{type:"button",class:"mvl-chip"+(F===v?" on":"")+((v==="debe"||v==="pend")&&n?" rojo":""),onclick:()=>{ state.lgF=v; window.renderLogistica(); }},t,h("span",null,String(n)))));
     const buscar=h("input",{type:"search",id:"logiQ",class:"mvl-buscar",placeholder:"Buscar clienta, # pedido, WhatsApp o guía",value:state.logiQ||""});
     buscar.addEventListener("input",()=>{ state.logiQ=buscar.value; window.renderLogistica(); const i=host.querySelector("#logiQ"); if(i){ i.focus(); i.setSelectionRange(i.value.length,i.value.length); } });
     const filaGrupo=g=>{ const c0=g.pagados[0]; const listo=!g.nuevos.length; const todos=[...g.pagados,...g.nuevos]; const tot=todos.reduce((s,c)=>s+cartGrand(c),0);
@@ -8047,13 +8066,13 @@ button.dg-f.mvr-a{cursor:pointer}
       return fila(c0,{estado:"resguardo",total:tot,ver:sel,info:g.pagados.length+(g.pagados.length===1?" pedido pagado":" pedidos pagados")+(g.nuevos.length?" · "+g.nuevos.length+" nuevo por pagar":" · listo para salir")+" · "+[...g.pagados,...g.nuevos].reduce((s,c)=>s+cartPieces(c),0)+" pzas",extra:partes}); };
     const sec=(t,cls,arr)=>arr.length?[h("div",{class:"mvl-sec "+cls},h("span",null,t),h("b",null,String(arr.length))),...arr]:[];
     let cuerpo=[];
-    if(F==="activos") cuerpo=[...sec("Pendiente de pago","debe",pendientes.map(c=>fila(c))),...sec("Por enviar","env",envio.map(c=>fila(c))),...sec("Entrega en Monterrey","mty",mty.map(c=>fila(c))),...sec("Resguardo","res",gs.map(filaGrupo))];
-    else if(F==="envio") cuerpo=envio.map(c=>fila(c)); else if(F==="mty") cuerpo=mty.map(c=>fila(c)); else if(F==="resguardo") cuerpo=gs.map(filaGrupo); else if(F==="debe") cuerpo=pendientes.map(c=>fila(c));
+    if(F==="activos") cuerpo=[...sec("Pendiente de pago","debe",pendientes.map(filaP)),...sec("Pendiente · elige su estatus","pen",pend.map(c=>fila(c,{estado:"pend"}))),...sec("Por enviar","env",envio.map(c=>fila(c))),...sec("Entrega en Monterrey","mty",mty.map(c=>fila(c))),...sec("Resguardo","res",gs.map(filaGrupo))];
+    else if(F==="envio") cuerpo=envio.map(c=>fila(c)); else if(F==="mty") cuerpo=mty.map(c=>fila(c)); else if(F==="resguardo") cuerpo=gs.map(filaGrupo); else if(F==="debe") cuerpo=pendientes.map(filaP); else if(F==="pend") cuerpo=pend.map(c=>fila(c,{estado:"pend"}));
     else if(F==="enviados") cuerpo=enviados.map(c=>{ const ent=h("button",{type:"button",class:"mvl-b"+(c.entregado?" primary":""),onclick:async()=>{ await marcarEntregado(c,!c.entregado); window.renderLogistica(); }},c.entregado?"✓ Entregado":"Marcar entregado"); return fila(c,{extra:h("div",{class:"mvl-acc izq"},ent,h("button",{type:"button",class:"mvl-b",onclick:async()=>{ await marcarEnviado(c,false); }},"↩ Regresar a Logística"))}); });
     const abiertosSin=abiertos.filter(c=>!grupos.has(logiClave(c))).length;
     const modos=state.logiHostEl&&host===state.logiHostEl?h("div",{class:"lg-modos"},h("button",{type:"button",class:"on"},"Panel"),h("button",{type:"button",onclick:()=>{ state.logiModo="enviados"; window.renderLogistica(); }},"Enviados")):null;
     host.replaceChildren(
-      h("div",{class:"mvl-cab"},h("div",null,h("h2",null,"Logística"),h("div",{class:"mvl-muted"},pendientes.length+" pendientes de pago · "+envio.length+" por enviar · "+mty.length+" entrega en Monterrey · "+gs.length+" en resguardo"+(abiertosSin?" · "+abiertosSin+" ventas abiertas en Venta":""))),h("div",{class:"mvl-herr"},modos,buscar)),
+      h("div",{class:"mvl-cab"},h("div",null,h("h2",null,"Logística"),h("div",{class:"mvl-muted"},pendientes.length+" pendientes de pago"+(espera.length?" ("+espera.length+" pagados esperan a que la clienta liquide)":"")+" · "+pend.length+" sin estatus · "+envio.length+" por enviar · "+mty.length+" entrega en Monterrey · "+gs.length+" en resguardo"+(abiertosSin?" · "+abiertosSin+" ventas abiertas en Venta":""))),h("div",{class:"mvl-herr"},modos,buscar)),
       chips,
       cuerpo.length?h("div",{class:"mvl-tabla lg"},...cuerpo):h("div",{class:"mvl-vacio"},q?"Nadie coincide con «"+(state.logiQ||"")+"».":F==="debe"?"Nadie debe. 🎉":"Nada por aquí."),
       h("p",{class:"mvl-ayuda"},"Toca una fila para ver su carrito, palomear piezas, dirección y guía. «Mover a…» cambia el estatus (envío, entrega en Monterrey, resguardo, ya salió o entregado). «2 pedidos» junto al nombre muestra solo los pedidos de esa clienta."));
@@ -9212,7 +9231,33 @@ try{ window.__marveaApi={ get state(){ return state; }, get addToCart(){ return 
   window.mvPagoStripe = esStripe;
   const avisoStripe = c => { toast("🔒 " + nombreDe(c) + " pagó con tarjeta (Stripe): ese pago ya quedó registrado y no se puede quitar", true); };
   const fijoBloqueado = x => !!(x.estatusFijo && etapa(x) !== "pagada");
+  /* mvEST2 (10-dic-2026): ventas iniciadas desde aquí arrancan en PENDIENTE; el envío cobrado ya no las pone en «Por enviar» */
+  const CORTE_PEND = "2026-12-11T01:30:00.000Z";
+  const claveDe = x => { try { if (typeof logiClave === "function") return logiClave(x); } catch (e) {} return x.clienteId || sinAcentos(nombreDe(x)); };
+  function todosLosCarritos() { const st = S(); const m = new Map();
+    for (const src of [st.logiFinal, st.mvxCerr, st.cartsAbiertos, st.ventaAbiertas, st.ventaCarts]) { try { if (src && src.values) for (const y of src.values()) if (y && y.id) m.set(y.id, y); } catch (e) {} }
+    return [...m.values()]; }
+  /* pedido «activo»: con piezas, abierto o cerrado, que no se ha enviado/entregado ni se canceló */
+  const activo = y => !!y && (y.estado === "abierto" || y.estado === "final") && !y.enviado && !y.entregado && Array.isArray(y.items) && y.items.length > 0;
+  let deuC = null, deuT = 0;
+  function deudoras() { const ahora = Date.now(); if (deuC && ahora - deuT < 400) return deuC;
+    const todos = todosLosCarritos(); const m = new Map();
+    for (const y of todos) if (activo(y) && cartSaldo(y) > 0.005) { const k = claveDe(y); if (!m.has(k)) m.set(k, []); m.get(k).push(y); }
+    deuC = { m, todos }; deuT = ahora; return deuC; }
+  const numDe = (y, todos) => { try { return window.mvPedidoNumEn ? (window.mvPedidoNumEn(y, todos) || 0) : 0; } catch (e) { return 0; } };
+  /* los otros pedidos activos de la misma clienta */
+  function hermanos(c) { const k = claveDe(c); return todosLosCarritos().filter(y => y.id !== c.id && activo(y) && claveDe(y) === k); }
   function estatus(x) {
+    const z = estatusBase(x);
+    /* mvEST2: si la clienta debe cualquier pedido, ninguno queda en «Por enviar» hasta que liquide */
+    if (z.t === "Por enviar" && etapa(x) !== "cancel" && !x.enviado && !x.entregado) {
+      const D = deudoras(); const d = D.m.get(claveDe(x));
+      if (d && d.length) { const yo = d.some(y => y.id === x.id); const otros = d.filter(y => y.id !== x.id).map(y => numDe(y, D.todos)).filter(Boolean).sort((a, b) => a - b);
+        return { t: "Pendiente", k: "pen", s: (yo ? "falta que pague" : "debe Pedido " + otros.join(" y ")) + " · luego Por enviar", fijo: z.fijo, espera: true }; }
+    }
+    return z;
+  }
+  function estatusBase(x) {
     const e = etapa(x);
     if (e === "cancel") return { t: "—", k: "nada" };
     if (x.estatusFijo && x.estatusFijo.t) { const f = FIJOS.find(z => z[0] === x.estatusFijo.t); return { t: x.estatusFijo.t, k: f ? f[1] : "nada", s: (fijoBloqueado(x) ? "fijo hasta que pague" : "elegido a mano"), fijo: true }; }
@@ -9221,12 +9266,13 @@ try{ window.__marveaApi={ get state(){ return state; }, get addToCart(){ return 
     /* mvF1B: nada se da por hecho. Solo lo que de verdad se eligió en la venta; si no, PENDIENTE */
     if (x.resguardo) return { t: "En resguardo", k: "res", s: e === "cobrar" ? "espera pago" : "" };
     if (x.entregaMty) return { t: "Por entregar", k: "por", s: "recoge en Monterrey" };
-    if (x.envio && !x.envioAuto && x.envio.id !== "dif-resguardo") return { t: "Por enviar", k: "por", s: x.envio.nombre || "" };
+    if (x.envio && !x.envioAuto && x.envio.id !== "dif-resguardo" && String(x.creado || "") < CORTE_PEND) return { t: "Por enviar", k: "por", s: x.envio.nombre || "" };
     return { t: "Pendiente", k: "pen", s: "sin definir" };
   }
+  window.mvEstatusDe = estatus; window.mvEstatusBase = estatusBase; window.mvDeudoras = deudoras; window.mvHermanos = hermanos; window.mvPedidoActivo = activo;
   const ESTADO = { armando: ["Seleccionando Piezas", "arm"], cobrar: ["Por cobrar", "debe"], pagada: ["Pagado", "ok"], cancel: ["Cancelado", "can"] };
   const pill = x => { const [t, k] = ESTADO[etapa(x)]; return h("span", { class: "vx-pill " + k }, t); };
-  const TABS = [["todos", "Todas"], ["armando", "Seleccionando Piezas"], ["cobrar", "Por cobrar"], ["pagada", "Pagadas"], ["cancel", "Canceladas"]];
+  const TABS = [["todos", "Todas"], ["pend", "Pendiente"], ["armando", "Seleccionando Piezas"], ["cobrar", "Por cobrar"], ["pagada", "Pagadas"], ["cancel", "Canceladas"]];
   const FECHAS = [["todo", "Todas las fechas"], ["hoy", "Hoy"], ["ayer", "Ayer"], ["7", "Últimos 7 días"], ["30", "Últimos 30 días"]];
   const fechaDe = x => x.creado || fechaCierre(x); /* mvF1B: siempre la fecha en que se inició el pedido */
   const fechaLarga = iso => { const d = new Date(iso), t = diaCorto(iso); return (t !== "Hoy" && t !== "Ayer" && d.getFullYear() !== new Date().getFullYear()) ? t + " " + d.getFullYear() : t; };
@@ -9277,11 +9323,20 @@ try{ window.__marveaApi={ get state(){ return state; }, get addToCart(){ return 
       if (r !== "corregir") return;
     }
     const actual = c.estatusFijo && c.estatusFijo.t;
-    const r = await dialogo("Estatus de " + nombreDe(c), "Elige el estatus. " + (etapa(c) === "pagada" ? "" : "Quedará fijo hasta que la venta esté pagada. ") + "«Enviado» se pone solo cuando capturas la guía y «Entregado» cuando lo marcas en Logística › Enviados.",
+    const otros = hermanos(c); /* mvEST2: el estatus se pone a TODOS sus pedidos activos */
+    const r = await dialogo("Estatus de " + nombreDe(c), "Elige el estatus. " + (otros.length ? "Se cambia en sus " + (otros.length + 1) + " pedidos activos. " : "") + (etapa(c) === "pagada" ? "" : "Quedará fijo hasta que la venta esté pagada. ") + "«Enviado» se pone solo cuando capturas la guía y «Entregado» cuando lo marcas en Logística › Enviados.",
       [...ELEGIBLES.map(t => [t, (t === actual ? "✓ " : "") + t, t === actual ? "primary" : "vx-b2"]), ...(actual ? [["auto", "Que lo calcule el sistema", "vx-b2"]] : []), [null, "Cancelar", "vx-b2"]]);
-    if (r === null || r === actual) return;
+    if (r === null || (r === actual && !otros.some(y => !y.estatusFijo || y.estatusFijo.t !== r))) return;
     if (r === "auto") delete c.estatusFijo; else c.estatusFijo = { t: r, fecha: new Date().toISOString() };
     try { await saveCart(c); toast(r === "auto" ? "Estatus automático" : "Estatus: " + r); } catch (e) { toast("No se pudo guardar", true); return; } /* mvSE 23-nov */ if (r !== "auto" && typeof window.mvSyncEstatus === "function") { try { await window.mvSyncEstatus(c, r); } catch (e) { console.warn("mvSE", e); } }
+    if (otros.length) { /* mvEST2: sus demás pedidos activos */
+      const val = r === "auto" ? null : { t: r, fecha: c.estatusFijo.fecha }; let mal = 0;
+      for (const y of otros) { if (val) y.estatusFijo = val; else delete y.estatusFijo;
+        try { await S().db.doc("carritos/" + y.id).update({ estatusFijo: val, actualizado: new Date().toISOString() }); } catch (e) { mal++; }
+        if (val && typeof window.mvSyncEstatus === "function") { try { await window.mvSyncEstatus(y, r); } catch (e) { console.warn("mvSE", e); } } }
+      deuC = null; toast((r === "auto" ? "Estatus automático" : "Estatus: " + r) + " · también en sus otros " + otros.length + " pedido" + (otros.length === 1 ? "" : "s") + (mal ? " (" + mal + " no se pudo)" : ""), !!mal);
+      const D = deudoras(); if (r === "Por enviar" && D.m.has(claveDe(c))) toast(nombreDe(c) + " todavía debe un pedido: sus pedidos esperan en «Pendiente de pago» hasta que liquide", true);
+    }
     renderVenta();
   }
 
@@ -9383,7 +9438,7 @@ try{ window.__marveaApi={ get state(){ return state; }, get addToCart(){ return 
     if (!st.mvxTab) st.mvxTab = "todos";
     if (!st.mvxRango) st.mvxRango = "todo";
     const todas = todasLasVentas(o);
-    const enTab = (x, k) => k === "todos" || etapa(x) === k;
+    const enTab = (x, k) => k === "todos" || (k === "pend" ? (etapa(x) !== "cancel" && !x.enviado && !x.entregado && x.items.length > 0 && estatus(x).t === "Pendiente") : etapa(x) === k); /* mvEST2 */
     const pasaFecha = x => enRango(x, st.mvxRango);
     const q = () => sinAcentos(st.mvxQ || "");
     const pasaQ = x => { const t = q(); return !t || sinAcentos(nombreDe(x)).includes(t) || ("#" + numero(x)) === t || String(numero(x)) === t.replace("#", "") || String(x.referencia || "") === t; };
@@ -9400,7 +9455,7 @@ try{ window.__marveaApi={ get state(){ return state; }, get addToCart(){ return 
 
     const tabs = h("div", { class: "vx-tabs", role: "tablist" }, ...TABS.map(([k, t]) => {
       const n = todas.filter(x => enTab(x, k) && pasaFecha(x)).length;
-      return h("button", { type: "button", role: "tab", class: "vx-tab" + (st.mvxTab === k ? " on" : "") + (k === "cobrar" && n ? " alerta" : ""), "aria-selected": String(st.mvxTab === k), onclick: () => { st.mvxTab = k; renderVenta(); } }, t, h("span", { class: "vx-n" }, String(n)));
+      return h("button", { type: "button", role: "tab", class: "vx-tab" + (st.mvxTab === k ? " on" : "") + ((k === "cobrar" || k === "pend") && n ? " alerta" : ""), "aria-selected": String(st.mvxTab === k), onclick: () => { st.mvxTab = k; renderVenta(); } }, t, h("span", { class: "vx-n" }, String(n)));
     }));
 
     const resumen = h("div", { class: "vx-resumen" });
@@ -14650,7 +14705,7 @@ body.vx-on>.mvux-menu:not(#_n0):not(#_n1):not(#_n2):not(#_n3):not(#_n4):not(#_n5
     if(r.estatusFijo&&r.estatusFijo.t) return {t:String(r.estatusFijo.t),k:/resguardo/i.test(r.estatusFijo.t)?"res":/pendiente/i.test(r.estatusFijo.t)?"pen":"por"};
     if(r.entregado) return {t:"Entregado",k:"ok"}; if(r.enviado) return {t:"Enviado",k:"ok"};
     if(r.resguardo) return {t:"En resguardo",k:"res"}; if(r.entregaMty) return {t:"Por entregar",k:"por"};
-    if(r.envio&&!r.envioAuto&&r.envio.id!=="dif-resguardo") return {t:"Por enviar",k:"por"};
+    if(r.envio&&!r.envioAuto&&r.envio.id!=="dif-resguardo"&&String(r.creado||"")<"2026-12-11T01:30:00.000Z") return {t:"Por enviar",k:"por"}; /* mvEST2 */
     return {t:"Pendiente",k:"pen"}; }
   /* 8-dic-2026: el número de pedido sale de inmediato: con la lista completa de carritos (C.todos), o con la que el sistema ya tiene
      cargada (state.allCarts), o con el último número que este equipo vio (memoria local). Antes salía vacío hasta cargar todo. */
@@ -15781,4 +15836,11 @@ body.vx-on>.mvux-menu:not(#_n0):not(#_n1):not(#_n2):not(#_n3):not(#_n4):not(#_n5
   window.__clubAcceso = abrir;
 })();
 </script>
+<style id="mv-est2-css">
+/* mvEST2 · 10-dic-2026: estatus Pendiente, pagados en espera y número de pedido junto al nombre en Logística */
+.mvl-pill.pen{background:#F1EEF0;color:#6B5664}.mvl-pill.esp{background:#FFF1E4;color:#B0560F}
+.mvl-lg.e-pen{border-left-color:#B9AEB4}.mvl-lg.e-esp{border-left-color:#F0A060}
+.mvl-sec.pen{color:#6B5664}
+.mvl-np{display:inline-block;margin-left:2px;font-weight:800;color:#5A2748}
+</style>
 </body></html>
