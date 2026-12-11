@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-11T19:20:04.639Z",
+ "actualizado": "2026-12-11T19:35:04.412Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -506,6 +506,18 @@
    "notas": "",
    "foto": "fotos/97db2a251a79dd51f8eaa6b0bf57849f.jpg",
    "creado": "2026-12-06T00:25:44.058Z",
+   "disponible": true
+  },
+  {
+   "codigo": "ANI-00124",
+   "nombre": "Anillo Circulos Ajustable",
+   "categoria": "ANI",
+   "material": "Acero Inoxidable",
+   "precio": 30,
+   "etiqueta": "",
+   "notas": "",
+   "foto": "fotos/f39bfc2e3f2d2d4e91620b732f77d2e6.jpg",
+   "creado": "2026-12-06T00:26:27.282Z",
    "disponible": true
   },
   {
