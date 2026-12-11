@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-11T18:50:04.607Z",
+ "actualizado": "2026-12-11T19:05:03.792Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -1762,7 +1762,7 @@
    "categoria": "COL",
    "material": "Acero Inoxidable",
    "precio": 35,
-   "etiqueta": "New in",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/67f76e0fc9d23f0091171fc4b30eb030.jpg",
    "creado": "2026-10-19T00:57:07.111Z",
@@ -1894,7 +1894,7 @@
    "categoria": "COL",
    "material": "Acero Inoxidable",
    "precio": 100,
-   "etiqueta": "Favoritos del Live",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/031e0c1612b353c50877c2116a047278.jpg",
    "creado": "2026-11-17T20:06:10.658Z",
@@ -2096,18 +2096,6 @@
    "notas": "",
    "foto": "fotos/ff6f8b2532a83a2203888b7fce80abb4.jpg",
    "creado": "2026-12-08T20:23:44.672Z",
-   "disponible": true
-  },
-  {
-   "codigo": "COL-00117",
-   "nombre": "Collar Corazon Plata",
-   "categoria": "COL",
-   "material": "Acero Inoxidable",
-   "precio": 30,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/059323db7cafa6fed87ed474aae0665b.jpg",
-   "creado": "2026-12-08T20:28:10.204Z",
    "disponible": true
   },
   {
