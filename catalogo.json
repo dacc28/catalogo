@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-11T18:35:03.670Z",
+ "actualizado": "2026-12-11T18:50:04.607Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -1263,18 +1263,6 @@
    "notas": "",
    "foto": "fotos/64b3bc5f80d5b8d6017d102dcdce589c.jpg",
    "creado": "2026-11-28T22:17:10.723Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ARE-00148",
-   "nombre": "Aretes Diamante V",
-   "categoria": "ARE",
-   "material": "Oro Laminado",
-   "precio": 40,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/e2edd3a482bbfb1f009e320fe59c681d.jpg",
-   "creado": "2026-11-30T18:05:47.850Z",
    "disponible": true
   },
   {
@@ -2811,56 +2799,6 @@
    "disponible": true
   },
   {
-   "codigo": "PUL-00092",
-   "nombre": "Pulsera VanC Rosa",
-   "categoria": "PUL",
-   "material": "Acero Inoxidable",
-   "precio": 45,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/d3a296285782f0c9ddff896de5c9b60e.jpg",
-   "foto2": "fotos/8dbeb3dabb1d0a8b4a9bafa3d23a2aec.jpg",
-   "creado": "2026-11-24T19:16:04.493Z",
-   "disponible": true
-  },
-  {
-   "codigo": "PUL-00093",
-   "nombre": "Pulsera VanC Noche",
-   "categoria": "PUL",
-   "material": "Acero Inoxidable",
-   "precio": 45,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/d5cc98fc1843cf8f1244acb54f8ed9ba.jpg",
-   "creado": "2026-11-24T19:16:38.576Z",
-   "disponible": true
-  },
-  {
-   "codigo": "PUL-00094",
-   "nombre": "Pulsera VanC blanca",
-   "categoria": "PUL",
-   "material": "Acero Inoxidable",
-   "precio": 45,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/3cf34fdaf6d82ddd82956bcf6ca30bbd.jpg",
-   "creado": "2026-11-24T19:17:36.542Z",
-   "disponible": true
-  },
-  {
-   "codigo": "PUL-00095",
-   "nombre": "Pulsera VanC Piedra y Lisa",
-   "categoria": "PUL",
-   "material": "",
-   "precio": 48,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/7184d9d7e2ec1d7589a741f6914097cb.jpg",
-   "foto2": "fotos/9b3fb97cef474b7f46bd3c83dbd4fc6a.jpg",
-   "creado": "2026-11-24T19:18:54.029Z",
-   "disponible": true
-  },
-  {
    "codigo": "PUL-00096",
    "nombre": "Esclava CM",
    "categoria": "PUL",
@@ -3016,18 +2954,6 @@
    "notas": "",
    "foto": "fotos/656a8291d9ca16e3b76e35da41311b77.jpg",
    "creado": "2026-12-02T00:56:20.441Z",
-   "disponible": true
-  },
-  {
-   "codigo": "PUL-00115",
-   "nombre": "Pulsera Ajustable VanC Cristal",
-   "categoria": "PUL",
-   "material": "Oro Laminado",
-   "precio": 50,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/4d7fdb2a0a3fe2ca59390cc62def7f50.jpg",
-   "creado": "2026-12-02T00:57:21.653Z",
    "disponible": true
   },
   {
