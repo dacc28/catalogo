@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-12T01:15:04.590Z",
+ "actualizado": "2026-12-12T03:35:03.259Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -289,6 +289,19 @@
    "foto": "fotos/23b8cabd04ea2af70a1441226c2d9e84.jpg",
    "foto2": "fotos/f2a21ebb4f594d535fa61d30557f3089.jpg",
    "creado": "2026-11-28T21:16:33.101Z",
+   "disponible": true
+  },
+  {
+   "codigo": "ANI-00082",
+   "nombre": "Anillos Pedreria Fina Ajustables",
+   "categoria": "ANI",
+   "material": "Chapa De Oro",
+   "precio": 30,
+   "etiqueta": "",
+   "notas": "ESPECIFICAR EL MODELO DESEADO",
+   "foto": "fotos/b699ec747a92b62141c1f420b69d552a.jpg",
+   "foto2": "fotos/1e5e7dd1d9806abf4d6e6b5cc32b8efd.jpg",
+   "creado": "2026-11-28T22:07:51.719Z",
    "disponible": true
   },
   {
@@ -1817,6 +1830,18 @@
    "disponible": true
   },
   {
+   "codigo": "COL-00053",
+   "nombre": "Gargantilla Omega lisa",
+   "categoria": "COL",
+   "material": "Acero Inoxidable",
+   "precio": 50,
+   "etiqueta": "",
+   "notas": "",
+   "foto": "fotos/2b8a0eaec2be02d0101c5815a41a4f55.jpg",
+   "creado": "2026-10-20T21:06:57.644Z",
+   "disponible": true
+  },
+  {
    "codigo": "COL-00054",
    "nombre": "Collar de Caracol Turbo",
    "categoria": "COL",
@@ -1976,6 +2001,42 @@
    "notas": "",
    "foto": "fotos/6127f71a73d8e231b2acc0d852ce2147.jpg",
    "creado": "2026-11-25T19:29:02.534Z",
+   "disponible": true
+  },
+  {
+   "codigo": "COL-00090",
+   "nombre": "Omega Rigida",
+   "categoria": "COL",
+   "material": "Acero Inoxidable",
+   "precio": 65,
+   "etiqueta": "",
+   "notas": "",
+   "foto": "fotos/e7f4a3d0c9f695d514d196c0f2568e1e.jpg",
+   "creado": "2026-11-28T20:45:34.253Z",
+   "disponible": true
+  },
+  {
+   "codigo": "COL-00091",
+   "nombre": "Omega Bitono",
+   "categoria": "COL",
+   "material": "Acero Inoxidable",
+   "precio": 65,
+   "etiqueta": "",
+   "notas": "",
+   "foto": "fotos/820b34e452f1286bbf2894a73d94b97c.jpg",
+   "creado": "2026-11-28T20:48:35.907Z",
+   "disponible": true
+  },
+  {
+   "codigo": "COL-00092",
+   "nombre": "Omega Dorada Lineas tendencia",
+   "categoria": "COL",
+   "material": "Acero Inoxidable",
+   "precio": 55,
+   "etiqueta": "",
+   "notas": "",
+   "foto": "fotos/96d4cc4158bdfd3b45aeed06a7a8b1c1.jpg",
+   "creado": "2026-11-28T20:55:07.696Z",
    "disponible": true
   },
   {
