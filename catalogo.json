@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-12T01:00:06.337Z",
+ "actualizado": "2026-12-12T01:15:04.590Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -401,18 +401,6 @@
    "disponible": true
   },
   {
-   "codigo": "ANI-00096",
-   "nombre": "Anillo Ovales Ajustable",
-   "categoria": "ANI",
-   "material": "Chapa De Oro",
-   "precio": 30,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/bbac7907b928d30abd0cdaf00c6cd715.jpg",
-   "creado": "2026-12-05T21:22:48.076Z",
-   "disponible": true
-  },
-  {
    "codigo": "ANI-00099",
    "nombre": "Anillo Cartie con brillo #7",
    "categoria": "ANI",
@@ -573,19 +561,6 @@
    "disponible": true
   },
   {
-   "codigo": "ANI-00137",
-   "nombre": "Media Churumbela Cuadrados Ajustable",
-   "categoria": "ANI",
-   "material": "Oro Laminado",
-   "precio": 30,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/8560d1892c29c6f80602b0ee9e586f59.jpg",
-   "foto2": "fotos/b4e2a0b68ad61859f3dabb0b027ad5a8.jpg",
-   "creado": "2026-12-08T23:35:22.062Z",
-   "disponible": true
-  },
-  {
    "codigo": "ANI-00138",
    "nombre": "Anillo Piedras Dorado Ajustable",
    "categoria": "ANI",
@@ -621,18 +596,6 @@
    "notas": "",
    "foto": "fotos/f6325a498f0c9f29a7cf8c7973cf5957.jpg",
    "creado": "2026-12-08T23:38:33.128Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ANI-00141",
-   "nombre": "Media Churumbela Multishape Ajustable",
-   "categoria": "ANI",
-   "material": "Oro Laminado",
-   "precio": 35,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/545cc5ce711f22c049fe8278381d27de.jpg",
-   "creado": "2026-12-08T23:39:52.197Z",
    "disponible": true
   },
   {
@@ -1097,10 +1060,23 @@
    "categoria": "ARE",
    "material": "Chapa De Oro",
    "precio": 135,
-   "etiqueta": "",
+   "etiqueta": "Últimas piezas",
    "notas": "Cada par te sale en $22.50!",
    "foto": "fotos/cc9ec1aed719cdd8afcbc9aceccf403f.jpg",
    "creado": "2026-11-21T23:50:41.132Z",
+   "disponible": true
+  },
+  {
+   "codigo": "ARE-00114",
+   "nombre": "Arete Violador Colores",
+   "categoria": "ARE",
+   "material": "Oro Laminado",
+   "precio": 35,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/2e3fa8b9b21c667b87fdd0c4a407a8e1.jpg",
+   "foto2": "fotos/ceab2112819b2a780b7ab8db7827175d.jpg",
+   "creado": "2026-11-24T18:34:22.135Z",
    "disponible": true
   },
   {
@@ -1392,7 +1368,7 @@
    "categoria": "ARE",
    "material": "Acero Inoxidable",
    "precio": 35,
-   "etiqueta": "",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/db095196203d4dede2bb6064fe745637.jpg",
    "creado": "2026-12-02T00:24:45.407Z",
@@ -2918,18 +2894,6 @@
    "notas": "",
    "foto": "fotos/2b1972dd118d7ffe8cf105b38ea829c8.jpg",
    "creado": "2026-12-02T00:58:57.481Z",
-   "disponible": true
-  },
-  {
-   "codigo": "PUL-00117",
-   "nombre": "Brazalete H blanco/rojo/negro",
-   "categoria": "PUL",
-   "material": "Acero Inoxidable",
-   "precio": 60,
-   "etiqueta": "Últimas piezas",
-   "notas": "ESPECIFICAR COLOR",
-   "foto": "fotos/7beb025e2703d9aa0027225534d38ad3.jpg",
-   "creado": "2026-12-02T01:03:34.539Z",
    "disponible": true
   },
   {
