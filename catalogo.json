@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-12T16:35:04.312Z",
+ "actualizado": "2026-12-12T16:50:05.398Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -176,7 +176,7 @@
    "categoria": "ANI",
    "material": "Oro Laminado",
    "precio": 35,
-   "etiqueta": "",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/ae983ea86b16bddcfa06284edeba6799.jpg",
    "creado": "2026-11-27T20:57:32.726Z",
@@ -252,18 +252,6 @@
    "notas": "",
    "foto": "fotos/cd08be813b6ccca01251a88f892ec2aa.jpg",
    "creado": "2026-11-27T21:11:36.727Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ANI-00073",
-   "nombre": "Churumbela Completa Dorada Ajustable",
-   "categoria": "ANI",
-   "material": "Oro Laminado",
-   "precio": 35,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/f402e2c9bc25abcd218346c13792b9fd.jpg",
-   "creado": "2026-11-27T21:12:18.637Z",
    "disponible": true
   },
   {
@@ -1359,6 +1347,18 @@
    "notas": "",
    "foto": "fotos/db095196203d4dede2bb6064fe745637.jpg",
    "creado": "2026-12-02T00:24:45.407Z",
+   "disponible": true
+  },
+  {
+   "codigo": "ARE-00169",
+   "nombre": "Aretes de Fiesta Tornasol",
+   "categoria": "ARE",
+   "material": "Acero Inoxidable",
+   "precio": 35,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/fee6a22fdd6343a666af727703dbeec6.jpg",
+   "creado": "2026-12-02T00:27:16.165Z",
    "disponible": true
   },
   {
@@ -2610,18 +2610,6 @@
    "disponible": true
   },
   {
-   "codigo": "COL-00115",
-   "nombre": "Corbatin Bolitas",
-   "categoria": "COL",
-   "material": "Acero Inoxidable",
-   "precio": 40,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/997dabc3f169cf47ed35faaecb2c78a8.jpg",
-   "creado": "2026-12-08T20:18:00.183Z",
-   "disponible": true
-  },
-  {
    "codigo": "COL-00116",
    "nombre": "Collar Corazon",
    "categoria": "COL",
@@ -2643,18 +2631,6 @@
    "notas": "",
    "foto": "fotos/1ac8c28b25d0160fcc8c5222c22795eb.jpg",
    "creado": "2026-12-08T20:29:29.452Z",
-   "disponible": true
-  },
-  {
-   "codigo": "COL-00120",
-   "nombre": "Collar Corazon Bicolor",
-   "categoria": "COL",
-   "material": "Acero Inoxidable",
-   "precio": 45,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/e814ea97231a7e13f8e74de96920bb90.jpg",
-   "creado": "2026-12-08T20:38:25.632Z",
    "disponible": true
   },
   {
@@ -2727,18 +2703,6 @@
    "notas": "",
    "foto": "fotos/7e339e5ff3358ad6abb67a138de66325.jpg",
    "creado": "2026-12-08T21:18:26.839Z",
-   "disponible": true
-  },
-  {
-   "codigo": "COL-00128",
-   "nombre": "Collar Figura",
-   "categoria": "COL",
-   "material": "Acero Inoxidable",
-   "precio": 55.03,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/a8bb896466aa0255dd81e0b6ab6640d3.jpg",
-   "creado": "2026-12-08T21:21:38.240Z",
    "disponible": true
   },
   {
@@ -3203,18 +3167,6 @@
    "foto": "fotos/b1ff83becc1b6bf943b1dc63c5d692d7.jpg",
    "foto2": "fotos/088bda485435bf61459b2f3c9c46c9cd.jpg",
    "creado": "2026-12-01T22:49:51.220Z",
-   "disponible": true
-  },
-  {
-   "codigo": "JUE-00013",
-   "nombre": "Juego VanC rojo",
-   "categoria": "JUE",
-   "material": "Acero Inoxidable",
-   "precio": 35,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/a6786ccd4f2b82597d71774a4345a4e2.jpg",
-   "creado": "2026-11-17T19:54:05.562Z",
    "disponible": true
   },
   {
