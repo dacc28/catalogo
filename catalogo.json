@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-12T16:10:04.816Z",
+ "actualizado": "2026-12-12T16:35:04.312Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -1092,19 +1092,6 @@
    "disponible": true
   },
   {
-   "codigo": "ARE-00119",
-   "nombre": "Paquete Duo Bvlgari - Dos pares (dorado y plateado)",
-   "categoria": "ARE",
-   "material": "Acero Inoxidable",
-   "precio": 45,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/8c8b355566d9a6378846e172d346480e.jpg",
-   "foto2": "fotos/9a41407ed6e912f790e82c977e175315.jpg",
-   "creado": "2026-11-24T19:08:59.729Z",
-   "disponible": true
-  },
-  {
    "codigo": "ARE-00121",
    "nombre": "Arracadas lisas medianas",
    "categoria": "ARE",
@@ -1239,18 +1226,6 @@
    "foto": "fotos/49b348d9364129aba56a524ea1094dcc.jpg",
    "foto2": "fotos/c95ed99aa16eeffdfcea7f2bf53477a5.jpg",
    "creado": "2026-11-28T22:14:59.205Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ARE-00145",
-   "nombre": "Aretes Corazones Bitono",
-   "categoria": "ARE",
-   "material": "Acero Inoxidable",
-   "precio": 35,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/64b3bc5f80d5b8d6017d102dcdce589c.jpg",
-   "creado": "2026-11-28T22:17:10.723Z",
    "disponible": true
   },
   {
@@ -1921,7 +1896,7 @@
    "categoria": "ARE",
    "material": "Oro Laminado",
    "precio": 35,
-   "etiqueta": "",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/f0fceb4c0d1f25515d106d2e348045b6.jpg",
    "foto2": "fotos/32eba34a5175e04a1652324bffd5abb1.jpg",
