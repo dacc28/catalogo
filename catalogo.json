@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-12T00:15:04.206Z",
+ "actualizado": "2026-12-12T00:30:04.117Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -521,19 +521,6 @@
    "disponible": true
   },
   {
-   "codigo": "ANI-00127",
-   "nombre": "Churumbela Oval Plata #7",
-   "categoria": "ANI",
-   "material": "Oro Laminado",
-   "precio": 40,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/13546b067cbc18debfb1f67b1be73b8d.jpg",
-   "foto2": "fotos/d8eb9d392ae332634df725a41da35ea9.jpg",
-   "creado": "2026-12-08T22:54:50.522Z",
-   "disponible": true
-  },
-  {
    "codigo": "ANI-00129",
    "nombre": "Anillo Cushion Doble Ajustable",
    "categoria": "ANI",
@@ -544,19 +531,6 @@
    "foto": "fotos/d4b87f9bc3101a89a03cf2caee67aad5.jpg",
    "foto2": "fotos/23a2ccfe032613347ac3a44e50e08a14.jpg",
    "creado": "2026-12-08T23:04:54.294Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ANI-00130",
-   "nombre": "Anillo Serpiente Bvlgar Ajustable",
-   "categoria": "ANI",
-   "material": "Oro Laminado",
-   "precio": 40,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/94909bffc36f20ac26aea88c65a5adf9.jpg",
-   "foto2": "fotos/f0b29b194d5221ee6d6e8609526fc332.jpg",
-   "creado": "2026-12-08T23:08:18.842Z",
    "disponible": true
   },
   {
@@ -599,16 +573,16 @@
    "disponible": true
   },
   {
-   "codigo": "ANI-00134",
-   "nombre": "Anillo Oval Dorado Ajustable",
+   "codigo": "ANI-00137",
+   "nombre": "Media Churumbela Cuadrados Ajustable",
    "categoria": "ANI",
-   "material": "",
+   "material": "Oro Laminado",
    "precio": 30,
    "etiqueta": "Últimas piezas",
    "notas": "",
-   "foto": "fotos/d90df4d785a472678ce4b98ea47b703e.jpg",
-   "foto2": "fotos/a11f77e7c7bb1877a6db974f66048d18.jpg",
-   "creado": "2026-12-08T23:26:07.908Z",
+   "foto": "fotos/8560d1892c29c6f80602b0ee9e586f59.jpg",
+   "foto2": "fotos/b4e2a0b68ad61859f3dabb0b027ad5a8.jpg",
+   "creado": "2026-12-08T23:35:22.062Z",
    "disponible": true
   },
   {
@@ -630,7 +604,7 @@
    "categoria": "ANI",
    "material": "Oro Laminado",
    "precio": 40,
-   "etiqueta": "",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/d18743f2c553d86d958a909802ada8f7.jpg",
    "foto2": "fotos/c04408949f3f1842d73257a9c77572be.jpg",
@@ -1321,7 +1295,7 @@
    "categoria": "ARE",
    "material": "Acero Inoxidable",
    "precio": 35,
-   "etiqueta": "Dupe Alert",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/42b95335d7117f34fde44821149b08fa.jpg",
    "foto2": "fotos/3968925162467594d55951b60f45bec0.jpg",
@@ -3077,18 +3051,6 @@
    "notas": "",
    "foto": "fotos/623b3503116b53f07138b99faeb1dfb7.jpg",
    "creado": "2026-12-08T20:31:15.206Z",
-   "disponible": true
-  },
-  {
-   "codigo": "PUL-00132",
-   "nombre": "Pulsera Panda",
-   "categoria": "PUL",
-   "material": "Acero Inoxidable",
-   "precio": 45,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/cb8d5c5166682c48ac936dbff7b0c788.jpg",
-   "creado": "2026-12-08T20:55:16.123Z",
    "disponible": true
   },
   {
