@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-12T17:05:04.715Z",
+ "actualizado": "2026-12-12T23:55:07.007Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -3581,18 +3581,6 @@
    "notas": "",
    "foto": "fotos/c977fb5619dade99643a464de01e146f.jpg",
    "creado": "2026-11-27T21:31:04.828Z",
-   "disponible": true
-  },
-  {
-   "codigo": "PUL-00109",
-   "nombre": "Semanario Lisa",
-   "categoria": "PUL",
-   "material": "Acero Inoxidable",
-   "precio": 90,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/0c40dde8cc790a0ef1f643b9bd9efb4e.jpg",
-   "creado": "2026-11-27T21:50:28.184Z",
    "disponible": true
   },
   {
