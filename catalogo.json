@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-12T03:35:50.105Z",
+ "actualizado": "2026-12-12T04:05:04.805Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -3459,18 +3459,6 @@
    "notas": "",
    "foto": "fotos/e989ff65498ffc433573b07676a35cc9.jpg",
    "creado": "2026-11-21T23:24:31.112Z",
-   "disponible": true
-  },
-  {
-   "codigo": "PUL-00086",
-   "nombre": "Pulsera Fancy Diamonds",
-   "categoria": "PUL",
-   "material": "",
-   "precio": 70,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/dae96b2ebaf38c69b409501754cec7bb.jpg",
-   "creado": "2026-11-24T18:50:55.767Z",
    "disponible": true
   },
   {
