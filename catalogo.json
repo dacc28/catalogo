@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-13T05:05:05.529Z",
+ "actualizado": "2026-12-13T05:20:03.921Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -615,7 +615,7 @@
    "categoria": "ARE",
    "material": "Acero Inoxidable",
    "precio": 35,
-   "etiqueta": "Últimas piezas",
+   "etiqueta": "En Tendencia",
    "notas": "",
    "foto": "fotos/5fd8dbbbc4f34a1ef0209b8ca511ae76.jpg",
    "creado": "2026-10-19T02:09:50.151Z",
@@ -711,7 +711,7 @@
    "categoria": "ARE",
    "material": "Acero Inoxidable",
    "precio": 35,
-   "etiqueta": "Últimas piezas",
+   "etiqueta": "",
    "notas": "",
    "foto": "fotos/226b326b9a21cb3f7d1ddc83439d3d46.jpg",
    "creado": "2026-10-20T23:28:18.658Z",
@@ -963,7 +963,7 @@
    "categoria": "ARE",
    "material": "Acero Inoxidable",
    "precio": 35,
-   "etiqueta": "Últimas piezas",
+   "etiqueta": "",
    "notas": "",
    "foto": "fotos/70d30cbc064b5a2e2cbb1562fe64b3cc.jpg",
    "creado": "2026-11-07T21:41:09.711Z",
@@ -2628,6 +2628,18 @@
    "disponible": true
   },
   {
+   "codigo": "COL-00122",
+   "nombre": "Collar Diamante",
+   "categoria": "COL",
+   "material": "Acero Inoxidable",
+   "precio": 45,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/01cb65a1a7298ebf1c8802d7782d7bb2.jpg",
+   "creado": "2026-12-08T20:43:12.479Z",
+   "disponible": true
+  },
+  {
    "codigo": "COL-00123",
    "nombre": "Corbatin Tory",
    "categoria": "COL",
@@ -2685,6 +2697,18 @@
    "notas": "",
    "foto": "fotos/7e339e5ff3358ad6abb67a138de66325.jpg",
    "creado": "2026-12-08T21:18:26.839Z",
+   "disponible": true
+  },
+  {
+   "codigo": "COL-00128",
+   "nombre": "Collar Figura",
+   "categoria": "COL",
+   "material": "Acero Inoxidable",
+   "precio": 55.03,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/a8bb896466aa0255dd81e0b6ab6640d3.jpg",
+   "creado": "2026-12-08T21:21:38.240Z",
    "disponible": true
   },
   {
@@ -2753,7 +2777,7 @@
    "categoria": "COL",
    "material": "Acero Inoxidable",
    "precio": 55,
-   "etiqueta": "Últimas piezas",
+   "etiqueta": "Favoritos del Live",
    "notas": "",
    "foto": "fotos/3746c0beea4c5b27bafe04c7d96a76e5.jpg",
    "creado": "2026-12-11T20:02:21.989Z",
