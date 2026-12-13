@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-13T21:15:04.325Z",
+ "actualizado": "2026-12-13T21:30:06.019Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -228,6 +228,18 @@
    "notas": "",
    "foto": "fotos/a2452db38a6b13fabe62406b49d71215.jpg",
    "creado": "2026-11-27T21:06:59.126Z",
+   "disponible": true
+  },
+  {
+   "codigo": "ANI-00071",
+   "nombre": "Anillo Marquesa Ajustable",
+   "categoria": "ANI",
+   "material": "Oro Laminado",
+   "precio": 35,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/368b33905174c156a84532547f0e5fe3.jpg",
+   "creado": "2026-11-27T21:10:22.917Z",
    "disponible": true
   },
   {
@@ -1557,7 +1569,7 @@
    "categoria": "ARE",
    "material": "Oro Laminado",
    "precio": 35,
-   "etiqueta": "Últimas piezas",
+   "etiqueta": "",
    "notas": "",
    "foto": "fotos/c776723f15a71abb1ca9901844ff27b2.jpg",
    "foto2": "fotos/c1227fb9f0c773a24ca0238b39b26923.jpg",
@@ -2833,6 +2845,19 @@
    "foto": "fotos/26198800b810f9599e4dbf32cd577e55.jpg",
    "foto2": "fotos/be7ee0b0199afe245b35cecd5934b77c.jpg",
    "creado": "2026-12-11T21:49:37.069Z",
+   "disponible": true
+  },
+  {
+   "codigo": "COL-00141",
+   "nombre": "Collar Pera Rosa con colores",
+   "categoria": "COL",
+   "material": "Acero Inoxidable",
+   "precio": 35,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/dc255dc3d9ecfe532de55d94eaff316d.jpg",
+   "foto2": "fotos/5f0b65e9be23b77aed82d713a4abc7a6.jpg",
+   "creado": "2026-12-11T21:52:16.074Z",
    "disponible": true
   },
   {
