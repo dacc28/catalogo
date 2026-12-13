@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-13T01:20:04.419Z",
+ "actualizado": "2026-12-13T01:45:05.500Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -1847,19 +1847,6 @@
    "foto": "fotos/4deb41407322ed3621f7247a1592c23c.jpg",
    "foto2": "fotos/9e817e1df25427a6ac92592d6e24f861.jpg",
    "creado": "2026-12-11T21:55:29.538Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ARE-00221",
-   "nombre": "Aretes Elegantes Plata",
-   "categoria": "ARE",
-   "material": "Acero Inoxidable",
-   "precio": 35,
-   "etiqueta": "",
-   "notas": "",
-   "foto": "fotos/c91445ba16aa5adf9f7e784301b91847.jpg",
-   "foto2": "fotos/0d46e0e62d4d9e2b4d329b63a74aaafd.jpg",
-   "creado": "2026-12-11T21:56:03.687Z",
    "disponible": true
   },
   {
