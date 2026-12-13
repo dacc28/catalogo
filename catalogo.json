@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-13T21:30:06.019Z",
+ "actualizado": "2026-12-13T21:45:04.195Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -1850,19 +1850,6 @@
    "disponible": true
   },
   {
-   "codigo": "ARE-00228",
-   "nombre": "Broqueles Estrella con Punto",
-   "categoria": "ARE",
-   "material": "Oro Laminado",
-   "precio": 35,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/6e6ddf574a953d8ea16b598510d3fd95.jpg",
-   "foto2": "fotos/3edc3d0639d7bd54825d0136aee85baf.jpg",
-   "creado": "2026-12-11T23:06:35.190Z",
-   "disponible": true
-  },
-  {
    "codigo": "ARE-00229",
    "nombre": "Broqueles Rosas",
    "categoria": "ARE",
@@ -2416,7 +2403,7 @@
    "categoria": "COL",
    "material": "Acero Inoxidable",
    "precio": 55,
-   "etiqueta": "Dupe Alert",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/43fed7c5a4fae633b16219b479b412ee.jpg",
    "foto2": "fotos/e71c48e42a1961628f5fd9ab4aa5d615.jpg",
