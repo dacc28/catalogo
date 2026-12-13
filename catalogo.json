@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-13T01:45:05.500Z",
+ "actualizado": "2026-12-13T02:00:06.724Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -1686,7 +1686,7 @@
    "categoria": "ARE",
    "material": "Chapa De Oro",
    "precio": 35,
-   "etiqueta": "",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/28e91f8ac60cbc479fa98003bb344133.jpg",
    "foto2": "fotos/2bfbf7caab50314e5ae8448bf16c8528.jpg",
@@ -3824,19 +3824,6 @@
    "foto": "fotos/973027849c3c2554e158abd8fb547b22.jpg",
    "foto2": "fotos/bd07d011377979a468db674bee8be133.jpg",
    "creado": "2026-12-11T21:36:33.577Z",
-   "disponible": true
-  },
-  {
-   "codigo": "PUL-00139",
-   "nombre": "Pulsera Tenis Plata",
-   "categoria": "PUL",
-   "material": "Acero Inoxidable",
-   "precio": 45,
-   "etiqueta": "",
-   "notas": "",
-   "foto": "fotos/6b204d013178ee40498d8f61696f717f.jpg",
-   "foto2": "fotos/2966d175ca7313871796fe6dd71e174f.jpg",
-   "creado": "2026-12-11T21:37:04.035Z",
    "disponible": true
   },
   {
