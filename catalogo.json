@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-13T05:50:03.583Z",
+ "actualizado": "2026-12-13T06:05:03.639Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -231,6 +231,18 @@
    "disponible": true
   },
   {
+   "codigo": "ANI-00071",
+   "nombre": "Anillo Marquesa Ajustable",
+   "categoria": "ANI",
+   "material": "Oro Laminado",
+   "precio": 35,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/368b33905174c156a84532547f0e5fe3.jpg",
+   "creado": "2026-11-27T21:10:22.917Z",
+   "disponible": true
+  },
+  {
    "codigo": "ANI-00072",
    "nombre": "Anillo Cadena Ajustable",
    "categoria": "ANI",
@@ -412,6 +424,18 @@
    "disponible": true
   },
   {
+   "codigo": "ANI-00107",
+   "nombre": "Anillo Cristal #7",
+   "categoria": "ANI",
+   "material": "Oro Laminado",
+   "precio": 30,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/8e7e9f32752df16313154a60dd5d41c9.jpg",
+   "creado": "2026-12-05T23:42:51.349Z",
+   "disponible": true
+  },
+  {
    "codigo": "ANI-00119",
    "nombre": "Anillo Hojas Ajustable",
    "categoria": "ANI",
@@ -520,6 +544,19 @@
    "foto": "fotos/2a42fb4ac208f82a5c7a492c927095bf.jpg",
    "foto2": "fotos/031f02afb20d6a83d0743fa3ab7284c3.jpg",
    "creado": "2026-12-08T23:17:50.623Z",
+   "disponible": true
+  },
+  {
+   "codigo": "ANI-00133",
+   "nombre": "Anillo Plata Esmeralda Ajustable",
+   "categoria": "ANI",
+   "material": "Baño de Rodio",
+   "precio": 35,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/6eb975a4431398d0dd053a49df5dc122.jpg",
+   "foto2": "fotos/06975a99e69c16321cdf03607842a2b9.jpg",
+   "creado": "2026-12-08T23:23:34.257Z",
    "disponible": true
   },
   {
@@ -774,6 +811,18 @@
    "notas": "",
    "foto": "fotos/9a4bf4a6aebc5191c7c57df2a79acfa1.jpg",
    "creado": "2026-11-07T21:05:28.204Z",
+   "disponible": true
+  },
+  {
+   "codigo": "ARE-00073",
+   "nombre": "Arete Espiral",
+   "categoria": "ARE",
+   "material": "Acero Inoxidable",
+   "precio": 35,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/607445a6c6b9e74e4120c0911ea4009b.jpg",
+   "creado": "2026-11-07T21:06:19.973Z",
    "disponible": true
   },
   {
@@ -1213,6 +1262,19 @@
    "notas": "",
    "foto": "fotos/4ac3fcd0fd24462f17e9b2399556fbbd.jpg",
    "creado": "2026-12-02T00:09:59.425Z",
+   "disponible": true
+  },
+  {
+   "codigo": "ARE-00153",
+   "nombre": "Aretes Kitty",
+   "categoria": "ARE",
+   "material": "Acero Inoxidable",
+   "precio": 35,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/42b95335d7117f34fde44821149b08fa.jpg",
+   "foto2": "fotos/3968925162467594d55951b60f45bec0.jpg",
+   "creado": "2026-12-02T00:11:46.442Z",
    "disponible": true
   },
   {
@@ -1785,6 +1847,19 @@
    "foto": "fotos/f0fceb4c0d1f25515d106d2e348045b6.jpg",
    "foto2": "fotos/32eba34a5175e04a1652324bffd5abb1.jpg",
    "creado": "2026-12-11T23:04:57.081Z",
+   "disponible": true
+  },
+  {
+   "codigo": "ARE-00228",
+   "nombre": "Broqueles Estrella con Punto",
+   "categoria": "ARE",
+   "material": "Oro Laminado",
+   "precio": 35,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/6e6ddf574a953d8ea16b598510d3fd95.jpg",
+   "foto2": "fotos/3edc3d0639d7bd54825d0136aee85baf.jpg",
+   "creado": "2026-12-11T23:06:35.190Z",
    "disponible": true
   },
   {
@@ -2505,6 +2580,18 @@
    "disponible": true
   },
   {
+   "codigo": "COL-00115",
+   "nombre": "Corbatin Bolitas",
+   "categoria": "COL",
+   "material": "Acero Inoxidable",
+   "precio": 40,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/997dabc3f169cf47ed35faaecb2c78a8.jpg",
+   "creado": "2026-12-08T20:18:00.183Z",
+   "disponible": true
+  },
+  {
    "codigo": "COL-00116",
    "nombre": "Collar Corazon",
    "categoria": "COL",
@@ -2538,6 +2625,18 @@
    "notas": "",
    "foto": "fotos/e814ea97231a7e13f8e74de96920bb90.jpg",
    "creado": "2026-12-08T20:38:25.632Z",
+   "disponible": true
+  },
+  {
+   "codigo": "COL-00122",
+   "nombre": "Collar Diamante",
+   "categoria": "COL",
+   "material": "Acero Inoxidable",
+   "precio": 45,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/01cb65a1a7298ebf1c8802d7782d7bb2.jpg",
+   "creado": "2026-12-08T20:43:12.479Z",
    "disponible": true
   },
   {
@@ -2598,6 +2697,18 @@
    "notas": "",
    "foto": "fotos/7e339e5ff3358ad6abb67a138de66325.jpg",
    "creado": "2026-12-08T21:18:26.839Z",
+   "disponible": true
+  },
+  {
+   "codigo": "COL-00128",
+   "nombre": "Collar Figura",
+   "categoria": "COL",
+   "material": "Acero Inoxidable",
+   "precio": 55.03,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/a8bb896466aa0255dd81e0b6ab6640d3.jpg",
+   "creado": "2026-12-08T21:21:38.240Z",
    "disponible": true
   },
   {
@@ -3548,6 +3659,18 @@
    "notas": "",
    "foto": "fotos/623b3503116b53f07138b99faeb1dfb7.jpg",
    "creado": "2026-12-08T20:31:15.206Z",
+   "disponible": true
+  },
+  {
+   "codigo": "PUL-00133",
+   "nombre": "Pulsera Panda Corazon",
+   "categoria": "PUL",
+   "material": "Acero Inoxidable",
+   "precio": 45,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/627e798b0cea5c0d3a4311eb06182eac.jpg",
+   "creado": "2026-12-08T21:04:28.121Z",
    "disponible": true
   },
   {
