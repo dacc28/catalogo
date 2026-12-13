@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-13T00:15:05.391Z",
+ "actualizado": "2026-12-13T01:20:04.419Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -2608,6 +2608,18 @@
    "notas": "",
    "foto": "fotos/96d4cc4158bdfd3b45aeed06a7a8b1c1.jpg",
    "creado": "2026-11-28T20:55:07.696Z",
+   "disponible": true
+  },
+  {
+   "codigo": "COL-00093",
+   "nombre": "Gargantilla Plana Lineas",
+   "categoria": "COL",
+   "material": "Acero Inoxidable",
+   "precio": 55,
+   "etiqueta": "",
+   "notas": "",
+   "foto": "fotos/2680c99a50fd6b771667dcbf688f4637.jpg",
+   "creado": "2026-11-28T20:58:05.046Z",
    "disponible": true
   },
   {
