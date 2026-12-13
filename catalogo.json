@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-13T03:00:05.163Z",
+ "actualizado": "2026-12-13T03:15:05.924Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -276,19 +276,6 @@
    "notas": "",
    "foto": "fotos/c0791eb7c26d8cc669a4ccc3397488d3.jpg",
    "creado": "2026-11-27T21:17:57.100Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ANI-00079",
-   "nombre": "Anillo Duo Luna y Estrella",
-   "categoria": "ANI",
-   "material": "Chapa de Oro",
-   "precio": 60,
-   "etiqueta": "",
-   "notas": "",
-   "foto": "fotos/23b8cabd04ea2af70a1441226c2d9e84.jpg",
-   "foto2": "fotos/f2a21ebb4f594d535fa61d30557f3089.jpg",
-   "creado": "2026-11-28T21:16:33.101Z",
    "disponible": true
   },
   {
@@ -2024,7 +2011,7 @@
    "categoria": "ARE",
    "material": "Oro Laminado",
    "precio": 35,
-   "etiqueta": "",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/d52a3d1e7d96e46fc45d3a53ce3a825b.jpg",
    "foto2": "fotos/e7307ac2a8a9f034062c3bf50fb71257.jpg",
