@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-13T02:45:04.791Z",
+ "actualizado": "2026-12-13T03:00:05.163Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -1691,19 +1691,6 @@
    "foto": "fotos/910750d3bbbd48bc5f0231a357144057.jpg",
    "foto2": "fotos/19f37e92a0a13f96b9935fbefd6f1020.jpg",
    "creado": "2026-12-11T21:02:02.825Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ARE-00212",
-   "nombre": "Arracadas Grecas",
-   "categoria": "ARE",
-   "material": "Oro Laminado",
-   "precio": 35,
-   "etiqueta": "",
-   "notas": "",
-   "foto": "fotos/b6ee3d30ddf4d0fc2a69058f1cb98acd.jpg",
-   "foto2": "fotos/f6aea140fa7c6488397a051b6784f455.jpg",
-   "creado": "2026-12-11T21:02:36.635Z",
    "disponible": true
   },
   {
