@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-13T02:30:05.135Z",
+ "actualizado": "2026-12-13T02:45:04.791Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -1603,19 +1603,6 @@
    "disponible": true
   },
   {
-   "codigo": "ARE-00202",
-   "nombre": "Huggies Flor Fucsia",
-   "categoria": "ARE",
-   "material": "Oro Laminado",
-   "precio": 35,
-   "etiqueta": "Favoritos del Live",
-   "notas": "",
-   "foto": "fotos/4173f94783c43f928985c0be8d2d942d.jpg",
-   "foto2": "fotos/6a8ea8b9ad70bd6c6afe88a132eb9a07.jpg",
-   "creado": "2026-12-11T20:10:02.632Z",
-   "disponible": true
-  },
-  {
    "codigo": "ARE-00203",
    "nombre": "Aretes Fiesta Largos",
    "categoria": "ARE",
@@ -1803,7 +1790,7 @@
    "categoria": "ARE",
    "material": "Acero Inoxidable",
    "precio": 35,
-   "etiqueta": "",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/4deb41407322ed3621f7247a1592c23c.jpg",
    "foto2": "fotos/9e817e1df25427a6ac92592d6e24f861.jpg",
@@ -2460,6 +2447,18 @@
    "foto": "fotos/43fed7c5a4fae633b16219b479b412ee.jpg",
    "foto2": "fotos/e71c48e42a1961628f5fd9ab4aa5d615.jpg",
    "creado": "2026-11-21T23:30:21.652Z",
+   "disponible": true
+  },
+  {
+   "codigo": "COL-00079",
+   "nombre": "Omega Dorada Lineas",
+   "categoria": "COL",
+   "material": "Acero Inoxidable",
+   "precio": 55,
+   "etiqueta": "En Tendencia",
+   "notas": "",
+   "foto": "fotos/da151bca903a46416bbcd62a8691ec6b.jpg",
+   "creado": "2026-11-25T19:01:14.995Z",
    "disponible": true
   },
   {
