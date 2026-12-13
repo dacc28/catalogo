@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-13T07:50:04.082Z",
+ "actualizado": "2026-12-13T08:20:03.576Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -3248,6 +3248,18 @@
    "disponible": true
   },
   {
+   "codigo": "PUL-00054",
+   "nombre": "Pulsera Dije Cuadrado",
+   "categoria": "PUL",
+   "material": "",
+   "precio": 60,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/208e0c307eeafa5d791b382aa3073d11.jpg",
+   "creado": "2026-11-17T20:17:59.541Z",
+   "disponible": true
+  },
+  {
    "codigo": "PUL-00055",
    "nombre": "Pulsera 3 oros elefante",
    "categoria": "PUL",
@@ -3356,6 +3368,18 @@
    "notas": "",
    "foto": "fotos/e989ff65498ffc433573b07676a35cc9.jpg",
    "creado": "2026-11-21T23:24:31.112Z",
+   "disponible": true
+  },
+  {
+   "codigo": "PUL-00087",
+   "nombre": "Trio de pulseras con corazon",
+   "categoria": "PUL",
+   "material": "Oro Laminado",
+   "precio": 75,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/43402845ca8da4cdeddae8d1b568e17a.jpg",
+   "creado": "2026-11-24T18:58:25.446Z",
    "disponible": true
   },
   {
@@ -3563,6 +3587,18 @@
    "notas": "",
    "foto": "fotos/2483a8c3e42262f3fc4517fafffed293.jpg",
    "creado": "2026-12-02T01:08:15.478Z",
+   "disponible": true
+  },
+  {
+   "codigo": "PUL-00123",
+   "nombre": "Pulsera Brillante Virgencita",
+   "categoria": "PUL",
+   "material": "Oro Laminado",
+   "precio": 60,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/88d24f042972ddb131f20a9614905e4b.jpg",
+   "creado": "2026-12-02T01:09:53.461Z",
    "disponible": true
   },
   {
