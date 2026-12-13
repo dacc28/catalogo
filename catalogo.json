@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-13T06:05:03.639Z",
+ "actualizado": "2026-12-13T06:20:04.386Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -103,7 +103,7 @@
    "categoria": "ANI",
    "material": "Acero Inoxidable",
    "precio": 35,
-   "etiqueta": "Dupe Alert",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/980ced2ee8daa06fce7fdf2b5e9d6091.jpg",
    "creado": "2026-11-17T23:32:24.987Z",
@@ -252,18 +252,6 @@
    "notas": "",
    "foto": "fotos/cd08be813b6ccca01251a88f892ec2aa.jpg",
    "creado": "2026-11-27T21:11:36.727Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ANI-00073",
-   "nombre": "Churumbela Completa Dorada Ajustable",
-   "categoria": "ANI",
-   "material": "Oro Laminado",
-   "precio": 35,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/f402e2c9bc25abcd218346c13792b9fd.jpg",
-   "creado": "2026-11-27T21:12:18.637Z",
    "disponible": true
   },
   {
@@ -814,18 +802,6 @@
    "disponible": true
   },
   {
-   "codigo": "ARE-00073",
-   "nombre": "Arete Espiral",
-   "categoria": "ARE",
-   "material": "Acero Inoxidable",
-   "precio": 35,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/607445a6c6b9e74e4120c0911ea4009b.jpg",
-   "creado": "2026-11-07T21:06:19.973Z",
-   "disponible": true
-  },
-  {
    "codigo": "ARE-00077",
    "nombre": "Arracadas Craqueleadas",
    "categoria": "ARE",
@@ -867,7 +843,7 @@
    "categoria": "ARE",
    "material": "cero",
    "precio": 35,
-   "etiqueta": "",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/10471cdc49b5e2380b46b3706fe7be98.jpg",
    "creado": "2026-11-07T21:13:21.343Z",
@@ -963,7 +939,7 @@
    "categoria": "ARE",
    "material": "Acero Inoxidable",
    "precio": 35,
-   "etiqueta": "",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/70d30cbc064b5a2e2cbb1562fe64b3cc.jpg",
    "creado": "2026-11-07T21:41:09.711Z",
@@ -1543,7 +1519,7 @@
    "categoria": "ARE",
    "material": "Oro Laminado",
    "precio": 35,
-   "etiqueta": "",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/cefa87fabfdb94e36f4dfb04ce37fa4b.jpg",
    "foto2": "fotos/12b4971b447b2fdb7ee523facd55d9a0.jpg",
@@ -1847,19 +1823,6 @@
    "foto": "fotos/f0fceb4c0d1f25515d106d2e348045b6.jpg",
    "foto2": "fotos/32eba34a5175e04a1652324bffd5abb1.jpg",
    "creado": "2026-12-11T23:04:57.081Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ARE-00228",
-   "nombre": "Broqueles Estrella con Punto",
-   "categoria": "ARE",
-   "material": "Oro Laminado",
-   "precio": 35,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/6e6ddf574a953d8ea16b598510d3fd95.jpg",
-   "foto2": "fotos/3edc3d0639d7bd54825d0136aee85baf.jpg",
-   "creado": "2026-12-11T23:06:35.190Z",
    "disponible": true
   },
   {
@@ -3607,7 +3570,7 @@
    "categoria": "PUL",
    "material": "Oro Laminado",
    "precio": 60,
-   "etiqueta": "",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/54257dcc0b00a21fa5c51cdd2f373158.jpg",
    "creado": "2026-12-02T01:11:03.655Z",
