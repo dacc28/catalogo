@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-13T20:20:04.975Z",
+ "actualizado": "2026-12-13T21:00:03.978Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -2845,19 +2845,6 @@
    "foto": "fotos/26198800b810f9599e4dbf32cd577e55.jpg",
    "foto2": "fotos/be7ee0b0199afe245b35cecd5934b77c.jpg",
    "creado": "2026-12-11T21:49:37.069Z",
-   "disponible": true
-  },
-  {
-   "codigo": "COL-00141",
-   "nombre": "Collar Pera Rosa con colores",
-   "categoria": "COL",
-   "material": "Acero Inoxidable",
-   "precio": 35,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/dc255dc3d9ecfe532de55d94eaff316d.jpg",
-   "foto2": "fotos/5f0b65e9be23b77aed82d713a4abc7a6.jpg",
-   "creado": "2026-12-11T21:52:16.074Z",
    "disponible": true
   },
   {
