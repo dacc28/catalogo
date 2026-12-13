@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-13T03:15:05.924Z",
+ "actualizado": "2026-12-13T03:30:05.418Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -1803,7 +1803,7 @@
    "categoria": "ARE",
    "material": "Acero Inoxidable",
    "precio": 35,
-   "etiqueta": "",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/ceb5941130d3453cec2b907307a9e7b4.jpg",
    "foto2": "fotos/bcc3ca8565fcf0d53c94fe8e59e933dc.jpg",
@@ -1881,7 +1881,7 @@
    "categoria": "ARE",
    "material": "Oro Laminado",
    "precio": 35,
-   "etiqueta": "",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/e28a883929e6535b247771831e133006.jpg",
    "foto2": "fotos/3eb415ce33d3f2db2f1af67a556e93b5.jpg",
@@ -3176,18 +3176,6 @@
    "disponible": true
   },
   {
-   "codigo": "JUE-00013",
-   "nombre": "Juego VanC rojo",
-   "categoria": "JUE",
-   "material": "Acero Inoxidable",
-   "precio": 35,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/a6786ccd4f2b82597d71774a4345a4e2.jpg",
-   "creado": "2026-11-17T19:54:05.562Z",
-   "disponible": true
-  },
-  {
    "codigo": "PUL-00002",
    "nombre": "Pulsera Colorida",
    "categoria": "PUL",
@@ -3245,18 +3233,6 @@
    "notas": "",
    "foto": "fotos/163887e8877875adbbde9ef557d323cf.jpg",
    "creado": "2026-11-17T20:01:06.620Z",
-   "disponible": true
-  },
-  {
-   "codigo": "PUL-00051",
-   "nombre": "Pulsera VanC Verde",
-   "categoria": "PUL",
-   "material": "Chapa De Oro",
-   "precio": 35,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/6f64c21219a2cb20b16b8b8bb30809fd.jpg",
-   "creado": "2026-11-17T20:12:14.223Z",
    "disponible": true
   },
   {
