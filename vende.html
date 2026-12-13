@@ -99,7 +99,7 @@ body.rol-vendedor #tab-dash,body.rol-vendedor #tab-inv,body.rol-vendedor #tab-ne
   async function salir() { try { const b = JSON.parse(localStorage.getItem("marvea.pendientes.v1") || "[]"); if (Array.isArray(b) && b.length) { alert("Hay " + b.length + " cambio(s) guardados en este dispositivo que todavía no se suben a la nube. Conéctate a internet y espera a que se suban antes de cerrar sesión."); return; } } catch (e) {} guardarPerfil(null); try { localStorage.removeItem("marvea.fotos.v1"); } catch (e) {} try { await sb.auth.signOut(); } catch (e) {} location.reload(); }
 
   /* ---------- nivel: el vendedor solo vende ---------- */
-  const VISTAS_VENDEDOR = ["live", "rapido", "venta", "logi", "envios", "cli", "ajustes"];
+  const VISTAS_VENDEDOR = ["live", "envivo", "rapido", "venta", "logi", "envios", "cli", "ajustes"]; /* mvLVX: Live (envivo) también */
   let rolActual = null;
   function aplicarRol(perfil) {
     rolActual = perfil && perfil.rol || null;
@@ -109,7 +109,7 @@ body.rol-vendedor #tab-dash,body.rol-vendedor #tab-inv,body.rol-vendedor #tab-ne
       if (rolActual === "vendedor" && typeof window.setView === "function" && !window.setView.__mv) {
         const orig = window.setView;
         const guard = function (v) { if (!VISTAS_VENDEDOR.includes(v)) { v = "venta"; } return orig.apply(this, [v, ...[].slice.call(arguments, 1)]); };
-        guard.__mv = true; window.setView = guard;
+        Object.assign(guard, orig); guard.__mv = true; window.setView = guard; /* mvLVX */
         try { const v = localStorage.getItem("marvea.view"); if (!VISTAS_VENDEDOR.includes(v)) window.setView("venta"); } catch (e) { window.setView("venta"); }
       }
     };
@@ -7393,7 +7393,7 @@ body:has(.mvwl-back) .toast{z-index:96}
   document.addEventListener("click",e=>{ const b=e.target&&e.target.closest&&e.target.closest("nav.tabs [data-view=web]"); if(b) setTimeout(()=>{ try{ setView("web"); }catch(x){} },0); },true);
 })();
 </script>
-<script id="catAssets" type="application/json">null</script><script id="mv-cat-js">/* mvLigero: los recursos del catálogo PDF se bajan aparte, en segundo plano */(function(){var V="7a17d5503c",p=null;function carga(){if(p)return p;p=fetch("cat-recursos.json?v="+V).then(function(r){if(!r.ok)throw new Error("HTTP "+r.status);return r.text()}).then(function(t){if(!t||t.charAt(0)!=="{"||t.length<1000)throw new Error("incompleto");document.getElementById("catAssets").textContent=t;return true}).catch(function(e){p=null;try{console.warn("recursos del catalogo",e)}catch(x){}return false});return p}window.mvCatRecursos=carga;function pronto(){setTimeout(carga,2500)}if(document.readyState==="complete")pronto();else window.addEventListener("load",pronto);/* si alguien pide el catálogo antes de que lleguen, se piden en ese momento */var k=0,t=setInterval(function(){if(typeof window.catAssets==="function"&&!window.catAssets.__mv){var o=window.catAssets;var n=function(){var r=o();if(!r){carga();try{if(typeof toast==="function")toast("Preparando los recursos del catálogo… vuelve a intentar en unos segundos",true)}catch(e){}}return r};n.__mv=true;window.catAssets=n;clearInterval(t)}else if(++k>200)clearInterval(t)},250)})();</script><script id="mv-ver-js">window.__mvVer="20261210a";</script>
+<script id="catAssets" type="application/json">null</script><script id="mv-cat-js">/* mvLigero: los recursos del catálogo PDF se bajan aparte, en segundo plano */(function(){var V="7a17d5503c",p=null;function carga(){if(p)return p;p=fetch("cat-recursos.json?v="+V).then(function(r){if(!r.ok)throw new Error("HTTP "+r.status);return r.text()}).then(function(t){if(!t||t.charAt(0)!=="{"||t.length<1000)throw new Error("incompleto");document.getElementById("catAssets").textContent=t;return true}).catch(function(e){p=null;try{console.warn("recursos del catalogo",e)}catch(x){}return false});return p}window.mvCatRecursos=carga;function pronto(){setTimeout(carga,2500)}if(document.readyState==="complete")pronto();else window.addEventListener("load",pronto);/* si alguien pide el catálogo antes de que lleguen, se piden en ese momento */var k=0,t=setInterval(function(){if(typeof window.catAssets==="function"&&!window.catAssets.__mv){var o=window.catAssets;var n=function(){var r=o();if(!r){carga();try{if(typeof toast==="function")toast("Preparando los recursos del catálogo… vuelve a intentar en unos segundos",true)}catch(e){}}return r};n.__mv=true;window.catAssets=n;clearInterval(t)}else if(++k>200)clearInterval(t)},250)})();</script><script id="mv-ver-js">window.__mvVer="20261212a";</script>
 <script src="jspdf.umd.min.js" defer></script>
 <script src="xlsx.full.min.js" defer></script>
 <style id="mv0711lista">
@@ -8723,7 +8723,7 @@ try{ window.__marveaApi={ get state(){ return state; }, get addToCart(){ return 
   }
   function envolver(){
     if(typeof window.setView!=="function"||window.setView.__sencilla) return false;
-    var orig=window.setView; var nuevo=function(v){ var r=orig.apply(this,arguments); try{ pintar(); }catch(e){} return r; }; nuevo.__sencilla=true; window.setView=nuevo; return true;
+    var orig=window.setView; var nuevo=function(v){ var r=orig.apply(this,arguments); try{ pintar(); }catch(e){} return r; }; for(var k in orig){ if(Object.prototype.hasOwnProperty.call(orig,k)) nuevo[k]=orig[k]; } nuevo.__sencilla=true; window.setView=nuevo; /* mvLVX */ return true;
   }
   var n=0, t=setInterval(function(){ if(envolver()||++n>60){ clearInterval(t); try{ pintar(); }catch(e){} } },250);
   document.addEventListener("click",function(e){ var b=e.target&&e.target.closest&&e.target.closest("nav.tabs [role=tab]"); if(b) setTimeout(pintar,30); },true);
@@ -10624,6 +10624,20 @@ nav.tabs [role=tab].mvlv-tab-on::after{content:"";position:absolute;top:7px;righ
   .mvlv-ficha .mvpq-acc{display:grid;grid-template-columns:1fr 1fr}
   .mvlv-ficha .mvpq-acc>:only-child{grid-column:1/-1}
 }
+
+/* mvLVX (12-dic-2026): corregir el inventario desde la ventana del producto */
+.mvlv-fnums .inv.ed{position:relative}
+.mvlv-invbtn{display:inline-block;align-self:flex-start;white-space:nowrap;margin:4px 0 0;padding:3px 9px;border:1px solid rgba(90,39,72,.25);border-radius:999px;background:#fff;color:#5A2748;font-family:inherit;font-size:11.5px;font-weight:700;line-height:1.2;cursor:pointer;-webkit-appearance:none;appearance:none}
+.mvlv-invbtn:hover{background:#F6EEF3}
+.mvlv-inved{display:flex;align-items:center;gap:4px;margin-top:3px;min-width:0}
+.mvlv-inved[hidden]{display:none}
+.mvlv-invin{width:64px;height:38px;border:2px solid #5A2748;border-radius:10px;text-align:center;font-family:inherit;font-size:20px;font-weight:800;line-height:1;color:#1D1D1F;background:#fff;padding:0 4px;-webkit-appearance:none;appearance:none;min-width:0}
+.mvlv-invok{height:38px;padding:0 10px;border:0;border-radius:10px;background:#5A2748;color:#fff;font-family:inherit;font-size:13px;font-weight:700;line-height:1;cursor:pointer;-webkit-appearance:none;appearance:none}
+.mvlv-invno{height:38px;width:30px;border:0;border-radius:10px;background:transparent;color:#6B5664;font-family:inherit;font-size:18px;font-weight:700;line-height:1;cursor:pointer;-webkit-appearance:none;appearance:none;padding:0}
+.mvlv-fnums .inv.editando{background:#F6EEF3;box-shadow:inset 0 0 0 1px rgba(90,39,72,.25)}
+.mvlv-invh{display:flex;flex-direction:column;gap:2px;margin:2px 0 0;font-size:12px;color:#5A2748}
+.mvlv-invh[hidden]{display:none}
+@media (max-width:600px){.mvlv-invin{width:58px;height:42px;font-size:19px}.mvlv-invok{height:42px}.mvlv-invno{height:42px}.mvlv-invbtn{padding:5px 10px;font-size:12px}}
 </style>
 <script id="mv-lv-js">
 /* ===== mvLV · Live: registro de lo que se muestra en el live (22-nov-2026) =====
@@ -11133,8 +11147,8 @@ nav.tabs [role=tab].mvlv-tab-on::after{content:"";position:absolute;top:7px;righ
   }
   function envolverVista(){
     if(typeof window.setView!=="function"||window.setView.__mvLV) return !!(window.setView&&window.setView.__mvLV);
-    const o=window.setView; const n=function(v){ if(v!==VISTA) pararCam(); const r=o.apply(this,arguments); try{ if(v===VISTA){ if(!L.sel){ const lv=enCurso(); if(lv) L.sel=lv.id; } pintar(); enfocar(); } else if(F){ cerrarFichaG(); } }catch(e){ console.warn(e); } return r; };
-    n.__mvLV=true; window.setView=n; return true;
+    const o=window.setView; const n=function(v){ if(v!==VISTA) pararCam(); const r=o.apply(this,arguments); try{ if(v===VISTA){ L.verLista=false; if(!L.sel){ const lv=enCurso(); if(lv) L.sel=lv.id; } pintar(); enfocar(); } else if(F){ cerrarFichaG(); } }catch(e){ console.warn(e); } return r; };
+    Object.assign(n,o); n.__mvLV=true; window.setView=n; return true; /* mvLVX: hereda las marcas (__mvRP, __sencilla…) para que nadie vuelva a envolver */
   }
   (function(){ let n=0; const t=setInterval(()=>{ let ok=false; try{ ok=montar()&&envolverVista()&&envolverCarrito(); }catch(e){ console.warn(e); } if(ok||++n>120) clearInterval(t); },250); })();
   setInterval(()=>{ try{ montar(); envolverVista(); envolverCarrito(); pintarPunto(); }catch(e){} },2000);
@@ -11327,6 +11341,7 @@ nav.tabs [role=tab].mvlv-tab-on::after{content:"";position:absolute;top:7px;righ
     F.inp.placeholder=String(it.quedaron==null?ha:it.quedaron);
     let t="", c="";
     if(v===""){ t=it.quedaron==null?"Escribe cuántas piezas te quedaron":"Si se vendieron más, escribe el nuevo total que te quedó"; }
+    else if(v===F.guardado&&!F.prom){ t="Registrado: quedaron "+v+" · si se vendieron más, escribe el nuevo total"; c="cero"; } /* mvLVX */
     else { const q=n0(v);
       if(q<ha){ t="Se descuenta"+(ha-q===1?"":"n")+" "+pz(ha-q)+" del inventario y queda"+(ha-q===1?"":"n")+" congelada"+(ha-q===1?"":"s")+" para asignar"; c="vend"; }
       else if(q>ha){ const reg=Math.min(q-ha,k); const ex=q-ha-reg; t=(reg?"Regresa"+(reg===1?"":"n")+" "+pz(reg)+" al inventario":"")+(ex?(reg?" · ":"")+"Contaste "+ex+" más de las que tiene el sistema: revisa este producto en Inventario":""); c=ex?"raro":"reg"; }
@@ -11341,6 +11356,17 @@ nav.tabs [role=tab].mvlv-tab-on::after{content:"";position:absolute;top:7px;righ
     const est=h("div",{class:"mvlv-fest"},""); const calc=h("div",{class:"mvlv-fcalc"},"");
     const nInv=h("b",null,"0"), nVen=h("b",null,"0"), nPen=h("b",null,"0");
     const regs=(it.regs||[]).slice(-4).reverse();
+    /* mvLVX: corregir las piezas del inventario (o de Reservas) desde aquí */
+    const puedeInv=esAdmin();
+    const invIn=h("input",{class:"mvlv-invin",type:"text",inputmode:"numeric",pattern:"[0-9]*",autocomplete:"off",maxlength:"4","aria-label":"Piezas reales en "+(esRes(it)?"Reservas":"inventario")});
+    const invOk=h("button",{type:"button",class:"mvlv-invok",onclick:e=>{ e.stopPropagation(); guardarInv(); }},"Guardar");
+    const invNo=h("button",{type:"button",class:"mvlv-invno","aria-label":"Cancelar",onclick:e=>{ e.stopPropagation(); invCerrar(); }},"×");
+    const invEd=h("div",{class:"mvlv-inved",hidden:true},invIn,invOk,invNo);
+    const invBtn=puedeInv?h("button",{type:"button",class:"mvlv-invbtn",title:"Si el número no cuadra con lo que tienes, corrígelo aquí",onclick:e=>{ e.stopPropagation(); invAbrir(); }},"✎ Corregir"):null;
+    const invHist=h("div",{class:"mvlv-invh"});
+    const cajaInv=h("div",{class:"inv"+(puedeInv?" ed":"")},h("span",null,esRes(it)?"En Reservas":"En inventario"),nInv,invEd,invBtn);
+    invIn.addEventListener("keydown",e=>{ if(e.key==="Enter"){ e.preventDefault(); e.stopPropagation(); guardarInv(); } });
+    invIn.addEventListener("input",()=>{ if(F&&F.inv) F.inv.sucio=true; });
     const ok=h("button",{type:"button",class:"mvpq-b prim mvlv-fok",onclick:()=>cerrarFichaG()},"Ok");
     const caja=h("div",{class:"mvpq-caja mvlv-ficha",role:"dialog","aria-label":"Producto del live"},
       h("div",{class:"mvpq-cab"},h("div",null,h("span",{class:"mvpq-eti"},l.nombre+(esRes(it)?" · en Reservas":"")),h("h3",{class:"mvlv-ctit"},it.nombre||it.codigo)),h("button",{type:"button",class:"mvpq-x","aria-label":"Guardar y cerrar",onclick:()=>cerrarFichaG()},"×")),
@@ -11349,17 +11375,19 @@ nav.tabs [role=tab].mvlv-tab-on::after{content:"";position:absolute;top:7px;righ
         h("div",{class:"mvlv-fdat"},
           h("div",{class:"mvlv-fsub"},[it.palabra||null,it.codigo,money(it.precio)].filter(Boolean).join(" · ")),
           h("div",{class:"mvlv-fnums"},
-            h("div",{class:"inv"},h("span",null,esRes(it)?"En Reservas":"En inventario"),nInv),
+            cajaInv,
             h("div",null,h("span",null,"Vendidas en el live"),nVen),
             h("div",{class:"pen"},h("span",null,"Por asignar"),nPen)),
           it.quedaron!=null?h("div",{class:"mvlv-freg"},h("b",null,"Ya registrado: quedaron "+it.quedaron),...regs.map(r=>h("span",null,horaC(r.fecha)+" · quedaron "+r.q+(r.delta<0?" · −"+(-r.delta):r.delta>0?" · +"+r.delta+" regresaron":"")+(r.por?" · "+r.por:"")))):null)),
       editable?h("label",{class:"mvlv-fpreg"},h("span",null,"¿Cuántas quedaron?"),inp):h("div",{class:"mvlv-fcalc cero"},"Este live está cerrado. Para cambiar números, ábrelo de nuevo con «Reabrir live»."),
-      calc, est,
+      calc, invHist, est,
       h("div",{class:"mvpq-acc"},
         editable?h("button",{type:"button",class:"mvpq-b",onclick:()=>{ const ha=habiaDe(it); inp.value=String(ha); inp._mio=true; inp.dispatchEvent(new Event("input",{bubbles:true})); inp.focus(); }},"No se vendió ninguna"):null,
         ok));
     const capa=h("div",{class:"mvpq-fondo mvlv-fondo mvlv-ffondo"},caja); capa.addEventListener("mousedown",e=>{ capa._fuera=e.target===capa; }); capa.addEventListener("click",e=>{ if(e.target===capa&&capa._fuera) cerrarFichaG(); });
-    F={id,cod,capa,inp,est,calc,nInv,nVen,nPen,val:it.quedaron==null?"":String(it.quedaron),guardado:it.quedaron==null?"":String(it.quedaron),t:0,prom:null,cerrando:false,editable};
+    F={id,cod,capa,inp,est,calc,nInv,nVen,nPen,val:it.quedaron==null?"":String(it.quedaron),guardado:it.quedaron==null?"":String(it.quedaron),t:0,prom:null,cerrando:false,editable,
+      inv:{caja:cajaInv,ed:invEd,inp:invIn,btn:invBtn,hist:invHist,abierto:false,sucio:false,prom:null}}; /* mvLVX */
+    pintaInvHist();
     inp.value=F.val;
     inp.addEventListener("input",e=>{ if(!F) return; const v=inp.value.trim(); if(!/^\d{0,4}$/.test(v)){ return; /* lo que escribe el lector de mano no es un número: se ignora */ }
       if(e&&e.isTrusted===false&&!inp._mio){ if(inp.value!==F.val) inp.value=F.val; return; } /* al limpiar lo que tecleó el lector no se borra el número que ya estaba escrito */ inp._mio=false;
@@ -11370,7 +11398,52 @@ nav.tabs [role=tab].mvlv-tab-on::after{content:"";position:absolute;top:7px;righ
     calcF(); estadoF(it.op?"Terminando de guardar lo anterior…":it.quedaron==null?"":"✓ Guardado en la nube · "+horaC(it.aplicadoEn),it.op?"esp":"ok");
     if(editable) setTimeout(()=>{ if(F&&F.inp===inp){ try{ inp.focus({preventScroll:true}); inp.select(); }catch(e){} } },60);
   }
-  function escF(e){ if(e.key==="Escape"&&F){ e.preventDefault(); e.stopPropagation(); cerrarFichaG(); } }
+  function escF(e){ if(e.key==="Escape"&&F){ e.preventDefault(); e.stopPropagation(); if(F.inv&&F.inv.abierto){ invCerrar(); return; } cerrarFichaG(); } }
+  /* ---------- mvLVX: corregir el inventario desde la ventana ---------- */
+  const INVH=new Map(); // correcciones hechas en este equipo (también quedan en el historial del producto)
+  function pintaInvHist(){ if(!F||!F.inv) return; const xs=INVH.get(F.cod)||[]; F.inv.hist.replaceChildren(...xs.slice(-3).reverse().map(x=>h("span",null,"✎ "+horaC(x.fecha)+" · inventario corregido "+x.antes+" → "+x.nuevo+(x.por?" · "+x.por:""))));
+    F.inv.hist.hidden=!xs.length; }
+  function invAbrir(){ if(!F||!F.inv) return; const I=F.inv; const l=L.lista.get(F.id); const it=l&&l.items.find(i=>i.codigo===F.cod); if(!it) return;
+    I.abierto=true; I.sucio=false; I.caja.classList.add("editando"); I.ed.hidden=false; if(I.btn) I.btn.hidden=true; F.nInv.hidden=true; I.inp.value=String(habiaDe(it));
+    setTimeout(()=>{ try{ I.inp.focus({preventScroll:true}); I.inp.select(); }catch(e){} },30); }
+  function invCerrar(){ if(!F||!F.inv) return; const I=F.inv; I.abierto=false; I.sucio=false; I.caja.classList.remove("editando"); I.ed.hidden=true; if(I.btn) I.btn.hidden=false; F.nInv.hidden=false;
+    try{ if(F.editable) F.inp.focus({preventScroll:true}); }catch(e){} }
+  // movimiento de existencias como «ajuste» (historial del producto), con número de operación para que no se aplique dos veces
+  async function ajusteStock(cod,delta,opId,ref){
+    const sb=nubeSB();
+    if(sb&&!window.__mvSinMov){ let ult=null, sinFn=false;
+      for(let n=0;n<3;n++){ try{ const x=await sb.rpc("marvea_stock_mov",{p_codigo:cod,p_delta:delta,p_op:opId,p_motivo:"ajuste",p_ref:String(ref||"Live").slice(0,160),p_origen:"sistema"});
+          if(x.error){ if(x.error.code==="PGRST202"||x.error.code==="42883"){ sinFn=true; break; } throw x.error; }
+          const p=state.products.get(cod); if(p&&x.data) p.existencia=Number(x.data.existencia)||0; return Number(x.data&&x.data.aplicado)||0;
+        }catch(e){ ult=e; if(!esRed(e)) throw e; await espera(700*(n+1)); } }
+      if(!sinFn&&ult) throw ult; }
+    const p=state.products.get(cod); const pv=window.__mvMov; window.__mvMov={motivo:"ajuste",ref:String(ref||"Live").slice(0,160)};
+    try{ return await setStock(cod,n0(p.existencia)+delta); } finally{ window.__mvMov=pv||null; }
+  }
+  function guardarInv(){
+    if(!F||!F.inv) return Promise.resolve({ok:true}); const f=F, I=f.inv; if(I.prom) return I.prom;
+    const v=String(I.inp.value||"").trim();
+    if(!/^\d{1,4}$/.test(v)){ estadoF("Escribe solo el número de piezas que tienes","mal"); try{ I.inp.focus(); I.inp.select(); }catch(e){} return Promise.resolve({ok:false}); }
+    const nuevo=n0(v);
+    I.prom=(async()=>{ let r={ok:true};
+      try{ const l=L.lista.get(f.id); const it=l&&l.items.find(i=>i.codigo===f.cod); if(!it) return {ok:false};
+        const enInv=state.products.has(f.cod); const rv=enInv?null:resDe(it);
+        if(!enInv&&!rv){ estadoF("⚠ Ese producto ya no está en el inventario ni en Reservas","mal"); return {ok:false}; }
+        if(navigator.onLine===false){ estadoF("⚠ Sin internet: la corrección del inventario necesita conexión","mal"); return {ok:false}; }
+        estadoF("Corrigiendo el inventario…","esp");
+        const antes=await existNube(f.cod,enInv); const delta=nuevo-antes;
+        if(delta!==0){
+          if(enInv) await ajusteStock(f.cod,delta,"ai"+Date.now().toString(36)+"-"+Math.random().toString(36).slice(2,8),"Live · "+(l.nombre||"")+" · corregido "+antes+" → "+nuevo);
+          else { await state.db.doc("reservas/"+f.cod).update({existencia:nuevo,actualizado:ahora()}); rv.existencia=nuevo; }
+          const xs=INVH.get(f.cod)||[]; xs.push({antes,nuevo,fecha:ahora(),por:yo()}); INVH.set(f.cod,xs.slice(-10));
+          try{ renderAll(); }catch(e){}
+        }
+        if(F===f){ invCerrar(); calcF(); pintaInvHist(); estadoF(delta?"✓ Inventario corregido: "+antes+" → "+nuevo+" · quedó en el historial":"✓ El inventario ya tenía "+nuevo,"ok"); }
+        bip(true); repintar();
+      }catch(e){ console.warn("mvLVX inv",e); r={ok:false}; if(F===f) estadoF("⚠ No se pudo corregir el inventario"+(esRed(e)||navigator.onLine===false?" (sin internet)":""),"mal"); bip(false); }
+      return r; })().finally(()=>{ I.prom=null; });
+    return I.prom;
+  }
   function quitarFicha(){ if(!F) return; clearTimeout(F.t); try{ F.capa.remove(); }catch(e){} F=null; document.removeEventListener("keydown",escF,true); document.body.classList.remove("mvpq-sinscroll"); }
   // guarda lo escrito (una sola a la vez; si se escribió otro número mientras guardaba, lo vuelve a guardar)
   function commitF(){
@@ -11392,6 +11465,7 @@ nav.tabs [role=tab].mvlv-tab-on::after{content:"";position:absolute;top:7px;righ
   async function cerrarFichaG(){
     if(!F) return true; const f=F; if(f.cerrando) return f.cerrando;
     f.cerrando=(async()=>{ let r={ok:true};
+      try{ if(f.inv&&f.inv.abierto&&f.inv.sucio&&/^\d{1,4}$/.test(String(f.inv.inp.value||"").trim())) await guardarInv(); else if(f.inv&&f.inv.prom) await f.inv.prom; }catch(e){} /* mvLVX */
       try{ r=await commitF(); if(F===f&&r.ok&&f.val!==""&&f.val!==f.guardado) r=await commitF(); }catch(e){ r={ok:false,msg:"No se pudo guardar"}; }
       if(F!==f) return true;
       if(!r.ok&&!r.red){ f.cerrando=null; try{ f.inp.focus(); }catch(e){} return false; } // no se pudo: la ventana sigue abierta con lo escrito
@@ -11505,12 +11579,21 @@ nav.tabs [role=tab].mvlv-tab-on::after{content:"";position:absolute;top:7px;righ
       viv?h("button",{type:"button",class:"mvlv-x",title:"Quitar del live","aria-label":"Quitar "+(it.nombre||it.codigo),onclick:e=>{ e.stopPropagation(); quitarDelLive(l.id,it.codigo); }},"×")
         :(k&&esAdmin()?h("button",{type:"button",class:"mvlv-link",onclick:e=>{ e.stopPropagation(); devolver(l.id,it.codigo); }},"Regresar"):h("span",null)));
   }
+  /* mvLVX: cada fila se reutiliza mientras no cambie lo que enseña (antes se rehacía toda la lista con cada cambio de la nube) */
+  const RC=new Map();
+  function filaC(l,it){
+    const p=state.products.get(it.codigo)||resDe(it); const b=borrador.de(l.id,it.codigo); const k=l.id+"|"+it.codigo;
+    const sig=JSON.stringify([l.estado,it,state.products.has(it.codigo),p?[p.existencia,p.fotoId||"",p.nombre||""]:0,b?b.q:null,!!(F&&F.cod===it.codigo),esAdmin()]);
+    const c=RC.get(k); if(c&&c.sig===sig){ c.node.classList.remove("flash"); return c.node; }
+    if(RC.size>800) RC.clear();
+    const node=filaLive(l,it); RC.set(k,{sig,node}); return node;
+  }
   function vistaLive(l){
     const viv=l.estado==="en curso";
     const vend=l.items.reduce((s,it)=>s+n0(it.aplicado),0), pend=l.items.reduce((s,it)=>s+pendItem(it),0), asig=l.items.reduce((s,it)=>s+sumA(it),0), sin=l.items.filter(i=>i.quedaron==null).length;
     const imp=l.items.reduce((s,it)=>s+n0(it.aplicado)*(Number(it.precio)||0),0);
     const partes=[h("div",{class:"mvlv-cab"},
-        h("div",{class:"mvlv-tit"},h("button",{type:"button",class:"mvlv-volver",onclick:async()=>{ await cerrarFichaG(); pararCam(); L.sel=null; L.verLista=true; pintar(); }},"‹ Lives"),
+        h("div",{class:"mvlv-tit"},h("button",{type:"button",class:"mvlv-volver",onclick:async()=>{ await cerrarFichaG(); pararCam(); L.sel=null; L.selPerdido=null; L.verLista=true; pintar(); }},"‹ Lives"),
           h("span",{class:"mvlv-chip"+(viv?" vivo":"")},viv?h("span",{class:"mvlv-dot"}):null,viv?"EN VIVO":l.archivado?"ARCHIVADO":"TERMINADO"),h("h2",null,l.nombre),h("small",null,viv?"Desde "+fechaL(l.creado)+(l.por?" · "+l.por:""):fechaL(l.creado)+" → "+fechaL(l.cerrado)+(l.cerradoPor?" · "+l.cerradoPor:""))),
         h("div",{class:"mvlv-nums"},h("div",null,h("b",null,String(l.items.length)),h("span",null,"modelo"+(l.items.length===1?"":"s"))),h("div",null,h("b",null,String(vend)),h("span",null,"vendidas")),h("div",{class:pend?"pend":""},h("b",null,String(pend)),h("span",null,"por asignar")),asig?h("div",null,h("b",null,String(asig)),h("span",null,"en carritos")):null,viv&&sin?h("div",null,h("b",null,String(sin)),h("span",null,"sin número")):null,!viv?h("div",null,h("b",null,money(imp)),h("span",null,"importe")):null))];
     if(viv){
@@ -11527,7 +11610,7 @@ nav.tabs [role=tab].mvlv-tab-on::after{content:"";position:absolute;top:7px;righ
       if(pend) partes.push(h("div",{class:"mvlv-ayuda"},h("b",null,"¿Cómo asigno las piezas?"),h("span",null," Ve a Venta, escribe la clienta y escanea la pieza: te pregunto «¿Esta pieza es del live?» → «Del live» se le asigna sin tocar el inventario.")));
     }
     const orden=viv?l.items:l.items.slice().sort((a,b)=>pendItem(b)-pendItem(a)||n0(b.aplicado)-n0(a.aplicado));
-    partes.push(l.items.length?h("div",{class:"mvlv-lista"},orden.map(it=>filaLive(l,it))):h("div",{class:"mvlv-vacio"},h("b",null,"Escanea el primer producto"),h("span",null,"Con el lector de mano no hace falta dar clic: solo escanea el QR de la etiqueta. Se abre su ventana y escribes cuántas quedaron.")));
+    partes.push(l.items.length?h("div",{class:"mvlv-lista"},orden.map(it=>filaC(l,it))):h("div",{class:"mvlv-vacio"},h("b",null,"Escanea el primer producto"),h("span",null,"Con el lector de mano no hace falta dar clic: solo escanea el QR de la etiqueta. Se abre su ventana y escribes cuántas quedaron.")));
     partes.push(h("div",{class:"mvlv-pie"},
       h("button",{type:"button",class:"mvlv-btn2 suave",onclick:()=>pedirEliminar(l.id)},"Eliminar live"),
       h("div",{class:"mvlv-pieder"},
@@ -11540,7 +11623,8 @@ nav.tabs [role=tab].mvlv-tab-on::after{content:"";position:absolute;top:7px;righ
   function pintar(){
     const host=document.getElementById("mvLVHost"); if(!host) return; pintarPunto();
     if(!state.db){ host.replaceChildren(h("div",{class:"mvlv-vacio"},"Conectando…")); return; }
-    if(L.sel&&!L.lista.has(L.sel)) L.sel=null;
+    if(L.sel&&!L.lista.has(L.sel)){ if(L.cargado) L.selPerdido=L.sel; L.sel=null; }
+    if(!L.sel&&!L.verLista&&L.cargado){ const lp=L.selPerdido&&L.lista.get(L.selPerdido); const lv=(lp&&lp.estado==="en curso")?lp:enCurso(); if(lv) L.sel=lv.id; } /* mvLVX: no te saca del live en curso */
     const l=L.sel?L.lista.get(L.sel):null;
     const conFoco=document.activeElement&&document.activeElement.id==="mvlvIn"; const sel0=conFoco?document.activeElement.value:"";
     const y=window.scrollY;
@@ -12118,7 +12202,7 @@ body.vx-on .vx-topr>*{flex:none}
   function envolverVista(){
     if(typeof window.setView!=="function"||window.setView.__mvRP) return !!(window.setView&&window.setView.__mvRP);
     const o=window.setView; const n=function(v){ if(v==="regp") v="new"; const r=o.call(this,v); try{ if(v==="res") pintarRes(); if(v==="etq") pintarEtq(); if(v==="new") pintaDestino(); }catch(e){ console.warn(e); } try{ marcaEdicion(); }catch(e){} return r; };
-    n.__mvRP=true; window.setView=n; return true;
+    Object.assign(n,o); n.__mvRP=true; window.setView=n; return true; /* mvLVX: hereda las marcas de las capas de abajo */
   }
   (function(){ let n=0; const t=setInterval(()=>{ let ok=false; try{ ok=montar()&&envolverForm()&&envolverVista(); if(ok) pintaDestino(); }catch(e){ console.warn(e); } if(ok||++n>120) clearInterval(t); },250); })();
   // si otra capa vuelve a envolver setView después, se vuelve a poner la nuestra encima
@@ -17176,7 +17260,7 @@ body.vx-on #vxCamWrap{display:block!important}
 
 
   /* ===== mvMN · menú ☰, Reservas, Página y catálogo, deslizar para actualizar (20-nov-2026) ===== */
-  const VX_VER = "20261210a";
+  const VX_VER = "20261212a";
   const nPend = () => { try { return esAdmin() && window.mvNotas ? window.mvNotas.pendientes() : 0; } catch (e) { return 0; } };
   if (window.mvNotas) window.mvNotas.alCambiar(() => render());
   const nCamb = () => { try { return esAdmin() && window.mvCambio ? window.mvCambio.pendientes() : 0; } catch (e) { return 0; } }; /* mvCambio */
