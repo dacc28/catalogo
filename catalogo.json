@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-14T18:15:03.738Z",
+ "actualizado": "2026-12-14T18:30:05.944Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -508,6 +508,32 @@
    "disponible": true
   },
   {
+   "codigo": "ANI-00126",
+   "nombre": "Anillo Marquesa Dorado Ajustable",
+   "categoria": "ANI",
+   "material": "",
+   "precio": 40,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/3ce1dac536a7826fc090caf73c4741be.jpg",
+   "foto2": "fotos/1f262167a2275e28fbf1cc324c051703.jpg",
+   "creado": "2026-12-08T22:51:02.578Z",
+   "disponible": true
+  },
+  {
+   "codigo": "ANI-00127",
+   "nombre": "Churumbela Oval Plata #7",
+   "categoria": "ANI",
+   "material": "Oro Laminado",
+   "precio": 40,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/13546b067cbc18debfb1f67b1be73b8d.jpg",
+   "foto2": "fotos/d8eb9d392ae332634df725a41da35ea9.jpg",
+   "creado": "2026-12-08T22:54:50.522Z",
+   "disponible": true
+  },
+  {
    "codigo": "ANI-00129",
    "nombre": "Anillo Cushion Doble Ajustable",
    "categoria": "ANI",
@@ -521,12 +547,25 @@
    "disponible": true
   },
   {
+   "codigo": "ANI-00130",
+   "nombre": "Anillo Serpiente Bvlgar Ajustable",
+   "categoria": "ANI",
+   "material": "Oro Laminado",
+   "precio": 40,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/94909bffc36f20ac26aea88c65a5adf9.jpg",
+   "foto2": "fotos/f0b29b194d5221ee6d6e8609526fc332.jpg",
+   "creado": "2026-12-08T23:08:18.842Z",
+   "disponible": true
+  },
+  {
    "codigo": "ANI-00131",
    "nombre": "Anillo Lineas Plata Ajustable",
    "categoria": "ANI",
    "material": "Baño de Rodio",
    "precio": 35,
-   "etiqueta": "Últimas piezas",
+   "etiqueta": "",
    "notas": "",
    "foto": "fotos/45a2a04043bf9bbdc3f81ef9d52b2897.jpg",
    "foto2": "fotos/2cd5bcda0f05bca5ad1d908986aa1e93.jpg",
@@ -552,11 +591,37 @@
    "categoria": "ANI",
    "material": "Baño de Rodio",
    "precio": 35,
-   "etiqueta": "Últimas piezas",
+   "etiqueta": "",
    "notas": "",
    "foto": "fotos/6eb975a4431398d0dd053a49df5dc122.jpg",
    "foto2": "fotos/06975a99e69c16321cdf03607842a2b9.jpg",
    "creado": "2026-12-08T23:23:34.257Z",
+   "disponible": true
+  },
+  {
+   "codigo": "ANI-00135",
+   "nombre": "Churumbela Ovales Acostados Dorado Ajustable",
+   "categoria": "ANI",
+   "material": "Oro Laminado",
+   "precio": 35,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/7f90000fa2b3f48595f255812afd1750.jpg",
+   "foto2": "fotos/a8a7ea01e8d55b9c2602ad6888826ebc.jpg",
+   "creado": "2026-12-08T23:29:32.854Z",
+   "disponible": true
+  },
+  {
+   "codigo": "ANI-00136",
+   "nombre": "Anillo Chunky Ajustable",
+   "categoria": "ANI",
+   "material": "Oro Laminado",
+   "precio": 35,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/4924c01274de0d56bcb33bf8a6eb56ec.jpg",
+   "foto2": "fotos/d330d46d7689c49ea47f3b3085068642.jpg",
+   "creado": "2026-12-08T23:32:50.759Z",
    "disponible": true
   },
   {
@@ -598,6 +663,18 @@
    "disponible": true
   },
   {
+   "codigo": "ANI-00141",
+   "nombre": "Media Churumbela Multishape Ajustable",
+   "categoria": "ANI",
+   "material": "Oro Laminado",
+   "precio": 35,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/545cc5ce711f22c049fe8278381d27de.jpg",
+   "creado": "2026-12-08T23:39:52.197Z",
+   "disponible": true
+  },
+  {
    "codigo": "ARE-00004",
    "nombre": "Aretes Verde Manzana",
    "categoria": "ARE",
@@ -619,6 +696,18 @@
    "notas": "",
    "foto": "fotos/5fd8dbbbc4f34a1ef0209b8ca511ae76.jpg",
    "creado": "2026-10-19T02:09:50.151Z",
+   "disponible": true
+  },
+  {
+   "codigo": "ARE-00022",
+   "nombre": "Aretes Xuping  triangulo blanco",
+   "categoria": "ARE",
+   "material": "Acero Inoxidable",
+   "precio": 25,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/d0f74768f08a10e1721efd0f75841208.jpg",
+   "creado": "2026-10-20T23:05:34.760Z",
    "disponible": true
   },
   {
@@ -955,6 +1044,18 @@
    "notas": "",
    "foto": "fotos/db00969dca4979a4371ccc2acc536be3.jpg",
    "creado": "2026-11-07T21:43:50.581Z",
+   "disponible": true
+  },
+  {
+   "codigo": "ARE-00096",
+   "nombre": "Trio de Arracadas Tiff",
+   "categoria": "ARE",
+   "material": "Acero Inoxidable",
+   "precio": 35,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/b89334e15ce3f3ba67bb195bccf35827.jpg",
+   "creado": "2026-11-07T21:46:00.691Z",
    "disponible": true
   },
   {
@@ -1403,7 +1504,7 @@
    "categoria": "ARE",
    "material": "Acero Inoxidable",
    "precio": 35,
-   "etiqueta": "Últimas piezas",
+   "etiqueta": "",
    "notas": "",
    "foto": "fotos/3a8d396e7dfaad3e3f1a9162db05907e.jpg",
    "foto2": "fotos/1c1e31510a4a735160f860e0d6af7740.jpg",
@@ -1494,11 +1595,24 @@
    "categoria": "ARE",
    "material": "Oro Laminado",
    "precio": 35,
-   "etiqueta": "Últimas piezas",
+   "etiqueta": "",
    "notas": "",
    "foto": "fotos/cefa87fabfdb94e36f4dfb04ce37fa4b.jpg",
    "foto2": "fotos/12b4971b447b2fdb7ee523facd55d9a0.jpg",
    "creado": "2026-12-08T22:11:36.988Z",
+   "disponible": true
+  },
+  {
+   "codigo": "ARE-00199",
+   "nombre": "Huggies Flor de Diamante",
+   "categoria": "ARE",
+   "material": "Oro Laminado",
+   "precio": 35,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/79e1f7b37824568d820a029dd5e20e68.jpg",
+   "foto2": "fotos/594548da26749775d5598b63982027ff.jpg",
+   "creado": "2026-12-08T22:12:26.547Z",
    "disponible": true
   },
   {
@@ -1993,6 +2107,18 @@
    "foto": "fotos/487cbda0f22dab33f5f2087688a696da.jpg",
    "foto2": "fotos/72593bfbf012ad2a6519c7d0224e18dd.jpg",
    "creado": "2026-12-11T23:20:43.558Z",
+   "disponible": true
+  },
+  {
+   "codigo": "CAD-00004",
+   "nombre": "Cadena Eslabon 45cm",
+   "categoria": "CAD",
+   "material": "Oro Laminado",
+   "precio": 35,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/fb96bcac6bb1baaabfd06ba2b19364fd.jpg",
+   "creado": "2026-11-07T20:04:16.939Z",
    "disponible": true
   },
   {
@@ -2506,6 +2632,18 @@
    "disponible": true
   },
   {
+   "codigo": "COL-00111",
+   "nombre": "Collar CD",
+   "categoria": "COL",
+   "material": "Acero Inoxidable",
+   "precio": 40,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/bbb90911786d854ebcae8f08598a8aa7.jpg",
+   "creado": "2026-12-05T22:48:34.527Z",
+   "disponible": true
+  },
+  {
    "codigo": "COL-00114",
    "nombre": "Corbatin Panza de Vibora",
    "categoria": "COL",
@@ -2563,6 +2701,18 @@
    "notas": "",
    "foto": "fotos/e814ea97231a7e13f8e74de96920bb90.jpg",
    "creado": "2026-12-08T20:38:25.632Z",
+   "disponible": true
+  },
+  {
+   "codigo": "COL-00121",
+   "nombre": "Collar Chakiras con Perla",
+   "categoria": "COL",
+   "material": "",
+   "precio": 40,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/7d4bd89d1068fdecf52b78c55f58b15f.jpg",
+   "creado": "2026-12-08T20:40:16.690Z",
    "disponible": true
   },
   {
@@ -2679,7 +2829,7 @@
    "categoria": "COL",
    "material": "Acero Inoxidable",
    "precio": 35,
-   "etiqueta": "Últimas piezas",
+   "etiqueta": "",
    "notas": "",
    "foto": "fotos/0b49b1ae8e3e0ffe37b850c7c549f3ec.jpg",
    "creado": "2026-12-08T21:41:22.156Z",
@@ -2978,6 +3128,18 @@
    "notas": "",
    "foto": "fotos/1102c4d944397af54859683f710d4120.jpg",
    "creado": "2026-12-01T22:21:58.537Z",
+   "disponible": true
+  },
+  {
+   "codigo": "DIJ-00031",
+   "nombre": "Dije Perla",
+   "categoria": "DIJ",
+   "material": "Oro Laminado",
+   "precio": 35,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/f84fef408d2b1ea6b55aba028516782e.jpg",
+   "creado": "2026-12-01T22:23:39.416Z",
    "disponible": true
   },
   {
@@ -3321,6 +3483,18 @@
    "disponible": true
   },
   {
+   "codigo": "PUL-00094",
+   "nombre": "Pulsera VanC blanca",
+   "categoria": "PUL",
+   "material": "Acero Inoxidable",
+   "precio": 45,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/3cf34fdaf6d82ddd82956bcf6ca30bbd.jpg",
+   "creado": "2026-11-24T19:17:36.542Z",
+   "disponible": true
+  },
+  {
    "codigo": "PUL-00096",
    "nombre": "Esclava CM",
    "categoria": "PUL",
@@ -3431,6 +3605,18 @@
    "disponible": true
   },
   {
+   "codigo": "PUL-00111",
+   "nombre": "Brazalete Trebol VanC",
+   "categoria": "PUL",
+   "material": "Oro Laminado",
+   "precio": 50,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/a2817d0e29224af5cb5730272a3de42c.jpg",
+   "creado": "2026-12-02T00:50:29.824Z",
+   "disponible": true
+  },
+  {
    "codigo": "PUL-00112",
    "nombre": "Brazalete CH",
    "categoria": "PUL",
@@ -3467,6 +3653,18 @@
    "disponible": true
   },
   {
+   "codigo": "PUL-00115",
+   "nombre": "Pulsera Ajustable VanC Cristal",
+   "categoria": "PUL",
+   "material": "Oro Laminado",
+   "precio": 50,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/4d7fdb2a0a3fe2ca59390cc62def7f50.jpg",
+   "creado": "2026-12-02T00:57:21.653Z",
+   "disponible": true
+  },
+  {
    "codigo": "PUL-00116",
    "nombre": "Pulsera Cristal Corazon Ajustable",
    "categoria": "PUL",
@@ -3476,6 +3674,18 @@
    "notas": "",
    "foto": "fotos/2b1972dd118d7ffe8cf105b38ea829c8.jpg",
    "creado": "2026-12-02T00:58:57.481Z",
+   "disponible": true
+  },
+  {
+   "codigo": "PUL-00117",
+   "nombre": "Brazalete H blanco/rojo/negro",
+   "categoria": "PUL",
+   "material": "Acero Inoxidable",
+   "precio": 60,
+   "etiqueta": "Últimas piezas",
+   "notas": "ESPECIFICAR COLOR",
+   "foto": "fotos/7beb025e2703d9aa0027225534d38ad3.jpg",
+   "creado": "2026-12-02T01:03:34.539Z",
    "disponible": true
   },
   {
