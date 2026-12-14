@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-14T20:05:03.499Z",
+ "actualizado": "2026-12-14T20:30:04.575Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -2697,7 +2697,7 @@
    "categoria": "COL",
    "material": "Acero Inoxidable",
    "precio": 45,
-   "etiqueta": "",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/8c9a5882aaa7ecd02afe2868ade8a30d.jpg",
    "creado": "2026-12-08T20:50:54.229Z",
@@ -2713,18 +2713,6 @@
    "notas": "",
    "foto": "fotos/bdf13dc21e771f03e7f720d672904c26.jpg",
    "creado": "2026-12-08T20:57:55.537Z",
-   "disponible": true
-  },
-  {
-   "codigo": "COL-00125",
-   "nombre": "Corbatin Tory Plata",
-   "categoria": "COL",
-   "material": "Acero Inoxidable",
-   "precio": 35,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/5c5ce7464c3263596ced9f46b5ec2fae.jpg",
-   "creado": "2026-12-08T20:59:38.317Z",
    "disponible": true
   },
   {
