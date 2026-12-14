@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-14T18:00:04.762Z",
+ "actualizado": "2026-12-14T18:15:03.738Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -3597,18 +3597,6 @@
    "notas": "",
    "foto": "fotos/627e798b0cea5c0d3a4311eb06182eac.jpg",
    "creado": "2026-12-08T21:04:28.121Z",
-   "disponible": true
-  },
-  {
-   "codigo": "PUL-00134",
-   "nombre": "Pulsera de Cuentas Plata",
-   "categoria": "PUL",
-   "material": "Acero Inoxidable",
-   "precio": 30,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/f2689b9904909954fc252ca50db16a35.jpg",
-   "creado": "2026-12-08T21:31:46.055Z",
    "disponible": true
   },
   {
