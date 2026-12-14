@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-14T20:45:08.030Z",
+ "actualizado": "2026-12-14T21:00:05.881Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -2821,19 +2821,6 @@
    "notas": "",
    "foto": "fotos/3746c0beea4c5b27bafe04c7d96a76e5.jpg",
    "creado": "2026-12-11T20:02:21.989Z",
-   "disponible": true
-  },
-  {
-   "codigo": "COL-00136",
-   "nombre": "Collar Tenis Cuadrado Grande",
-   "categoria": "COL",
-   "material": "Acero Inoxidable",
-   "precio": 55,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/0dfb441820edbf09d2cbd810ae11299d.jpg",
-   "foto2": "fotos/8f077c47481cb951279ed063e385ae9a.jpg",
-   "creado": "2026-12-11T20:02:58.996Z",
    "disponible": true
   },
   {
