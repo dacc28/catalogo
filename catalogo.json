@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-14T11:20:02.758Z",
+ "actualizado": "2026-12-14T11:35:03.356Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -2652,18 +2652,6 @@
    "disponible": true
   },
   {
-   "codigo": "COL-00124",
-   "nombre": "Corbatin Bolitas Plata",
-   "categoria": "COL",
-   "material": "Acero Inoxidable",
-   "precio": 40,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/bdf13dc21e771f03e7f720d672904c26.jpg",
-   "creado": "2026-12-08T20:57:55.537Z",
-   "disponible": true
-  },
-  {
    "codigo": "COL-00125",
    "nombre": "Corbatin Tory Plata",
    "categoria": "COL",
@@ -2777,7 +2765,7 @@
    "categoria": "COL",
    "material": "Acero Inoxidable",
    "precio": 55,
-   "etiqueta": "Favoritos del Live",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/3746c0beea4c5b27bafe04c7d96a76e5.jpg",
    "creado": "2026-12-11T20:02:21.989Z",
