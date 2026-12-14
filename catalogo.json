@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-14T11:50:03.573Z",
+ "actualizado": "2026-12-14T12:20:03.423Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -871,6 +871,18 @@
    "notas": "",
    "foto": "fotos/10471cdc49b5e2380b46b3706fe7be98.jpg",
    "creado": "2026-11-07T21:13:21.343Z",
+   "disponible": true
+  },
+  {
+   "codigo": "ARE-00081",
+   "nombre": "Arracadas Bicolor Bola",
+   "categoria": "ARE",
+   "material": "Acero Inoxidable",
+   "precio": 35,
+   "etiqueta": "",
+   "notas": "",
+   "foto": "fotos/170ead2d1ba47099d6630b7574563a86.jpg",
+   "creado": "2026-11-07T21:13:58.327Z",
    "disponible": true
   },
   {
