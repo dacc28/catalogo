@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-14T19:35:04.130Z",
+ "actualizado": "2026-12-14T19:50:04.574Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -3116,18 +3116,6 @@
    "notas": "",
    "foto": "fotos/1102c4d944397af54859683f710d4120.jpg",
    "creado": "2026-12-01T22:21:58.537Z",
-   "disponible": true
-  },
-  {
-   "codigo": "DIJ-00031",
-   "nombre": "Dije Perla",
-   "categoria": "DIJ",
-   "material": "Oro Laminado",
-   "precio": 35,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/f84fef408d2b1ea6b55aba028516782e.jpg",
-   "creado": "2026-12-01T22:23:39.416Z",
    "disponible": true
   },
   {
