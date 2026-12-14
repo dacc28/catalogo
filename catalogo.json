@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-14T21:00:05.881Z",
+ "actualizado": "2026-12-14T21:30:04.180Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -1842,7 +1842,7 @@
    "categoria": "ARE",
    "material": "Acero Inoxidable",
    "precio": 35,
-   "etiqueta": "",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/16cf9ea2f7d348aa68778db1b3266870.jpg",
    "foto2": "fotos/e3737ee8078ea0ca3fcab626a561be0f.jpg",
@@ -3747,19 +3747,6 @@
    "foto": "fotos/8fed732a7773cd3b2fda077e5735f072.jpg",
    "foto2": "fotos/4ef059e54a193a7e912110fd92186be0.jpg",
    "creado": "2026-12-11T20:04:53.124Z",
-   "disponible": true
-  },
-  {
-   "codigo": "PUL-00138",
-   "nombre": "Pulsera Tenis Dorada",
-   "categoria": "PUL",
-   "material": "Acero Inoxidable",
-   "precio": 45,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/973027849c3c2554e158abd8fb547b22.jpg",
-   "foto2": "fotos/bd07d011377979a468db674bee8be133.jpg",
-   "creado": "2026-12-11T21:36:33.577Z",
    "disponible": true
   },
   {
