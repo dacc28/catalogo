@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-14T16:35:03.861Z",
+ "actualizado": "2026-12-14T18:00:04.762Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -603,7 +603,7 @@
    "categoria": "ARE",
    "material": "Acero Inoxidable",
    "precio": 55,
-   "etiqueta": "En Tendencia",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/a5debac664f188ea1a64b42f06beb857.jpg",
    "creado": "2026-10-19T01:50:35.213Z",
@@ -619,18 +619,6 @@
    "notas": "",
    "foto": "fotos/5fd8dbbbc4f34a1ef0209b8ca511ae76.jpg",
    "creado": "2026-10-19T02:09:50.151Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ARE-00022",
-   "nombre": "Aretes Xuping  triangulo blanco",
-   "categoria": "ARE",
-   "material": "Acero Inoxidable",
-   "precio": 25,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/d0f74768f08a10e1721efd0f75841208.jpg",
-   "creado": "2026-10-20T23:05:34.760Z",
    "disponible": true
   },
   {
@@ -814,18 +802,6 @@
    "disponible": true
   },
   {
-   "codigo": "ARE-00073",
-   "nombre": "Arete Espiral",
-   "categoria": "ARE",
-   "material": "Acero Inoxidable",
-   "precio": 35,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/607445a6c6b9e74e4120c0911ea4009b.jpg",
-   "creado": "2026-11-07T21:06:19.973Z",
-   "disponible": true
-  },
-  {
    "codigo": "ARE-00077",
    "nombre": "Arracadas Craqueleadas",
    "categoria": "ARE",
@@ -963,7 +939,7 @@
    "categoria": "ARE",
    "material": "Acero Inoxidable",
    "precio": 35,
-   "etiqueta": "",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/70d30cbc064b5a2e2cbb1562fe64b3cc.jpg",
    "creado": "2026-11-07T21:41:09.711Z",
@@ -1147,7 +1123,7 @@
    "categoria": "ARE",
    "material": "Oro Laminado",
    "precio": 40,
-   "etiqueta": "",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/b47b59f65b8c4d41b082c3f10a02b281.jpg",
    "foto2": "fotos/ba4440fbe5f3cb9ec583009a1bde3edf.jpg",
@@ -1188,19 +1164,6 @@
    "notas": "",
    "foto": "fotos/547a82e007eb0eaf106b03d98029b02c.jpg",
    "creado": "2026-11-27T21:42:31.627Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ARE-00137",
-   "nombre": "Aretes Triangulo Lila",
-   "categoria": "ARE",
-   "material": "Acero Inoxidable",
-   "precio": 35,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/077bd156ce0e125b7e3a517f69d29af0.jpg",
-   "foto2": "fotos/50c6045f59332d65f4341b4ea59a4dad.jpg",
-   "creado": "2026-11-28T22:11:11.333Z",
    "disponible": true
   },
   {
@@ -1374,18 +1337,6 @@
    "disponible": true
   },
   {
-   "codigo": "ARE-00169",
-   "nombre": "Aretes de Fiesta Tornasol",
-   "categoria": "ARE",
-   "material": "Acero Inoxidable",
-   "precio": 35,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/fee6a22fdd6343a666af727703dbeec6.jpg",
-   "creado": "2026-12-02T00:27:16.165Z",
-   "disponible": true
-  },
-  {
    "codigo": "ARE-00170",
    "nombre": "Huggies lisas con Piedras",
    "categoria": "ARE",
@@ -1543,24 +1494,11 @@
    "categoria": "ARE",
    "material": "Oro Laminado",
    "precio": 35,
-   "etiqueta": "",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/cefa87fabfdb94e36f4dfb04ce37fa4b.jpg",
    "foto2": "fotos/12b4971b447b2fdb7ee523facd55d9a0.jpg",
    "creado": "2026-12-08T22:11:36.988Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ARE-00199",
-   "nombre": "Huggies Flor de Diamante",
-   "categoria": "ARE",
-   "material": "Oro Laminado",
-   "precio": 35,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/79e1f7b37824568d820a029dd5e20e68.jpg",
-   "foto2": "fotos/594548da26749775d5598b63982027ff.jpg",
-   "creado": "2026-12-08T22:12:26.547Z",
    "disponible": true
   },
   {
@@ -3607,7 +3545,7 @@
    "categoria": "PUL",
    "material": "Oro Laminado",
    "precio": 60,
-   "etiqueta": "",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/54257dcc0b00a21fa5c51cdd2f373158.jpg",
    "creado": "2026-12-02T01:11:03.655Z",
