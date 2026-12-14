@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-14T22:10:04.432Z",
+ "actualizado": "2026-12-14T22:25:06.118Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -696,18 +696,6 @@
    "notas": "",
    "foto": "fotos/5fd8dbbbc4f34a1ef0209b8ca511ae76.jpg",
    "creado": "2026-10-19T02:09:50.151Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ARE-00022",
-   "nombre": "Aretes Xuping  triangulo blanco",
-   "categoria": "ARE",
-   "material": "Acero Inoxidable",
-   "precio": 25,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/d0f74768f08a10e1721efd0f75841208.jpg",
-   "creado": "2026-10-20T23:05:34.760Z",
    "disponible": true
   },
   {
@@ -1890,19 +1878,6 @@
    "disponible": true
   },
   {
-   "codigo": "ARE-00228",
-   "nombre": "Broqueles Estrella con Punto",
-   "categoria": "ARE",
-   "material": "Oro Laminado",
-   "precio": 35,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/6e6ddf574a953d8ea16b598510d3fd95.jpg",
-   "foto2": "fotos/3edc3d0639d7bd54825d0136aee85baf.jpg",
-   "creado": "2026-12-11T23:06:35.190Z",
-   "disponible": true
-  },
-  {
    "codigo": "ARE-00229",
    "nombre": "Broqueles Rosas",
    "categoria": "ARE",
@@ -2025,7 +2000,7 @@
    "categoria": "ARE",
    "material": "Oro Laminado",
    "precio": 35,
-   "etiqueta": "",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/1e85a8fab8757498f6e642c638551246.jpg",
    "foto2": "fotos/1640d2dbaa0350a6c5e8ec0cd488cd7d.jpg",
@@ -2816,7 +2791,7 @@
    "categoria": "COL",
    "material": "Acero Inoxidable",
    "precio": 35,
-   "etiqueta": "",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/dffa01847e70767d220b618fbf86ff62.jpg",
    "foto2": "fotos/439e47af15c87c35c5fbc50c4251cd2b.jpg",
