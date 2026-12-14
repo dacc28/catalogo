@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-14T22:25:06.118Z",
+ "actualizado": "2026-12-14T22:45:04.910Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -696,6 +696,18 @@
    "notas": "",
    "foto": "fotos/5fd8dbbbc4f34a1ef0209b8ca511ae76.jpg",
    "creado": "2026-10-19T02:09:50.151Z",
+   "disponible": true
+  },
+  {
+   "codigo": "ARE-00022",
+   "nombre": "Aretes Xuping  triangulo blanco",
+   "categoria": "ARE",
+   "material": "Acero Inoxidable",
+   "precio": 25,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/d0f74768f08a10e1721efd0f75841208.jpg",
+   "creado": "2026-10-20T23:05:34.760Z",
    "disponible": true
   },
   {
