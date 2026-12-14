@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-14T21:45:07.265Z",
+ "actualizado": "2026-12-14T22:10:04.432Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -2043,19 +2043,6 @@
    "foto": "fotos/26091d89542e1287dd1459006ddd11a4.jpg",
    "foto2": "fotos/1fb687df237acdc1466b64dc6ac1b25f.jpg",
    "creado": "2026-12-11T23:17:46.234Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ARE-00240",
-   "nombre": "Broquel Sol",
-   "categoria": "ARE",
-   "material": "Oro Laminado",
-   "precio": 35,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/d52a3d1e7d96e46fc45d3a53ce3a825b.jpg",
-   "foto2": "fotos/e7307ac2a8a9f034062c3bf50fb71257.jpg",
-   "creado": "2026-12-11T23:18:15.046Z",
    "disponible": true
   },
   {
