@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-13T22:10:04.146Z",
+ "actualizado": "2026-12-14T02:45:05.889Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -3647,18 +3647,6 @@
    "notas": "",
    "foto": "fotos/d4e664394811e278265ea3db3cdf4905.jpg",
    "creado": "2026-12-08T20:11:43.050Z",
-   "disponible": true
-  },
-  {
-   "codigo": "PUL-00131",
-   "nombre": "Pulsera Tenis Plata",
-   "categoria": "PUL",
-   "material": "Acero Inoxidable",
-   "precio": 35,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/623b3503116b53f07138b99faeb1dfb7.jpg",
-   "creado": "2026-12-08T20:31:15.206Z",
    "disponible": true
   },
   {
