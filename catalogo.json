@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-14T11:35:03.356Z",
+ "actualizado": "2026-12-14T11:50:03.573Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -871,18 +871,6 @@
    "notas": "",
    "foto": "fotos/10471cdc49b5e2380b46b3706fe7be98.jpg",
    "creado": "2026-11-07T21:13:21.343Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ARE-00081",
-   "nombre": "Arracadas Bicolor Bola",
-   "categoria": "ARE",
-   "material": "Acero Inoxidable",
-   "precio": 35,
-   "etiqueta": "",
-   "notas": "",
-   "foto": "fotos/170ead2d1ba47099d6630b7574563a86.jpg",
-   "creado": "2026-11-07T21:13:58.327Z",
    "disponible": true
   },
   {
@@ -2652,6 +2640,18 @@
    "disponible": true
   },
   {
+   "codigo": "COL-00124",
+   "nombre": "Corbatin Bolitas Plata",
+   "categoria": "COL",
+   "material": "Acero Inoxidable",
+   "precio": 40,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/bdf13dc21e771f03e7f720d672904c26.jpg",
+   "creado": "2026-12-08T20:57:55.537Z",
+   "disponible": true
+  },
+  {
    "codigo": "COL-00125",
    "nombre": "Corbatin Tory Plata",
    "categoria": "COL",
@@ -2765,7 +2765,7 @@
    "categoria": "COL",
    "material": "Acero Inoxidable",
    "precio": 55,
-   "etiqueta": "Últimas piezas",
+   "etiqueta": "Favoritos del Live",
    "notas": "",
    "foto": "fotos/3746c0beea4c5b27bafe04c7d96a76e5.jpg",
    "creado": "2026-12-11T20:02:21.989Z",
@@ -3310,6 +3310,18 @@
    "disponible": true
   },
   {
+   "codigo": "PUL-00077",
+   "nombre": "Pulsera italiana",
+   "categoria": "PUL",
+   "material": "Acero Inoxidable",
+   "precio": 50,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/eae0cdc782f79ad67d6372bb77446402.jpg",
+   "creado": "2026-11-21T23:16:21.133Z",
+   "disponible": true
+  },
+  {
    "codigo": "PUL-00078",
    "nombre": "pulsera Panza de Vibora Laminado CM",
    "categoria": "PUL",
@@ -3462,7 +3474,7 @@
    "categoria": "PUL",
    "material": "Oro Laminado",
    "precio": 45,
-   "etiqueta": "Últimas piezas",
+   "etiqueta": "",
    "notas": "",
    "foto": "fotos/c977fb5619dade99643a464de01e146f.jpg",
    "creado": "2026-11-27T21:31:04.828Z",
