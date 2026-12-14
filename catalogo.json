@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-14T19:50:04.574Z",
+ "actualizado": "2026-12-14T20:05:03.499Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -176,7 +176,7 @@
    "categoria": "ANI",
    "material": "Oro Laminado",
    "precio": 35,
-   "etiqueta": "",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/ae983ea86b16bddcfa06284edeba6799.jpg",
    "creado": "2026-11-27T20:57:32.726Z",
@@ -200,7 +200,7 @@
    "categoria": "ANI",
    "material": "Oro Laminado",
    "precio": 40,
-   "etiqueta": "",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/532f9370bfc2b7dd3a4c374ad4b629e6.jpg",
    "creado": "2026-11-27T21:02:48.257Z",
@@ -2689,30 +2689,6 @@
    "notas": "",
    "foto": "fotos/1ac8c28b25d0160fcc8c5222c22795eb.jpg",
    "creado": "2026-12-08T20:29:29.452Z",
-   "disponible": true
-  },
-  {
-   "codigo": "COL-00120",
-   "nombre": "Collar Corazon Bicolor",
-   "categoria": "COL",
-   "material": "Acero Inoxidable",
-   "precio": 45,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/e814ea97231a7e13f8e74de96920bb90.jpg",
-   "creado": "2026-12-08T20:38:25.632Z",
-   "disponible": true
-  },
-  {
-   "codigo": "COL-00122",
-   "nombre": "Collar Diamante",
-   "categoria": "COL",
-   "material": "Acero Inoxidable",
-   "precio": 45,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/01cb65a1a7298ebf1c8802d7782d7bb2.jpg",
-   "creado": "2026-12-08T20:43:12.479Z",
    "disponible": true
   },
   {
