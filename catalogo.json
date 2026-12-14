@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-14T16:20:04.837Z",
+ "actualizado": "2026-12-14T16:35:03.861Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -228,6 +228,18 @@
    "notas": "",
    "foto": "fotos/a2452db38a6b13fabe62406b49d71215.jpg",
    "creado": "2026-11-27T21:06:59.126Z",
+   "disponible": true
+  },
+  {
+   "codigo": "ANI-00071",
+   "nombre": "Anillo Marquesa Ajustable",
+   "categoria": "ANI",
+   "material": "Oro Laminado",
+   "precio": 35,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/368b33905174c156a84532547f0e5fe3.jpg",
+   "creado": "2026-11-27T21:10:22.917Z",
    "disponible": true
   },
   {
@@ -1440,7 +1452,7 @@
    "categoria": "ARE",
    "material": "Acero Inoxidable",
    "precio": 35,
-   "etiqueta": "",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/3a8d396e7dfaad3e3f1a9162db05907e.jpg",
    "foto2": "fotos/1c1e31510a4a735160f860e0d6af7740.jpg",
@@ -2765,7 +2777,7 @@
    "categoria": "COL",
    "material": "Acero Inoxidable",
    "precio": 55,
-   "etiqueta": "Favoritos del Live",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/3746c0beea4c5b27bafe04c7d96a76e5.jpg",
    "creado": "2026-12-11T20:02:21.989Z",
