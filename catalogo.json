@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-14T19:00:06.522Z",
+ "actualizado": "2026-12-14T19:15:05.547Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -3562,7 +3562,7 @@
    "categoria": "PUL",
    "material": "",
    "precio": 45,
-   "etiqueta": "",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/313c87b6e9cfc5a6e03117220849119a.jpg",
    "creado": "2026-11-27T21:29:00.997Z",
@@ -3650,6 +3650,18 @@
    "notas": "",
    "foto": "fotos/2b1972dd118d7ffe8cf105b38ea829c8.jpg",
    "creado": "2026-12-02T00:58:57.481Z",
+   "disponible": true
+  },
+  {
+   "codigo": "PUL-00117",
+   "nombre": "Brazalete H blanco/rojo/negro",
+   "categoria": "PUL",
+   "material": "Acero Inoxidable",
+   "precio": 60,
+   "etiqueta": "Últimas piezas",
+   "notas": "ESPECIFICAR COLOR",
+   "foto": "fotos/7beb025e2703d9aa0027225534d38ad3.jpg",
+   "creado": "2026-12-02T01:03:34.539Z",
    "disponible": true
   },
   {
