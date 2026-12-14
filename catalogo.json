@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-14T18:30:05.944Z",
+ "actualizado": "2026-12-14T19:00:06.522Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -1047,18 +1047,6 @@
    "disponible": true
   },
   {
-   "codigo": "ARE-00096",
-   "nombre": "Trio de Arracadas Tiff",
-   "categoria": "ARE",
-   "material": "Acero Inoxidable",
-   "precio": 35,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/b89334e15ce3f3ba67bb195bccf35827.jpg",
-   "creado": "2026-11-07T21:46:00.691Z",
-   "disponible": true
-  },
-  {
    "codigo": "ARE-00099",
    "nombre": "Huggie Brillo",
    "categoria": "ARE",
@@ -1435,6 +1423,18 @@
    "notas": "",
    "foto": "fotos/db095196203d4dede2bb6064fe745637.jpg",
    "creado": "2026-12-02T00:24:45.407Z",
+   "disponible": true
+  },
+  {
+   "codigo": "ARE-00169",
+   "nombre": "Aretes de Fiesta Tornasol",
+   "categoria": "ARE",
+   "material": "Acero Inoxidable",
+   "precio": 35,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/fee6a22fdd6343a666af727703dbeec6.jpg",
+   "creado": "2026-12-02T00:27:16.165Z",
    "disponible": true
   },
   {
@@ -2704,18 +2704,6 @@
    "disponible": true
   },
   {
-   "codigo": "COL-00121",
-   "nombre": "Collar Chakiras con Perla",
-   "categoria": "COL",
-   "material": "",
-   "precio": 40,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/7d4bd89d1068fdecf52b78c55f58b15f.jpg",
-   "creado": "2026-12-08T20:40:16.690Z",
-   "disponible": true
-  },
-  {
    "codigo": "COL-00122",
    "nombre": "Collar Diamante",
    "categoria": "COL",
@@ -3653,18 +3641,6 @@
    "disponible": true
   },
   {
-   "codigo": "PUL-00115",
-   "nombre": "Pulsera Ajustable VanC Cristal",
-   "categoria": "PUL",
-   "material": "Oro Laminado",
-   "precio": 50,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/4d7fdb2a0a3fe2ca59390cc62def7f50.jpg",
-   "creado": "2026-12-02T00:57:21.653Z",
-   "disponible": true
-  },
-  {
    "codigo": "PUL-00116",
    "nombre": "Pulsera Cristal Corazon Ajustable",
    "categoria": "PUL",
@@ -3674,18 +3650,6 @@
    "notas": "",
    "foto": "fotos/2b1972dd118d7ffe8cf105b38ea829c8.jpg",
    "creado": "2026-12-02T00:58:57.481Z",
-   "disponible": true
-  },
-  {
-   "codigo": "PUL-00117",
-   "nombre": "Brazalete H blanco/rojo/negro",
-   "categoria": "PUL",
-   "material": "Acero Inoxidable",
-   "precio": 60,
-   "etiqueta": "Últimas piezas",
-   "notas": "ESPECIFICAR COLOR",
-   "foto": "fotos/7beb025e2703d9aa0027225534d38ad3.jpg",
-   "creado": "2026-12-02T01:03:34.539Z",
    "disponible": true
   },
   {
