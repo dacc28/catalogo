@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-14T21:30:04.180Z",
+ "actualizado": "2026-12-14T21:45:07.265Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -1302,18 +1302,6 @@
    "notas": "",
    "foto": "fotos/3b84d62d5b13f6a0a50ba46fea4178bf.jpg",
    "creado": "2026-12-02T00:09:01.466Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ARE-00152",
-   "nombre": "Aretes colgante turquesa",
-   "categoria": "ARE",
-   "material": "Acero Inoxidable",
-   "precio": 35,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/4ac3fcd0fd24462f17e9b2399556fbbd.jpg",
-   "creado": "2026-12-02T00:09:59.425Z",
    "disponible": true
   },
   {
