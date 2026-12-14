@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-14T02:45:05.889Z",
+ "actualizado": "2026-12-14T11:20:02.758Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -3322,18 +3322,6 @@
    "disponible": true
   },
   {
-   "codigo": "PUL-00077",
-   "nombre": "Pulsera italiana",
-   "categoria": "PUL",
-   "material": "Acero Inoxidable",
-   "precio": 50,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/eae0cdc782f79ad67d6372bb77446402.jpg",
-   "creado": "2026-11-21T23:16:21.133Z",
-   "disponible": true
-  },
-  {
    "codigo": "PUL-00078",
    "nombre": "pulsera Panza de Vibora Laminado CM",
    "categoria": "PUL",
@@ -3486,7 +3474,7 @@
    "categoria": "PUL",
    "material": "Oro Laminado",
    "precio": 45,
-   "etiqueta": "",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/c977fb5619dade99643a464de01e146f.jpg",
    "creado": "2026-11-27T21:31:04.828Z",
