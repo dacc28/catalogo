@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-15T04:55:02.508Z",
+ "actualizado": "2026-12-15T05:10:02.105Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -131,18 +131,6 @@
    "notas": "",
    "foto": "fotos/04ec6feb2cf2bfbfcf1f7abb5779cf92.jpg",
    "creado": "2026-11-18T20:57:07.772Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ANI-00057",
-   "nombre": "Anillo Piedras Ajustable",
-   "categoria": "ANI",
-   "material": "Oro Laminado",
-   "precio": 35,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/943cbdac858a21919634890e1148b4a4.jpg",
-   "creado": "2026-11-21T22:17:54.357Z",
    "disponible": true
   },
   {
@@ -424,18 +412,6 @@
    "disponible": true
   },
   {
-   "codigo": "ANI-00107",
-   "nombre": "Anillo Cristal #7",
-   "categoria": "ANI",
-   "material": "Oro Laminado",
-   "precio": 30,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/8e7e9f32752df16313154a60dd5d41c9.jpg",
-   "creado": "2026-12-05T23:42:51.349Z",
-   "disponible": true
-  },
-  {
    "codigo": "ANI-00119",
    "nombre": "Anillo Hojas Ajustable",
    "categoria": "ANI",
@@ -547,19 +523,6 @@
    "disponible": true
   },
   {
-   "codigo": "ANI-00130",
-   "nombre": "Anillo Serpiente Bvlgar Ajustable",
-   "categoria": "ANI",
-   "material": "Oro Laminado",
-   "precio": 40,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/94909bffc36f20ac26aea88c65a5adf9.jpg",
-   "foto2": "fotos/f0b29b194d5221ee6d6e8609526fc332.jpg",
-   "creado": "2026-12-08T23:08:18.842Z",
-   "disponible": true
-  },
-  {
    "codigo": "ANI-00131",
    "nombre": "Anillo Lineas Plata Ajustable",
    "categoria": "ANI",
@@ -609,19 +572,6 @@
    "foto": "fotos/7f90000fa2b3f48595f255812afd1750.jpg",
    "foto2": "fotos/a8a7ea01e8d55b9c2602ad6888826ebc.jpg",
    "creado": "2026-12-08T23:29:32.854Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ANI-00136",
-   "nombre": "Anillo Chunky Ajustable",
-   "categoria": "ANI",
-   "material": "Oro Laminado",
-   "precio": 35,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/4924c01274de0d56bcb33bf8a6eb56ec.jpg",
-   "foto2": "fotos/d330d46d7689c49ea47f3b3085068642.jpg",
-   "creado": "2026-12-08T23:32:50.759Z",
    "disponible": true
   },
   {
@@ -1131,19 +1081,6 @@
    "disponible": true
   },
   {
-   "codigo": "ARE-00114",
-   "nombre": "Arete Violador Colores",
-   "categoria": "ARE",
-   "material": "Oro Laminado",
-   "precio": 35,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/2e3fa8b9b21c667b87fdd0c4a407a8e1.jpg",
-   "foto2": "fotos/ceab2112819b2a780b7ab8db7827175d.jpg",
-   "creado": "2026-11-24T18:34:22.135Z",
-   "disponible": true
-  },
-  {
    "codigo": "ARE-00119",
    "nombre": "Paquete Duo Bvlgari - Dos pares (dorado y plateado)",
    "categoria": "ARE",
@@ -1225,7 +1162,7 @@
    "categoria": "ARE",
    "material": "Oro Laminado",
    "precio": 35,
-   "etiqueta": "",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/1dd7bb02379b9ed384c3ad742cb4e7cd.jpg",
    "creado": "2026-11-27T21:39:58.098Z",
@@ -2149,22 +2086,10 @@
    "categoria": "CAD",
    "material": "Oro Laminado",
    "precio": 45,
-   "etiqueta": "",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/8ae10d1dc231a454531c8d914a6d1b82.jpg",
    "creado": "2026-11-07T20:37:01.164Z",
-   "disponible": true
-  },
-  {
-   "codigo": "CAD-00020",
-   "nombre": "Cadena Barbada Mini 45cm",
-   "categoria": "CAD",
-   "material": "Oro Laminado",
-   "precio": 40,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/054361c2c5e97d2c21d8b4a675e14573.jpg",
-   "creado": "2026-11-07T20:38:34.240Z",
    "disponible": true
   },
   {
@@ -2891,7 +2816,7 @@
    "categoria": "DIJ",
    "material": "oro laminado",
    "precio": 30,
-   "etiqueta": "",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/be87e1b2a91c3309451cc8ccf114619f.jpg",
    "creado": "2026-11-17T23:37:53.898Z",
@@ -2975,7 +2900,7 @@
    "categoria": "DIJ",
    "material": "Oro Laminado",
    "precio": 30,
-   "etiqueta": "",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/8e83bb4c647cea5425bf0f78b9d34ecd.jpg",
    "creado": "2026-11-17T23:45:19.931Z",
@@ -3473,7 +3398,7 @@
    "categoria": "PUL",
    "material": "Oro Laminado",
    "precio": 55,
-   "etiqueta": "Dupe Alert",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/c7990e84d28eef270a6ef0a777be20c4.jpg",
    "creado": "2026-12-02T00:54:08.593Z",
@@ -3574,18 +3499,6 @@
    "notas": "",
    "foto": "fotos/2483a8c3e42262f3fc4517fafffed293.jpg",
    "creado": "2026-12-02T01:08:15.478Z",
-   "disponible": true
-  },
-  {
-   "codigo": "PUL-00123",
-   "nombre": "Pulsera Brillante Virgencita",
-   "categoria": "PUL",
-   "material": "Oro Laminado",
-   "precio": 60,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/88d24f042972ddb131f20a9614905e4b.jpg",
-   "creado": "2026-12-02T01:09:53.461Z",
    "disponible": true
   },
   {
