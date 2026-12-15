@@ -4132,13 +4132,13 @@ function renderLabel(p,preset,code,dpi){ // mvQR 20-nov-2026: Nombre · Material
   const D=dpi||DPI; const mm=v=>Math.round(v/25.4*D); // dpi de la impresora (203 en la NIIMBOT B4, 300 para PDF)
   code=code||p.codigo; const W=mm(preset.w),H=mm(preset.h); const c=document.createElement("canvas"); c.width=W; c.height=H;
   const ctx=c.getContext("2d"); ctx.fillStyle="#fff"; ctx.fillRect(0,0,W,H); ctx.fillStyle="#000"; ctx.textBaseline="alphabetic"; ctx.textAlign="left";
-  const pad=mm(1.3); const precio="$"+fmtMoney(p.precio); const material=String(p.material||"").trim(); const nombre=String(p.nombre||"").trim()||"Sin nombre";
+  const pad=mm(1.3); const precio=p&&p.sinPrecio?"":"$"+fmtMoney(p.precio); /* mvSP: sin precio (Reservas) la etiqueta sale sin precio */ const material=String(p.material||"").trim(); const nombre=String(p.nombre||"").trim()||"Sin nombre";
   const F=(w,px,mono)=>w+" "+Math.max(6,Math.round(px))+"px "+(mono?'"IBM Plex Mono", Menlo, monospace':"Urbanist, Arial, sans-serif");
   const ajusta=(t,w,px,max,mono)=>{ let s=Math.round(px); ctx.font=F(w,s,mono); while(s>Math.round(px*0.55)&&ctx.measureText(t).width>max){ s--; ctx.font=F(w,s,mono); } return {t:fitText(ctx,t,max),s}; };
   const QR=window.drawQR||function(){};
   if(preset.h<16){ // angosta (joyería 25 × 12): QR a la izquierda; precio, nombre y código a la derecha
     const m=mm(0.6), q=H-2*m; QR(ctx,code,m,m,q,1,true); /* tan chica que lleva el código solo (lo lee Marvea Vende) */ const tx=m+q+mm(0.8), tw=W-tx-m;
-    let a=ajusta(precio,800,H*0.30,tw); ctx.fillText(a.t,tx,m+a.s*0.82);
+    let a=precio?ajusta(precio,800,H*0.30,tw):{t:"",s:Math.round(H*0.30)}; if(precio) ctx.fillText(a.t,tx,m+a.s*0.82);
     const y2=m+a.s*0.82+H*0.26; a=ajusta(nombre,600,H*0.19,tw); ctx.fillText(a.t,tx,y2);
     a=ajusta(code,500,H*0.15,tw,true); ctx.fillText(a.t,tx,H-m-1);
     return c;
@@ -4159,7 +4159,7 @@ function renderLabel(p,preset,code,dpi){ // mvQR 20-nov-2026: Nombre · Material
     const ms=Math.round(H*0.074); ctx.font=F(500,ms); let ls=[material];
     if(ctx.measureText(material).width>lw){ const pal=material.split(/\s+/); ls=[]; let l=""; for(const w of pal){ const t=l?l+" "+w:w; if(!l||ctx.measureText(t).width<=lw) l=t; else { ls.push(l); l=w; } } if(l) ls.push(l); if(ls.length>2) ls=[ls[0],ls.slice(1).join(" ")]; }
     for(const t of ls){ yy+=Math.round(ms*1.0); ctx.fillText(fitText(ctx,t,lw),lx,yy); } yy+=mm(1.3); }
-  { const a=ajusta(precio,800,H*0.18,lw); yy+=Math.round(a.s*0.8); ctx.fillText(a.t,lx,yy); }
+  if(precio){ const a=ajusta(precio,800,H*0.18,lw); yy+=Math.round(a.s*0.8); ctx.fillText(a.t,lx,yy); }
   { const a=ajusta(code,500,H*0.075,lw,true); ctx.fillText(a.t,lx,bottom); }
   return c;
 }
@@ -4897,7 +4897,8 @@ form.addEventListener("submit",async(ev)=>{
   const nombre=$("#nombre").value.trim(), cat=$("#categoria").value, precio=parseFloat($("#precio").value);
   if(!nombre){ $("#nombre").focus(); toast("Escribe el nombre del producto",true); return; }
   if(!cat||cat==="__new"){ $("#categoria").focus(); toast("Elige una categoría",true); return; }
-  if(!(precio>=0)){ $("#precio").focus(); toast("Indica el precio de mayoreo",true); return; }
+  const mvSinP=!(precio>=0)&&!!((state.editing&&state.editingReserva)||(!state.editing&&window.mvRPReservar&&window.mvRPReservar())); /* mvSP 15-dic: en Reservas el precio puede ir vacío */
+  if(!(precio>=0)&&!mvSinP){ $("#precio").focus(); toast("Indica el precio de mayoreo",true); return; }
   const btn=$("#btnSave"); btn.disabled=true; $("#formMsg").textContent="Guardando…";
   try{
     const esRes=!!(state.editing&&state.editingReserva); const prev=state.editing?(esRes?(window.mvRPCrudo&&window.mvRPCrudo(state.editing)):state.products.get(state.editing)):null; /* mvRPE: editar en Reservas */
@@ -4932,6 +4933,7 @@ form.addEventListener("submit",async(ev)=>{
     const now=new Date().toISOString();
     let palabra=normaliza($("#palabra").value)||palabraDelProducto(nombre,$("#material").value,codigo); if(palabrasUsadas(codigo).has(palabra)){ const otro=porPalabra(palabra); toast(`La palabra "${palabra}" ya la usa ${otro?otro.codigo:"otro producto"}; se asignó otra`,true); palabra=palabraAleatoria(codigo); }
     const data={codigo,nombre,palabra,categoria:cat,material:materialNormalizado($("#material").value),costo:Math.round((parseFloat($("#costo").value)||0)*100)/100,precio:Math.round(precio*100)/100,existencia:Math.max(0,parseInt($("#existencia").value,10)||0),minimo:Math.max(0,parseInt($("#minimo").value,10)||0),notas:$("#notas").value.trim(),etiquetaCat:$("#etiquetaCat").value.trim().slice(0,24),fotoId,...(fotoId2?{fotoId2}:{}),...(fotoId3?{fotoId3}:{}),creado:prev?prev.creado||now:now,actualizado:now};
+    if(mvSinP){ data.precio=0; data.sinPrecio=true; } /* mvSP */
     if(esRes){ data.reservado=prev.reservado||now; if(prev.reservadoDesde) data.reservadoDesde=prev.reservadoDesde; await state.db.doc("reservas/"+codigo).set(data); if(window.mvRPGuardada) window.mvRPGuardada(data); } /* mvRPE: sigue en Reservas */
     else if(prev&&state.db&&typeof state.db.stock==="function"){ /* mvInv: solo la diferencia */ const vivo=state.products.get(codigo)||prev; const ex0=(state.__mvEx0&&state.__mvEx0.codigo===codigo)?state.__mvEx0.ex:Math.max(0,Number(prev.existencia)||0); const quiere=data.existencia; data.existencia=Math.max(0,Number(vivo.existencia)||0); await state.db.doc("productos/"+codigo).set(data); const dif=quiere-ex0; if(dif){ const pv=window.__mvMov; window.__mvMov={motivo:"ajuste",ref:"ficha del producto"}; try{ const r=await state.db.stock(codigo,dif); data.existencia=Number(r.existencia)||0; if(Number(r.aplicado)!==dif) toast(`Existencia: pediste ${dif>0?"+":""}${dif} y solo se pudo ${r.aplicado}; ahora hay ${data.existencia}`,true); }finally{ window.__mvMov=pv||null; } } state.__mvEx0=null; }
     else if(!state.editing&&window.mvRPReservar&&window.mvRPReservar()){ data.reservado=now; await state.db.doc("reservas/"+codigo).set(data); if(window.mvRPGuardada) window.mvRPGuardada(data); } /* mvRP: a Reservas */
@@ -4941,7 +4943,7 @@ form.addEventListener("submit",async(ev)=>{
     resetForm();
     form.hidden=true; const d=$("#done"); d.hidden=false;
     $("#doneTitle").textContent=wasEdit?"Cambios guardados":"Producto registrado";
-    $("#doneCode").textContent=codigo; $("#doneWordVal").textContent=palabra; $("#doneSub").textContent=`${nombre} · ${catName(cat)} · $${fmtMoney(data.precio)} MXN mayoreo`;
+    $("#doneCode").textContent=codigo; $("#doneWordVal").textContent=palabra; $("#doneSub").textContent=`${nombre} · ${catName(cat)} · ${data.sinPrecio?"sin precio todavía":"$"+fmtMoney(data.precio)+" MXN mayoreo"}`;
     $("#doneBc").replaceChildren(window.mvQrSVG?window.mvQrSVG(codigo,140):barcodeSVG(codigo));
     $("#doneLabel").onclick=()=>openDrawer(codigo,true);
     if(data.reservado&&window.mvRPDespues) window.mvRPDespues(codigo,wasEdit); else toast(wasEdit?"Guardado":"Registrado "+codigo);
@@ -6624,11 +6626,11 @@ function renderVenta(keepFocus){
   if(!c||!c.items.length){
     lista=h("div",{class:"vd-vacio"},esHoy?(c?"Escanea o escribe la primera pieza.":"Primero escribe la clienta; luego escanea sus piezas."):"Elige una venta de la lista para verla o reimprimir su ticket.");
   } else {
-    lista=h("div",{class:"vd-items"},empResumen(c),...c.items.map(it=>{ const p=state.products.get(it.codigo); return h("div",{class:"vd-it"+(empOk(it)?" emp-on":""),oncontextmenu:e=>ventaItemMenu(e,c,it),title:"Clic derecho: más opciones"},conCheck(c,it,thumb(p||{nombre:it.nombre})),
+    lista=h("div",{class:"vd-items"},empResumen(c),...((f=>window.mvCE?window.mvCE.agrupar(c,f):c.items.map(f))(it=>{ /* mvCE */ const p=state.products.get(it.codigo); return h("div",{class:"vd-it"+(empOk(it)?" emp-on":""),oncontextmenu:e=>ventaItemMenu(e,c,it),title:"Clic derecho: más opciones"},conCheck(c,it,thumb(p||{nombre:it.nombre})),
       h("div",{class:"vd-itinfo"},h("div",{class:"tn",title:it.nombre},it.nombre),h("div",{class:"ts"},palDe(it)?[h("b",{style:"color:var(--accent)"},palDe(it))," · "]:null,"$"+fmtMoney(it.precio)+" c/u"),(state.products.get(it.codigo)||{}).material?h("div",{class:"it-mat"},state.products.get(it.codigo).material):null,liveTag(it),bfTag(c,it)),
       h("div",{class:"qc"},editable?h("button",{class:"btn",type:"button",onclick:()=>changeItem(c,it.codigo,-1),title:"Quitar una","aria-label":"Quitar una"},"−"):null,h("span",{class:"q"},it.cant),editable?h("button",{class:"btn",type:"button",onclick:()=>changeItem(c,it.codigo,1),title:"Agregar una","aria-label":"Agregar una"},"+"):null),
       h("b",{class:"vd-sub"},"$"+fmtMoney(it.precio*it.cant)),
-      editable?h("button",{class:"vd-x",type:"button",onclick:()=>changeItem(c,it.codigo,-it.cant),title:"Quitar del todo","aria-label":"Quitar del todo"},"×"):h("span")); }));
+      editable?h("button",{class:"vd-x",type:"button",onclick:()=>changeItem(c,it.codigo,-it.cant),title:"Quitar del todo","aria-label":"Quitar del todo"},"×"):h("span")); })));
   }
   const paso2=paso(2,"Piezas",c&&c.items.length?h("span",{class:"vd-count"},cartPieces(c)+" pza"+(cartPieces(c)===1?"":"s")):null,addrow,lista);
 
@@ -7393,7 +7395,7 @@ body:has(.mvwl-back) .toast{z-index:96}
   document.addEventListener("click",e=>{ const b=e.target&&e.target.closest&&e.target.closest("nav.tabs [data-view=web]"); if(b) setTimeout(()=>{ try{ setView("web"); }catch(x){} },0); },true);
 })();
 </script>
-<script id="catAssets" type="application/json">null</script><script id="mv-cat-js">/* mvLigero: los recursos del catálogo PDF se bajan aparte, en segundo plano */(function(){var V="7a17d5503c",p=null;function carga(){if(p)return p;p=fetch("cat-recursos.json?v="+V).then(function(r){if(!r.ok)throw new Error("HTTP "+r.status);return r.text()}).then(function(t){if(!t||t.charAt(0)!=="{"||t.length<1000)throw new Error("incompleto");document.getElementById("catAssets").textContent=t;return true}).catch(function(e){p=null;try{console.warn("recursos del catalogo",e)}catch(x){}return false});return p}window.mvCatRecursos=carga;function pronto(){setTimeout(carga,2500)}if(document.readyState==="complete")pronto();else window.addEventListener("load",pronto);/* si alguien pide el catálogo antes de que lleguen, se piden en ese momento */var k=0,t=setInterval(function(){if(typeof window.catAssets==="function"&&!window.catAssets.__mv){var o=window.catAssets;var n=function(){var r=o();if(!r){carga();try{if(typeof toast==="function")toast("Preparando los recursos del catálogo… vuelve a intentar en unos segundos",true)}catch(e){}}return r};n.__mv=true;window.catAssets=n;clearInterval(t)}else if(++k>200)clearInterval(t)},250)})();</script><script id="mv-ver-js">window.__mvVer="20261212a";</script>
+<script id="catAssets" type="application/json">null</script><script id="mv-cat-js">/* mvLigero: los recursos del catálogo PDF se bajan aparte, en segundo plano */(function(){var V="7a17d5503c",p=null;function carga(){if(p)return p;p=fetch("cat-recursos.json?v="+V).then(function(r){if(!r.ok)throw new Error("HTTP "+r.status);return r.text()}).then(function(t){if(!t||t.charAt(0)!=="{"||t.length<1000)throw new Error("incompleto");document.getElementById("catAssets").textContent=t;return true}).catch(function(e){p=null;try{console.warn("recursos del catalogo",e)}catch(x){}return false});return p}window.mvCatRecursos=carga;function pronto(){setTimeout(carga,2500)}if(document.readyState==="complete")pronto();else window.addEventListener("load",pronto);/* si alguien pide el catálogo antes de que lleguen, se piden en ese momento */var k=0,t=setInterval(function(){if(typeof window.catAssets==="function"&&!window.catAssets.__mv){var o=window.catAssets;var n=function(){var r=o();if(!r){carga();try{if(typeof toast==="function")toast("Preparando los recursos del catálogo… vuelve a intentar en unos segundos",true)}catch(e){}}return r};n.__mv=true;window.catAssets=n;clearInterval(t)}else if(++k>200)clearInterval(t)},250)})();</script><script id="mv-ver-js">window.__mvVer="20261215b";</script>
 <script src="jspdf.umd.min.js" defer></script>
 <script src="xlsx.full.min.js" defer></script>
 <style id="mv0711lista">
@@ -10974,6 +10976,7 @@ nav.tabs [role=tab].mvlv-tab-on::after{content:"";position:absolute;top:7px;righ
     return await elegir(c,p,pend);
   }
   async function delLive(c,p,qty){
+    { const rr=state.reservas&&state.reservas.get(p.codigo); if((rr&&rr.sinPrecio)||p.sinPrecio){ toast((p.nombre||p.codigo)+" está en Reservas sin precio: ponle precio (Registro de productos › Reservas › Editar) para agregarla al pedido",true); return; } } /* mvSP: no se vende en $0 */
     await libre(); if(state.busy) return; state.busy=true; let n=0;
     try{
       n=await tomar(c,p.codigo,Math.max(1,n0(qty)||1));
@@ -11958,7 +11961,7 @@ body.vx-on .vx-topr>*{flex:none}
             fila("Modelo",[h("span",{class:"mvpq-cod"},cod),p.palabra?h("span",{class:"mvpq-pal"},p.palabra):null]),
             fila("Material",p.material||"—"),
             fila("Categoría",catName(p.categoria))),
-          h("div",{class:"mvpq-nums"},h("div",{class:"mvpq-num mvpq-precio"},h("span",null,"Precio"),h("b",null,money(p.precio)),h("small",null,"MXN mayoreo")),exBox),
+          h("div",{class:"mvpq-nums"},h("div",{class:"mvpq-num mvpq-precio"},h("span",null,"Precio"),h("b",null,p.sinPrecio?"Sin precio":money(p.precio)),h("small",null,p.sinPrecio?"en Reservas › Editar":"MXN mayoreo")),exBox),
           p.notas?h("p",{class:"mvpq-notas"},p.notas):null)),
       h("div",{class:"mvpq-acc"},btnAgregar,verFicha,etiq,otro,h("button",{type:"button",class:"mvpq-b",onclick:cerrarFicha},"Cerrar")));
     capaF=h("div",{class:"mvpq-fondo"},caja); capaF.addEventListener("click",e=>{ if(e.target===capaF) cerrarFicha(); });
@@ -12113,6 +12116,11 @@ body.vx-on .vx-topr>*{flex:none}
 .mvrp-salir{max-width:440px}.mvrp-salir h3{margin:0 0 6px;font-size:18px;color:#5A2748}
 .mvrp-salir-b{display:flex;gap:8px;flex-wrap:wrap;justify-content:flex-end;margin-top:14px}
 @media (max-width:640px){.mvrp-salir-b .btn{flex:1 1 100%}}
+
+/* mvSP 15-dic: Reservas sin precio */
+.mvrp-sinp{display:inline-flex;align-items:center;padding:2px 9px;border-radius:999px;background:#FFF1D2;color:#8A5A00;font-weight:700;font-size:.86em}
+.mvrp-kpis .mvrp-kpisp b{color:#B7791F}
+.mvsp-nota{display:block;margin-top:5px;font-size:12px;line-height:1.3;color:#8A5A00}
 </style>
 <script id="mv-rp-js">
 /* ===== mvRP · Registro de productos: Nuevo producto · Reservas · Por etiquetar (21-nov-2026) =====
@@ -12139,7 +12147,7 @@ body.vx-on .vx-topr>*{flex:none}
   state.reservas=state.reservas||new Map(); state.etqHechas=state.etqHechas||new Map(); state.etqDesde=state.etqDesde||null;
   const R={q:"",cat:"",sel:new Set(),conf:null,ocupado:false};
 
-  function norm(id,x){ x=x||{}; return {codigo:id,nombre:String(x.nombre||""),palabra:String(x.palabra||""),categoria:String(x.categoria||""),material:String(x.material||""),precio:Number(x.precio)||0,costo:Number(x.costo)||0,existencia:Number(x.existencia)||0,minimo:x.minimo==null?5:Number(x.minimo)||0,notas:String(x.notas||""),fotoId:typeof x.fotoId==="string"?x.fotoId:null,...(typeof x.fotoId2==="string"&&x.fotoId2?{fotoId2:x.fotoId2}:{}),...(typeof x.fotoId3==="string"&&x.fotoId3?{fotoId3:x.fotoId3}:{}),etiquetaCat:String(x.etiquetaCat||""),creado:String(x.creado||""),actualizado:String(x.actualizado||""),reservado:String(x.reservado||""),reservadoDesde:String(x.reservadoDesde||""),reserva:true}; }
+  function norm(id,x){ x=x||{}; return {codigo:id,nombre:String(x.nombre||""),palabra:String(x.palabra||""),categoria:String(x.categoria||""),material:String(x.material||""),precio:Number(x.precio)||0,costo:Number(x.costo)||0,existencia:Number(x.existencia)||0,minimo:x.minimo==null?5:Number(x.minimo)||0,notas:String(x.notas||""),fotoId:typeof x.fotoId==="string"?x.fotoId:null,...(typeof x.fotoId2==="string"&&x.fotoId2?{fotoId2:x.fotoId2}:{}),...(typeof x.fotoId3==="string"&&x.fotoId3?{fotoId3:x.fotoId3}:{}),etiquetaCat:String(x.etiquetaCat||""),creado:String(x.creado||""),actualizado:String(x.actualizado||""),reservado:String(x.reservado||""),reservadoDesde:String(x.reservadoDesde||""),reserva:true,...(x.sinPrecio?{sinPrecio:true}:{})}; } /* mvSP */
 
   /* ---------- datos ---------- */
   let suscrito=false, creandoDesde=false, crudo=new Map();
@@ -12162,13 +12170,18 @@ body.vx-on .vx-topr>*{flex:none}
   let ultimaReserva=null;
   window.mvRPReservar=()=>!state.editing&&destino==="reserva";
   window.mvRPGuardada=data=>{ ultimaReserva=data.codigo; state.reservas.set(data.codigo,norm(data.codigo,data)); };
-  window.mvRPDespues=(codigo,wasEdit)=>{ if(wasEdit){ if(ultimaReserva===codigo){ ultimaReserva=null; toast("Cambios guardados · "+codigo+" sigue en Reservas"); setTimeout(()=>setView("res"),0); } return; } if(ultimaReserva!==codigo) return; ultimaReserva=null;
+  window.mvRPDespues=(codigo,wasEdit)=>{ if(wasEdit){ if(ultimaReserva===codigo){ ultimaReserva=null; const pp=state.reservas.get(codigo); if(R.eraSinP===codigo&&pp&&!pp.sinPrecio){ R.eraSinP=null; toast("Ya tiene precio · "+codigo+" sigue en Reservas. Reimprime su etiqueta (🏷️ Etiqueta) para que lleve el precio"); } else toast("Cambios guardados · "+codigo+" sigue en Reservas"); /* mvSP */ setTimeout(()=>setView("res"),0); } return; } if(ultimaReserva!==codigo) return; ultimaReserva=null;
     try{ const t=document.getElementById("doneTitle"); if(t) t.textContent="Registrado en Reservas";
       const s=document.getElementById("doneSub"); if(s&&!s.querySelector(".mvrp-donechip")) s.append(" ",h("span",{class:"mvrp-donechip"},"⏸ En Reservas · no está a la venta"));
       const b=document.getElementById("doneLabel"); if(b) b.onclick=()=>{ const p=state.reservas.get(codigo); if(p) imprimir([p],null); };
       const inv=document.getElementById("doneInv"); if(inv){ inv.dataset.mvrp="1"; inv.textContent="Ver Reservas"; }
     }catch(e){} toast("Registrado "+codigo+" en Reservas"); };
   document.addEventListener("click",e=>{ const b=e.target&&e.target.closest&&e.target.closest("#doneInv[data-mvrp]"); if(b){ delete b.dataset.mvrp; b.textContent="Ir al inventario"; setTimeout(()=>setView("res"),0); } },true);
+  /* mvSP 15-dic: en Reservas el precio y el costo pueden ir vacíos */
+  function ajustaPrecio(){ const i=document.getElementById("precio"); if(!i) return; const res=state.editing?!!state.editingReserva:destino==="reserva";
+    i.required=!res; i.placeholder=res?"Opcional en Reservas":"0.00";
+    let n=document.getElementById("mvspNota"); if(res){ if(!n&&i.parentNode){ n=h("small",{id:"mvspNota",class:"mvsp-nota"},"⏸ En Reservas el precio y el costo pueden ir vacíos: se los pones después con «Editar»."); i.parentNode.append(n); } } else if(n) n.remove(); }
+  window.mvSPAjusta=ajustaPrecio;
   let caja=null;
   function pintaDestino(){
     const f=document.getElementById("form"); if(!f) return;
@@ -12182,6 +12195,7 @@ body.vx-on .vx-topr>*{flex:none}
       h("div",{class:"mvrp-ops"},op("inventario","✓","Sí, al inventario","Se pone a la venta y se publica en el catálogo"),op("reserva","⏸","No, a Reservas","Queda registrado pero no se vende ni se publica")));
     const btn=document.getElementById("btnSave"); if(btn&&!editando) btn.textContent=destino==="reserva"?"Registrar en Reservas":"Registrar producto";
     if(btn) btn.classList.toggle("mvrp-btnres",!editando&&destino==="reserva");
+    try{ ajustaPrecio(); }catch(e){}
   }
   function envolverForm(){
     let ok=true;
@@ -12271,6 +12285,7 @@ body.vx-on .vx-topr>*{flex:none}
     if(!esAdmin()){ toast("Solo un administrador puede integrar productos",true); return false; }
     let x=null; try{ const d=await state.db.doc("reservas/"+cod).get(); x=d&&d.exists?d.data():null; }catch(e){}
     if(!x){ toast("Ese producto ya no está en Reservas",true); return false; }
+    if(x.sinPrecio){ toast(cod+" no tiene precio todavía: ponle precio con «Editar» y luego intégralo al catálogo",true); return false; } /* mvSP */
     let ya=state.products.has(cod); try{ const d=await state.db.doc("productos/"+cod).get(); if(d&&d.exists) ya=true; }catch(e){}
     if(ya){ toast(`Ya hay un producto ${cod} en el inventario; no se integró para no encimarlo`,true); return false; }
     const now=ahora(); const data=Object.assign({},x,{codigo:cod,actualizado:now,integrado:now}); delete data.reservado; delete data.reservadoDesde;
@@ -12287,6 +12302,7 @@ body.vx-on .vx-topr>*{flex:none}
     const p=Object.assign({},norm(cod,x),{codigo:cod}); startEdit(p); state.editingReserva=true;
     const b=document.getElementById("btnSave"); if(b){ b.textContent="Guardar cambios (sigue en Reservas)"; b.classList.add("mvrp-btnres"); }
     const m=document.getElementById("formMsg"); if(m) m.textContent="⏸ Editando un producto en Reservas: al guardar sigue sin venderse.";
+    if(x.sinPrecio){ const pi=document.getElementById("precio"); if(pi) pi.value=""; try{ updateGain(); }catch(e){} R.eraSinP=cod; } else R.eraSinP=null; try{ ajustaPrecio(); }catch(e){} /* mvSP */
   }
   async function borrar(cod){
     if(!esAdmin()){ toast("Solo un administrador puede eliminar",true); return false; }
@@ -12341,7 +12357,7 @@ body.vx-on .vx-topr>*{flex:none}
           h("div",{class:"mvrp-tags"},h("span",{class:"mvrp-cod"},p.codigo),p.palabra?h("span",{class:"mvrp-pal"},p.palabra):null),
           h("b",{class:"mvrp-nom"},p.nombre),
           h("div",{class:"mvrp-meta"},[catN(p.categoria),p.material].filter(Boolean).join(" · ")),
-          h("div",{class:"mvrp-num"},h("span",null,money(p.precio)),h("span",{class:"mvrp-pz"},p.existencia+" pza"+(p.existencia===1?"":"s"))),
+          h("div",{class:"mvrp-num"},p.sinPrecio?h("span",{class:"mvrp-sinp",title:"Ponle precio con «Editar» antes de integrarlo"},"Sin precio"):h("span",null,money(p.precio)),h("span",{class:"mvrp-pz"},p.existencia+" pza"+(p.existencia===1?"":"s"))),
           h("small",{class:"mvrp-fecha"},"En Reservas desde "+fechaC(p.reservado||p.creado)+(p.reservadoDesde==="inventario"?" · venía del inventario":""))),
         esAdmin()?(conf?h("div",{class:"mvrp-conf mini"},h("span",null,`¿Integrar con ${p.existencia} pzas?`),h("button",{type:"button",class:"btn sm primary",disabled:R.ocupado,onclick:async()=>{ R.ocupado=true; pintarRes(); const ok=await aInventario(p.codigo); R.ocupado=false; R.conf=null; if(ok) toast(p.codigo+" integrado al inventario y al catálogo"); pintarRes(); }},R.ocupado?"…":"Sí"),h("button",{type:"button",class:"btn sm ghost",onclick:()=>{ R.conf=null; pintarRes(); }},"No"))
           :confB?h("div",{class:"mvrp-conf mini"},h("span",null,`¿Eliminar ${p.codigo}? Se va a la Papelera.`),h("button",{type:"button",class:"btn sm danger",onclick:async()=>{ R.conf=null; await borrar(p.codigo); pintarRes(); }},"Sí, eliminar"),h("button",{type:"button",class:"btn sm ghost",onclick:()=>{ R.conf=null; pintarRes(); }},"No"))
@@ -12353,7 +12369,7 @@ body.vx-on .vx-topr>*{flex:none}
     };
     host.replaceChildren(...[
       h("div",{class:"mvrp-head"},h("div",null,h("h2",null,"Reservas"),h("p",null,"Productos registrados que todavía no están a la venta: no cuentan en el inventario, no salen en el catálogo ni en la tienda en línea, y no se pueden agregar a una venta. «Integrar al catálogo» los pone a la venta con sus piezas.")),
-        h("div",{class:"mvrp-kpis"},h("div",null,h("b",null,String(todos.length)),h("span",null,"productos")),h("div",null,h("b",null,String(pz)),h("span",null,"piezas")))),
+        h("div",{class:"mvrp-kpis"},h("div",null,h("b",null,String(todos.length)),h("span",null,"productos")),h("div",null,h("b",null,String(pz)),h("span",null,"piezas")),(()=>{ const n=todos.filter(p=>p.sinPrecio).length; return n?h("div",{class:"mvrp-kpisp",title:"Ponles precio con «Editar» antes de integrarlos"},h("b",null,String(n)),h("span",null,"sin precio")):null; })())), /* mvSP */
       barra,confBox,
       vis.length?h("div",{class:"mvrp-grid"},...vis.map(tarjeta)):h("div",{class:"mvrp-vacio"},todos.length?"No hay productos en Reservas con esa búsqueda.":"No hay productos en Reservas. Al registrar un producto elige «No, a Reservas», o manda uno desde el inventario.")].filter(Boolean));
   }
@@ -12499,7 +12515,7 @@ body.vx-on .vx-topr>*{flex:none}
     const pdfBox=E.pdf?h("div",{class:"mvrp-conf"},h("span",null,`Se descargó el PDF con ${E.pdf.codigos.length} etiqueta${E.pdf.codigos.length===1?"":"s"}. ¿Ya las imprimiste?`),
       h("button",{type:"button",class:"btn sm primary",onclick:async()=>{ const c=E.pdf.codigos; E.pdf=null; const n=await marcar(c,"impresa (PDF)"); toast(n+" salieron de la lista"); }},"Sí, quitarlas de la lista"),h("button",{type:"button",class:"btn sm ghost",onclick:()=>{ E.pdf=null; repintar(); }},"Todavía no")):null;
     const fila=p=>{ const q=E.quitar===p.codigo; return h("div",{class:"mvrp-erow"},h("button",{type:"button",class:"mvrp-efoto",title:"Ver foto",onclick:()=>{ if(p.fotoId) openLightbox(p,0); }},thumb(p)),
-      h("div",{class:"mvrp-einfo"},h("b",null,p.nombre),h("small",null,p.codigo+(p.palabra?" · "+p.palabra:"")+" · "+p.existencia+" pza"+(p.existencia===1?"":"s")+" · "+money(p.precio))),
+      h("div",{class:"mvrp-einfo"},h("b",null,p.nombre),h("small",null,p.codigo+(p.palabra?" · "+p.palabra:"")+" · "+p.existencia+" pza"+(p.existencia===1?"":"s")+" · "+(p.sinPrecio?"sin precio":money(p.precio)))),
       p.reserva?h("span",{class:"mvrp-chip res"},"⏸ Reserva"):h("span",{class:"mvrp-chip inv"},"Inventario"),
       q?h("span",{class:"mvrp-conf mini"},h("button",{type:"button",class:"btn sm",onclick:async()=>{ E.quitar=null; await marcar([p.codigo],"quitada a mano"); }},"Quitar"),h("button",{type:"button",class:"btn sm ghost",onclick:()=>{ E.quitar=null; repintar(); }},"No"))
         :h("button",{type:"button",class:"mvrp-q",title:"Quitar de la lista sin imprimir",onclick:()=>{ E.quitar=p.codigo; repintar(); }},"✕")); };
@@ -15683,7 +15699,7 @@ body.vx-on>.mvux-menu:not(#_n0):not(#_n1):not(#_n2):not(#_n3):not(#_n4):not(#_n5
       const capa=H("div",{class:"mvpq-fondo mvdm-fondo"},caja); document.body.append(capa); document.addEventListener("keydown",tecla,true); D.preg=capa; setTimeout(()=>{ try{ bSi.focus(); }catch(e){} },40); }); }
 
   /* ---------- registrar la pieza ---------- */
-  async function forzar(c,p,n,opts){ n=Math.max(1,n0(n)||1); await libre(); if(state.busy) return false; state.busy=true; const cod=p.codigo; let puesto=false;
+  async function forzar(c,p,n,opts){ n=Math.max(1,n0(n)||1); { const rr=state.reservas&&state.reservas.get(p.codigo); if((rr&&rr.sinPrecio)||p.sinPrecio){ toast((p.nombre||p.codigo)+" está en Reservas sin precio: ponle precio (Registro de productos › Reservas › Editar) para agregarla al pedido",true); return false; } } /* mvSP */ await libre(); if(state.busy) return false; state.busy=true; const cod=p.codigo; let puesto=false;
     try{
       let it=c.items.find(i=>i.codigo===cod);
       if(it){ it.cant+=n; it.precio=p.precio; it.costo=p.costo||0; it.nombre=p.nombre; } else { it={codigo:cod,nombre:p.nombre,palabra:p.palabra||"",precio:p.precio,costo:p.costo||0,cant:n}; c.items.push(it); }
@@ -15927,4 +15943,112 @@ body.vx-on>.mvux-menu:not(#_n0):not(#_n1):not(#_n2):not(#_n3):not(#_n4):not(#_n5
 .mvl-sec.pen{color:#6B5664}
 .mvl-np{display:inline-block;margin-left:2px;font-weight:800;color:#5A2748}
 </style>
+<style id="mv-ce-css">
+/* mvCE 15-dic-2026 · categorías en la venta + indicador de envío */
+.mvce-res{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 2px}
+.mvce-chip{display:inline-flex;align-items:center;gap:6px;border:1px solid rgba(90,39,72,.16);background:#fff;color:#5A2748;border-radius:999px;padding:4px 6px 4px 11px;font:inherit;font-size:12.5px;font-weight:600;cursor:pointer;line-height:1.2}
+.mvce-chip b{background:#5A2748;color:#fff;border-radius:999px;min-width:22px;padding:2px 7px;font-size:12px;text-align:center}
+.mvce-chip:hover{background:#FBF3F7}
+.mvce-gh{display:flex;align-items:baseline;justify-content:space-between;gap:10px;margin:8px 2px 0;padding:0 2px 4px;border-bottom:1px solid rgba(90,39,72,.14);scroll-margin:90px}
+.mvce-gh:first-of-type{margin-top:4px}
+.mvce-ghn{font-size:12px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:#5A2748}
+.mvce-ghc{font-size:12px;color:#8A7882}
+.mvce-flash{animation:mvceF 1.1s ease}
+@keyframes mvceF{0%,40%{background:#FDE7DF}100%{background:transparent}}
+.mvce-env{display:inline-flex;flex-wrap:wrap;align-items:baseline;gap:2px 7px;border-radius:10px;padding:4px 10px;font-size:12.5px;line-height:1.25;border:1px solid transparent;vertical-align:middle}
+.mvce-env b{font-weight:800}
+.mvce-env span{font-weight:500;opacity:.85}
+.mvce-env.ok{background:#E6F4EA;color:#1E6B34;border-color:#BFE3C8}
+.mvce-env.debe{background:#FFF3DC;color:#8A5300;border-color:#F3D28F}
+.mvce-env.no{background:#FDE8E6;color:#A12A1E;border-color:#F4C0BA}
+.mvce-env.mty{background:#F1EEF0;color:#5E5059;border-color:#DDD5DA}
+.mvce-env.chico{font-size:12px;padding:3px 8px}
+.vx-vnom .mvce-env{margin-left:2px}
+.vx-cliok .mvce-env{flex-basis:100%;margin-top:4px}
+</style>
+<script id="mv-ce-js">
+/* ===== mvCE (15-dic-2026) · Venta: piezas agrupadas por categoría + indicador de envío pagado =====
+   · Piezas del pedido: conforme se agregan quedan agrupadas por categoría (Anillos, Cadenas, Collares…), en el orden de las
+     categorías del sistema; arriba, un resumen con cuántas piezas lleva de cada una (tocar una categoría lleva a su grupo).
+     Dentro de cada grupo se respeta el orden en que se fueron agregando. No cambia nada guardado: solo cómo se ve.
+   · Indicador de envío (junto al nombre de la clienta, en Venta y en Marvea Vende). Revisa TODOS sus pedidos activos (los que
+     aún no salen; misma regla que el número de pedido: lo enviado/entregado o con la guía de uno ya enviado ya no cuenta):
+       – Recoge en Monterrey → «Recoge en Monterrey · sin envío» (gris)
+       – algún pedido con envío y ese pedido ya está pagado → «✓ Envío pagado» (verde) · dice en qué pedido
+       – envío cargado pero ese pedido aún no se paga → «Envío cobrado · falta que pague» (ámbar)
+       – ninguno de sus pedidos trae envío → «Sin envío cobrado» (rojo)
+     Un pedido ya enviado se revisa con los que salieron en su misma guía. Nada se marca ni se cobra solo. */
+(function(){
+  if(window.mvCE) return;
+  const H=(t,a,...k)=>{ const e=document.createElement(t); if(a) for(const [x,v] of Object.entries(a)){ if(v==null||v===false) continue; if(x.startsWith("on")&&typeof v==="function") e.addEventListener(x.slice(2),v); else e.setAttribute(x,v===true?"":v); } for(const c of k.flat(9)){ if(c==null||c===false) continue; e.append(c.nodeType?c:document.createTextNode(String(c))); } return e; };
+  const $m=n=>"$"+(typeof fmtMoney==="function"?fmtMoney(n):Number(n||0).toFixed(2));
+
+  /* ---------- categorías ---------- */
+  function prodDe(cod){ try{ return state.products.get(cod)||(state.reservas&&state.reservas.get&&state.reservas.get(cod))||null; }catch(e){ return null; } }
+  function catDe(it){ const p=prodDe(it.codigo); const c=(p&&p.categoria)||String(it.codigo||"").split("-")[0].toUpperCase(); return c||"OTR"; }
+  function nombreCat(p){ try{ return catName(p); }catch(e){ return p; } }
+  function grupos(items){
+    const orden=new Map(); (state.cats||[]).forEach((c,i)=>orden.set(c.p,i));
+    const m=new Map(); (items||[]).forEach((it,i)=>{ const k=catDe(it); if(!m.has(k)) m.set(k,{p:k,n:nombreCat(k),items:[],piezas:0,primero:i}); const g=m.get(k); g.items.push(it); g.piezas+=Number(it.cant)||0; });
+    return [...m.values()].sort((a,b)=>{ const x=orden.has(a.p)?orden.get(a.p):999, y=orden.has(b.p)?orden.get(b.p):999; return x-y||a.primero-b.primero; });
+  }
+  let sec=0;
+  /* fila(it) → elemento de la pieza; devuelve los nodos ya agrupados: [resumen, encabezado, filas…, encabezado, filas…] */
+  function agrupar(c,fila){
+    const gs=grupos(c&&c.items); if(!gs.length) return [];
+    const id="mvce"+(++sec)+"-";
+    const ir=p=>{ const el=document.getElementById(id+p); if(el&&el.scrollIntoView) el.scrollIntoView({behavior:"smooth",block:"center"}); if(el){ el.classList.remove("mvce-flash"); void el.offsetWidth; el.classList.add("mvce-flash"); } };
+    const resumen=H("div",{class:"mvce-res",role:"list","aria-label":"Piezas por categoría"},...gs.map(g=>H("button",{type:"button",class:"mvce-chip",role:"listitem",title:"Ir a "+g.n,onclick:()=>ir(g.p)},H("span",null,g.n),H("b",null,String(g.piezas)))));
+    const out=[resumen];
+    for(const g of gs){ out.push(H("div",{class:"mvce-gh",id:id+g.p},H("span",{class:"mvce-ghn"},g.n),H("span",{class:"mvce-ghc"},g.piezas+" pza"+(g.piezas===1?"":"s")+(g.items.length>1?" · "+g.items.length+" modelos":""))));
+      for(const it of g.items) out.push(fila(it)); }
+    return out;
+  }
+
+  /* ---------- envío ---------- */
+  const clave=x=>{ try{ return logiClave(x); }catch(e){ return x.clienteId||String(x.cliente||"").trim().toLowerCase(); } };
+  const mandado=y=>!!(y.enviado||y.entregado);
+  function todos(c){ const m=new Map();
+    for(const src of [state.logiFinal,state.mvxCerr,state.cartsAbiertos,state.ventaAbiertas,state.carts,state.ventaCarts]){ try{ if(src&&src.values) for(const y of src.values()) if(y&&y.id) m.set(y.id,y); }catch(e){} }
+    if(c&&c.id) m.set(c.id,c); return [...m.values()]; }
+  function grupoEnvio(c){
+    const k=clave(c); const lista=todos(c);
+    const suyos=lista.filter(y=>y.estado!=="cancelado"&&clave(y)===k&&((y.items||[]).length||y.id===c.id));
+    const gEnv=new Set(); for(const y of suyos) if(y.guia&&mandado(y)) gEnv.add(String(y.guia).trim());
+    let g;
+    if(mandado(c)||(c.guia&&gEnv.has(String(c.guia).trim()))){ const gu=String(c.guia||"").trim(); g=gu?suyos.filter(y=>String(y.guia||"").trim()===gu):[c]; if(!g.includes(c)) g.push(c); }
+    else g=suyos.filter(y=>!(mandado(y)||(y.guia&&gEnv.has(String(y.guia).trim()))));
+    return {g,lista};
+  }
+  function numDe(y,lista){ try{ return window.mvPedidoNumEn?window.mvPedidoNumEn(y,lista):0; }catch(e){ return 0; } }
+  function estado(c){
+    if(!c||!String(c.cliente||"").trim()||c.estado==="cancelado") return null;
+    if(c.entregaMty) return {k:"mty",t:"Recoge en Monterrey",s:"sin envío"};
+    const {g,lista}=grupoEnvio(c);
+    const conEnv=g.filter(y=>y.envio&&Number(y.envio.precio)>0&&cartShip(y)>0.005);
+    const pagado=y=>cartSaldo(y)<=0.005;
+    const donde=y=>{ if(y.id===c.id) return "en este pedido"; const n=numDe(y,lista); return n?"en su Pedido "+n:"en otro pedido suyo"; };
+    if(!conEnv.length){
+      if(g.length&&g.every(y=>y.entregaMty||y.id===c.id)&&g.some(y=>y.entregaMty)) return {k:"mty",t:"Sus otros pedidos los recoge en Monterrey",s:"este no lleva envío"};
+      return {k:"no",t:"Sin envío cobrado",s:g.length>1?"ninguno de sus "+g.length+" pedidos activos lleva envío":"agrégalo en Envío si se le va a mandar"};
+    }
+    const pag=conEnv.filter(pagado), deb=conEnv.filter(y=>!pagado(y));
+    const base=conEnv.filter(y=>y.envio.id!=="dif-resguardo"), basePag=base.filter(pagado);
+    if(deb.length&&!basePag.length&&!pag.length){ const y=deb[0]; return {k:"debe",t:"Envío cobrado · falta que pague",s:(y.envio.nombre||"Envío")+" "+$m(cartShip(y))+" "+donde(y)}; }
+    if(deb.length){ const y=deb[0]; return {k:"debe",t:"Envío pagado · falta la diferencia",s:$m(cartShip(y))+" "+donde(y)}; }
+    const y=pag[0]; return {k:"ok",t:"✓ Envío pagado",s:(y.envio.nombre||"Envío")+" "+donde(y)};
+  }
+  function badge(c,chico){ const e=estado(c); if(!e) return null;
+    return H("span",{class:"mvce-env "+e.k+(chico?" chico":""),title:e.t+(e.s?" · "+e.s:"")},H("b",null,e.t),e.s?H("span",null,e.s):null); }
+
+  /* en la pantalla de Venta del sistema: el indicador junto al nombre de la clienta */
+  function engancha(){
+    const f=window.mvVentaPantalla; if(typeof f!=="function"){ return false; } if(f.__mvCE) return true;
+    const g=function(o){ const r=f.apply(this,arguments); try{ const c=o&&o.c; const b=c?badge(c):null; if(b){ for(const n of [].concat(r||[])){ const v=n&&n.querySelector&&n.querySelector(".vx-vnom"); if(v){ v.append(b); break; } } } }catch(e){ console.warn("mvCE",e); } return r; };
+    Object.assign(g,f); g.__mvCE=true; window.mvVentaPantalla=g; return true; }
+  if(!engancha()){ let n=0; const t=setInterval(()=>{ if(engancha()||++n>40) clearInterval(t); },250); }
+
+  window.mvCE={grupos,agrupar,estado,badge};
+})();
+</script>
 </body></html>
