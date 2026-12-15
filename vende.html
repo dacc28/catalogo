@@ -4150,7 +4150,7 @@ function renderLabel(p,preset,code,dpi){ // mvQR 20-nov-2026: Nombre · Material
   let y=pad+Math.round(nfs*0.8); nm.forEach((t,i)=>{ ctx.fillText(fitText(ctx,t,anchoN),pad,y); if(i<nm.length-1) y+=Math.round(nfs*1.06); });
   const top=y+mm(1.1), bottom=H-pad;
   // QR abajo a la derecha (su margen blanco de 1 módulo entra en la orilla)
-  const ext=mm(0.7); const qs=Math.max(mm(8),Math.min(bottom+ext-top,Math.round(W*0.5)));
+  const ext=mm(0.7); const qs=Math.max(mm(8),Math.min(bottom+ext-top,Math.round(W*(material?0.5:0.42)))); /* mvMT: sin material el QR cede espacio a la lista */
   const qx=W-pad+ext-qs, qy=bottom+ext-qs; QR(ctx,code,qx,qy,qs,1);
   // a la izquierda: material, precio y el código en texto (por si hay que escribirlo)
   const lx=pad, lw=qx-pad-mm(0.6); ctx.fillStyle="#000";
@@ -4158,7 +4158,13 @@ function renderLabel(p,preset,code,dpi){ // mvQR 20-nov-2026: Nombre · Material
   if(material){ // material en 1 o 2 renglones
     const ms=Math.round(H*0.074); ctx.font=F(500,ms); let ls=[material];
     if(ctx.measureText(material).width>lw){ const pal=material.split(/\s+/); ls=[]; let l=""; for(const w of pal){ const t=l?l+" "+w:w; if(!l||ctx.measureText(t).width<=lw) l=t; else { ls.push(l); l=w; } } if(l) ls.push(l); if(ls.length>2) ls=[ls[0],ls.slice(1).join(" ")]; }
-    for(const t of ls){ yy+=Math.round(ms*1.0); ctx.fillText(fitText(ctx,t,lw),lx,yy); } yy+=mm(1.3); }
+    for(const t of ls){ yy+=Math.round(ms*1.0); ctx.fillText(fitText(ctx,t,lw),lx,yy); } yy+=mm(1.3); } else { /* mvMT 15-dic: sin material → lista con cuadritos para marcarlo a mano */
+    const OPC=["Acero","Oro Lam.","Chapa","Yakli","Rodio",""], ms=Math.round(H*0.064), cw=Math.floor(lw/2), bx=Math.round(ms*0.82), lb=Math.max(1,Math.round(D/150)), fila=Math.round(ms*1.3);
+    ctx.save(); ctx.lineWidth=lb; ctx.strokeStyle="#000"; ctx.font=F(600,ms);
+    const c1=Math.min(cw+mm(2),Math.max(...OPC.filter((t,i)=>i%2===0).map(t=>ctx.measureText(t).width))+bx+mm(1.4)), c2=lw-c1; /* 1.ª columna a su medida; la 2.ª con lo que sobra */
+    OPC.forEach((t,i)=>{ const cx=lx+(i%2)*c1, cwi=i%2?c2:c1, by=yy+Math.floor(i/2)*fila+Math.round((fila-bx)/2); ctx.strokeRect(cx+lb/2,by+lb/2,bx-lb,bx-lb);
+      const tx=cx+bx+mm(0.5), tmax=cx+cwi-mm(0.6)-tx; if(t) ctx.fillText(fitText(ctx,t,tmax),tx,by+bx-Math.round(lb/2)); else ctx.fillRect(tx,by+bx-lb,Math.max(0,tmax),lb); });
+    ctx.restore(); yy+=fila*3+mm(0.6); }
   if(precio){ const a=ajusta(precio,800,H*0.18,lw); yy+=Math.round(a.s*0.8); ctx.fillText(a.t,lx,yy); } else { /* mvSP2: recuadro «PRECIO $ ____» para escribirlo a mano */
     const lw2=Math.max(2,Math.round(D/96)), ts=Math.round(H*0.056), r=mm(1.3), yMax=bottom-Math.round(H*0.075)-mm(1.5);
     const y0=yy+mm(0.5)+Math.round(ts/2), bh=Math.max(mm(6),Math.min(yMax-y0,Math.round(H*0.36))), bw=lw;
@@ -7405,7 +7411,7 @@ body:has(.mvwl-back) .toast{z-index:96}
   document.addEventListener("click",e=>{ const b=e.target&&e.target.closest&&e.target.closest("nav.tabs [data-view=web]"); if(b) setTimeout(()=>{ try{ setView("web"); }catch(x){} },0); },true);
 })();
 </script>
-<script id="catAssets" type="application/json">null</script><script id="mv-cat-js">/* mvLigero: los recursos del catálogo PDF se bajan aparte, en segundo plano */(function(){var V="7a17d5503c",p=null;function carga(){if(p)return p;p=fetch("cat-recursos.json?v="+V).then(function(r){if(!r.ok)throw new Error("HTTP "+r.status);return r.text()}).then(function(t){if(!t||t.charAt(0)!=="{"||t.length<1000)throw new Error("incompleto");document.getElementById("catAssets").textContent=t;return true}).catch(function(e){p=null;try{console.warn("recursos del catalogo",e)}catch(x){}return false});return p}window.mvCatRecursos=carga;function pronto(){setTimeout(carga,2500)}if(document.readyState==="complete")pronto();else window.addEventListener("load",pronto);/* si alguien pide el catálogo antes de que lleguen, se piden en ese momento */var k=0,t=setInterval(function(){if(typeof window.catAssets==="function"&&!window.catAssets.__mv){var o=window.catAssets;var n=function(){var r=o();if(!r){carga();try{if(typeof toast==="function")toast("Preparando los recursos del catálogo… vuelve a intentar en unos segundos",true)}catch(e){}}return r};n.__mv=true;window.catAssets=n;clearInterval(t)}else if(++k>200)clearInterval(t)},250)})();</script><script id="mv-ver-js">window.__mvVer="20261215b";</script>
+<script id="catAssets" type="application/json">null</script><script id="mv-cat-js">/* mvLigero: los recursos del catálogo PDF se bajan aparte, en segundo plano */(function(){var V="7a17d5503c",p=null;function carga(){if(p)return p;p=fetch("cat-recursos.json?v="+V).then(function(r){if(!r.ok)throw new Error("HTTP "+r.status);return r.text()}).then(function(t){if(!t||t.charAt(0)!=="{"||t.length<1000)throw new Error("incompleto");document.getElementById("catAssets").textContent=t;return true}).catch(function(e){p=null;try{console.warn("recursos del catalogo",e)}catch(x){}return false});return p}window.mvCatRecursos=carga;function pronto(){setTimeout(carga,2500)}if(document.readyState==="complete")pronto();else window.addEventListener("load",pronto);/* si alguien pide el catálogo antes de que lleguen, se piden en ese momento */var k=0,t=setInterval(function(){if(typeof window.catAssets==="function"&&!window.catAssets.__mv){var o=window.catAssets;var n=function(){var r=o();if(!r){carga();try{if(typeof toast==="function")toast("Preparando los recursos del catálogo… vuelve a intentar en unos segundos",true)}catch(e){}}return r};n.__mv=true;window.catAssets=n;clearInterval(t)}else if(++k>200)clearInterval(t)},250)})();</script><script id="mv-ver-js">window.__mvVer="20261215c";</script>
 <script src="jspdf.umd.min.js" defer></script>
 <script src="xlsx.full.min.js" defer></script>
 <style id="mv0711lista">
@@ -17515,7 +17521,7 @@ body.vx-on #vxCamWrap{display:block!important}
 
 
   /* ===== mvMN · menú ☰, Reservas, Página y catálogo, deslizar para actualizar (20-nov-2026) ===== */
-  const VX_VER = "20261215b";
+  const VX_VER = "20261215c";
   const nPend = () => { try { return esAdmin() && window.mvNotas ? window.mvNotas.pendientes() : 0; } catch (e) { return 0; } };
   if (window.mvNotas) window.mvNotas.alCambiar(() => render());
   const nCamb = () => { try { return esAdmin() && window.mvCambio ? window.mvCambio.pendientes() : 0; } catch (e) { return 0; } }; /* mvCambio */
