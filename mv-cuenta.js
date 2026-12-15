@@ -347,7 +347,7 @@
   function pintarPrev() {
     const box = $("#cPrev"); if (!box || !S.yo) return; const c = S.yo.catalogo || {};
     const neg = $("#cNombre").value.trim() || S.yo.negocio || "Tu negocio", fr = $("#cFrase").value.trim();
-    const wa = telFmt(digitos($("#cWhats").value || S.yo.whatsapp || "")); const acc = acentoLegible(color2Sel, colorSel);
+    const waOn = $("#cWaMostrar").checked; const wa = waOn ? telFmt(digitos($("#cWhats").value || S.yo.whatsapp || "")) : ""; const acc = acentoLegible(color2Sel, colorSel);
     const ps = piezasCat().slice(0, 3); const modo = (document.querySelector('input[name=pm]:checked') || {}).value || "mios";
     const mes = new Date().toLocaleDateString("es-MX", { month: "long", year: "numeric" });
     const script = fuenteSel === "GreatVibes";
@@ -356,7 +356,7 @@
       + '<div class="mes">CATÁLOGO<br>' + esc(mes.toUpperCase()) + '</div></div>'
       + '<div class="cpg">' + (ps.length ? ps : [{}, {}, {}]).map(p => '<div class="cpi"><div class="ph">' + (p.foto ? '<img src="' + esc(p.foto) + '" alt="" loading="lazy">' : '<i class="fa-regular fa-gem"></i>') + '</div><div class="tx"><div class="n">' + esc(p.nombre || "Tu pieza") + '</div>'
         + (modo === "sin" ? '' : '<div class="p" style="color:' + acc + ';font-family:' + famDe(script ? "Montserrat" : fuenteSel) + '">' + (p.precioVenta != null ? mxn(p.precioVenta) : "$—") + '</div>') + '</div></div>').join("") + '</div>'
-      + '<div class="cpf" style="border-color:' + acc + ';color:' + acc + '"><span>' + (wa ? "Pedidos por WhatsApp: " + esc(wa) : "Tu WhatsApp aquí") + '</span><span style="color:#999;font-weight:600">1 / 1</span></div>';
+      + '<div class="cpf" style="border-color:' + acc + ';color:' + acc + '"><span>' + (wa ? "Pedidos por WhatsApp: " + esc(wa) : (waOn ? "Tu WhatsApp aquí" : esc($("#cRedes").value.trim()))) + '</span><span style="color:#999;font-weight:600">1 / 1</span></div>';
   }
   const piezasCat = () => S.inv.filter(r => r.disponibles > 0 && r.visible);
   function pintarMiniCat() { const c = S.yo.catalogo || {}; const n = piezasCat().length;
@@ -364,7 +364,7 @@
   function pintarLogo() { const c = S.yo.catalogo || {}; $("#logoPrev").innerHTML = c.logo ? '<img src="' + c.logo + '" alt="Logo">' : '<span><i class="fa-regular fa-image"></i>Sin logo</span>'; $("#logoQuitar").hidden = !c.logo; }
   function pintarCatalogo() {
     const c = S.yo.catalogo || {};
-    $("#cNombre").value = c.nombre || S.yo.negocio || ""; $("#cWhats").value = c.whatsapp || S.yo.whatsapp || ""; $("#cFrase").value = c.frase || ""; $("#cRedes").value = c.redes || "";
+    $("#cNombre").value = c.nombre || S.yo.negocio || ""; $("#cWhats").value = c.whatsapp || S.yo.whatsapp || ""; $("#cWaMostrar").checked = c.mostrarWa !== false; $("#cWhats").disabled = !$("#cWaMostrar").checked; $("#cFrase").value = c.frase || ""; $("#cRedes").value = c.redes || "";
     colorSel = c.color || COLORES[0]; color2Sel = c.color2 || (colorSel === COLORES[0] ? COLORES[1] : colorSel); fuenteSel = FUENTES.some(f => f[0] === c.fuente) ? c.fuente : "Fraunces";
     $("#cFuentes").innerHTML = FUENTES.map(f => '<button type="button" data-f="' + f[0] + '" class="' + (f[0] === fuenteSel ? "on" : "") + '"><span class="a" style="font-family:' + famDe(f[0]) + (f[0] === "GreatVibes" ? ';font-size:28px' : '') + '">Aa</span><span class="b">' + f[1] + '</span></button>').join("");
     $$("#cFuentes button").forEach(b => b.onclick = () => { fuenteSel = b.dataset.f; $$("#cFuentes button").forEach(x => x.classList.toggle("on", x === b)); pintarPrev(); });
@@ -380,7 +380,7 @@
     $("#cResumen").innerHTML = '<span class="chip"><i class="fa-solid fa-gem"></i> ' + p.length + ' piezas entrarán al PDF</span>' + (sinPrecio ? '<span class="chip prep"><i class="fa-solid fa-tag"></i> ' + sinPrecio + ' sin precio: saldrán como "Pregunta por precio" (ponlo en Mis precios)</span>' : "");
   }
   async function guardarCat(extra, silencioso) {
-    const cat = Object.assign({}, S.yo.catalogo, { nombre: $("#cNombre").value.trim(), whatsapp: digitos($("#cWhats").value), frase: $("#cFrase").value.trim(), redes: $("#cRedes").value.trim(), color: colorSel, color2: color2Sel, fuente: fuenteSel }, extra || {});
+    const cat = Object.assign({}, S.yo.catalogo, { nombre: $("#cNombre").value.trim(), whatsapp: digitos($("#cWhats").value), mostrarWa: $("#cWaMostrar").checked, frase: $("#cFrase").value.trim(), redes: $("#cRedes").value.trim(), color: colorSel, color2: color2Sel, fuente: fuenteSel }, extra || {});
     const { error } = await sb.from("clientas").update({ catalogo: cat, negocio: cat.nombre, actualizado: new Date().toISOString() }).eq("id", S.yo.id);
     if (error) { toast("No se guardó: " + error.message, true); return false; }
     S.yo.catalogo = cat; S.yo.negocio = cat.nombre; pintarCatalogo(); pintarCabecera();
@@ -388,7 +388,8 @@
     return true;
   }
   $("#cGuardar").addEventListener("click", () => guardarCat());
-  ["#cNombre", "#cFrase", "#cWhats"].forEach(s => $(s).addEventListener("input", pintarPrev));
+  ["#cNombre", "#cFrase", "#cWhats", "#cRedes"].forEach(s => $(s).addEventListener("input", pintarPrev));
+  $("#cWaMostrar").addEventListener("change", () => { $("#cWhats").disabled = !$("#cWaMostrar").checked; pintarPrev(); });
   $$('input[name=pm]').forEach(r => r.addEventListener("change", pintarPrev));
   $("#logoFile").addEventListener("change", async e => {
     const f = e.target.files && e.target.files[0]; e.target.value = ""; if (!f) return;
@@ -428,7 +429,7 @@
       const fam = await fuentePDF(doc, FUENTES.some(f => f[0] === c.fuente) ? c.fuente : "Fraunces"); const script = c.fuente === "GreatVibes";
       const famTx = script ? await fuentePDF(doc, "Montserrat") : fam; // con letra romántica, precios y frase van en Montserrat para que se lean
       const fT = (f, est) => { if (f) doc.setFont(f, "normal"); else doc.setFont("helvetica", est || "bold"); };
-      const wa = telFmt(digitos(c.whatsapp || S.yo.whatsapp || "")); const pie = [wa ? "Pedidos por WhatsApp: " + wa : "", c.redes || ""].filter(Boolean).join("   ·   ");
+      const wa = c.mostrarWa === false ? "" : telFmt(digitos(c.whatsapp || S.yo.whatsapp || "")); const pie = [wa ? "Pedidos por WhatsApp: " + wa : "", c.redes || ""].filter(Boolean).join("   ·   ");
       const fotos = await Promise.all(piezas.map(p => p.foto ? fotoCuadrada(p.foto, 520) : Promise.resolve(null)));
       let logo = null, lw = 0, lh = 0; if (c.logo) { try { const pr = doc.getImageProperties(c.logo); const k = Math.min(30 / pr.width, 30 / pr.height); lw = pr.width * k; lh = pr.height * k; logo = c.logo; } catch (e) {} }
       const cols = 3, gap = 6, cw = (W - 2 * M - gap * (cols - 1)) / cols, ch = cw + (conMayoreo ? 29 : 24), top0 = 56, topN = 18, piso = H - 18;
