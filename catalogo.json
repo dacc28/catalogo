@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-15T04:25:04.030Z",
+ "actualizado": "2026-12-15T04:40:02.686Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -231,6 +231,18 @@
    "disponible": true
   },
   {
+   "codigo": "ANI-00071",
+   "nombre": "Anillo Marquesa Ajustable",
+   "categoria": "ANI",
+   "material": "Oro Laminado",
+   "precio": 35,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/368b33905174c156a84532547f0e5fe3.jpg",
+   "creado": "2026-11-27T21:10:22.917Z",
+   "disponible": true
+  },
+  {
    "codigo": "ANI-00072",
    "nombre": "Anillo Cadena Ajustable",
    "categoria": "ANI",
@@ -409,6 +421,18 @@
    "notas": "",
    "foto": "fotos/96c00487b658f540c7d002be938e9b60.jpg",
    "creado": "2026-12-05T22:36:15.592Z",
+   "disponible": true
+  },
+  {
+   "codigo": "ANI-00107",
+   "nombre": "Anillo Cristal #7",
+   "categoria": "ANI",
+   "material": "Oro Laminado",
+   "precio": 30,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/8e7e9f32752df16313154a60dd5d41c9.jpg",
+   "creado": "2026-12-05T23:42:51.349Z",
    "disponible": true
   },
   {
@@ -699,6 +723,18 @@
    "disponible": true
   },
   {
+   "codigo": "ARE-00028",
+   "nombre": "Aretes Xuping Marmoleados",
+   "categoria": "ARE",
+   "material": "Acero Inoxidable",
+   "precio": 25,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/5feed9707890ac67c83d2085fad5b4c0.jpg",
+   "creado": "2026-10-20T23:10:20.995Z",
+   "disponible": true
+  },
+  {
    "codigo": "ARE-00029",
    "nombre": "Aretes Xuping  Corazón Menta",
    "categoria": "ARE",
@@ -936,6 +972,18 @@
    "notas": "",
    "foto": "fotos/dc5b9637b2a393f35f6f44c166c4faea.jpg",
    "creado": "2026-11-07T21:22:26.865Z",
+   "disponible": true
+  },
+  {
+   "codigo": "ARE-00088",
+   "nombre": "Aretes Mariposa",
+   "categoria": "ARE",
+   "material": "Acero Inoxidable",
+   "precio": 35,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/bda144d22cf6aeebbf9f6b910055564b.jpg",
+   "creado": "2026-11-07T21:24:15.224Z",
    "disponible": true
   },
   {
@@ -1257,6 +1305,19 @@
    "disponible": true
   },
   {
+   "codigo": "ARE-00153",
+   "nombre": "Aretes Kitty",
+   "categoria": "ARE",
+   "material": "Acero Inoxidable",
+   "precio": 35,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/42b95335d7117f34fde44821149b08fa.jpg",
+   "foto2": "fotos/3968925162467594d55951b60f45bec0.jpg",
+   "creado": "2026-12-02T00:11:46.442Z",
+   "disponible": true
+  },
+  {
    "codigo": "ARE-00155",
    "nombre": "Huggies Placa",
    "categoria": "ARE",
@@ -1399,6 +1460,18 @@
    "notas": "",
    "foto": "fotos/a28ed9e67d9526e9d9c5750b1e684fc9.jpg",
    "creado": "2026-12-05T22:50:27.115Z",
+   "disponible": true
+  },
+  {
+   "codigo": "ARE-00187",
+   "nombre": "Mini arracadas doradas",
+   "categoria": "ARE",
+   "material": "Acero Inoxidable",
+   "precio": 30,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/8cfcd394e5427b5180eb308b01c7b5cb.jpg",
+   "creado": "2026-12-08T20:26:20.711Z",
    "disponible": true
   },
   {
@@ -1723,6 +1796,19 @@
    "foto": "fotos/e08342da3c636909f18da7847254e601.jpg",
    "foto2": "fotos/fc44919018908d590bda0f449874c6b3.jpg",
    "creado": "2026-12-11T21:54:09.570Z",
+   "disponible": true
+  },
+  {
+   "codigo": "ARE-00220",
+   "nombre": "Huggies Esmeralda",
+   "categoria": "ARE",
+   "material": "Acero Inoxidable",
+   "precio": 35,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/4deb41407322ed3621f7247a1592c23c.jpg",
+   "foto2": "fotos/9e817e1df25427a6ac92592d6e24f861.jpg",
+   "creado": "2026-12-11T21:55:29.538Z",
    "disponible": true
   },
   {
@@ -2532,6 +2618,18 @@
    "disponible": true
   },
   {
+   "codigo": "COL-00115",
+   "nombre": "Corbatin Bolitas",
+   "categoria": "COL",
+   "material": "Acero Inoxidable",
+   "precio": 40,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/997dabc3f169cf47ed35faaecb2c78a8.jpg",
+   "creado": "2026-12-08T20:18:00.183Z",
+   "disponible": true
+  },
+  {
    "codigo": "COL-00116",
    "nombre": "Collar Corazon",
    "categoria": "COL",
@@ -2568,6 +2666,18 @@
    "disponible": true
   },
   {
+   "codigo": "COL-00124",
+   "nombre": "Corbatin Bolitas Plata",
+   "categoria": "COL",
+   "material": "Acero Inoxidable",
+   "precio": 40,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/bdf13dc21e771f03e7f720d672904c26.jpg",
+   "creado": "2026-12-08T20:57:55.537Z",
+   "disponible": true
+  },
+  {
    "codigo": "COL-00126",
    "nombre": "Corbatin Gota Dorada",
    "categoria": "COL",
@@ -2589,6 +2699,18 @@
    "notas": "",
    "foto": "fotos/7e339e5ff3358ad6abb67a138de66325.jpg",
    "creado": "2026-12-08T21:18:26.839Z",
+   "disponible": true
+  },
+  {
+   "codigo": "COL-00128",
+   "nombre": "Collar Figura",
+   "categoria": "COL",
+   "material": "Acero Inoxidable",
+   "precio": 55.03,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/a8bb896466aa0255dd81e0b6ab6640d3.jpg",
+   "creado": "2026-12-08T21:21:38.240Z",
    "disponible": true
   },
   {
@@ -3176,6 +3298,18 @@
    "disponible": true
   },
   {
+   "codigo": "PUL-00077",
+   "nombre": "Pulsera italiana",
+   "categoria": "PUL",
+   "material": "Acero Inoxidable",
+   "precio": 50,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/eae0cdc782f79ad67d6372bb77446402.jpg",
+   "creado": "2026-11-21T23:16:21.133Z",
+   "disponible": true
+  },
+  {
    "codigo": "PUL-00078",
    "nombre": "pulsera Panza de Vibora Laminado CM",
    "categoria": "PUL",
@@ -3622,7 +3756,7 @@
    "categoria": "PUL",
    "material": "Acero Inoxidable",
    "precio": 45,
-   "etiqueta": "Últimas piezas",
+   "etiqueta": "",
    "notas": "",
    "foto": "fotos/6ccfd3eae8c521b2e9173b26c6eb8a68.jpg",
    "foto2": "fotos/0c6f6293c7a61b9fb564a0d315fbb91c.jpg",
