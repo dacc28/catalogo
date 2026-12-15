@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-15T18:15:04.221Z",
+ "actualizado": "2026-12-15T18:30:05.521Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -1822,19 +1822,6 @@
    "foto": "fotos/3ceb83bfba0ce55f70e7f2c9275e1b7c.jpg",
    "foto2": "fotos/75187369f6bb4cf67f1f6f82b5021370.jpg",
    "creado": "2026-12-11T21:56:40.538Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ARE-00223",
-   "nombre": "Arracadas Triple Estrellas",
-   "categoria": "ARE",
-   "material": "Acero Inoxidable",
-   "precio": 35,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/16cf9ea2f7d348aa68778db1b3266870.jpg",
-   "foto2": "fotos/e3737ee8078ea0ca3fcab626a561be0f.jpg",
-   "creado": "2026-12-11T21:57:33.061Z",
    "disponible": true
   },
   {
