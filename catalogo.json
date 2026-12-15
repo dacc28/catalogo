@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-15T17:00:08.140Z",
+ "actualizado": "2026-12-15T17:25:04.483Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -1900,19 +1900,6 @@
    "foto": "fotos/ae29658cdc13d2cf08c72b6e173010d1.jpg",
    "foto2": "fotos/7c91d5d7bb26a15acd4c8851d32fe11d.jpg",
    "creado": "2026-12-11T23:07:24.942Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ARE-00230",
-   "nombre": "Broqueles Libelula",
-   "categoria": "ARE",
-   "material": "Oro Laminado",
-   "precio": 35,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/e28a883929e6535b247771831e133006.jpg",
-   "foto2": "fotos/3eb415ce33d3f2db2f1af67a556e93b5.jpg",
-   "creado": "2026-12-11T23:08:02.360Z",
    "disponible": true
   },
   {
