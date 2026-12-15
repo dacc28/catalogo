@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-15T04:10:02.597Z",
+ "actualizado": "2026-12-15T04:25:04.030Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -231,18 +231,6 @@
    "disponible": true
   },
   {
-   "codigo": "ANI-00071",
-   "nombre": "Anillo Marquesa Ajustable",
-   "categoria": "ANI",
-   "material": "Oro Laminado",
-   "precio": 35,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/368b33905174c156a84532547f0e5fe3.jpg",
-   "creado": "2026-11-27T21:10:22.917Z",
-   "disponible": true
-  },
-  {
    "codigo": "ANI-00072",
    "nombre": "Anillo Cadena Ajustable",
    "categoria": "ANI",
@@ -421,18 +409,6 @@
    "notas": "",
    "foto": "fotos/96c00487b658f540c7d002be938e9b60.jpg",
    "creado": "2026-12-05T22:36:15.592Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ANI-00107",
-   "nombre": "Anillo Cristal #7",
-   "categoria": "ANI",
-   "material": "Oro Laminado",
-   "precio": 30,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/8e7e9f32752df16313154a60dd5d41c9.jpg",
-   "creado": "2026-12-05T23:42:51.349Z",
    "disponible": true
   },
   {
@@ -2556,18 +2532,6 @@
    "disponible": true
   },
   {
-   "codigo": "COL-00115",
-   "nombre": "Corbatin Bolitas",
-   "categoria": "COL",
-   "material": "Acero Inoxidable",
-   "precio": 40,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/997dabc3f169cf47ed35faaecb2c78a8.jpg",
-   "creado": "2026-12-08T20:18:00.183Z",
-   "disponible": true
-  },
-  {
    "codigo": "COL-00116",
    "nombre": "Collar Corazon",
    "categoria": "COL",
@@ -2604,18 +2568,6 @@
    "disponible": true
   },
   {
-   "codigo": "COL-00124",
-   "nombre": "Corbatin Bolitas Plata",
-   "categoria": "COL",
-   "material": "Acero Inoxidable",
-   "precio": 40,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/bdf13dc21e771f03e7f720d672904c26.jpg",
-   "creado": "2026-12-08T20:57:55.537Z",
-   "disponible": true
-  },
-  {
    "codigo": "COL-00126",
    "nombre": "Corbatin Gota Dorada",
    "categoria": "COL",
@@ -2637,18 +2589,6 @@
    "notas": "",
    "foto": "fotos/7e339e5ff3358ad6abb67a138de66325.jpg",
    "creado": "2026-12-08T21:18:26.839Z",
-   "disponible": true
-  },
-  {
-   "codigo": "COL-00128",
-   "nombre": "Collar Figura",
-   "categoria": "COL",
-   "material": "Acero Inoxidable",
-   "precio": 55.03,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/a8bb896466aa0255dd81e0b6ab6640d3.jpg",
-   "creado": "2026-12-08T21:21:38.240Z",
    "disponible": true
   },
   {
@@ -3236,18 +3176,6 @@
    "disponible": true
   },
   {
-   "codigo": "PUL-00077",
-   "nombre": "Pulsera italiana",
-   "categoria": "PUL",
-   "material": "Acero Inoxidable",
-   "precio": 50,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/eae0cdc782f79ad67d6372bb77446402.jpg",
-   "creado": "2026-11-21T23:16:21.133Z",
-   "disponible": true
-  },
-  {
    "codigo": "PUL-00078",
    "nombre": "pulsera Panza de Vibora Laminado CM",
    "categoria": "PUL",
@@ -3694,7 +3622,7 @@
    "categoria": "PUL",
    "material": "Acero Inoxidable",
    "precio": 45,
-   "etiqueta": "",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/6ccfd3eae8c521b2e9173b26c6eb8a68.jpg",
    "foto2": "fotos/0c6f6293c7a61b9fb564a0d315fbb91c.jpg",
