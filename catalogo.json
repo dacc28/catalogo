@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-15T14:20:06.233Z",
+ "actualizado": "2026-12-15T14:50:06.699Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -1144,6 +1144,19 @@
    "disponible": true
   },
   {
+   "codigo": "ARE-00119",
+   "nombre": "Paquete Duo Bvlgari - Dos pares (dorado y plateado)",
+   "categoria": "ARE",
+   "material": "Acero Inoxidable",
+   "precio": 45,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/8c8b355566d9a6378846e172d346480e.jpg",
+   "foto2": "fotos/9a41407ed6e912f790e82c977e175315.jpg",
+   "creado": "2026-11-24T19:08:59.729Z",
+   "disponible": true
+  },
+  {
    "codigo": "ARE-00121",
    "nombre": "Arracadas lisas medianas",
    "categoria": "ARE",
@@ -1447,6 +1460,18 @@
    "notas": "",
    "foto": "fotos/a28ed9e67d9526e9d9c5750b1e684fc9.jpg",
    "creado": "2026-12-05T22:50:27.115Z",
+   "disponible": true
+  },
+  {
+   "codigo": "ARE-00187",
+   "nombre": "Mini arracadas doradas",
+   "categoria": "ARE",
+   "material": "Acero Inoxidable",
+   "precio": 30,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/8cfcd394e5427b5180eb308b01c7b5cb.jpg",
+   "creado": "2026-12-08T20:26:20.711Z",
    "disponible": true
   },
   {
@@ -3136,6 +3161,18 @@
    "notas": "",
    "foto": "fotos/c756c6cd13f9bba825c903a5fb31585a.jpg",
    "creado": "2026-10-19T01:47:59.602Z",
+   "disponible": true
+  },
+  {
+   "codigo": "PUL-00003",
+   "nombre": "Pulsera de Ojitos de Colores",
+   "categoria": "PUL",
+   "material": "Acero Inoxidable",
+   "precio": 30,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/3132e4ab1cb208237724fa73ea06a177.jpg",
+   "creado": "2026-10-19T01:49:15.049Z",
    "disponible": true
   },
   {
