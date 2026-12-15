@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-14T22:45:04.910Z",
+ "actualizado": "2026-12-15T04:10:02.597Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -723,18 +723,6 @@
    "disponible": true
   },
   {
-   "codigo": "ARE-00028",
-   "nombre": "Aretes Xuping Marmoleados",
-   "categoria": "ARE",
-   "material": "Acero Inoxidable",
-   "precio": 25,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/5feed9707890ac67c83d2085fad5b4c0.jpg",
-   "creado": "2026-10-20T23:10:20.995Z",
-   "disponible": true
-  },
-  {
    "codigo": "ARE-00029",
    "nombre": "Aretes Xuping  Corazón Menta",
    "categoria": "ARE",
@@ -972,18 +960,6 @@
    "notas": "",
    "foto": "fotos/dc5b9637b2a393f35f6f44c166c4faea.jpg",
    "creado": "2026-11-07T21:22:26.865Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ARE-00088",
-   "nombre": "Aretes Mariposa",
-   "categoria": "ARE",
-   "material": "Acero Inoxidable",
-   "precio": 35,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/bda144d22cf6aeebbf9f6b910055564b.jpg",
-   "creado": "2026-11-07T21:24:15.224Z",
    "disponible": true
   },
   {
@@ -1305,19 +1281,6 @@
    "disponible": true
   },
   {
-   "codigo": "ARE-00153",
-   "nombre": "Aretes Kitty",
-   "categoria": "ARE",
-   "material": "Acero Inoxidable",
-   "precio": 35,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/42b95335d7117f34fde44821149b08fa.jpg",
-   "foto2": "fotos/3968925162467594d55951b60f45bec0.jpg",
-   "creado": "2026-12-02T00:11:46.442Z",
-   "disponible": true
-  },
-  {
    "codigo": "ARE-00155",
    "nombre": "Huggies Placa",
    "categoria": "ARE",
@@ -1460,18 +1423,6 @@
    "notas": "",
    "foto": "fotos/a28ed9e67d9526e9d9c5750b1e684fc9.jpg",
    "creado": "2026-12-05T22:50:27.115Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ARE-00187",
-   "nombre": "Mini arracadas doradas",
-   "categoria": "ARE",
-   "material": "Acero Inoxidable",
-   "precio": 30,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/8cfcd394e5427b5180eb308b01c7b5cb.jpg",
-   "creado": "2026-12-08T20:26:20.711Z",
    "disponible": true
   },
   {
@@ -1796,19 +1747,6 @@
    "foto": "fotos/e08342da3c636909f18da7847254e601.jpg",
    "foto2": "fotos/fc44919018908d590bda0f449874c6b3.jpg",
    "creado": "2026-12-11T21:54:09.570Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ARE-00220",
-   "nombre": "Huggies Esmeralda",
-   "categoria": "ARE",
-   "material": "Acero Inoxidable",
-   "precio": 35,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/4deb41407322ed3621f7247a1592c23c.jpg",
-   "foto2": "fotos/9e817e1df25427a6ac92592d6e24f861.jpg",
-   "creado": "2026-12-11T21:55:29.538Z",
    "disponible": true
   },
   {
