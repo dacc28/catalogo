@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-16T05:35:03.383Z",
+ "actualizado": "2026-12-16T05:50:04.176Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -774,18 +774,6 @@
    "disponible": true
   },
   {
-   "codigo": "ARE-00028",
-   "nombre": "Aretes Xuping Marmoleados",
-   "categoria": "ARE",
-   "material": "Acero Inoxidable",
-   "precio": 25,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/5feed9707890ac67c83d2085fad5b4c0.jpg",
-   "creado": "2026-10-20T23:10:20.995Z",
-   "disponible": true
-  },
-  {
    "codigo": "ARE-00029",
    "nombre": "Aretes Xuping  Corazón Menta",
    "categoria": "ARE",
@@ -1543,7 +1531,7 @@
    "categoria": "ARE",
    "material": "Acero Inoxidable",
    "precio": 35,
-   "etiqueta": "",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/3a8d396e7dfaad3e3f1a9162db05907e.jpg",
    "foto2": "fotos/1c1e31510a4a735160f860e0d6af7740.jpg",
