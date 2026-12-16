@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-16T17:00:04.060Z",
+ "actualizado": "2026-12-16T18:25:03.571Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -819,18 +819,6 @@
    "notas": "",
    "foto": "fotos/3c090beb932e26d6e3e3da6d7587f74a.jpg",
    "creado": "2026-10-20T23:19:58.813Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ARE-00040",
-   "nombre": "Aretes Xuping  Colgante Marmol Oscuro",
-   "categoria": "ARE",
-   "material": "Acero Inoxidable",
-   "precio": 35,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/d74c0777b16440cb6dbff036b3bdcd45.jpg",
-   "creado": "2026-10-20T23:25:24.722Z",
    "disponible": true
   },
   {
@@ -3250,18 +3238,6 @@
    "disponible": true
   },
   {
-   "codigo": "PUL-00016",
-   "nombre": "Pulsera de Perlitas",
-   "categoria": "PUL",
-   "material": "Acero Inoxidable",
-   "precio": 30,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/fa87673bce4b44879affc2bc8a68a737.jpg",
-   "creado": "2026-10-20T18:05:28.659Z",
-   "disponible": true
-  },
-  {
    "codigo": "PUL-00048",
    "nombre": "Pulsera Planchada 3 oros",
    "categoria": "PUL",
@@ -3394,18 +3370,6 @@
    "notas": "",
    "foto": "fotos/9b2939695dbc33a58fc838a136297cf2.jpg",
    "creado": "2026-11-21T23:18:36.853Z",
-   "disponible": true
-  },
-  {
-   "codigo": "PUL-00082",
-   "nombre": "Pulsera de caucho grecas",
-   "categoria": "PUL",
-   "material": "Acero Inoxidable",
-   "precio": 25,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/e989ff65498ffc433573b07676a35cc9.jpg",
-   "creado": "2026-11-21T23:24:31.112Z",
    "disponible": true
   },
   {
