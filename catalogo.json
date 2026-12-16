@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-16T16:45:05.649Z",
+ "actualizado": "2026-12-16T17:00:04.060Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -248,10 +248,22 @@
    "categoria": "ANI",
    "material": "Oro Laminado",
    "precio": 35,
-   "etiqueta": "Últimas piezas",
+   "etiqueta": "",
    "notas": "",
    "foto": "fotos/cd08be813b6ccca01251a88f892ec2aa.jpg",
    "creado": "2026-11-27T21:11:36.727Z",
+   "disponible": true
+  },
+  {
+   "codigo": "ANI-00073",
+   "nombre": "Churumbela Completa Dorada Ajustable",
+   "categoria": "ANI",
+   "material": "Oro Laminado",
+   "precio": 35,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/f402e2c9bc25abcd218346c13792b9fd.jpg",
+   "creado": "2026-11-27T21:12:18.637Z",
    "disponible": true
   },
   {
@@ -436,6 +448,18 @@
    "disponible": true
   },
   {
+   "codigo": "ANI-00119",
+   "nombre": "Anillo Hojas Ajustable",
+   "categoria": "ANI",
+   "material": "Acero Inoxidable",
+   "precio": 30,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/1a27fd04f9737eafb6bec93c8941a2d7.jpg",
+   "creado": "2026-12-06T00:15:50.831Z",
+   "disponible": true
+  },
+  {
    "codigo": "ANI-00120",
    "nombre": "Anillo mariposas Ajustables",
    "categoria": "ANI",
@@ -587,6 +611,19 @@
    "disponible": true
   },
   {
+   "codigo": "ANI-00135",
+   "nombre": "Churumbela Ovales Acostados Dorado Ajustable",
+   "categoria": "ANI",
+   "material": "Oro Laminado",
+   "precio": 35,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/7f90000fa2b3f48595f255812afd1750.jpg",
+   "foto2": "fotos/a8a7ea01e8d55b9c2602ad6888826ebc.jpg",
+   "creado": "2026-12-08T23:29:32.854Z",
+   "disponible": true
+  },
+  {
    "codigo": "ANI-00136",
    "nombre": "Anillo Chunky Ajustable",
    "categoria": "ANI",
@@ -668,7 +705,7 @@
    "categoria": "ANI",
    "material": "Oro Laminado",
    "precio": 35,
-   "etiqueta": "Últimas piezas",
+   "etiqueta": "",
    "notas": "",
    "foto": "fotos/1d86940c14839491bd1eda2cd8c4062d.jpg",
    "foto2": "fotos/4cc0a5311d3911b84f3f1a8e3c8ffe4f.jpg",
@@ -1037,6 +1074,18 @@
    "disponible": true
   },
   {
+   "codigo": "ARE-00094",
+   "nombre": "Arracadas Planas",
+   "categoria": "ARE",
+   "material": "Acero Inoxidable",
+   "precio": 35,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/70d30cbc064b5a2e2cbb1562fe64b3cc.jpg",
+   "creado": "2026-11-07T21:41:09.711Z",
+   "disponible": true
+  },
+  {
    "codigo": "ARE-00095",
    "nombre": "Aretes Corazon Esmeralda",
    "categoria": "ARE",
@@ -1143,6 +1192,19 @@
    "foto": "fotos/2e3fa8b9b21c667b87fdd0c4a407a8e1.jpg",
    "foto2": "fotos/ceab2112819b2a780b7ab8db7827175d.jpg",
    "creado": "2026-11-24T18:34:22.135Z",
+   "disponible": true
+  },
+  {
+   "codigo": "ARE-00119",
+   "nombre": "Paquete Duo Bvlgari - Dos pares (dorado y plateado)",
+   "categoria": "ARE",
+   "material": "Acero Inoxidable",
+   "precio": 45,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/8c8b355566d9a6378846e172d346480e.jpg",
+   "foto2": "fotos/9a41407ed6e912f790e82c977e175315.jpg",
+   "creado": "2026-11-24T19:08:59.729Z",
    "disponible": true
   },
   {
@@ -1336,7 +1398,7 @@
    "categoria": "ARE",
    "material": "Acero3",
    "precio": 35,
-   "etiqueta": "Últimas piezas",
+   "etiqueta": "",
    "notas": "",
    "foto": "fotos/3eb5981a01ecba1fcdd2178e5a027a45.jpg",
    "creado": "2026-12-02T00:17:34.085Z",
@@ -1445,7 +1507,7 @@
    "categoria": "ARE",
    "material": "Acero Inoxidable",
    "precio": 35,
-   "etiqueta": "Últimas piezas",
+   "etiqueta": "Dupe Alert",
    "notas": "",
    "foto": "fotos/a28ed9e67d9526e9d9c5750b1e684fc9.jpg",
    "creado": "2026-12-05T22:50:27.115Z",
@@ -1585,7 +1647,7 @@
    "categoria": "ARE",
    "material": "Oro Laminado",
    "precio": 35,
-   "etiqueta": "Últimas piezas",
+   "etiqueta": "",
    "notas": "",
    "foto": "fotos/79e1f7b37824568d820a029dd5e20e68.jpg",
    "foto2": "fotos/594548da26749775d5598b63982027ff.jpg",
@@ -2035,6 +2097,18 @@
    "disponible": true
   },
   {
+   "codigo": "CAD-00004",
+   "nombre": "Cadena Eslabon 45cm",
+   "categoria": "CAD",
+   "material": "Oro Laminado",
+   "precio": 35,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/fb96bcac6bb1baaabfd06ba2b19364fd.jpg",
+   "creado": "2026-11-07T20:04:16.939Z",
+   "disponible": true
+  },
+  {
    "codigo": "CAD-00012",
    "nombre": "Cadena diseño 45cm",
    "categoria": "CAD",
@@ -2107,6 +2181,18 @@
    "disponible": true
   },
   {
+   "codigo": "CAD-00020",
+   "nombre": "Cadena Barbada Mini 45cm",
+   "categoria": "CAD",
+   "material": "Oro Laminado",
+   "precio": 40,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/054361c2c5e97d2c21d8b4a675e14573.jpg",
+   "creado": "2026-11-07T20:38:34.240Z",
+   "disponible": true
+  },
+  {
    "codigo": "CAD-00021",
    "nombre": "Cadena Torzal Brillosa 45cm",
    "categoria": "CAD",
@@ -2160,7 +2246,7 @@
    "categoria": "COL",
    "material": "Acero Inoxidable",
    "precio": 35,
-   "etiqueta": "Últimas piezas",
+   "etiqueta": "New in",
    "notas": "",
    "foto": "fotos/67f76e0fc9d23f0091171fc4b30eb030.jpg",
    "creado": "2026-10-19T00:57:07.111Z",
@@ -2381,7 +2467,7 @@
    "categoria": "COL",
    "material": "Acero Inoxidable",
    "precio": 55,
-   "etiqueta": "Últimas piezas",
+   "etiqueta": "Dupe Alert",
    "notas": "",
    "foto": "fotos/43fed7c5a4fae633b16219b479b412ee.jpg",
    "foto2": "fotos/e71c48e42a1961628f5fd9ab4aa5d615.jpg",
@@ -2546,6 +2632,18 @@
    "disponible": true
   },
   {
+   "codigo": "COL-00111",
+   "nombre": "Collar CD",
+   "categoria": "COL",
+   "material": "Acero Inoxidable",
+   "precio": 40,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/bbb90911786d854ebcae8f08598a8aa7.jpg",
+   "creado": "2026-12-05T22:48:34.527Z",
+   "disponible": true
+  },
+  {
    "codigo": "COL-00114",
    "nombre": "Corbatin Panza de Vibora",
    "categoria": "COL",
@@ -2666,6 +2764,18 @@
    "disponible": true
   },
   {
+   "codigo": "COL-00128",
+   "nombre": "Collar Figura",
+   "categoria": "COL",
+   "material": "Acero Inoxidable",
+   "precio": 55.03,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/a8bb896466aa0255dd81e0b6ab6640d3.jpg",
+   "creado": "2026-12-08T21:21:38.240Z",
+   "disponible": true
+  },
+  {
    "codigo": "COL-00129",
    "nombre": "Corbatin con estrella",
    "categoria": "COL",
@@ -2782,7 +2892,7 @@
    "categoria": "COL",
    "material": "Acero Inoxidable",
    "precio": 35,
-   "etiqueta": "Últimas piezas",
+   "etiqueta": "Dupe Alert",
    "notas": "",
    "foto": "fotos/31ebd2bd95f7df44eabf70de8ae4f9a9.jpg",
    "foto2": "fotos/4394e7776512d2d00968fc8161a1af5d.jpg",
@@ -3092,6 +3202,18 @@
    "disponible": true
   },
   {
+   "codigo": "JUE-00013",
+   "nombre": "Juego VanC rojo",
+   "categoria": "JUE",
+   "material": "Acero Inoxidable",
+   "precio": 35,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/a6786ccd4f2b82597d71774a4345a4e2.jpg",
+   "creado": "2026-11-17T19:54:05.562Z",
+   "disponible": true
+  },
+  {
    "codigo": "PUL-00002",
    "nombre": "Pulsera Colorida",
    "categoria": "PUL",
@@ -3128,6 +3250,18 @@
    "disponible": true
   },
   {
+   "codigo": "PUL-00016",
+   "nombre": "Pulsera de Perlitas",
+   "categoria": "PUL",
+   "material": "Acero Inoxidable",
+   "precio": 30,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/fa87673bce4b44879affc2bc8a68a737.jpg",
+   "creado": "2026-10-20T18:05:28.659Z",
+   "disponible": true
+  },
+  {
    "codigo": "PUL-00048",
    "nombre": "Pulsera Planchada 3 oros",
    "categoria": "PUL",
@@ -3149,6 +3283,18 @@
    "notas": "",
    "foto": "fotos/d259f8b025d95107639261e7cad6d986.jpg",
    "creado": "2026-11-17T20:16:49.028Z",
+   "disponible": true
+  },
+  {
+   "codigo": "PUL-00054",
+   "nombre": "Pulsera Dije Cuadrado",
+   "categoria": "PUL",
+   "material": "",
+   "precio": 60,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/208e0c307eeafa5d791b382aa3073d11.jpg",
+   "creado": "2026-11-17T20:17:59.541Z",
    "disponible": true
   },
   {
@@ -3595,7 +3741,7 @@
    "categoria": "PUL",
    "material": "Acero Inoxidable",
    "precio": 45,
-   "etiqueta": "Últimas piezas",
+   "etiqueta": "",
    "notas": "",
    "foto": "fotos/cb8d5c5166682c48ac936dbff7b0c788.jpg",
    "creado": "2026-12-08T20:55:16.123Z",
@@ -3631,7 +3777,7 @@
    "categoria": "PUL",
    "material": "Acero Inoxidable",
    "precio": 45,
-   "etiqueta": "Últimas piezas",
+   "etiqueta": "Dupe Alert",
    "notas": "",
    "foto": "fotos/4e07188f7a7ab958c118d49369d495fd.jpg",
    "foto2": "fotos/a9632fcdc6e7f33bdb728788dfe0f890.jpg",
