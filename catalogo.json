@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-16T00:25:03.498Z",
+ "actualizado": "2026-12-16T00:40:04.086Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -2833,18 +2833,6 @@
    "notas": "",
    "foto": "fotos/ba13c3b39c7906a2c0b7b283cf5c153d.jpg",
    "creado": "2026-12-11T20:00:27.177Z",
-   "disponible": true
-  },
-  {
-   "codigo": "COL-00135",
-   "nombre": "Collar Tenis Mediano Colores",
-   "categoria": "COL",
-   "material": "Acero Inoxidable",
-   "precio": 55,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/3746c0beea4c5b27bafe04c7d96a76e5.jpg",
-   "creado": "2026-12-11T20:02:21.989Z",
    "disponible": true
   },
   {
