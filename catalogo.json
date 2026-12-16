@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-16T19:30:04.454Z",
+ "actualizado": "2026-12-16T20:05:03.432Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -1910,7 +1910,7 @@
    "categoria": "ARE",
    "material": "Oro Laminado",
    "precio": 35,
-   "etiqueta": "",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/4d78cefe3a360646af3da62581106967.jpg",
    "foto2": "fotos/fdf557075aa0715d51019c86709919a4.jpg",
@@ -2210,7 +2210,7 @@
    "categoria": "COL",
    "material": "Acero Inoxidable",
    "precio": 35,
-   "etiqueta": "New in",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/67f76e0fc9d23f0091171fc4b30eb030.jpg",
    "creado": "2026-10-19T00:57:07.111Z",
@@ -2286,18 +2286,6 @@
    "notas": "",
    "foto": "fotos/e621b2c4dfcc2e386ed18fe6423408f6.jpg",
    "creado": "2026-10-20T18:53:46.055Z",
-   "disponible": true
-  },
-  {
-   "codigo": "COL-00049",
-   "nombre": "Collar de Chicle Bicolor blanco con azul",
-   "categoria": "COL",
-   "material": "Yakli",
-   "precio": 45,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/1b64aa612442fcca56d89b8b027ecbe2.jpg",
-   "creado": "2026-10-20T18:55:11.991Z",
    "disponible": true
   },
   {
