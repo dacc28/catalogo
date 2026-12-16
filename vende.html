@@ -537,8 +537,8 @@ body.rol-vendedor #tab-dash,body.rol-vendedor #tab-inv,body.rol-vendedor #tab-ne
     for (let i = 0; ; i++) { try { await recargar(); break; } catch (e) { if (i > 20) throw e; say("Conectando con la nube…", true); await new Promise(res => setTimeout(res, 2000 + i * 1000)); } }
     aplicarBandejaLocal();
     escuchar();
-    // las fotos se preparan antes de mostrar el inventario (máximo 8 s; si tardan, aparecen solas después)
-    await Promise.race([cargarFotos().catch(e => console.warn("fotos", e)), new Promise(r => setTimeout(r, 8000))]);
+    // las fotos se preparan mientras ya se ve el sistema (máximo 1.5 s de espera; las que falten aparecen solas) · 16-dic-2026
+    await Promise.race([cargarFotos().catch(e => console.warn("fotos", e)), new Promise(r => setTimeout(r, 1500))]);
     window.__marveaListo = true;
     return perfil;
   })();
