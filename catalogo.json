@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-16T07:55:04.087Z",
+ "actualizado": "2026-12-16T16:30:06.657Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -248,22 +248,10 @@
    "categoria": "ANI",
    "material": "Oro Laminado",
    "precio": 35,
-   "etiqueta": "",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/cd08be813b6ccca01251a88f892ec2aa.jpg",
    "creado": "2026-11-27T21:11:36.727Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ANI-00073",
-   "nombre": "Churumbela Completa Dorada Ajustable",
-   "categoria": "ANI",
-   "material": "Oro Laminado",
-   "precio": 35,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/f402e2c9bc25abcd218346c13792b9fd.jpg",
-   "creado": "2026-11-27T21:12:18.637Z",
    "disponible": true
   },
   {
@@ -611,19 +599,6 @@
    "disponible": true
   },
   {
-   "codigo": "ANI-00135",
-   "nombre": "Churumbela Ovales Acostados Dorado Ajustable",
-   "categoria": "ANI",
-   "material": "Oro Laminado",
-   "precio": 35,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/7f90000fa2b3f48595f255812afd1750.jpg",
-   "foto2": "fotos/a8a7ea01e8d55b9c2602ad6888826ebc.jpg",
-   "creado": "2026-12-08T23:29:32.854Z",
-   "disponible": true
-  },
-  {
    "codigo": "ANI-00136",
    "nombre": "Anillo Chunky Ajustable",
    "categoria": "ANI",
@@ -705,7 +680,7 @@
    "categoria": "ANI",
    "material": "Oro Laminado",
    "precio": 35,
-   "etiqueta": "",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/1d86940c14839491bd1eda2cd8c4062d.jpg",
    "foto2": "fotos/4cc0a5311d3911b84f3f1a8e3c8ffe4f.jpg",
@@ -1074,18 +1049,6 @@
    "disponible": true
   },
   {
-   "codigo": "ARE-00094",
-   "nombre": "Arracadas Planas",
-   "categoria": "ARE",
-   "material": "Acero Inoxidable",
-   "precio": 35,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/70d30cbc064b5a2e2cbb1562fe64b3cc.jpg",
-   "creado": "2026-11-07T21:41:09.711Z",
-   "disponible": true
-  },
-  {
    "codigo": "ARE-00095",
    "nombre": "Aretes Corazon Esmeralda",
    "categoria": "ARE",
@@ -1192,19 +1155,6 @@
    "foto": "fotos/2e3fa8b9b21c667b87fdd0c4a407a8e1.jpg",
    "foto2": "fotos/ceab2112819b2a780b7ab8db7827175d.jpg",
    "creado": "2026-11-24T18:34:22.135Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ARE-00119",
-   "nombre": "Paquete Duo Bvlgari - Dos pares (dorado y plateado)",
-   "categoria": "ARE",
-   "material": "Acero Inoxidable",
-   "precio": 45,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/8c8b355566d9a6378846e172d346480e.jpg",
-   "foto2": "fotos/9a41407ed6e912f790e82c977e175315.jpg",
-   "creado": "2026-11-24T19:08:59.729Z",
    "disponible": true
   },
   {
@@ -1398,7 +1348,7 @@
    "categoria": "ARE",
    "material": "Acero3",
    "precio": 35,
-   "etiqueta": "",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/3eb5981a01ecba1fcdd2178e5a027a45.jpg",
    "creado": "2026-12-02T00:17:34.085Z",
@@ -1507,7 +1457,7 @@
    "categoria": "ARE",
    "material": "Acero Inoxidable",
    "precio": 35,
-   "etiqueta": "Dupe Alert",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/a28ed9e67d9526e9d9c5750b1e684fc9.jpg",
    "creado": "2026-12-05T22:50:27.115Z",
@@ -1647,7 +1597,7 @@
    "categoria": "ARE",
    "material": "Oro Laminado",
    "precio": 35,
-   "etiqueta": "",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/79e1f7b37824568d820a029dd5e20e68.jpg",
    "foto2": "fotos/594548da26749775d5598b63982027ff.jpg",
