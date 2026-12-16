@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-16T06:50:04.491Z",
+ "actualizado": "2026-12-16T07:05:04.105Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -1175,7 +1175,7 @@
    "categoria": "ARE",
    "material": "Chapa De Oro",
    "precio": 135,
-   "etiqueta": "",
+   "etiqueta": "Últimas piezas",
    "notas": "Cada par te sale en $22.50!",
    "foto": "fotos/cc9ec1aed719cdd8afcbc9aceccf403f.jpg",
    "creado": "2026-11-21T23:50:41.132Z",
@@ -1634,7 +1634,7 @@
    "categoria": "ARE",
    "material": "Oro Laminado",
    "precio": 35,
-   "etiqueta": "",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/cefa87fabfdb94e36f4dfb04ce37fa4b.jpg",
    "foto2": "fotos/12b4971b447b2fdb7ee523facd55d9a0.jpg",
@@ -1847,19 +1847,6 @@
    "foto": "fotos/e08342da3c636909f18da7847254e601.jpg",
    "foto2": "fotos/fc44919018908d590bda0f449874c6b3.jpg",
    "creado": "2026-12-11T21:54:09.570Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ARE-00220",
-   "nombre": "Huggies Esmeralda",
-   "categoria": "ARE",
-   "material": "Acero Inoxidable",
-   "precio": 35,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/4deb41407322ed3621f7247a1592c23c.jpg",
-   "foto2": "fotos/9e817e1df25427a6ac92592d6e24f861.jpg",
-   "creado": "2026-12-11T21:55:29.538Z",
    "disponible": true
   },
   {
@@ -3409,18 +3396,6 @@
    "disponible": true
   },
   {
-   "codigo": "PUL-00087",
-   "nombre": "Trio de pulseras con corazon",
-   "categoria": "PUL",
-   "material": "Oro Laminado",
-   "precio": 75,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/43402845ca8da4cdeddae8d1b568e17a.jpg",
-   "creado": "2026-11-24T18:58:25.446Z",
-   "disponible": true
-  },
-  {
    "codigo": "PUL-00094",
    "nombre": "Pulsera VanC blanca",
    "categoria": "PUL",
@@ -3676,24 +3651,12 @@
    "disponible": true
   },
   {
-   "codigo": "PUL-00123",
-   "nombre": "Pulsera Brillante Virgencita",
-   "categoria": "PUL",
-   "material": "Oro Laminado",
-   "precio": 60,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/88d24f042972ddb131f20a9614905e4b.jpg",
-   "creado": "2026-12-02T01:09:53.461Z",
-   "disponible": true
-  },
-  {
    "codigo": "PUL-00125",
    "nombre": "Pulsera Brillante Corazon",
    "categoria": "PUL",
    "material": "Oro Laminado",
    "precio": 60,
-   "etiqueta": "",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/54257dcc0b00a21fa5c51cdd2f373158.jpg",
    "creado": "2026-12-02T01:11:03.655Z",
