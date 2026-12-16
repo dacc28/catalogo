@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-16T06:20:04.535Z",
+ "actualizado": "2026-12-16T06:35:03.542Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -726,18 +726,6 @@
    "disponible": true
   },
   {
-   "codigo": "ARE-00004",
-   "nombre": "Aretes Verde Manzana",
-   "categoria": "ARE",
-   "material": "Acero Inoxidable",
-   "precio": 55,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/a5debac664f188ea1a64b42f06beb857.jpg",
-   "creado": "2026-10-19T01:50:35.213Z",
-   "disponible": true
-  },
-  {
    "codigo": "ARE-00013",
    "nombre": "Arracadas Bicolor",
    "categoria": "ARE",
@@ -855,18 +843,6 @@
    "notas": "",
    "foto": "fotos/3381139ec490a66319471e67b736bc37.jpg",
    "creado": "2026-10-20T23:34:00.795Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ARE-00051",
-   "nombre": "Aretes Xuping  Verde con Dorado",
-   "categoria": "ARE",
-   "material": "Acero Inoxidable",
-   "precio": 25,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/69ef185dce151cb9e3596ac3a7b4c7a3.jpg",
-   "creado": "2026-10-20T23:34:37.725Z",
    "disponible": true
   },
   {
@@ -1570,7 +1546,7 @@
    "categoria": "ARE",
    "material": "Acero Inoxidable",
    "precio": 35,
-   "etiqueta": "",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/251a5d1ddb607e82256e6891b5cd379e.jpg",
    "foto2": "fotos/964166b9ffe4cc9de9d8f5135f6794e0.jpg",
@@ -3370,18 +3346,6 @@
    "foto": "fotos/12d93eabf9382b265c125f32cc868cf4.jpg",
    "foto2": "fotos/58b39934cf1da716a99c408cd2e91847.jpg",
    "creado": "2026-11-21T23:17:30.011Z",
-   "disponible": true
-  },
-  {
-   "codigo": "PUL-00079",
-   "nombre": "Esclava Caballero Padre Nuestra",
-   "categoria": "PUL",
-   "material": "Acero Inoxidable",
-   "precio": 30,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/9b2939695dbc33a58fc838a136297cf2.jpg",
-   "creado": "2026-11-21T23:18:36.853Z",
    "disponible": true
   },
   {
