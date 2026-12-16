@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-15T19:15:05.415Z",
+ "actualizado": "2026-12-16T00:25:03.498Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -333,7 +333,7 @@
    "categoria": "ANI",
    "material": "Chapa De Oro",
    "precio": 30,
-   "etiqueta": "Últimas piezas",
+   "etiqueta": "",
    "notas": "",
    "foto": "fotos/a9f4e78d3ac697ceeaac4c4f9d0bd1d5.jpg",
    "creado": "2026-12-01T23:48:11.851Z",
@@ -397,6 +397,18 @@
    "notas": "",
    "foto": "fotos/cf657d6f1117b98e3559d850e6245b8c.jpg",
    "creado": "2026-12-01T23:56:15.165Z",
+   "disponible": true
+  },
+  {
+   "codigo": "ANI-00096",
+   "nombre": "Anillo Ovales Ajustable",
+   "categoria": "ANI",
+   "material": "Chapa De Oro",
+   "precio": 30,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/bbac7907b928d30abd0cdaf00c6cd715.jpg",
+   "creado": "2026-12-05T21:22:48.076Z",
    "disponible": true
   },
   {
@@ -513,7 +525,7 @@
    "categoria": "ANI",
    "material": "",
    "precio": 40,
-   "etiqueta": "Últimas piezas",
+   "etiqueta": "",
    "notas": "",
    "foto": "fotos/3ce1dac536a7826fc090caf73c4741be.jpg",
    "foto2": "fotos/1f262167a2275e28fbf1cc324c051703.jpg",
@@ -625,6 +637,19 @@
    "disponible": true
   },
   {
+   "codigo": "ANI-00137",
+   "nombre": "Media Churumbela Cuadrados Ajustable",
+   "categoria": "ANI",
+   "material": "Oro Laminado",
+   "precio": 30,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/8560d1892c29c6f80602b0ee9e586f59.jpg",
+   "foto2": "fotos/b4e2a0b68ad61859f3dabb0b027ad5a8.jpg",
+   "creado": "2026-12-08T23:35:22.062Z",
+   "disponible": true
+  },
+  {
    "codigo": "ANI-00138",
    "nombre": "Anillo Piedras Dorado Ajustable",
    "categoria": "ANI",
@@ -643,7 +668,7 @@
    "categoria": "ANI",
    "material": "Oro Laminado",
    "precio": 40,
-   "etiqueta": "Últimas piezas",
+   "etiqueta": "",
    "notas": "",
    "foto": "fotos/d18743f2c553d86d958a909802ada8f7.jpg",
    "foto2": "fotos/c04408949f3f1842d73257a9c77572be.jpg",
@@ -668,10 +693,36 @@
    "categoria": "ANI",
    "material": "Oro Laminado",
    "precio": 35,
-   "etiqueta": "Últimas piezas",
+   "etiqueta": "",
    "notas": "",
    "foto": "fotos/545cc5ce711f22c049fe8278381d27de.jpg",
    "creado": "2026-12-08T23:39:52.197Z",
+   "disponible": true
+  },
+  {
+   "codigo": "ANI-00142",
+   "nombre": "Anillo Tendencia Plata Ajustable",
+   "categoria": "ANI",
+   "material": "Oro Laminado",
+   "precio": 35,
+   "etiqueta": "",
+   "notas": "",
+   "foto": "fotos/1d86940c14839491bd1eda2cd8c4062d.jpg",
+   "foto2": "fotos/4cc0a5311d3911b84f3f1a8e3c8ffe4f.jpg",
+   "creado": "2026-12-08T23:41:00.250Z",
+   "disponible": true
+  },
+  {
+   "codigo": "ANI-00143",
+   "nombre": "Anillo Tendencia Dorado Ajustable",
+   "categoria": "ANI",
+   "material": "Oro Laminado",
+   "precio": 35,
+   "etiqueta": "",
+   "notas": "",
+   "foto": "fotos/06960a08da151c0be3bf6d5473ae4b26.jpg",
+   "foto2": "fotos/025dcc08a012e23df5f8bd68fea8fc37.jpg",
+   "creado": "2026-12-08T23:41:32.201Z",
    "disponible": true
   },
   {
@@ -1124,7 +1175,7 @@
    "categoria": "ARE",
    "material": "Chapa De Oro",
    "precio": 135,
-   "etiqueta": "Últimas piezas",
+   "etiqueta": "",
    "notas": "Cada par te sale en $22.50!",
    "foto": "fotos/cc9ec1aed719cdd8afcbc9aceccf403f.jpg",
    "creado": "2026-11-21T23:50:41.132Z",
@@ -1407,7 +1458,7 @@
    "categoria": "ARE",
    "material": "Acero Inoxidable",
    "precio": 35,
-   "etiqueta": "Últimas piezas",
+   "etiqueta": "",
    "notas": "",
    "foto": "fotos/db095196203d4dede2bb6064fe745637.jpg",
    "creado": "2026-12-02T00:24:45.407Z",
@@ -1596,7 +1647,7 @@
    "categoria": "ARE",
    "material": "Oro Laminado",
    "precio": 35,
-   "etiqueta": "Últimas piezas",
+   "etiqueta": "",
    "notas": "",
    "foto": "fotos/79e1f7b37824568d820a029dd5e20e68.jpg",
    "foto2": "fotos/594548da26749775d5598b63982027ff.jpg",
@@ -2195,7 +2246,7 @@
    "categoria": "COL",
    "material": "Acero Inoxidable",
    "precio": 35,
-   "etiqueta": "Últimas piezas",
+   "etiqueta": "New in",
    "notas": "",
    "foto": "fotos/67f76e0fc9d23f0091171fc4b30eb030.jpg",
    "creado": "2026-10-19T00:57:07.111Z",
@@ -2339,7 +2390,7 @@
    "categoria": "COL",
    "material": "Acero Inoxidable",
    "precio": 100,
-   "etiqueta": "Últimas piezas",
+   "etiqueta": "Favoritos del Live",
    "notas": "",
    "foto": "fotos/031e0c1612b353c50877c2116a047278.jpg",
    "creado": "2026-11-17T20:06:10.658Z",
@@ -2421,6 +2472,19 @@
    "foto": "fotos/43fed7c5a4fae633b16219b479b412ee.jpg",
    "foto2": "fotos/e71c48e42a1961628f5fd9ab4aa5d615.jpg",
    "creado": "2026-11-21T23:30:21.652Z",
+   "disponible": true
+  },
+  {
+   "codigo": "COL-00076",
+   "nombre": "Collar Cisne Swarov",
+   "categoria": "COL",
+   "material": "Oro Laminado",
+   "precio": 50,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/3af04be0fcfcce71e55e8f54f3b7e0c4.jpg",
+   "foto2": "fotos/b890a482f621e02e1dc68228dc4704f9.jpg",
+   "creado": "2026-11-24T18:49:13.889Z",
    "disponible": true
   },
   {
@@ -2616,6 +2680,18 @@
    "disponible": true
   },
   {
+   "codigo": "COL-00117",
+   "nombre": "Collar Corazon Plata",
+   "categoria": "COL",
+   "material": "Acero Inoxidable",
+   "precio": 30,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/059323db7cafa6fed87ed474aae0665b.jpg",
+   "creado": "2026-12-08T20:28:10.204Z",
+   "disponible": true
+  },
+  {
    "codigo": "COL-00118",
    "nombre": "Collar Cruz Plata",
    "categoria": "COL",
@@ -2649,6 +2725,18 @@
    "notas": "",
    "foto": "fotos/bdf13dc21e771f03e7f720d672904c26.jpg",
    "creado": "2026-12-08T20:57:55.537Z",
+   "disponible": true
+  },
+  {
+   "codigo": "COL-00125",
+   "nombre": "Corbatin Tory Plata",
+   "categoria": "COL",
+   "material": "Acero Inoxidable",
+   "precio": 35,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/5c5ce7464c3263596ced9f46b5ec2fae.jpg",
+   "creado": "2026-12-08T20:59:38.317Z",
    "disponible": true
   },
   {
@@ -3010,7 +3098,7 @@
    "categoria": "DIJ",
    "material": "Oro Laminado",
    "precio": 35,
-   "etiqueta": "Últimas piezas",
+   "etiqueta": "",
    "notas": "",
    "foto": "fotos/ac4b5f486479670696569360f9dc9961.jpg",
    "creado": "2026-12-01T22:32:34.220Z",
@@ -3123,6 +3211,18 @@
    "foto": "fotos/b1ff83becc1b6bf943b1dc63c5d692d7.jpg",
    "foto2": "fotos/088bda485435bf61459b2f3c9c46c9cd.jpg",
    "creado": "2026-12-01T22:49:51.220Z",
+   "disponible": true
+  },
+  {
+   "codigo": "JUE-00013",
+   "nombre": "Juego VanC rojo",
+   "categoria": "JUE",
+   "material": "Acero Inoxidable",
+   "precio": 35,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/a6786ccd4f2b82597d71774a4345a4e2.jpg",
+   "creado": "2026-11-17T19:54:05.562Z",
    "disponible": true
   },
   {
@@ -3455,6 +3555,18 @@
    "disponible": true
   },
   {
+   "codigo": "PUL-00109",
+   "nombre": "Semanario Lisa",
+   "categoria": "PUL",
+   "material": "Acero Inoxidable",
+   "precio": 90,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/0c40dde8cc790a0ef1f643b9bd9efb4e.jpg",
+   "creado": "2026-11-27T21:50:28.184Z",
+   "disponible": true
+  },
+  {
    "codigo": "PUL-00111",
    "nombre": "Brazalete Trebol VanC",
    "categoria": "PUL",
@@ -3593,7 +3705,7 @@
    "categoria": "PUL",
    "material": "Oro Laminado",
    "precio": 60,
-   "etiqueta": "Últimas piezas",
+   "etiqueta": "",
    "notas": "",
    "foto": "fotos/54257dcc0b00a21fa5c51cdd2f373158.jpg",
    "creado": "2026-12-02T01:11:03.655Z",
@@ -3636,12 +3748,24 @@
    "disponible": true
   },
   {
+   "codigo": "PUL-00132",
+   "nombre": "Pulsera Panda",
+   "categoria": "PUL",
+   "material": "Acero Inoxidable",
+   "precio": 45,
+   "etiqueta": "",
+   "notas": "",
+   "foto": "fotos/cb8d5c5166682c48ac936dbff7b0c788.jpg",
+   "creado": "2026-12-08T20:55:16.123Z",
+   "disponible": true
+  },
+  {
    "codigo": "PUL-00133",
    "nombre": "Pulsera Panda Corazon",
    "categoria": "PUL",
    "material": "Acero Inoxidable",
    "precio": 45,
-   "etiqueta": "Últimas piezas",
+   "etiqueta": "",
    "notas": "",
    "foto": "fotos/627e798b0cea5c0d3a4311eb06182eac.jpg",
    "creado": "2026-12-08T21:04:28.121Z",
