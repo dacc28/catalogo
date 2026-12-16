@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-16T04:35:03.761Z",
+ "actualizado": "2026-12-16T04:50:04.632Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -718,7 +718,7 @@
    "categoria": "ANI",
    "material": "Oro Laminado",
    "precio": 35,
-   "etiqueta": "",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/06960a08da151c0be3bf6d5473ae4b26.jpg",
    "foto2": "fotos/025dcc08a012e23df5f8bd68fea8fc37.jpg",
@@ -1007,7 +1007,7 @@
    "categoria": "ARE",
    "material": "Acero Inoxidable",
    "precio": 35,
-   "etiqueta": "En Tendencia",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/dc5b9637b2a393f35f6f44c166c4faea.jpg",
    "creado": "2026-11-07T21:22:26.865Z",
@@ -2133,51 +2133,15 @@
    "disponible": true
   },
   {
-   "codigo": "CAD-00016",
-   "nombre": "Cadena Barbada 45cm",
-   "categoria": "CAD",
-   "material": "Oro Laminado",
-   "precio": 45,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/d7717972eca12dfd873984ba82b99014.jpg",
-   "creado": "2026-11-07T20:28:26.089Z",
-   "disponible": true
-  },
-  {
-   "codigo": "CAD-00017",
-   "nombre": "Cadena espejo punto y coma 60cm",
-   "categoria": "CAD",
-   "material": "Oro Laminado",
-   "precio": 45,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/df79b1b461917085b407d23480c204f2.jpg",
-   "creado": "2026-11-07T20:34:40.117Z",
-   "disponible": true
-  },
-  {
    "codigo": "CAD-00019",
    "nombre": "Cadena Brillosa 45cm",
    "categoria": "CAD",
    "material": "Oro Laminado",
    "precio": 45,
-   "etiqueta": "",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/8ae10d1dc231a454531c8d914a6d1b82.jpg",
    "creado": "2026-11-07T20:37:01.164Z",
-   "disponible": true
-  },
-  {
-   "codigo": "CAD-00020",
-   "nombre": "Cadena Barbada Mini 45cm",
-   "categoria": "CAD",
-   "material": "Oro Laminado",
-   "precio": 40,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/054361c2c5e97d2c21d8b4a675e14573.jpg",
-   "creado": "2026-11-07T20:38:34.240Z",
    "disponible": true
   },
   {
@@ -2234,7 +2198,7 @@
    "categoria": "COL",
    "material": "Acero Inoxidable",
    "precio": 35,
-   "etiqueta": "New in",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/67f76e0fc9d23f0091171fc4b30eb030.jpg",
    "creado": "2026-10-19T00:57:07.111Z",
@@ -2310,18 +2274,6 @@
    "notas": "",
    "foto": "fotos/e621b2c4dfcc2e386ed18fe6423408f6.jpg",
    "creado": "2026-10-20T18:53:46.055Z",
-   "disponible": true
-  },
-  {
-   "codigo": "COL-00049",
-   "nombre": "Collar de Chicle Bicolor blanco con azul",
-   "categoria": "COL",
-   "material": "Yakli",
-   "precio": 45,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/1b64aa612442fcca56d89b8b027ecbe2.jpg",
-   "creado": "2026-10-20T18:55:11.991Z",
    "disponible": true
   },
   {
@@ -2620,18 +2572,6 @@
    "disponible": true
   },
   {
-   "codigo": "COL-00111",
-   "nombre": "Collar CD",
-   "categoria": "COL",
-   "material": "Acero Inoxidable",
-   "precio": 40,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/bbb90911786d854ebcae8f08598a8aa7.jpg",
-   "creado": "2026-12-05T22:48:34.527Z",
-   "disponible": true
-  },
-  {
    "codigo": "COL-00114",
    "nombre": "Corbatin Panza de Vibora",
    "categoria": "COL",
@@ -2752,18 +2692,6 @@
    "disponible": true
   },
   {
-   "codigo": "COL-00128",
-   "nombre": "Collar Figura",
-   "categoria": "COL",
-   "material": "Acero Inoxidable",
-   "precio": 55.03,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/a8bb896466aa0255dd81e0b6ab6640d3.jpg",
-   "creado": "2026-12-08T21:21:38.240Z",
-   "disponible": true
-  },
-  {
    "codigo": "COL-00129",
    "nombre": "Corbatin con estrella",
    "categoria": "COL",
@@ -2880,7 +2808,7 @@
    "categoria": "COL",
    "material": "Acero Inoxidable",
    "precio": 35,
-   "etiqueta": "Dupe Alert",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/31ebd2bd95f7df44eabf70de8ae4f9a9.jpg",
    "foto2": "fotos/4394e7776512d2d00968fc8161a1af5d.jpg",
@@ -3382,18 +3310,6 @@
    "notas": "",
    "foto": "fotos/9b2939695dbc33a58fc838a136297cf2.jpg",
    "creado": "2026-11-21T23:18:36.853Z",
-   "disponible": true
-  },
-  {
-   "codigo": "PUL-00082",
-   "nombre": "Pulsera de caucho grecas",
-   "categoria": "PUL",
-   "material": "Acero Inoxidable",
-   "precio": 25,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/e989ff65498ffc433573b07676a35cc9.jpg",
-   "creado": "2026-11-21T23:24:31.112Z",
    "disponible": true
   },
   {
