@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-16T21:20:04.639Z",
+ "actualizado": "2026-12-16T21:35:04.466Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -2800,19 +2800,6 @@
    "disponible": true
   },
   {
-   "codigo": "COL-00138",
-   "nombre": "Collar Cruz Brillantes",
-   "categoria": "COL",
-   "material": "Acero Inoxidable",
-   "precio": 35,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/dffa01847e70767d220b618fbf86ff62.jpg",
-   "foto2": "fotos/439e47af15c87c35c5fbc50c4251cd2b.jpg",
-   "creado": "2026-12-11T21:48:05.461Z",
-   "disponible": true
-  },
-  {
    "codigo": "COL-00139",
    "nombre": "Collar Chan",
    "categoria": "COL",
@@ -3468,18 +3455,6 @@
    "notas": "",
    "foto": "fotos/c977fb5619dade99643a464de01e146f.jpg",
    "creado": "2026-11-27T21:31:04.828Z",
-   "disponible": true
-  },
-  {
-   "codigo": "PUL-00109",
-   "nombre": "Semanario Lisa",
-   "categoria": "PUL",
-   "material": "Acero Inoxidable",
-   "precio": 90,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/0c40dde8cc790a0ef1f643b9bd9efb4e.jpg",
-   "creado": "2026-11-27T21:50:28.184Z",
    "disponible": true
   },
   {
