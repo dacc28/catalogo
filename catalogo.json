@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-16T05:50:04.176Z",
+ "actualizado": "2026-12-16T06:05:03.960Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -774,6 +774,18 @@
    "disponible": true
   },
   {
+   "codigo": "ARE-00028",
+   "nombre": "Aretes Xuping Marmoleados",
+   "categoria": "ARE",
+   "material": "Acero Inoxidable",
+   "precio": 25,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/5feed9707890ac67c83d2085fad5b4c0.jpg",
+   "creado": "2026-10-20T23:10:20.995Z",
+   "disponible": true
+  },
+  {
    "codigo": "ARE-00029",
    "nombre": "Aretes Xuping  Corazón Menta",
    "categoria": "ARE",
@@ -959,7 +971,7 @@
    "categoria": "ARE",
    "material": "Acero Inoxidable",
    "precio": 35,
-   "etiqueta": "Últimas piezas",
+   "etiqueta": "",
    "notas": "",
    "foto": "fotos/c18dff5fbd2048f35e297f54337cb8c7.jpg",
    "creado": "2026-11-07T21:11:38.121Z",
@@ -1519,7 +1531,7 @@
    "categoria": "ARE",
    "material": "Acero Inoxidable",
    "precio": 30,
-   "etiqueta": "Últimas piezas",
+   "etiqueta": "",
    "notas": "",
    "foto": "fotos/d9a504d79094e717f57d3305d4a3ef57.jpg",
    "creado": "2026-12-08T20:44:57.910Z",
@@ -1531,7 +1543,7 @@
    "categoria": "ARE",
    "material": "Acero Inoxidable",
    "precio": 35,
-   "etiqueta": "Últimas piezas",
+   "etiqueta": "",
    "notas": "",
    "foto": "fotos/3a8d396e7dfaad3e3f1a9162db05907e.jpg",
    "foto2": "fotos/1c1e31510a4a735160f860e0d6af7740.jpg",
@@ -1622,7 +1634,7 @@
    "categoria": "ARE",
    "material": "Oro Laminado",
    "precio": 35,
-   "etiqueta": "Últimas piezas",
+   "etiqueta": "",
    "notas": "",
    "foto": "fotos/cefa87fabfdb94e36f4dfb04ce37fa4b.jpg",
    "foto2": "fotos/12b4971b447b2fdb7ee523facd55d9a0.jpg",
@@ -2017,6 +2029,19 @@
    "foto": "fotos/1c40e6ecdeda5871b6292c01c7f72ada.jpg",
    "foto2": "fotos/4b5f6a5745fb8167d67863a78216bfd6.jpg",
    "creado": "2026-12-11T23:15:41.952Z",
+   "disponible": true
+  },
+  {
+   "codigo": "ARE-00238",
+   "nombre": "Broqueles Cruz",
+   "categoria": "ARE",
+   "material": "Oro Laminado",
+   "precio": 35,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/1e85a8fab8757498f6e642c638551246.jpg",
+   "foto2": "fotos/1640d2dbaa0350a6c5e8ec0cd488cd7d.jpg",
+   "creado": "2026-12-11T23:17:07.471Z",
    "disponible": true
   },
   {
