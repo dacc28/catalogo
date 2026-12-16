@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-16T07:05:04.105Z",
+ "actualizado": "2026-12-16T07:20:04.306Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -134,18 +134,6 @@
    "disponible": true
   },
   {
-   "codigo": "ANI-00057",
-   "nombre": "Anillo Piedras Ajustable",
-   "categoria": "ANI",
-   "material": "Oro Laminado",
-   "precio": 35,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/943cbdac858a21919634890e1148b4a4.jpg",
-   "creado": "2026-11-21T22:17:54.357Z",
-   "disponible": true
-  },
-  {
    "codigo": "ANI-00059",
    "nombre": "Anillo Giratorio Mariposa Ajustable",
    "categoria": "ANI",
@@ -212,7 +200,7 @@
    "categoria": "ANI",
    "material": "Oro Laminado",
    "precio": 30,
-   "etiqueta": "",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/4b1c2943792612d0c84ed7df1f36d032.jpg",
    "creado": "2026-11-27T21:04:51.724Z",
@@ -255,24 +243,12 @@
    "disponible": true
   },
   {
-   "codigo": "ANI-00073",
-   "nombre": "Churumbela Completa Dorada Ajustable",
-   "categoria": "ANI",
-   "material": "Oro Laminado",
-   "precio": 35,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/f402e2c9bc25abcd218346c13792b9fd.jpg",
-   "creado": "2026-11-27T21:12:18.637Z",
-   "disponible": true
-  },
-  {
    "codigo": "ANI-00078",
    "nombre": "Anillo Doble Dorado Ajustable",
    "categoria": "ANI",
    "material": "Oro Laminado",
    "precio": 40,
-   "etiqueta": "",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/c0791eb7c26d8cc669a4ccc3397488d3.jpg",
    "creado": "2026-11-27T21:17:57.100Z",
@@ -533,19 +509,6 @@
    "disponible": true
   },
   {
-   "codigo": "ANI-00127",
-   "nombre": "Churumbela Oval Plata #7",
-   "categoria": "ANI",
-   "material": "Oro Laminado",
-   "precio": 40,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/13546b067cbc18debfb1f67b1be73b8d.jpg",
-   "foto2": "fotos/d8eb9d392ae332634df725a41da35ea9.jpg",
-   "creado": "2026-12-08T22:54:50.522Z",
-   "disponible": true
-  },
-  {
    "codigo": "ANI-00129",
    "nombre": "Anillo Cushion Doble Ajustable",
    "categoria": "ANI",
@@ -611,19 +574,6 @@
    "disponible": true
   },
   {
-   "codigo": "ANI-00135",
-   "nombre": "Churumbela Ovales Acostados Dorado Ajustable",
-   "categoria": "ANI",
-   "material": "Oro Laminado",
-   "precio": 35,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/7f90000fa2b3f48595f255812afd1750.jpg",
-   "foto2": "fotos/a8a7ea01e8d55b9c2602ad6888826ebc.jpg",
-   "creado": "2026-12-08T23:29:32.854Z",
-   "disponible": true
-  },
-  {
    "codigo": "ANI-00136",
    "nombre": "Anillo Chunky Ajustable",
    "categoria": "ANI",
@@ -634,19 +584,6 @@
    "foto": "fotos/4924c01274de0d56bcb33bf8a6eb56ec.jpg",
    "foto2": "fotos/d330d46d7689c49ea47f3b3085068642.jpg",
    "creado": "2026-12-08T23:32:50.759Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ANI-00137",
-   "nombre": "Media Churumbela Cuadrados Ajustable",
-   "categoria": "ANI",
-   "material": "Oro Laminado",
-   "precio": 30,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/8560d1892c29c6f80602b0ee9e586f59.jpg",
-   "foto2": "fotos/b4e2a0b68ad61859f3dabb0b027ad5a8.jpg",
-   "creado": "2026-12-08T23:35:22.062Z",
    "disponible": true
   },
   {
@@ -1514,18 +1451,6 @@
    "disponible": true
   },
   {
-   "codigo": "ARE-00187",
-   "nombre": "Mini arracadas doradas",
-   "categoria": "ARE",
-   "material": "Acero Inoxidable",
-   "precio": 30,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/8cfcd394e5427b5180eb308b01c7b5cb.jpg",
-   "creado": "2026-12-08T20:26:20.711Z",
-   "disponible": true
-  },
-  {
    "codigo": "ARE-00188",
    "nombre": "Mini arracadas Bitono",
    "categoria": "ARE",
@@ -2161,7 +2086,7 @@
    "categoria": "CAD",
    "material": "Oro Laminado",
    "precio": 45,
-   "etiqueta": "",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/8ae10d1dc231a454531c8d914a6d1b82.jpg",
    "creado": "2026-11-07T20:37:01.164Z",
@@ -2209,7 +2134,7 @@
    "categoria": "CAD",
    "material": "Acero Inoxidable",
    "precio": 35,
-   "etiqueta": "",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/50dc915677dcbf20c8caa2f75850477e.jpg",
    "creado": "2026-11-20T03:08:56.379Z",
@@ -2459,19 +2384,6 @@
    "foto": "fotos/43fed7c5a4fae633b16219b479b412ee.jpg",
    "foto2": "fotos/e71c48e42a1961628f5fd9ab4aa5d615.jpg",
    "creado": "2026-11-21T23:30:21.652Z",
-   "disponible": true
-  },
-  {
-   "codigo": "COL-00076",
-   "nombre": "Collar Cisne Swarov",
-   "categoria": "COL",
-   "material": "Oro Laminado",
-   "precio": 50,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/3af04be0fcfcce71e55e8f54f3b7e0c4.jpg",
-   "foto2": "fotos/b890a482f621e02e1dc68228dc4704f9.jpg",
-   "creado": "2026-11-24T18:49:13.889Z",
    "disponible": true
   },
   {
@@ -2832,19 +2744,6 @@
    "notas": "",
    "foto": "fotos/ecea5258b7da6933cbf920bdf70d0746.jpg",
    "creado": "2026-12-11T20:12:58.344Z",
-   "disponible": true
-  },
-  {
-   "codigo": "COL-00138",
-   "nombre": "Collar Cruz Brillantes",
-   "categoria": "COL",
-   "material": "Acero Inoxidable",
-   "precio": 35,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/dffa01847e70767d220b618fbf86ff62.jpg",
-   "foto2": "fotos/439e47af15c87c35c5fbc50c4251cd2b.jpg",
-   "creado": "2026-12-11T21:48:05.461Z",
    "disponible": true
   },
   {
@@ -3285,18 +3184,6 @@
    "disponible": true
   },
   {
-   "codigo": "PUL-00055",
-   "nombre": "Pulsera 3 oros elefante",
-   "categoria": "PUL",
-   "material": "oro laminado",
-   "precio": 60,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/e919260706470dc42a69ba837d4496db.jpg",
-   "creado": "2026-11-17T20:19:27.054Z",
-   "disponible": true
-  },
-  {
    "codigo": "PUL-00056",
    "nombre": "Pulsera 3 oros cruz",
    "categoria": "PUL",
@@ -3339,7 +3226,7 @@
    "categoria": "PUL",
    "material": "Oro Laminado",
    "precio": 50,
-   "etiqueta": "Favoritos del Live",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/476c89059ee6581d703a9725080705da.jpg",
    "foto2": "fotos/22c282b11a5467acc35217862b849229.jpg",
