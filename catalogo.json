@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-16T18:25:03.571Z",
+ "actualizado": "2026-12-16T18:40:03.614Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -131,18 +131,6 @@
    "notas": "",
    "foto": "fotos/04ec6feb2cf2bfbfcf1f7abb5779cf92.jpg",
    "creado": "2026-11-18T20:57:07.772Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ANI-00057",
-   "nombre": "Anillo Piedras Ajustable",
-   "categoria": "ANI",
-   "material": "Oro Laminado",
-   "precio": 35,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/943cbdac858a21919634890e1148b4a4.jpg",
-   "creado": "2026-11-21T22:17:54.357Z",
    "disponible": true
   },
   {
@@ -1317,18 +1305,6 @@
    "foto": "fotos/49b348d9364129aba56a524ea1094dcc.jpg",
    "foto2": "fotos/c95ed99aa16eeffdfcea7f2bf53477a5.jpg",
    "creado": "2026-11-28T22:14:59.205Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ARE-00145",
-   "nombre": "Aretes Corazones Bitono",
-   "categoria": "ARE",
-   "material": "Acero Inoxidable",
-   "precio": 35,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/64b3bc5f80d5b8d6017d102dcdce589c.jpg",
-   "creado": "2026-11-28T22:17:10.723Z",
    "disponible": true
   },
   {
@@ -2749,18 +2725,6 @@
    "notas": "",
    "foto": "fotos/7e339e5ff3358ad6abb67a138de66325.jpg",
    "creado": "2026-12-08T21:18:26.839Z",
-   "disponible": true
-  },
-  {
-   "codigo": "COL-00128",
-   "nombre": "Collar Figura",
-   "categoria": "COL",
-   "material": "Acero Inoxidable",
-   "precio": 55.03,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/a8bb896466aa0255dd81e0b6ab6640d3.jpg",
-   "creado": "2026-12-08T21:21:38.240Z",
    "disponible": true
   },
   {
