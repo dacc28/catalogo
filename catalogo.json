@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-16T23:45:08.919Z",
+ "actualizado": "2026-12-17T00:10:04.671Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -131,6 +131,18 @@
    "notas": "",
    "foto": "fotos/04ec6feb2cf2bfbfcf1f7abb5779cf92.jpg",
    "creado": "2026-11-18T20:57:07.772Z",
+   "disponible": true
+  },
+  {
+   "codigo": "ANI-00057",
+   "nombre": "Anillo Piedras Ajustable",
+   "categoria": "ANI",
+   "material": "Oro Laminado",
+   "precio": 35,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/943cbdac858a21919634890e1148b4a4.jpg",
+   "creado": "2026-11-21T22:17:54.357Z",
    "disponible": true
   },
   {
@@ -2727,6 +2739,18 @@
    "disponible": true
   },
   {
+   "codigo": "COL-00128",
+   "nombre": "Collar Figura",
+   "categoria": "COL",
+   "material": "Acero Inoxidable",
+   "precio": 55.03,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/a8bb896466aa0255dd81e0b6ab6640d3.jpg",
+   "creado": "2026-12-08T21:21:38.240Z",
+   "disponible": true
+  },
+  {
    "codigo": "COL-00129",
    "nombre": "Corbatin con estrella",
    "categoria": "COL",
@@ -3201,6 +3225,18 @@
    "disponible": true
   },
   {
+   "codigo": "PUL-00016",
+   "nombre": "Pulsera de Perlitas",
+   "categoria": "PUL",
+   "material": "Acero Inoxidable",
+   "precio": 30,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/fa87673bce4b44879affc2bc8a68a737.jpg",
+   "creado": "2026-10-20T18:05:28.659Z",
+   "disponible": true
+  },
+  {
    "codigo": "PUL-00048",
    "nombre": "Pulsera Planchada 3 oros",
    "categoria": "PUL",
@@ -3333,6 +3369,18 @@
    "notas": "",
    "foto": "fotos/9b2939695dbc33a58fc838a136297cf2.jpg",
    "creado": "2026-11-21T23:18:36.853Z",
+   "disponible": true
+  },
+  {
+   "codigo": "PUL-00082",
+   "nombre": "Pulsera de caucho grecas",
+   "categoria": "PUL",
+   "material": "Acero Inoxidable",
+   "precio": 25,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/e989ff65498ffc433573b07676a35cc9.jpg",
+   "creado": "2026-11-21T23:24:31.112Z",
    "disponible": true
   },
   {
