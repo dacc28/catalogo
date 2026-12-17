@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-17T17:50:04.098Z",
+ "actualizado": "2026-12-17T18:05:03.082Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -3219,39 +3219,27 @@
    "disponible": true
   },
   {
-   "codigo": "COL-00104",
-   "nombre": "Collar Tenis Rosa",
+   "codigo": "COL-00097",
+   "nombre": "Collar Gota Roja",
    "categoria": "COL",
-   "material": "Acero Inoxidable",
-   "precio": 45,
+   "material": "Baño de Rodio",
+   "precio": 35,
    "etiqueta": "Últimas piezas",
    "notas": "",
-   "foto": "fotos/94c420a2116376d6dd8cb074b9c87bee.jpg",
-   "creado": "2026-12-05T22:03:19.618Z",
+   "foto": "fotos/2d1b2b87521d7753a6b835f85a73dbf4.jpg",
+   "creado": "2026-12-05T21:02:22.000Z",
    "disponible": true
   },
   {
-   "codigo": "COL-00111",
-   "nombre": "Collar CD",
+   "codigo": "COL-00114",
+   "nombre": "Corbatin Panza de Vibora",
    "categoria": "COL",
    "material": "Acero Inoxidable",
-   "precio": 40,
+   "precio": 35,
    "etiqueta": "Últimas piezas",
    "notas": "",
-   "foto": "fotos/bbb90911786d854ebcae8f08598a8aa7.jpg",
-   "creado": "2026-12-05T22:48:34.527Z",
-   "disponible": true
-  },
-  {
-   "codigo": "COL-00115",
-   "nombre": "Corbatin Bolitas",
-   "categoria": "COL",
-   "material": "Acero Inoxidable",
-   "precio": 40,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/997dabc3f169cf47ed35faaecb2c78a8.jpg",
-   "creado": "2026-12-08T20:18:00.183Z",
+   "foto": "fotos/20ebfac707cc40bbc3c293888297cbb3.jpg",
+   "creado": "2026-12-08T20:14:58.517Z",
    "disponible": true
   },
   {
@@ -3291,39 +3279,27 @@
    "disponible": true
   },
   {
-   "codigo": "COL-00123",
-   "nombre": "Corbatin Tory",
-   "categoria": "COL",
-   "material": "Acero Inoxidable",
-   "precio": 45,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/8c9a5882aaa7ecd02afe2868ade8a30d.jpg",
-   "creado": "2026-12-08T20:50:54.229Z",
-   "disponible": true
-  },
-  {
-   "codigo": "COL-00124",
-   "nombre": "Corbatin Bolitas Plata",
-   "categoria": "COL",
-   "material": "Acero Inoxidable",
-   "precio": 40,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/bdf13dc21e771f03e7f720d672904c26.jpg",
-   "creado": "2026-12-08T20:57:55.537Z",
-   "disponible": true
-  },
-  {
    "codigo": "COL-00125",
    "nombre": "Corbatin Tory Plata",
    "categoria": "COL",
    "material": "Acero Inoxidable",
    "precio": 35,
-   "etiqueta": "Últimas piezas",
+   "etiqueta": "",
    "notas": "",
    "foto": "fotos/5c5ce7464c3263596ced9f46b5ec2fae.jpg",
    "creado": "2026-12-08T20:59:38.317Z",
+   "disponible": true
+  },
+  {
+   "codigo": "COL-00126",
+   "nombre": "Corbatin Gota Dorada",
+   "categoria": "COL",
+   "material": "Acero Inoxidable",
+   "precio": 45,
+   "etiqueta": "",
+   "notas": "",
+   "foto": "fotos/96f0b19d5826ce6bec592ff024546f6b.jpg",
+   "creado": "2026-12-08T21:02:23.754Z",
    "disponible": true
   },
   {
