@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-17T05:40:03.684Z",
+ "actualizado": "2026-12-17T05:55:03.704Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -577,7 +577,7 @@
    "categoria": "ANI",
    "material": "Baño de Rodio",
    "precio": 35,
-   "etiqueta": "Últimas piezas",
+   "etiqueta": "",
    "notas": "",
    "foto": "fotos/45a2a04043bf9bbdc3f81ef9d52b2897.jpg",
    "foto2": "fotos/2cd5bcda0f05bca5ad1d908986aa1e93.jpg",
@@ -2785,7 +2785,7 @@
    "categoria": "CAD",
    "material": "Oro Laminado",
    "precio": 45,
-   "etiqueta": "Últimas piezas",
+   "etiqueta": "",
    "notas": "",
    "foto": "fotos/8ae10d1dc231a454531c8d914a6d1b82.jpg",
    "creado": "2026-11-07T20:37:01.164Z",
@@ -4268,7 +4268,7 @@
    "categoria": "PUL",
    "material": "Acero Inoxidable",
    "precio": 45,
-   "etiqueta": "Últimas piezas",
+   "etiqueta": "",
    "notas": "",
    "foto": "fotos/cb8d5c5166682c48ac936dbff7b0c788.jpg",
    "creado": "2026-12-08T20:55:16.123Z",
@@ -4317,7 +4317,7 @@
    "categoria": "PUL",
    "material": "",
    "precio": 35,
-   "etiqueta": "Últimas piezas",
+   "etiqueta": "Dupe Alert",
    "notas": "",
    "foto": "fotos/8fed732a7773cd3b2fda077e5735f072.jpg",
    "foto2": "fotos/4ef059e54a193a7e912110fd92186be0.jpg",
