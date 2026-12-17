@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-17T17:20:04.515Z",
+ "actualizado": "2026-12-17T17:35:04.001Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -3485,6 +3485,18 @@
    "foto": "fotos/9bd006e24d0fd00d358560bd015ea816.jpg",
    "foto2": "fotos/a84ef2ab8bf690f303300ac0ef5886f9.jpg",
    "creado": "2026-12-11T21:53:35.379Z",
+   "disponible": true
+  },
+  {
+   "codigo": "DIJ-00008",
+   "nombre": "Relicario Rosa",
+   "categoria": "DIJ",
+   "material": "Chapa de oro",
+   "precio": 35,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/121e1865c279e4dbe3a343eb22e0f25f.jpg",
+   "creado": "2026-11-17T19:16:11.934Z",
    "disponible": true
   },
   {
