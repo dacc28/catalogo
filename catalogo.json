@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-17T03:25:04.468Z",
+ "actualizado": "2026-12-17T03:55:05.787Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -2149,7 +2149,7 @@
    "categoria": "CAD",
    "material": "Oro Laminado",
    "precio": 45,
-   "etiqueta": "Últimas piezas",
+   "etiqueta": "",
    "notas": "",
    "foto": "fotos/8ae10d1dc231a454531c8d914a6d1b82.jpg",
    "creado": "2026-11-07T20:37:01.164Z",
@@ -3656,7 +3656,7 @@
    "categoria": "PUL",
    "material": "Acero Inoxidable",
    "precio": 45,
-   "etiqueta": "Últimas piezas",
+   "etiqueta": "",
    "notas": "",
    "foto": "fotos/cb8d5c5166682c48ac936dbff7b0c788.jpg",
    "creado": "2026-12-08T20:55:16.123Z",
