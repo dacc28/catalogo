@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-17T18:35:02.720Z",
+ "actualizado": "2026-12-17T18:50:04.227Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -340,18 +340,6 @@
    "disponible": true
   },
   {
-   "codigo": "ANI-00087",
-   "nombre": "Anillo Piedra Grande Ajustable",
-   "categoria": "ANI",
-   "material": "Chapa De Oro",
-   "precio": 30,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/f550aff6a2b14436eac6f958187430cd.jpg",
-   "creado": "2026-12-01T23:49:00.806Z",
-   "disponible": true
-  },
-  {
    "codigo": "ANI-00088",
    "nombre": "Anillo Serpiente Ajustable",
    "categoria": "ANI",
@@ -564,7 +552,7 @@
    "categoria": "ANI",
    "material": "Oro Laminado",
    "precio": 40,
-   "etiqueta": "Últimas piezas",
+   "etiqueta": "",
    "notas": "",
    "foto": "fotos/94909bffc36f20ac26aea88c65a5adf9.jpg",
    "foto2": "fotos/f0b29b194d5221ee6d6e8609526fc332.jpg",
@@ -603,7 +591,7 @@
    "categoria": "ANI",
    "material": "Baño de Rodio",
    "precio": 35,
-   "etiqueta": "",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/6eb975a4431398d0dd053a49df5dc122.jpg",
    "foto2": "fotos/06975a99e69c16321cdf03607842a2b9.jpg",
@@ -3352,19 +3340,6 @@
    "disponible": true
   },
   {
-   "codigo": "COL-00138",
-   "nombre": "Collar Cruz Brillantes",
-   "categoria": "COL",
-   "material": "Acero Inoxidable",
-   "precio": 35,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/dffa01847e70767d220b618fbf86ff62.jpg",
-   "foto2": "fotos/439e47af15c87c35c5fbc50c4251cd2b.jpg",
-   "creado": "2026-12-11T21:48:05.461Z",
-   "disponible": true
-  },
-  {
    "codigo": "COL-00139",
    "nombre": "Collar Chan",
    "categoria": "COL",
@@ -3766,18 +3741,6 @@
    "disponible": true
   },
   {
-   "codigo": "PUL-00016",
-   "nombre": "Pulsera de Perlitas",
-   "categoria": "PUL",
-   "material": "Acero Inoxidable",
-   "precio": 30,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/fa87673bce4b44879affc2bc8a68a737.jpg",
-   "creado": "2026-10-20T18:05:28.659Z",
-   "disponible": true
-  },
-  {
    "codigo": "PUL-00048",
    "nombre": "Pulsera Planchada 3 oros",
    "categoria": "PUL",
@@ -3799,18 +3762,6 @@
    "notas": "",
    "foto": "fotos/d259f8b025d95107639261e7cad6d986.jpg",
    "creado": "2026-11-17T20:16:49.028Z",
-   "disponible": true
-  },
-  {
-   "codigo": "PUL-00054",
-   "nombre": "Pulsera Dije Cuadrado",
-   "categoria": "PUL",
-   "material": "",
-   "precio": 60,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/208e0c307eeafa5d791b382aa3073d11.jpg",
-   "creado": "2026-11-17T20:17:59.541Z",
    "disponible": true
   },
   {
