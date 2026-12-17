@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-17T18:50:04.227Z",
+ "actualizado": "2026-12-17T19:05:03.257Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -513,7 +513,7 @@
    "categoria": "ANI",
    "material": "",
    "precio": 40,
-   "etiqueta": "",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/3ce1dac536a7826fc090caf73c4741be.jpg",
    "foto2": "fotos/1f262167a2275e28fbf1cc324c051703.jpg",
@@ -565,7 +565,7 @@
    "categoria": "ANI",
    "material": "Baño de Rodio",
    "precio": 35,
-   "etiqueta": "",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/45a2a04043bf9bbdc3f81ef9d52b2897.jpg",
    "foto2": "fotos/2cd5bcda0f05bca5ad1d908986aa1e93.jpg",
@@ -3195,18 +3195,6 @@
    "disponible": true
   },
   {
-   "codigo": "COL-00117",
-   "nombre": "Collar Corazon Plata",
-   "categoria": "COL",
-   "material": "Acero Inoxidable",
-   "precio": 30,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/059323db7cafa6fed87ed474aae0665b.jpg",
-   "creado": "2026-12-08T20:28:10.204Z",
-   "disponible": true
-  },
-  {
    "codigo": "COL-00118",
    "nombre": "Collar Cruz Plata",
    "categoria": "COL",
@@ -3376,19 +3364,6 @@
    "foto": "fotos/31ebd2bd95f7df44eabf70de8ae4f9a9.jpg",
    "foto2": "fotos/4394e7776512d2d00968fc8161a1af5d.jpg",
    "creado": "2026-12-11T21:52:46.173Z",
-   "disponible": true
-  },
-  {
-   "codigo": "COL-00143",
-   "nombre": "Collar Corazon Tornasol",
-   "categoria": "COL",
-   "material": "Acero Inoxidable",
-   "precio": 35,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/9bd006e24d0fd00d358560bd015ea816.jpg",
-   "foto2": "fotos/a84ef2ab8bf690f303300ac0ef5886f9.jpg",
-   "creado": "2026-12-11T21:53:35.379Z",
    "disponible": true
   },
   {
@@ -4124,7 +4099,7 @@
    "categoria": "PUL",
    "material": "Oro Laminado",
    "precio": 60,
-   "etiqueta": "Últimas piezas",
+   "etiqueta": "",
    "notas": "",
    "foto": "fotos/88d24f042972ddb131f20a9614905e4b.jpg",
    "creado": "2026-12-02T01:09:53.461Z",
@@ -4220,7 +4195,7 @@
    "categoria": "PUL",
    "material": "Acero Inoxidable",
    "precio": 45,
-   "etiqueta": "Dupe Alert",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/4e07188f7a7ab958c118d49369d495fd.jpg",
    "foto2": "fotos/a9632fcdc6e7f33bdb728788dfe0f890.jpg",
