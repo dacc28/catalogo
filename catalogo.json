@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-17T13:10:04.852Z",
+ "actualizado": "2026-12-17T13:25:04.016Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -1830,7 +1830,7 @@
    "categoria": "ARE",
    "material": "Oro Laminado",
    "precio": 35,
-   "etiqueta": "Últimas piezas",
+   "etiqueta": "",
    "notas": "",
    "foto": "fotos/c776723f15a71abb1ca9901844ff27b2.jpg",
    "foto2": "fotos/c1227fb9f0c773a24ca0238b39b26923.jpg",
@@ -4341,7 +4341,7 @@
    "categoria": "PUL",
    "material": "",
    "precio": 35,
-   "etiqueta": "Últimas piezas",
+   "etiqueta": "Dupe Alert",
    "notas": "",
    "foto": "fotos/8fed732a7773cd3b2fda077e5735f072.jpg",
    "foto2": "fotos/4ef059e54a193a7e912110fd92186be0.jpg",
