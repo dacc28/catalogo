@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-17T18:05:03.082Z",
+ "actualizado": "2026-12-17T18:20:03.685Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -2756,18 +2756,6 @@
    "disponible": true
   },
   {
-   "codigo": "CAD-00016",
-   "nombre": "Cadena Barbada 45cm",
-   "categoria": "CAD",
-   "material": "Oro Laminado",
-   "precio": 45,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/d7717972eca12dfd873984ba82b99014.jpg",
-   "creado": "2026-11-07T20:28:26.089Z",
-   "disponible": true
-  },
-  {
    "codigo": "CAD-00017",
    "nombre": "Cadena espejo punto y coma 60cm",
    "categoria": "CAD",
@@ -2789,18 +2777,6 @@
    "notas": "",
    "foto": "fotos/8ae10d1dc231a454531c8d914a6d1b82.jpg",
    "creado": "2026-11-07T20:37:01.164Z",
-   "disponible": true
-  },
-  {
-   "codigo": "CAD-00020",
-   "nombre": "Cadena Barbada Mini 45cm",
-   "categoria": "CAD",
-   "material": "Oro Laminado",
-   "precio": 40,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/054361c2c5e97d2c21d8b4a675e14573.jpg",
-   "creado": "2026-11-07T20:38:34.240Z",
    "disponible": true
   },
   {
@@ -2845,7 +2821,7 @@
    "categoria": "CAD",
    "material": "Oro Laminado",
    "precio": 40,
-   "etiqueta": "Últimas piezas",
+   "etiqueta": "",
    "notas": "",
    "foto": "fotos/8cdfcd265e808a582cfa2b422c59cc15.jpg",
    "creado": "2026-11-20T03:13:41.340Z",
@@ -2857,7 +2833,7 @@
    "categoria": "COL",
    "material": "Acero Inoxidable",
    "precio": 35,
-   "etiqueta": "New in",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/67f76e0fc9d23f0091171fc4b30eb030.jpg",
    "creado": "2026-10-19T00:57:07.111Z",
@@ -2969,18 +2945,6 @@
    "notas": "",
    "foto": "fotos/976803b49b730e6e78910e0a8b98c89b.jpg",
    "creado": "2026-10-20T18:59:12.568Z",
-   "disponible": true
-  },
-  {
-   "codigo": "COL-00053",
-   "nombre": "Gargantilla Omega lisa",
-   "categoria": "COL",
-   "material": "Acero Inoxidable",
-   "precio": 50,
-   "etiqueta": "",
-   "notas": "",
-   "foto": "fotos/2b8a0eaec2be02d0101c5815a41a4f55.jpg",
-   "creado": "2026-10-20T21:06:57.644Z",
    "disponible": true
   },
   {
@@ -3096,18 +3060,6 @@
    "foto": "fotos/3af04be0fcfcce71e55e8f54f3b7e0c4.jpg",
    "foto2": "fotos/b890a482f621e02e1dc68228dc4704f9.jpg",
    "creado": "2026-11-24T18:49:13.889Z",
-   "disponible": true
-  },
-  {
-   "codigo": "COL-00079",
-   "nombre": "Omega Dorada Lineas",
-   "categoria": "COL",
-   "material": "Acero Inoxidable",
-   "precio": 55,
-   "etiqueta": "En Tendencia",
-   "notas": "",
-   "foto": "fotos/da151bca903a46416bbcd62a8691ec6b.jpg",
-   "creado": "2026-11-25T19:01:14.995Z",
    "disponible": true
   },
   {
@@ -3228,6 +3180,18 @@
    "notas": "",
    "foto": "fotos/2d1b2b87521d7753a6b835f85a73dbf4.jpg",
    "creado": "2026-12-05T21:02:22.000Z",
+   "disponible": true
+  },
+  {
+   "codigo": "COL-00111",
+   "nombre": "Collar CD",
+   "categoria": "COL",
+   "material": "Acero Inoxidable",
+   "precio": 40,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/bbb90911786d854ebcae8f08598a8aa7.jpg",
+   "creado": "2026-12-05T22:48:34.527Z",
    "disponible": true
   },
   {
