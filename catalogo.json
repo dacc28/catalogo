@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-17T21:30:06.519Z",
+ "actualizado": "2026-12-17T21:45:06.007Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -2898,18 +2898,6 @@
    "notas": "",
    "foto": "fotos/e621b2c4dfcc2e386ed18fe6423408f6.jpg",
    "creado": "2026-10-20T18:53:46.055Z",
-   "disponible": true
-  },
-  {
-   "codigo": "COL-00049",
-   "nombre": "Collar de Chicle Bicolor blanco con azul",
-   "categoria": "COL",
-   "material": "Yakli",
-   "precio": 45,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/1b64aa612442fcca56d89b8b027ecbe2.jpg",
-   "creado": "2026-10-20T18:55:11.991Z",
    "disponible": true
   },
   {
