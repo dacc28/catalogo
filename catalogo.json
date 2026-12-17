@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-17T22:15:06.018Z",
+ "actualizado": "2026-12-17T22:30:05.730Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -674,19 +674,6 @@
    "foto": "fotos/1d86940c14839491bd1eda2cd8c4062d.jpg",
    "foto2": "fotos/4cc0a5311d3911b84f3f1a8e3c8ffe4f.jpg",
    "creado": "2026-12-08T23:41:00.250Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ANI-00143",
-   "nombre": "Anillo Tendencia Dorado Ajustable",
-   "categoria": "ANI",
-   "material": "Oro Laminado",
-   "precio": 35,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/06960a08da151c0be3bf6d5473ae4b26.jpg",
-   "foto2": "fotos/025dcc08a012e23df5f8bd68fea8fc37.jpg",
-   "creado": "2026-12-08T23:41:32.201Z",
    "disponible": true
   },
   {
