@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-17T22:30:05.730Z",
+ "actualizado": "2026-12-17T22:45:06.518Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -131,6 +131,18 @@
    "notas": "",
    "foto": "fotos/04ec6feb2cf2bfbfcf1f7abb5779cf92.jpg",
    "creado": "2026-11-18T20:57:07.772Z",
+   "disponible": true
+  },
+  {
+   "codigo": "ANI-00057",
+   "nombre": "Anillo Piedras Ajustable",
+   "categoria": "ANI",
+   "material": "Oro Laminado",
+   "precio": 35,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/943cbdac858a21919634890e1148b4a4.jpg",
+   "creado": "2026-11-21T22:17:54.357Z",
    "disponible": true
   },
   {
@@ -528,7 +540,7 @@
    "categoria": "ANI",
    "material": "Oro Laminado",
    "precio": 40,
-   "etiqueta": "Últimas piezas",
+   "etiqueta": "",
    "notas": "",
    "foto": "fotos/94909bffc36f20ac26aea88c65a5adf9.jpg",
    "foto2": "fotos/f0b29b194d5221ee6d6e8609526fc332.jpg",
@@ -674,6 +686,19 @@
    "foto": "fotos/1d86940c14839491bd1eda2cd8c4062d.jpg",
    "foto2": "fotos/4cc0a5311d3911b84f3f1a8e3c8ffe4f.jpg",
    "creado": "2026-12-08T23:41:00.250Z",
+   "disponible": true
+  },
+  {
+   "codigo": "ANI-00143",
+   "nombre": "Anillo Tendencia Dorado Ajustable",
+   "categoria": "ANI",
+   "material": "Oro Laminado",
+   "precio": 35,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/06960a08da151c0be3bf6d5473ae4b26.jpg",
+   "foto2": "fotos/025dcc08a012e23df5f8bd68fea8fc37.jpg",
+   "creado": "2026-12-08T23:41:32.201Z",
    "disponible": true
   },
   {
@@ -876,7 +901,7 @@
    "categoria": "ARE",
    "material": "Acero Inoxidable",
    "precio": 35,
-   "etiqueta": "Últimas piezas",
+   "etiqueta": "En Tendencia",
    "notas": "",
    "foto": "fotos/5fd8dbbbc4f34a1ef0209b8ca511ae76.jpg",
    "creado": "2026-10-19T02:09:50.151Z",
@@ -904,6 +929,18 @@
    "notas": "",
    "foto": "fotos/2efc4e38768544719976c06b59927940.jpg",
    "creado": "2026-10-20T23:08:48.845Z",
+   "disponible": true
+  },
+  {
+   "codigo": "ARE-00028",
+   "nombre": "Aretes Xuping Marmoleados",
+   "categoria": "ARE",
+   "material": "Acero Inoxidable",
+   "precio": 25,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/5feed9707890ac67c83d2085fad5b4c0.jpg",
+   "creado": "2026-10-20T23:10:20.995Z",
    "disponible": true
   },
   {
@@ -1104,7 +1141,7 @@
    "categoria": "ARE",
    "material": "cero",
    "precio": 35,
-   "etiqueta": "",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/10471cdc49b5e2380b46b3706fe7be98.jpg",
    "creado": "2026-11-07T21:13:21.343Z",
@@ -1192,6 +1229,18 @@
    "notas": "",
    "foto": "fotos/6f6da1486e517d9eaae752131b29dc10.jpg",
    "creado": "2026-11-07T21:39:43.453Z",
+   "disponible": true
+  },
+  {
+   "codigo": "ARE-00094",
+   "nombre": "Arracadas Planas",
+   "categoria": "ARE",
+   "material": "Acero Inoxidable",
+   "precio": 35,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/70d30cbc064b5a2e2cbb1562fe64b3cc.jpg",
+   "creado": "2026-11-07T21:41:09.711Z",
    "disponible": true
   },
   {
@@ -1608,6 +1657,18 @@
    "notas": "",
    "foto": "fotos/a28ed9e67d9526e9d9c5750b1e684fc9.jpg",
    "creado": "2026-12-05T22:50:27.115Z",
+   "disponible": true
+  },
+  {
+   "codigo": "ARE-00187",
+   "nombre": "Mini arracadas doradas",
+   "categoria": "ARE",
+   "material": "Acero Inoxidable",
+   "precio": 30,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/8cfcd394e5427b5180eb308b01c7b5cb.jpg",
+   "creado": "2026-12-08T20:26:20.711Z",
    "disponible": true
   },
   {
