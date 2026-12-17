@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-17T23:15:05.102Z",
+ "actualizado": "2026-12-17T23:30:04.367Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -1218,6 +1218,18 @@
    "disponible": true
   },
   {
+   "codigo": "ARE-00097",
+   "nombre": "Huggies Flor",
+   "categoria": "ARE",
+   "material": "Acero Inoxidable",
+   "precio": 35,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/253e4c20b464d45cd9b47a04e0af9693.jpg",
+   "creado": "2026-11-07T21:48:20.046Z",
+   "disponible": true
+  },
+  {
    "codigo": "ARE-00099",
    "nombre": "Huggie Brillo",
    "categoria": "ARE",
@@ -1755,7 +1767,7 @@
    "categoria": "ARE",
    "material": "Oro Laminado",
    "precio": 35,
-   "etiqueta": "",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/79e1f7b37824568d820a029dd5e20e68.jpg",
    "foto2": "fotos/594548da26749775d5598b63982027ff.jpg",
