@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-17T06:30:06.096Z",
+ "actualizado": "2026-12-17T06:55:04.046Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -920,18 +920,6 @@
    "disponible": true
   },
   {
-   "codigo": "ARE-00013",
-   "nombre": "Arracadas Bicolor",
-   "categoria": "ARE",
-   "material": "Acero Inoxidable",
-   "precio": 35,
-   "etiqueta": "En Tendencia",
-   "notas": "",
-   "foto": "fotos/5fd8dbbbc4f34a1ef0209b8ca511ae76.jpg",
-   "creado": "2026-10-19T02:09:50.151Z",
-   "disponible": true
-  },
-  {
    "codigo": "ARE-00022",
    "nombre": "Aretes Xuping  triangulo blanco",
    "categoria": "ARE",
@@ -1181,18 +1169,6 @@
    "notas": "",
    "foto": "fotos/05e4d1d1317d07b601990cfa1aa362dd.jpg",
    "creado": "2026-11-07T21:14:48.951Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ARE-00087",
-   "nombre": "Arracadas plata con rosa",
-   "categoria": "ARE",
-   "material": "Acero Inoxidable",
-   "precio": 35,
-   "etiqueta": "En Tendencia",
-   "notas": "",
-   "foto": "fotos/dc5b9637b2a393f35f6f44c166c4faea.jpg",
-   "creado": "2026-11-07T21:22:26.865Z",
    "disponible": true
   },
   {
@@ -2864,18 +2840,6 @@
    "disponible": true
   },
   {
-   "codigo": "COL-00005",
-   "nombre": "Collar Yakli Azul",
-   "categoria": "COL",
-   "material": "Yakli con Acero Inoxidable",
-   "precio": 45,
-   "etiqueta": "En Tendencia",
-   "notas": "",
-   "foto": "fotos/5d9c078db8e30f32ea9249cc76180c63.jpg",
-   "creado": "2026-10-19T01:04:03.209Z",
-   "disponible": true
-  },
-  {
    "codigo": "COL-00021",
    "nombre": "Cadena Cartier",
    "categoria": "CAD",
@@ -3104,7 +3068,7 @@
    "categoria": "COL",
    "material": "Acero Inoxidable",
    "precio": 55,
-   "etiqueta": "En Tendencia",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/da151bca903a46416bbcd62a8691ec6b.jpg",
    "creado": "2026-11-25T19:01:14.995Z",
