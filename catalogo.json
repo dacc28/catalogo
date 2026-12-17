@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-17T05:10:05.670Z",
+ "actualizado": "2026-12-17T05:25:03.942Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -433,6 +433,18 @@
    "notas": "",
    "foto": "fotos/96c00487b658f540c7d002be938e9b60.jpg",
    "creado": "2026-12-05T22:36:15.592Z",
+   "disponible": true
+  },
+  {
+   "codigo": "ANI-00107",
+   "nombre": "Anillo Cristal #7",
+   "categoria": "ANI",
+   "material": "Oro Laminado",
+   "precio": 30,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/8e7e9f32752df16313154a60dd5d41c9.jpg",
+   "creado": "2026-12-05T23:42:51.349Z",
    "disponible": true
   },
   {
@@ -1669,6 +1681,18 @@
    "notas": "",
    "foto": "fotos/a28ed9e67d9526e9d9c5750b1e684fc9.jpg",
    "creado": "2026-12-05T22:50:27.115Z",
+   "disponible": true
+  },
+  {
+   "codigo": "ARE-00187",
+   "nombre": "Mini arracadas doradas",
+   "categoria": "ARE",
+   "material": "Acero Inoxidable",
+   "precio": 30,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/8cfcd394e5427b5180eb308b01c7b5cb.jpg",
+   "creado": "2026-12-08T20:26:20.711Z",
    "disponible": true
   },
   {
@@ -3219,6 +3243,18 @@
    "disponible": true
   },
   {
+   "codigo": "COL-00115",
+   "nombre": "Corbatin Bolitas",
+   "categoria": "COL",
+   "material": "Acero Inoxidable",
+   "precio": 40,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/997dabc3f169cf47ed35faaecb2c78a8.jpg",
+   "creado": "2026-12-08T20:18:00.183Z",
+   "disponible": true
+  },
+  {
    "codigo": "COL-00116",
    "nombre": "Collar Corazon",
    "categoria": "COL",
@@ -3264,6 +3300,18 @@
    "notas": "",
    "foto": "fotos/8c9a5882aaa7ecd02afe2868ade8a30d.jpg",
    "creado": "2026-12-08T20:50:54.229Z",
+   "disponible": true
+  },
+  {
+   "codigo": "COL-00124",
+   "nombre": "Corbatin Bolitas Plata",
+   "categoria": "COL",
+   "material": "Acero Inoxidable",
+   "precio": 40,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/bdf13dc21e771f03e7f720d672904c26.jpg",
+   "creado": "2026-12-08T20:57:55.537Z",
    "disponible": true
   },
   {
@@ -3726,6 +3774,18 @@
    "foto": "fotos/b1ff83becc1b6bf943b1dc63c5d692d7.jpg",
    "foto2": "fotos/088bda485435bf61459b2f3c9c46c9cd.jpg",
    "creado": "2026-12-01T22:49:51.220Z",
+   "disponible": true
+  },
+  {
+   "codigo": "JUE-00013",
+   "nombre": "Juego VanC rojo",
+   "categoria": "JUE",
+   "material": "Acero Inoxidable",
+   "precio": 35,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/a6786ccd4f2b82597d71774a4345a4e2.jpg",
+   "creado": "2026-11-17T19:54:05.562Z",
    "disponible": true
   },
   {
@@ -4239,6 +4299,18 @@
    "disponible": true
   },
   {
+   "codigo": "PUL-00133",
+   "nombre": "Pulsera Panda Corazon",
+   "categoria": "PUL",
+   "material": "Acero Inoxidable",
+   "precio": 45,
+   "etiqueta": "",
+   "notas": "",
+   "foto": "fotos/627e798b0cea5c0d3a4311eb06182eac.jpg",
+   "creado": "2026-12-08T21:04:28.121Z",
+   "disponible": true
+  },
+  {
    "codigo": "PUL-00135",
    "nombre": "Pulsera Panza de Vibora Plata",
    "categoria": "PUL",
@@ -4313,6 +4385,19 @@
    "foto": "fotos/2fac987be76b07ef93585dfd730b9460.jpg",
    "foto2": "fotos/b7da06aabafaca41de61d60e0f27de5d.jpg",
    "creado": "2026-12-11T21:40:32.357Z",
+   "disponible": true
+  },
+  {
+   "codigo": "PUL-00143",
+   "nombre": "Pulsera Tenis Turquesa Plata",
+   "categoria": "PUL",
+   "material": "Acero Inoxidable",
+   "precio": 45,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/6ccfd3eae8c521b2e9173b26c6eb8a68.jpg",
+   "foto2": "fotos/0c6f6293c7a61b9fb564a0d315fbb91c.jpg",
+   "creado": "2026-12-11T21:40:56.816Z",
    "disponible": true
   },
   {
