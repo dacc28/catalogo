@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-17T22:45:06.518Z",
+ "actualizado": "2026-12-17T23:15:05.102Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -228,18 +228,6 @@
    "notas": "",
    "foto": "fotos/a2452db38a6b13fabe62406b49d71215.jpg",
    "creado": "2026-11-27T21:06:59.126Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ANI-00071",
-   "nombre": "Anillo Marquesa Ajustable",
-   "categoria": "ANI",
-   "material": "Oro Laminado",
-   "precio": 35,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/368b33905174c156a84532547f0e5fe3.jpg",
-   "creado": "2026-11-27T21:10:22.917Z",
    "disponible": true
   },
   {
@@ -673,32 +661,6 @@
    "notas": "",
    "foto": "fotos/545cc5ce711f22c049fe8278381d27de.jpg",
    "creado": "2026-12-08T23:39:52.197Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ANI-00142",
-   "nombre": "Anillo Tendencia Plata Ajustable",
-   "categoria": "ANI",
-   "material": "Oro Laminado",
-   "precio": 35,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/1d86940c14839491bd1eda2cd8c4062d.jpg",
-   "foto2": "fotos/4cc0a5311d3911b84f3f1a8e3c8ffe4f.jpg",
-   "creado": "2026-12-08T23:41:00.250Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ANI-00143",
-   "nombre": "Anillo Tendencia Dorado Ajustable",
-   "categoria": "ANI",
-   "material": "Oro Laminado",
-   "precio": 35,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/06960a08da151c0be3bf6d5473ae4b26.jpg",
-   "foto2": "fotos/025dcc08a012e23df5f8bd68fea8fc37.jpg",
-   "creado": "2026-12-08T23:41:32.201Z",
    "disponible": true
   },
   {
@@ -1507,7 +1469,7 @@
    "categoria": "ARE",
    "material": "Acero Inoxidable",
    "precio": 35,
-   "etiqueta": "",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/4ac3fcd0fd24462f17e9b2399556fbbd.jpg",
    "creado": "2026-12-02T00:09:59.425Z",
@@ -2383,19 +2345,6 @@
    "foto": "fotos/ba3103e8d0fbd4eb1cca187486e783a9.jpg",
    "foto2": "fotos/84190c5b7ac6cfa22c3a7febfdf14903.jpg",
    "creado": "2026-12-15T21:31:43.230Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ARE-00261",
-   "nombre": "Huggies 3 Piedras",
-   "categoria": "ARE",
-   "material": "Oro Laminado",
-   "precio": 35,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/0b5d30ad9a3c7e6f67f97223bf685b16.jpg",
-   "foto2": "fotos/7436b323fa2b277c51d6999c6c854e27.jpg",
-   "creado": "2026-12-15T21:32:02.246Z",
    "disponible": true
   },
   {
