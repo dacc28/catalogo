@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-17T01:20:04.527Z",
+ "actualizado": "2026-12-17T02:30:06.837Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -3332,18 +3332,6 @@
    "foto": "fotos/476c89059ee6581d703a9725080705da.jpg",
    "foto2": "fotos/22c282b11a5467acc35217862b849229.jpg",
    "creado": "2026-11-21T20:39:22.916Z",
-   "disponible": true
-  },
-  {
-   "codigo": "PUL-00077",
-   "nombre": "Pulsera italiana",
-   "categoria": "PUL",
-   "material": "Acero Inoxidable",
-   "precio": 50,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/eae0cdc782f79ad67d6372bb77446402.jpg",
-   "creado": "2026-11-21T23:16:21.133Z",
    "disponible": true
   },
   {
