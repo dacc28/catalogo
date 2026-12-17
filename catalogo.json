@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-17T17:35:04.001Z",
+ "actualizado": "2026-12-17T17:50:04.098Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -3339,18 +3339,6 @@
    "disponible": true
   },
   {
-   "codigo": "COL-00128",
-   "nombre": "Collar Figura",
-   "categoria": "COL",
-   "material": "Acero Inoxidable",
-   "precio": 55.03,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/a8bb896466aa0255dd81e0b6ab6640d3.jpg",
-   "creado": "2026-12-08T21:21:38.240Z",
-   "disponible": true
-  },
-  {
    "codigo": "COL-00129",
    "nombre": "Corbatin con estrella",
    "categoria": "COL",
@@ -3408,6 +3396,19 @@
    "notas": "",
    "foto": "fotos/ba13c3b39c7906a2c0b7b283cf5c153d.jpg",
    "creado": "2026-12-11T20:00:27.177Z",
+   "disponible": true
+  },
+  {
+   "codigo": "COL-00136",
+   "nombre": "Collar Tenis Cuadrado Grande",
+   "categoria": "COL",
+   "material": "Acero Inoxidable",
+   "precio": 55,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/0dfb441820edbf09d2cbd810ae11299d.jpg",
+   "foto2": "fotos/8f077c47481cb951279ed063e385ae9a.jpg",
+   "creado": "2026-12-11T20:02:58.996Z",
    "disponible": true
   },
   {
