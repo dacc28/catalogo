@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-17T19:05:03.257Z",
+ "actualizado": "2026-12-17T19:20:04.448Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -2761,7 +2761,7 @@
    "categoria": "CAD",
    "material": "Oro Laminado",
    "precio": 45,
-   "etiqueta": "",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/8ae10d1dc231a454531c8d914a6d1b82.jpg",
    "creado": "2026-11-07T20:37:01.164Z",
@@ -3745,7 +3745,7 @@
    "categoria": "PUL",
    "material": "oro laminado",
    "precio": 60,
-   "etiqueta": "Últimas piezas",
+   "etiqueta": "",
    "notas": "",
    "foto": "fotos/e919260706470dc42a69ba837d4496db.jpg",
    "creado": "2026-11-17T20:19:27.054Z",
@@ -3794,7 +3794,7 @@
    "categoria": "PUL",
    "material": "Oro Laminado",
    "precio": 50,
-   "etiqueta": "Favoritos del Live",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/476c89059ee6581d703a9725080705da.jpg",
    "foto2": "fotos/22c282b11a5467acc35217862b849229.jpg",
@@ -3824,43 +3824,6 @@
    "notas": "",
    "foto": "fotos/9b2939695dbc33a58fc838a136297cf2.jpg",
    "creado": "2026-11-21T23:18:36.853Z",
-   "disponible": true
-  },
-  {
-   "codigo": "PUL-00087",
-   "nombre": "Trio de pulseras con corazon",
-   "categoria": "PUL",
-   "material": "Oro Laminado",
-   "precio": 75,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/43402845ca8da4cdeddae8d1b568e17a.jpg",
-   "creado": "2026-11-24T18:58:25.446Z",
-   "disponible": true
-  },
-  {
-   "codigo": "PUL-00094",
-   "nombre": "Pulsera VanC blanca",
-   "categoria": "PUL",
-   "material": "Acero Inoxidable",
-   "precio": 45,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/3cf34fdaf6d82ddd82956bcf6ca30bbd.jpg",
-   "creado": "2026-11-24T19:17:36.542Z",
-   "disponible": true
-  },
-  {
-   "codigo": "PUL-00096",
-   "nombre": "Esclava CM",
-   "categoria": "PUL",
-   "material": "Oro Laminado",
-   "precio": 45,
-   "etiqueta": "",
-   "notas": "",
-   "foto": "fotos/14e274f77e92ae313a73746a622e1eef.jpg",
-   "foto2": "fotos/6ba79e0327a7394188808807095da0bc.jpg",
-   "creado": "2026-11-24T19:40:52.984Z",
    "disponible": true
   },
   {
@@ -3990,7 +3953,7 @@
    "categoria": "PUL",
    "material": "Oro Laminado",
    "precio": 55,
-   "etiqueta": "Dupe Alert",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/c7990e84d28eef270a6ef0a777be20c4.jpg",
    "creado": "2026-12-02T00:54:08.593Z",
@@ -4018,6 +3981,18 @@
    "notas": "",
    "foto": "fotos/656a8291d9ca16e3b76e35da41311b77.jpg",
    "creado": "2026-12-02T00:56:20.441Z",
+   "disponible": true
+  },
+  {
+   "codigo": "PUL-00115",
+   "nombre": "Pulsera Ajustable VanC Cristal",
+   "categoria": "PUL",
+   "material": "Oro Laminado",
+   "precio": 50,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/4d7fdb2a0a3fe2ca59390cc62def7f50.jpg",
+   "creado": "2026-12-02T00:57:21.653Z",
    "disponible": true
   },
   {
