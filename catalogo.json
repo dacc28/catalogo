@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-17T19:50:04.991Z",
+ "actualizado": "2026-12-17T20:05:04.422Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -992,6 +992,18 @@
    "disponible": true
   },
   {
+   "codigo": "ARE-00040",
+   "nombre": "Aretes Xuping  Colgante Marmol Oscuro",
+   "categoria": "ARE",
+   "material": "Acero Inoxidable",
+   "precio": 35,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/d74c0777b16440cb6dbff036b3bdcd45.jpg",
+   "creado": "2026-10-20T23:25:24.722Z",
+   "disponible": true
+  },
+  {
    "codigo": "ARE-00042",
    "nombre": "Aretes Xuping  Espiga Ambar",
    "categoria": "ARE",
@@ -1514,6 +1526,18 @@
    "disponible": true
   },
   {
+   "codigo": "ARE-00152",
+   "nombre": "Aretes colgante turquesa",
+   "categoria": "ARE",
+   "material": "Acero Inoxidable",
+   "precio": 35,
+   "etiqueta": "",
+   "notas": "",
+   "foto": "fotos/4ac3fcd0fd24462f17e9b2399556fbbd.jpg",
+   "creado": "2026-12-02T00:09:59.425Z",
+   "disponible": true
+  },
+  {
    "codigo": "ARE-00153",
    "nombre": "Aretes Kitty",
    "categoria": "ARE",
@@ -1620,18 +1644,6 @@
    "notas": "",
    "foto": "fotos/db095196203d4dede2bb6064fe745637.jpg",
    "creado": "2026-12-02T00:24:45.407Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ARE-00169",
-   "nombre": "Aretes de Fiesta Tornasol",
-   "categoria": "ARE",
-   "material": "Acero Inoxidable",
-   "precio": 35,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/fee6a22fdd6343a666af727703dbeec6.jpg",
-   "creado": "2026-12-02T00:27:16.165Z",
    "disponible": true
   },
   {
