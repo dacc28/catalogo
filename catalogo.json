@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-17T21:00:06.426Z",
+ "actualizado": "2026-12-17T21:15:05.704Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -1839,6 +1839,19 @@
    "disponible": true
   },
   {
+   "codigo": "ARE-00202",
+   "nombre": "Huggies Flor Fucsia",
+   "categoria": "ARE",
+   "material": "Oro Laminado",
+   "precio": 35,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/4173f94783c43f928985c0be8d2d942d.jpg",
+   "foto2": "fotos/6a8ea8b9ad70bd6c6afe88a132eb9a07.jpg",
+   "creado": "2026-12-11T20:10:02.632Z",
+   "disponible": true
+  },
+  {
    "codigo": "ARE-00203",
    "nombre": "Aretes Fiesta Largos",
    "categoria": "ARE",
@@ -1862,6 +1875,19 @@
    "foto": "fotos/ea255d9c97dc9244a7dabf183781b19b.jpg",
    "foto2": "fotos/6f8c9b31827df3c1a416e62b4a4fee5a.jpg",
    "creado": "2026-12-11T20:12:02.245Z",
+   "disponible": true
+  },
+  {
+   "codigo": "ARE-00205",
+   "nombre": "Aretes SemiGrande Blanco",
+   "categoria": "ARE",
+   "material": "Chapa De Oro",
+   "precio": 35,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/a5838992e7c842c617c1e59f81930496.jpg",
+   "foto2": "fotos/14593a26cfa5901082e0075e2f8af432.jpg",
+   "creado": "2026-12-11T20:13:29.123Z",
    "disponible": true
   },
   {
@@ -2031,19 +2057,6 @@
    "foto": "fotos/ceb5941130d3453cec2b907307a9e7b4.jpg",
    "foto2": "fotos/bcc3ca8565fcf0d53c94fe8e59e933dc.jpg",
    "creado": "2026-12-11T21:58:24.416Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ARE-00225",
-   "nombre": "Aretes VanC Plata",
-   "categoria": "ARE",
-   "material": "Acero Inoxidable",
-   "precio": 35,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/0b2c331b121bfc668260ef83922dbd73.jpg",
-   "foto2": "fotos/a557941688a6e4fc397edce33f4bad09.jpg",
-   "creado": "2026-12-11T21:59:09.867Z",
    "disponible": true
   },
   {
