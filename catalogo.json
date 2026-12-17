@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-17T20:20:05.907Z",
+ "actualizado": "2026-12-17T21:00:06.426Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -4126,30 +4126,6 @@
    "notas": "",
    "foto": "fotos/d4e664394811e278265ea3db3cdf4905.jpg",
    "creado": "2026-12-08T20:11:43.050Z",
-   "disponible": true
-  },
-  {
-   "codigo": "PUL-00132",
-   "nombre": "Pulsera Panda",
-   "categoria": "PUL",
-   "material": "Acero Inoxidable",
-   "precio": 45,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/cb8d5c5166682c48ac936dbff7b0c788.jpg",
-   "creado": "2026-12-08T20:55:16.123Z",
-   "disponible": true
-  },
-  {
-   "codigo": "PUL-00133",
-   "nombre": "Pulsera Panda Corazon",
-   "categoria": "PUL",
-   "material": "Acero Inoxidable",
-   "precio": 45,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/627e798b0cea5c0d3a4311eb06182eac.jpg",
-   "creado": "2026-12-08T21:04:28.121Z",
    "disponible": true
   },
   {
