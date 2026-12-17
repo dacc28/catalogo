@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-17T02:50:03.728Z",
+ "actualizado": "2026-12-17T03:05:04.895Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -2487,18 +2487,6 @@
    "disponible": true
   },
   {
-   "codigo": "COL-00082",
-   "nombre": "Corbatin perla",
-   "categoria": "COL",
-   "material": "Acero Inoxidable",
-   "precio": 45,
-   "etiqueta": "New in",
-   "notas": "",
-   "foto": "fotos/7927922c0d7fad4e8152e4910088446a.jpg",
-   "creado": "2026-11-25T19:07:58.454Z",
-   "disponible": true
-  },
-  {
    "codigo": "COL-00084",
    "nombre": "Collar Triple Largo",
    "categoria": "COL",
@@ -2616,18 +2604,6 @@
    "notas": "",
    "foto": "fotos/bbb90911786d854ebcae8f08598a8aa7.jpg",
    "creado": "2026-12-05T22:48:34.527Z",
-   "disponible": true
-  },
-  {
-   "codigo": "COL-00114",
-   "nombre": "Corbatin Panza de Vibora",
-   "categoria": "COL",
-   "material": "Acero Inoxidable",
-   "precio": 35,
-   "etiqueta": "",
-   "notas": "",
-   "foto": "fotos/20ebfac707cc40bbc3c293888297cbb3.jpg",
-   "creado": "2026-12-08T20:14:58.517Z",
    "disponible": true
   },
   {
