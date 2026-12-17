@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-17T20:05:04.422Z",
+ "actualizado": "2026-12-17T20:20:05.907Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -1474,18 +1474,6 @@
    "notas": "",
    "foto": "fotos/547a82e007eb0eaf106b03d98029b02c.jpg",
    "creado": "2026-11-27T21:42:31.627Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ARE-00141",
-   "nombre": "Aretes Turquesa",
-   "categoria": "ARE",
-   "material": "Acero Inoxidable",
-   "precio": 35,
-   "etiqueta": "",
-   "notas": "",
-   "foto": "fotos/bacab2ecce498a128cb56ceed4a56d88.jpg",
-   "creado": "2026-11-28T22:14:29.885Z",
    "disponible": true
   },
   {
