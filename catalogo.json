@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-17T18:20:03.685Z",
+ "actualizado": "2026-12-17T18:35:02.720Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -3180,18 +3180,6 @@
    "notas": "",
    "foto": "fotos/2d1b2b87521d7753a6b835f85a73dbf4.jpg",
    "creado": "2026-12-05T21:02:22.000Z",
-   "disponible": true
-  },
-  {
-   "codigo": "COL-00111",
-   "nombre": "Collar CD",
-   "categoria": "COL",
-   "material": "Acero Inoxidable",
-   "precio": 40,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/bbb90911786d854ebcae8f08598a8aa7.jpg",
-   "creado": "2026-12-05T22:48:34.527Z",
    "disponible": true
   },
   {
