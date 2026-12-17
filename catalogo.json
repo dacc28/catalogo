@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-17T05:55:03.704Z",
+ "actualizado": "2026-12-17T06:10:03.991Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -3243,6 +3243,18 @@
    "disponible": true
   },
   {
+   "codigo": "COL-00115",
+   "nombre": "Corbatin Bolitas",
+   "categoria": "COL",
+   "material": "Acero Inoxidable",
+   "precio": 40,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/997dabc3f169cf47ed35faaecb2c78a8.jpg",
+   "creado": "2026-12-08T20:18:00.183Z",
+   "disponible": true
+  },
+  {
    "codigo": "COL-00116",
    "nombre": "Collar Corazon",
    "categoria": "COL",
@@ -3509,6 +3521,18 @@
    "notas": "",
    "foto": "fotos/c572af3b2a56f6b79e1f64da4bb02faf.jpg",
    "creado": "2026-11-17T19:50:44.335Z",
+   "disponible": true
+  },
+  {
+   "codigo": "DIJ-00018",
+   "nombre": "Dije Corazon con Virgen",
+   "categoria": "DIJ",
+   "material": "oro laminado",
+   "precio": 30,
+   "etiqueta": "",
+   "notas": "",
+   "foto": "fotos/be87e1b2a91c3309451cc8ccf114619f.jpg",
+   "creado": "2026-11-17T23:37:53.898Z",
    "disponible": true
   },
   {
@@ -4304,24 +4328,11 @@
    "categoria": "PUL",
    "material": "Acero Inoxidable",
    "precio": 45,
-   "etiqueta": "Dupe Alert",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/4e07188f7a7ab958c118d49369d495fd.jpg",
    "foto2": "fotos/a9632fcdc6e7f33bdb728788dfe0f890.jpg",
    "creado": "2026-12-11T20:03:59.447Z",
-   "disponible": true
-  },
-  {
-   "codigo": "PUL-00137",
-   "nombre": "Pulsera VanC Lisa",
-   "categoria": "PUL",
-   "material": "",
-   "precio": 35,
-   "etiqueta": "Dupe Alert",
-   "notas": "",
-   "foto": "fotos/8fed732a7773cd3b2fda077e5735f072.jpg",
-   "foto2": "fotos/4ef059e54a193a7e912110fd92186be0.jpg",
-   "creado": "2026-12-11T20:04:53.124Z",
    "disponible": true
   },
   {
