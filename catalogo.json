@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-17T02:30:06.837Z",
+ "actualizado": "2026-12-17T02:50:03.728Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -2712,18 +2712,6 @@
    "notas": "",
    "foto": "fotos/5c5ce7464c3263596ced9f46b5ec2fae.jpg",
    "creado": "2026-12-08T20:59:38.317Z",
-   "disponible": true
-  },
-  {
-   "codigo": "COL-00126",
-   "nombre": "Corbatin Gota Dorada",
-   "categoria": "COL",
-   "material": "Acero Inoxidable",
-   "precio": 45,
-   "etiqueta": "",
-   "notas": "",
-   "foto": "fotos/96f0b19d5826ce6bec592ff024546f6b.jpg",
-   "creado": "2026-12-08T21:02:23.754Z",
    "disponible": true
   },
   {
