@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-17T05:25:03.942Z",
+ "actualizado": "2026-12-17T05:40:03.684Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -3243,18 +3243,6 @@
    "disponible": true
   },
   {
-   "codigo": "COL-00115",
-   "nombre": "Corbatin Bolitas",
-   "categoria": "COL",
-   "material": "Acero Inoxidable",
-   "precio": 40,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/997dabc3f169cf47ed35faaecb2c78a8.jpg",
-   "creado": "2026-12-08T20:18:00.183Z",
-   "disponible": true
-  },
-  {
    "codigo": "COL-00116",
    "nombre": "Collar Corazon",
    "categoria": "COL",
@@ -3521,18 +3509,6 @@
    "notas": "",
    "foto": "fotos/c572af3b2a56f6b79e1f64da4bb02faf.jpg",
    "creado": "2026-11-17T19:50:44.335Z",
-   "disponible": true
-  },
-  {
-   "codigo": "DIJ-00018",
-   "nombre": "Dije Corazon con Virgen",
-   "categoria": "DIJ",
-   "material": "oro laminado",
-   "precio": 30,
-   "etiqueta": "",
-   "notas": "",
-   "foto": "fotos/be87e1b2a91c3309451cc8ccf114619f.jpg",
-   "creado": "2026-11-17T23:37:53.898Z",
    "disponible": true
   },
   {
