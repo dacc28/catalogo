@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-17T16:25:03.135Z",
+ "actualizado": "2026-12-17T16:40:04.761Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -3086,19 +3086,6 @@
    "disponible": true
   },
   {
-   "codigo": "COL-00076",
-   "nombre": "Collar Cisne Swarov",
-   "categoria": "COL",
-   "material": "Oro Laminado",
-   "precio": 50,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/3af04be0fcfcce71e55e8f54f3b7e0c4.jpg",
-   "foto2": "fotos/b890a482f621e02e1dc68228dc4704f9.jpg",
-   "creado": "2026-11-24T18:49:13.889Z",
-   "disponible": true
-  },
-  {
    "codigo": "COL-00079",
    "nombre": "Omega Dorada Lineas",
    "categoria": "COL",
@@ -3231,30 +3218,6 @@
    "disponible": true
   },
   {
-   "codigo": "COL-00111",
-   "nombre": "Collar CD",
-   "categoria": "COL",
-   "material": "Acero Inoxidable",
-   "precio": 40,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/bbb90911786d854ebcae8f08598a8aa7.jpg",
-   "creado": "2026-12-05T22:48:34.527Z",
-   "disponible": true
-  },
-  {
-   "codigo": "COL-00115",
-   "nombre": "Corbatin Bolitas",
-   "categoria": "COL",
-   "material": "Acero Inoxidable",
-   "precio": 40,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/997dabc3f169cf47ed35faaecb2c78a8.jpg",
-   "creado": "2026-12-08T20:18:00.183Z",
-   "disponible": true
-  },
-  {
    "codigo": "COL-00116",
    "nombre": "Collar Corazon",
    "categoria": "COL",
@@ -3264,18 +3227,6 @@
    "notas": "",
    "foto": "fotos/ff6f8b2532a83a2203888b7fce80abb4.jpg",
    "creado": "2026-12-08T20:23:44.672Z",
-   "disponible": true
-  },
-  {
-   "codigo": "COL-00117",
-   "nombre": "Collar Corazon Plata",
-   "categoria": "COL",
-   "material": "Acero Inoxidable",
-   "precio": 30,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/059323db7cafa6fed87ed474aae0665b.jpg",
-   "creado": "2026-12-08T20:28:10.204Z",
    "disponible": true
   },
   {
@@ -3336,18 +3287,6 @@
    "notas": "",
    "foto": "fotos/7e339e5ff3358ad6abb67a138de66325.jpg",
    "creado": "2026-12-08T21:18:26.839Z",
-   "disponible": true
-  },
-  {
-   "codigo": "COL-00128",
-   "nombre": "Collar Figura",
-   "categoria": "COL",
-   "material": "Acero Inoxidable",
-   "precio": 55.03,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/a8bb896466aa0255dd81e0b6ab6640d3.jpg",
-   "creado": "2026-12-08T21:21:38.240Z",
    "disponible": true
   },
   {
@@ -3972,18 +3911,6 @@
    "disponible": true
   },
   {
-   "codigo": "PUL-00094",
-   "nombre": "Pulsera VanC blanca",
-   "categoria": "PUL",
-   "material": "Acero Inoxidable",
-   "precio": 45,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/3cf34fdaf6d82ddd82956bcf6ca30bbd.jpg",
-   "creado": "2026-11-24T19:17:36.542Z",
-   "disponible": true
-  },
-  {
    "codigo": "PUL-00096",
    "nombre": "Esclava CM",
    "categoria": "PUL",
@@ -4227,18 +4154,6 @@
    "disponible": true
   },
   {
-   "codigo": "PUL-00123",
-   "nombre": "Pulsera Brillante Virgencita",
-   "categoria": "PUL",
-   "material": "Oro Laminado",
-   "precio": 60,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/88d24f042972ddb131f20a9614905e4b.jpg",
-   "creado": "2026-12-02T01:09:53.461Z",
-   "disponible": true
-  },
-  {
    "codigo": "PUL-00125",
    "nombre": "Pulsera Brillante Corazon",
    "categoria": "PUL",
@@ -4292,7 +4207,7 @@
    "categoria": "PUL",
    "material": "Acero Inoxidable",
    "precio": 45,
-   "etiqueta": "",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/cb8d5c5166682c48ac936dbff7b0c788.jpg",
    "creado": "2026-12-08T20:55:16.123Z",
@@ -4328,7 +4243,7 @@
    "categoria": "PUL",
    "material": "Acero Inoxidable",
    "precio": 45,
-   "etiqueta": "Dupe Alert",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/4e07188f7a7ab958c118d49369d495fd.jpg",
    "foto2": "fotos/a9632fcdc6e7f33bdb728788dfe0f890.jpg",
