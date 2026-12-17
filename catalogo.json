@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-17T13:25:04.016Z",
+ "actualizado": "2026-12-17T15:55:03.535Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -252,18 +252,6 @@
    "notas": "",
    "foto": "fotos/cd08be813b6ccca01251a88f892ec2aa.jpg",
    "creado": "2026-11-27T21:11:36.727Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ANI-00073",
-   "nombre": "Churumbela Completa Dorada Ajustable",
-   "categoria": "ANI",
-   "material": "Oro Laminado",
-   "precio": 35,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/f402e2c9bc25abcd218346c13792b9fd.jpg",
-   "creado": "2026-11-27T21:12:18.637Z",
    "disponible": true
   },
   {
@@ -533,19 +521,6 @@
    "disponible": true
   },
   {
-   "codigo": "ANI-00127",
-   "nombre": "Churumbela Oval Plata #7",
-   "categoria": "ANI",
-   "material": "Oro Laminado",
-   "precio": 40,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/13546b067cbc18debfb1f67b1be73b8d.jpg",
-   "foto2": "fotos/d8eb9d392ae332634df725a41da35ea9.jpg",
-   "creado": "2026-12-08T22:54:50.522Z",
-   "disponible": true
-  },
-  {
    "codigo": "ANI-00129",
    "nombre": "Anillo Cushion Doble Ajustable",
    "categoria": "ANI",
@@ -608,19 +583,6 @@
    "foto": "fotos/6eb975a4431398d0dd053a49df5dc122.jpg",
    "foto2": "fotos/06975a99e69c16321cdf03607842a2b9.jpg",
    "creado": "2026-12-08T23:23:34.257Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ANI-00135",
-   "nombre": "Churumbela Ovales Acostados Dorado Ajustable",
-   "categoria": "ANI",
-   "material": "Oro Laminado",
-   "precio": 35,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/7f90000fa2b3f48595f255812afd1750.jpg",
-   "foto2": "fotos/a8a7ea01e8d55b9c2602ad6888826ebc.jpg",
-   "creado": "2026-12-08T23:29:32.854Z",
    "disponible": true
   },
   {
@@ -718,7 +680,7 @@
    "categoria": "ANI",
    "material": "Oro Laminado",
    "precio": 35,
-   "etiqueta": "",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/06960a08da151c0be3bf6d5473ae4b26.jpg",
    "foto2": "fotos/025dcc08a012e23df5f8bd68fea8fc37.jpg",
@@ -1681,18 +1643,6 @@
    "notas": "",
    "foto": "fotos/a28ed9e67d9526e9d9c5750b1e684fc9.jpg",
    "creado": "2026-12-05T22:50:27.115Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ARE-00187",
-   "nombre": "Mini arracadas doradas",
-   "categoria": "ARE",
-   "material": "Acero Inoxidable",
-   "precio": 30,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/8cfcd394e5427b5180eb308b01c7b5cb.jpg",
-   "creado": "2026-12-08T20:26:20.711Z",
    "disponible": true
   },
   {
