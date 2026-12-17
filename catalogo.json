@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-17T21:15:05.704Z",
+ "actualizado": "2026-12-17T21:30:06.519Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -421,18 +421,6 @@
    "notas": "",
    "foto": "fotos/96c00487b658f540c7d002be938e9b60.jpg",
    "creado": "2026-12-05T22:36:15.592Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ANI-00107",
-   "nombre": "Anillo Cristal #7",
-   "categoria": "ANI",
-   "material": "Oro Laminado",
-   "precio": 30,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/8e7e9f32752df16313154a60dd5d41c9.jpg",
-   "creado": "2026-12-05T23:42:51.349Z",
    "disponible": true
   },
   {
@@ -3681,18 +3669,6 @@
    "disponible": true
   },
   {
-   "codigo": "JUE-00013",
-   "nombre": "Juego VanC rojo",
-   "categoria": "JUE",
-   "material": "Acero Inoxidable",
-   "precio": 35,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/a6786ccd4f2b82597d71774a4345a4e2.jpg",
-   "creado": "2026-11-17T19:54:05.562Z",
-   "disponible": true
-  },
-  {
    "codigo": "PUL-00002",
    "nombre": "Pulsera Colorida",
    "categoria": "PUL",
@@ -4164,19 +4140,6 @@
    "foto": "fotos/4e07188f7a7ab958c118d49369d495fd.jpg",
    "foto2": "fotos/a9632fcdc6e7f33bdb728788dfe0f890.jpg",
    "creado": "2026-12-11T20:03:59.447Z",
-   "disponible": true
-  },
-  {
-   "codigo": "PUL-00137",
-   "nombre": "Pulsera VanC Lisa",
-   "categoria": "PUL",
-   "material": "",
-   "precio": 35,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/8fed732a7773cd3b2fda077e5735f072.jpg",
-   "foto2": "fotos/4ef059e54a193a7e912110fd92186be0.jpg",
-   "creado": "2026-12-11T20:04:53.124Z",
    "disponible": true
   },
   {
