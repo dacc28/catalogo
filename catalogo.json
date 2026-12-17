@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-17T04:53:23.787Z",
+ "actualizado": "2026-12-17T04:54:01.496Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -3267,18 +3267,6 @@
    "disponible": true
   },
   {
-   "codigo": "COL-00124",
-   "nombre": "Corbatin Bolitas Plata",
-   "categoria": "COL",
-   "material": "Acero Inoxidable",
-   "precio": 40,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/bdf13dc21e771f03e7f720d672904c26.jpg",
-   "creado": "2026-12-08T20:57:55.537Z",
-   "disponible": true
-  },
-  {
    "codigo": "COL-00125",
    "nombre": "Corbatin Tory Plata",
    "categoria": "COL",
@@ -3738,18 +3726,6 @@
    "foto": "fotos/b1ff83becc1b6bf943b1dc63c5d692d7.jpg",
    "foto2": "fotos/088bda485435bf61459b2f3c9c46c9cd.jpg",
    "creado": "2026-12-01T22:49:51.220Z",
-   "disponible": true
-  },
-  {
-   "codigo": "JUE-00013",
-   "nombre": "Juego VanC rojo",
-   "categoria": "JUE",
-   "material": "Acero Inoxidable",
-   "precio": 35,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/a6786ccd4f2b82597d71774a4345a4e2.jpg",
-   "creado": "2026-11-17T19:54:05.562Z",
    "disponible": true
   },
   {
