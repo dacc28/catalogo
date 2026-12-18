@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-18T17:45:06.576Z",
+ "actualizado": "2026-12-18T18:00:05.988Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -863,7 +863,7 @@
    "categoria": "ARE",
    "material": "Acero Inoxidable",
    "precio": 35,
-   "etiqueta": "Últimas piezas",
+   "etiqueta": "En Tendencia",
    "notas": "",
    "foto": "fotos/5fd8dbbbc4f34a1ef0209b8ca511ae76.jpg",
    "creado": "2026-10-19T02:09:50.151Z",
@@ -1408,7 +1408,7 @@
    "categoria": "ARE",
    "material": "Oro Laminado",
    "precio": 40,
-   "etiqueta": "Últimas piezas",
+   "etiqueta": "",
    "notas": "",
    "foto": "fotos/3f8a06393b9df32054622131939a5859.jpg",
    "creado": "2026-11-27T21:41:25.413Z",
@@ -2963,6 +2963,19 @@
    "disponible": true
   },
   {
+   "codigo": "COL-00076",
+   "nombre": "Collar Cisne Swarov",
+   "categoria": "COL",
+   "material": "Oro Laminado",
+   "precio": 50,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/3af04be0fcfcce71e55e8f54f3b7e0c4.jpg",
+   "foto2": "fotos/b890a482f621e02e1dc68228dc4704f9.jpg",
+   "creado": "2026-11-24T18:49:13.889Z",
+   "disponible": true
+  },
+  {
    "codigo": "COL-00081",
    "nombre": "Corbatin de nudo",
    "categoria": "COL",
@@ -3645,7 +3658,7 @@
    "categoria": "PUL",
    "material": "oro laminado",
    "precio": 60,
-   "etiqueta": "Últimas piezas",
+   "etiqueta": "",
    "notas": "",
    "foto": "fotos/e919260706470dc42a69ba837d4496db.jpg",
    "creado": "2026-11-17T20:19:27.054Z",
@@ -3817,10 +3830,22 @@
    "categoria": "PUL",
    "material": "Oro Laminado",
    "precio": 45,
-   "etiqueta": "Últimas piezas",
+   "etiqueta": "",
    "notas": "",
    "foto": "fotos/659a45c7796685ec3f2d3200ab138ce7.jpg",
    "creado": "2026-11-27T21:30:11.849Z",
+   "disponible": true
+  },
+  {
+   "codigo": "PUL-00106",
+   "nombre": "Pulsera Ajustable Rosa",
+   "categoria": "PUL",
+   "material": "Oro Laminado",
+   "precio": 45,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/c977fb5619dade99643a464de01e146f.jpg",
+   "creado": "2026-11-27T21:31:04.828Z",
    "disponible": true
   },
   {
