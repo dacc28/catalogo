@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-17T23:45:04.273Z",
+ "actualizado": "2026-12-18T00:00:06.007Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -2032,19 +2032,6 @@
    "foto": "fotos/21e8424ef95adb9b65c54350bdb901d2.jpg",
    "foto2": "fotos/50e18db55f4c0c824b685e07244f3975.jpg",
    "creado": "2026-12-11T23:01:35.579Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ARE-00227",
-   "nombre": "Broqueles Flor",
-   "categoria": "ARE",
-   "material": "Oro Laminado",
-   "precio": 35,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/f0fceb4c0d1f25515d106d2e348045b6.jpg",
-   "foto2": "fotos/32eba34a5175e04a1652324bffd5abb1.jpg",
-   "creado": "2026-12-11T23:04:57.081Z",
    "disponible": true
   },
   {
