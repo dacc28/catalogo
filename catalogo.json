@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-18T02:05:04.042Z",
+ "actualizado": "2026-12-18T02:20:04.506Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -228,6 +228,18 @@
    "notas": "",
    "foto": "fotos/a2452db38a6b13fabe62406b49d71215.jpg",
    "creado": "2026-11-27T21:06:59.126Z",
+   "disponible": true
+  },
+  {
+   "codigo": "ANI-00071",
+   "nombre": "Anillo Marquesa Ajustable",
+   "categoria": "ANI",
+   "material": "Oro Laminado",
+   "precio": 35,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/368b33905174c156a84532547f0e5fe3.jpg",
+   "creado": "2026-11-27T21:10:22.917Z",
    "disponible": true
   },
   {
@@ -3700,6 +3712,18 @@
    "foto": "fotos/476c89059ee6581d703a9725080705da.jpg",
    "foto2": "fotos/22c282b11a5467acc35217862b849229.jpg",
    "creado": "2026-11-21T20:39:22.916Z",
+   "disponible": true
+  },
+  {
+   "codigo": "PUL-00076",
+   "nombre": "Pulsera Tenis Grande",
+   "categoria": "PUL",
+   "material": "Oro Laminado",
+   "precio": 78,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/0f7cccc4454465e330a6b1ed4f66780b.jpg",
+   "creado": "2026-11-21T21:29:59.756Z",
    "disponible": true
   },
   {
