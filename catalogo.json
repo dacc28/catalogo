@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-18T02:20:04.506Z",
+ "actualizado": "2026-12-18T02:35:04.025Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -2332,6 +2332,19 @@
    "foto": "fotos/ba3103e8d0fbd4eb1cca187486e783a9.jpg",
    "foto2": "fotos/84190c5b7ac6cfa22c3a7febfdf14903.jpg",
    "creado": "2026-12-15T21:31:43.230Z",
+   "disponible": true
+  },
+  {
+   "codigo": "ARE-00261",
+   "nombre": "Huggies 3 Piedras",
+   "categoria": "ARE",
+   "material": "Oro Laminado",
+   "precio": 35,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/0b5d30ad9a3c7e6f67f97223bf685b16.jpg",
+   "foto2": "fotos/7436b323fa2b277c51d6999c6c854e27.jpg",
+   "creado": "2026-12-15T21:32:02.246Z",
    "disponible": true
   },
   {
