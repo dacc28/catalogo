@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-18T03:40:03.611Z",
+ "actualizado": "2026-12-18T04:00:05.278Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -91,7 +91,7 @@
    "categoria": "ANI",
    "material": "Acero Inoxidable",
    "precio": 35,
-   "etiqueta": "Últimas piezas",
+   "etiqueta": "Dupe Alert",
    "notas": "",
    "foto": "fotos/97d7b50ad711d9f6474879b33faf7ed7.jpg",
    "creado": "2026-11-17T23:31:35.723Z",
@@ -155,6 +155,19 @@
    "notas": "",
    "foto": "fotos/daabfdcae3e36607b4641fb0692b4839.jpg",
    "creado": "2026-11-24T19:01:09.644Z",
+   "disponible": true
+  },
+  {
+   "codigo": "ANI-00060",
+   "nombre": "Anillo Giratorio Esmeralda Ajustable",
+   "categoria": "ANI",
+   "material": "Chapa De Oro",
+   "precio": 45,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/66d50daddc93936483d37b5cdb37b0eb.jpg",
+   "foto2": "fotos/9b369609a3fb9e812b4749dd1f219378.jpg",
+   "creado": "2026-11-24T19:01:59.058Z",
    "disponible": true
   },
   {
@@ -468,6 +481,19 @@
    "notas": "",
    "foto": "fotos/f39bfc2e3f2d2d4e91620b732f77d2e6.jpg",
    "creado": "2026-12-06T00:26:27.282Z",
+   "disponible": true
+  },
+  {
+   "codigo": "ANI-00126",
+   "nombre": "Anillo Marquesa Dorado Ajustable",
+   "categoria": "ANI",
+   "material": "",
+   "precio": 40,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/3ce1dac536a7826fc090caf73c4741be.jpg",
+   "foto2": "fotos/1f262167a2275e28fbf1cc324c051703.jpg",
+   "creado": "2026-12-08T22:51:02.578Z",
    "disponible": true
   },
   {
@@ -3636,6 +3662,18 @@
    "notas": "",
    "foto": "fotos/e919260706470dc42a69ba837d4496db.jpg",
    "creado": "2026-11-17T20:19:27.054Z",
+   "disponible": true
+  },
+  {
+   "codigo": "PUL-00056",
+   "nombre": "Pulsera 3 oros cruz",
+   "categoria": "PUL",
+   "material": "Oro Laminado",
+   "precio": 60,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/4b78f88b80e55a64f07447f4be519abb.jpg",
+   "creado": "2026-11-17T20:20:22.564Z",
    "disponible": true
   },
   {
