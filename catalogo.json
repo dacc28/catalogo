@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-18T00:15:05.713Z",
+ "actualizado": "2026-12-18T00:30:05.328Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -1702,7 +1702,7 @@
    "categoria": "ARE",
    "material": "Acero Inoxidable",
    "precio": 35,
-   "etiqueta": "",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/251a5d1ddb607e82256e6891b5cd379e.jpg",
    "foto2": "fotos/964166b9ffe4cc9de9d8f5135f6794e0.jpg",
@@ -2053,7 +2053,7 @@
    "categoria": "ARE",
    "material": "Oro Laminado",
    "precio": 35,
-   "etiqueta": "",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/4d78cefe3a360646af3da62581106967.jpg",
    "foto2": "fotos/fdf557075aa0715d51019c86709919a4.jpg",
@@ -2494,7 +2494,7 @@
    "categoria": "ARE",
    "material": "Acero Inoxidable",
    "precio": 35,
-   "etiqueta": "",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/11e331f3c3ef4ea2a670502aa785c4c8.jpg",
    "foto2": "fotos/7e8610c17f1a714f4d4c4ae2dc2396e4.jpg",
