@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-18T15:25:05.320Z",
+ "actualizado": "2026-12-18T15:40:05.507Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -91,7 +91,7 @@
    "categoria": "ANI",
    "material": "Acero Inoxidable",
    "precio": 35,
-   "etiqueta": "Últimas piezas",
+   "etiqueta": "Dupe Alert",
    "notas": "",
    "foto": "fotos/97d7b50ad711d9f6474879b33faf7ed7.jpg",
    "creado": "2026-11-17T23:31:35.723Z",
@@ -1194,6 +1194,18 @@
    "disponible": true
   },
   {
+   "codigo": "ARE-00094",
+   "nombre": "Arracadas Planas",
+   "categoria": "ARE",
+   "material": "Acero Inoxidable",
+   "precio": 35,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/70d30cbc064b5a2e2cbb1562fe64b3cc.jpg",
+   "creado": "2026-11-07T21:41:09.711Z",
+   "disponible": true
+  },
+  {
    "codigo": "ARE-00095",
    "nombre": "Aretes Corazon Esmeralda",
    "categoria": "ARE",
@@ -1603,7 +1615,7 @@
    "categoria": "ARE",
    "material": "Acero Inoxidable",
    "precio": 35,
-   "etiqueta": "Últimas piezas",
+   "etiqueta": "Dupe Alert",
    "notas": "",
    "foto": "fotos/a28ed9e67d9526e9d9c5750b1e684fc9.jpg",
    "creado": "2026-12-05T22:50:27.115Z",
@@ -3650,6 +3662,18 @@
    "notas": "",
    "foto": "fotos/e919260706470dc42a69ba837d4496db.jpg",
    "creado": "2026-11-17T20:19:27.054Z",
+   "disponible": true
+  },
+  {
+   "codigo": "PUL-00056",
+   "nombre": "Pulsera 3 oros cruz",
+   "categoria": "PUL",
+   "material": "Oro Laminado",
+   "precio": 60,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/4b78f88b80e55a64f07447f4be519abb.jpg",
+   "creado": "2026-11-17T20:20:22.564Z",
    "disponible": true
   },
   {
