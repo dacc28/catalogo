@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-18T00:30:05.328Z",
+ "actualizado": "2026-12-18T00:55:04.378Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -1349,18 +1349,6 @@
    "notas": "",
    "foto": "fotos/14fea444ff1c2ebf100b9ce3980e3f75.jpg",
    "creado": "2026-11-24T19:24:23.793Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ARE-00123",
-   "nombre": "Arracadas con diseño grandes",
-   "categoria": "ARE",
-   "material": "Acero Inoxidable",
-   "precio": 15,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/014c0009feb657410feb3730f0261a9a.jpg",
-   "creado": "2026-11-24T19:28:47.262Z",
    "disponible": true
   },
   {
