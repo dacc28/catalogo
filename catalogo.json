@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-18T00:55:04.378Z",
+ "actualizado": "2026-12-18T01:30:06.038Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -373,18 +373,6 @@
    "notas": "",
    "foto": "fotos/cf657d6f1117b98e3559d850e6245b8c.jpg",
    "creado": "2026-12-01T23:56:15.165Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ANI-00096",
-   "nombre": "Anillo Ovales Ajustable",
-   "categoria": "ANI",
-   "material": "Chapa De Oro",
-   "precio": 30,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/bbac7907b928d30abd0cdaf00c6cd715.jpg",
-   "creado": "2026-12-05T21:22:48.076Z",
    "disponible": true
   },
   {
