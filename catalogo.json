@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-18T03:25:03.747Z",
+ "actualizado": "2026-12-18T03:40:03.611Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -91,7 +91,7 @@
    "categoria": "ANI",
    "material": "Acero Inoxidable",
    "precio": 35,
-   "etiqueta": "Dupe Alert",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/97d7b50ad711d9f6474879b33faf7ed7.jpg",
    "creado": "2026-11-17T23:31:35.723Z",
@@ -155,19 +155,6 @@
    "notas": "",
    "foto": "fotos/daabfdcae3e36607b4641fb0692b4839.jpg",
    "creado": "2026-11-24T19:01:09.644Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ANI-00060",
-   "nombre": "Anillo Giratorio Esmeralda Ajustable",
-   "categoria": "ANI",
-   "material": "Chapa De Oro",
-   "precio": 45,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/66d50daddc93936483d37b5cdb37b0eb.jpg",
-   "foto2": "fotos/9b369609a3fb9e812b4749dd1f219378.jpg",
-   "creado": "2026-11-24T19:01:59.058Z",
    "disponible": true
   },
   {
@@ -272,7 +259,7 @@
    "categoria": "ANI",
    "material": "Oro Laminado",
    "precio": 40,
-   "etiqueta": "Últimas piezas",
+   "etiqueta": "",
    "notas": "",
    "foto": "fotos/c0791eb7c26d8cc669a4ccc3397488d3.jpg",
    "creado": "2026-11-27T21:17:57.100Z",
@@ -484,19 +471,6 @@
    "disponible": true
   },
   {
-   "codigo": "ANI-00126",
-   "nombre": "Anillo Marquesa Dorado Ajustable",
-   "categoria": "ANI",
-   "material": "",
-   "precio": 40,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/3ce1dac536a7826fc090caf73c4741be.jpg",
-   "foto2": "fotos/1f262167a2275e28fbf1cc324c051703.jpg",
-   "creado": "2026-12-08T22:51:02.578Z",
-   "disponible": true
-  },
-  {
    "codigo": "ANI-00127",
    "nombre": "Churumbela Oval Plata #7",
    "categoria": "ANI",
@@ -575,6 +549,19 @@
    "disponible": true
   },
   {
+   "codigo": "ANI-00135",
+   "nombre": "Churumbela Ovales Acostados Dorado Ajustable",
+   "categoria": "ANI",
+   "material": "Oro Laminado",
+   "precio": 35,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/7f90000fa2b3f48595f255812afd1750.jpg",
+   "foto2": "fotos/a8a7ea01e8d55b9c2602ad6888826ebc.jpg",
+   "creado": "2026-12-08T23:29:32.854Z",
+   "disponible": true
+  },
+  {
    "codigo": "ANI-00136",
    "nombre": "Anillo Chunky Ajustable",
    "categoria": "ANI",
@@ -585,6 +572,19 @@
    "foto": "fotos/4924c01274de0d56bcb33bf8a6eb56ec.jpg",
    "foto2": "fotos/d330d46d7689c49ea47f3b3085068642.jpg",
    "creado": "2026-12-08T23:32:50.759Z",
+   "disponible": true
+  },
+  {
+   "codigo": "ANI-00137",
+   "nombre": "Media Churumbela Cuadrados Ajustable",
+   "categoria": "ANI",
+   "material": "Oro Laminado",
+   "precio": 30,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/8560d1892c29c6f80602b0ee9e586f59.jpg",
+   "foto2": "fotos/b4e2a0b68ad61859f3dabb0b027ad5a8.jpg",
+   "creado": "2026-12-08T23:35:22.062Z",
    "disponible": true
   },
   {
@@ -3632,22 +3632,10 @@
    "categoria": "PUL",
    "material": "oro laminado",
    "precio": 60,
-   "etiqueta": "Últimas piezas",
+   "etiqueta": "",
    "notas": "",
    "foto": "fotos/e919260706470dc42a69ba837d4496db.jpg",
    "creado": "2026-11-17T20:19:27.054Z",
-   "disponible": true
-  },
-  {
-   "codigo": "PUL-00056",
-   "nombre": "Pulsera 3 oros cruz",
-   "categoria": "PUL",
-   "material": "Oro Laminado",
-   "precio": 60,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/4b78f88b80e55a64f07447f4be519abb.jpg",
-   "creado": "2026-11-17T20:20:22.564Z",
    "disponible": true
   },
   {
@@ -4149,7 +4137,7 @@
    "categoria": "PUL",
    "material": "Acero Inoxidable",
    "precio": 35,
-   "etiqueta": "Últimas piezas",
+   "etiqueta": "",
    "notas": "",
    "foto": "fotos/4ecafa54b861038e06832aad7cc68d23.jpg",
    "foto2": "fotos/f969c4fd8c9907eaad68b4137970d9de.jpg",
