@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-18T03:10:03.450Z",
+ "actualizado": "2026-12-18T03:25:03.747Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -1480,7 +1480,7 @@
    "categoria": "ARE",
    "material": "Acero Inoxidable",
    "precio": 35,
-   "etiqueta": "",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/7fc4163343bac9617bb3923322e855e9.jpg",
    "creado": "2026-12-02T00:16:09.664Z",
@@ -1492,7 +1492,7 @@
    "categoria": "ARE",
    "material": "Acero3",
    "precio": 35,
-   "etiqueta": "",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/3eb5981a01ecba1fcdd2178e5a027a45.jpg",
    "creado": "2026-12-02T00:17:34.085Z",
@@ -1656,19 +1656,6 @@
    "foto": "fotos/760c0340b4e16bbc32a3a78f96d1f0ec.jpg",
    "foto2": "fotos/42fcd5a043b8dcdb783310c813c177ee.jpg",
    "creado": "2026-12-08T22:06:21.144Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ARE-00194",
-   "nombre": "Huggies Corazon Rojo 777",
-   "categoria": "ARE",
-   "material": "Acero Inoxidable",
-   "precio": 35,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/251a5d1ddb607e82256e6891b5cd379e.jpg",
-   "foto2": "fotos/964166b9ffe4cc9de9d8f5135f6794e0.jpg",
-   "creado": "2026-12-08T22:08:23.846Z",
    "disponible": true
   },
   {
