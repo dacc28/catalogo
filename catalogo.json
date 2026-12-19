@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-19T02:35:07.323Z",
+ "actualizado": "2026-12-19T02:50:03.926Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -134,6 +134,18 @@
    "disponible": true
   },
   {
+   "codigo": "ANI-00057",
+   "nombre": "Anillo Piedras Ajustable",
+   "categoria": "ANI",
+   "material": "Oro Laminado",
+   "precio": 35,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/943cbdac858a21919634890e1148b4a4.jpg",
+   "creado": "2026-11-21T22:17:54.357Z",
+   "disponible": true
+  },
+  {
    "codigo": "ANI-00059",
    "nombre": "Anillo Giratorio Mariposa Ajustable",
    "categoria": "ANI",
@@ -219,6 +231,18 @@
    "disponible": true
   },
   {
+   "codigo": "ANI-00071",
+   "nombre": "Anillo Marquesa Ajustable",
+   "categoria": "ANI",
+   "material": "Oro Laminado",
+   "precio": 35,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/368b33905174c156a84532547f0e5fe3.jpg",
+   "creado": "2026-11-27T21:10:22.917Z",
+   "disponible": true
+  },
+  {
    "codigo": "ANI-00072",
    "nombre": "Anillo Cadena Ajustable",
    "categoria": "ANI",
@@ -248,7 +272,7 @@
    "categoria": "ANI",
    "material": "Oro Laminado",
    "precio": 40,
-   "etiqueta": "Últimas piezas",
+   "etiqueta": "",
    "notas": "",
    "foto": "fotos/c0791eb7c26d8cc669a4ccc3397488d3.jpg",
    "creado": "2026-11-27T21:17:57.100Z",
@@ -309,7 +333,7 @@
    "categoria": "ANI",
    "material": "Chapa De Oro",
    "precio": 30,
-   "etiqueta": "Últimas piezas",
+   "etiqueta": "",
    "notas": "",
    "foto": "fotos/a9f4e78d3ac697ceeaac4c4f9d0bd1d5.jpg",
    "creado": "2026-12-01T23:48:11.851Z",
@@ -473,6 +497,19 @@
    "disponible": true
   },
   {
+   "codigo": "ANI-00127",
+   "nombre": "Churumbela Oval Plata #7",
+   "categoria": "ANI",
+   "material": "Oro Laminado",
+   "precio": 40,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/13546b067cbc18debfb1f67b1be73b8d.jpg",
+   "foto2": "fotos/d8eb9d392ae332634df725a41da35ea9.jpg",
+   "creado": "2026-12-08T22:54:50.522Z",
+   "disponible": true
+  },
+  {
    "codigo": "ANI-00129",
    "nombre": "Anillo Cushion Doble Ajustable",
    "categoria": "ANI",
@@ -538,6 +575,19 @@
    "disponible": true
   },
   {
+   "codigo": "ANI-00135",
+   "nombre": "Churumbela Ovales Acostados Dorado Ajustable",
+   "categoria": "ANI",
+   "material": "Oro Laminado",
+   "precio": 35,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/7f90000fa2b3f48595f255812afd1750.jpg",
+   "foto2": "fotos/a8a7ea01e8d55b9c2602ad6888826ebc.jpg",
+   "creado": "2026-12-08T23:29:32.854Z",
+   "disponible": true
+  },
+  {
    "codigo": "ANI-00136",
    "nombre": "Anillo Chunky Ajustable",
    "categoria": "ANI",
@@ -548,6 +598,19 @@
    "foto": "fotos/4924c01274de0d56bcb33bf8a6eb56ec.jpg",
    "foto2": "fotos/d330d46d7689c49ea47f3b3085068642.jpg",
    "creado": "2026-12-08T23:32:50.759Z",
+   "disponible": true
+  },
+  {
+   "codigo": "ANI-00137",
+   "nombre": "Media Churumbela Cuadrados Ajustable",
+   "categoria": "ANI",
+   "material": "Oro Laminado",
+   "precio": 30,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/8560d1892c29c6f80602b0ee9e586f59.jpg",
+   "foto2": "fotos/b4e2a0b68ad61859f3dabb0b027ad5a8.jpg",
+   "creado": "2026-12-08T23:35:22.062Z",
    "disponible": true
   },
   {
@@ -574,6 +637,18 @@
    "foto": "fotos/d18743f2c553d86d958a909802ada8f7.jpg",
    "foto2": "fotos/c04408949f3f1842d73257a9c77572be.jpg",
    "creado": "2026-12-08T23:37:30.330Z",
+   "disponible": true
+  },
+  {
+   "codigo": "ANI-00140",
+   "nombre": "Churumbela Completa Esmeralda #7",
+   "categoria": "ANI",
+   "material": "Oro Laminado",
+   "precio": 40,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/f6325a498f0c9f29a7cf8c7973cf5957.jpg",
+   "creado": "2026-12-08T23:38:33.128Z",
    "disponible": true
   },
   {
@@ -646,7 +721,7 @@
    "categoria": "ANI",
    "material": "Oro Laminado",
    "precio": 35,
-   "etiqueta": "Últimas piezas",
+   "etiqueta": "",
    "notas": "",
    "foto": "fotos/ed00084d7bebc0631ffb0c51456d9b47.jpg",
    "foto2": "fotos/8f62961845b1b918f170f026aec0a2c4.jpg",
@@ -1116,6 +1191,18 @@
    "notas": "",
    "foto": "fotos/6f6da1486e517d9eaae752131b29dc10.jpg",
    "creado": "2026-11-07T21:39:43.453Z",
+   "disponible": true
+  },
+  {
+   "codigo": "ARE-00094",
+   "nombre": "Arracadas Planas",
+   "categoria": "ARE",
+   "material": "Acero Inoxidable",
+   "precio": 35,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/70d30cbc064b5a2e2cbb1562fe64b3cc.jpg",
+   "creado": "2026-11-07T21:41:09.711Z",
    "disponible": true
   },
   {
@@ -2791,7 +2878,7 @@
    "categoria": "COL",
    "material": "Acero Inoxidable",
    "precio": 100,
-   "etiqueta": "Últimas piezas",
+   "etiqueta": "Favoritos del Live",
    "notas": "",
    "foto": "fotos/031e0c1612b353c50877c2116a047278.jpg",
    "creado": "2026-11-17T20:06:10.658Z",
@@ -3571,7 +3658,7 @@
    "categoria": "PUL",
    "material": "oro laminado",
    "precio": 60,
-   "etiqueta": "Últimas piezas",
+   "etiqueta": "",
    "notas": "",
    "foto": "fotos/e919260706470dc42a69ba837d4496db.jpg",
    "creado": "2026-11-17T20:19:27.054Z",
@@ -3743,7 +3830,7 @@
    "categoria": "PUL",
    "material": "Oro Laminado",
    "precio": 45,
-   "etiqueta": "Últimas piezas",
+   "etiqueta": "",
    "notas": "",
    "foto": "fotos/659a45c7796685ec3f2d3200ab138ce7.jpg",
    "creado": "2026-11-27T21:30:11.849Z",
@@ -3783,6 +3870,18 @@
    "notas": "",
    "foto": "fotos/a2817d0e29224af5cb5730272a3de42c.jpg",
    "creado": "2026-12-02T00:50:29.824Z",
+   "disponible": true
+  },
+  {
+   "codigo": "PUL-00112",
+   "nombre": "Brazalete CH",
+   "categoria": "PUL",
+   "material": "Oro Laminado",
+   "precio": 55,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/c7990e84d28eef270a6ef0a777be20c4.jpg",
+   "creado": "2026-12-02T00:54:08.593Z",
    "disponible": true
   },
   {
@@ -4076,7 +4175,7 @@
    "categoria": "PUL",
    "material": "Acero Inoxidable",
    "precio": 35,
-   "etiqueta": "Últimas piezas",
+   "etiqueta": "",
    "notas": "",
    "foto": "fotos/4ecafa54b861038e06832aad7cc68d23.jpg",
    "foto2": "fotos/f969c4fd8c9907eaad68b4137970d9de.jpg",
