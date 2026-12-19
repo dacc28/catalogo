@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-19T17:40:04.146Z",
+ "actualizado": "2026-12-19T17:55:04.789Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -481,19 +481,6 @@
    "notas": "",
    "foto": "fotos/f39bfc2e3f2d2d4e91620b732f77d2e6.jpg",
    "creado": "2026-12-06T00:26:27.282Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ANI-00126",
-   "nombre": "Anillo Marquesa Dorado Ajustable",
-   "categoria": "ANI",
-   "material": "",
-   "precio": 40,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/3ce1dac536a7826fc090caf73c4741be.jpg",
-   "foto2": "fotos/1f262167a2275e28fbf1cc324c051703.jpg",
-   "creado": "2026-12-08T22:51:02.578Z",
    "disponible": true
   },
   {
