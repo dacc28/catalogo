@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-19T21:45:05.106Z",
+ "actualizado": "2026-12-19T22:00:06.496Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -3836,18 +3836,6 @@
    "notas": "",
    "foto": "fotos/74d38bfcc82b762c37cdfb272996bcf3.jpg",
    "creado": "2026-11-27T21:28:22.705Z",
-   "disponible": true
-  },
-  {
-   "codigo": "PUL-00104",
-   "nombre": "Pulsera Ajustable Turquesa",
-   "categoria": "PUL",
-   "material": "",
-   "precio": 45,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/313c87b6e9cfc5a6e03117220849119a.jpg",
-   "creado": "2026-11-27T21:29:00.997Z",
    "disponible": true
   },
   {
