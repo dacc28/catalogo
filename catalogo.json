@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-19T01:20:04.253Z",
+ "actualizado": "2026-12-19T01:35:04.494Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -946,10 +946,22 @@
    "categoria": "ARE",
    "material": "Acero Inoxidable",
    "precio": 25,
-   "etiqueta": "Últimas piezas",
+   "etiqueta": "",
    "notas": "",
    "foto": "fotos/3381139ec490a66319471e67b736bc37.jpg",
    "creado": "2026-10-20T23:34:00.795Z",
+   "disponible": true
+  },
+  {
+   "codigo": "ARE-00051",
+   "nombre": "Aretes Xuping  Verde con Dorado",
+   "categoria": "ARE",
+   "material": "Acero Inoxidable",
+   "precio": 25,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/69ef185dce151cb9e3596ac3a7b4c7a3.jpg",
+   "creado": "2026-10-20T23:34:37.725Z",
    "disponible": true
   },
   {
@@ -1102,7 +1114,7 @@
    "categoria": "ARE",
    "material": "Acero Inoxidable",
    "precio": 35,
-   "etiqueta": "Últimas piezas",
+   "etiqueta": "En Tendencia",
    "notas": "",
    "foto": "fotos/dc5b9637b2a393f35f6f44c166c4faea.jpg",
    "creado": "2026-11-07T21:22:26.865Z",
@@ -1565,7 +1577,7 @@
    "categoria": "ARE",
    "material": "Acero Inoxidable",
    "precio": 35,
-   "etiqueta": "Últimas piezas",
+   "etiqueta": "Dupe Alert",
    "notas": "",
    "foto": "fotos/a28ed9e67d9526e9d9c5750b1e684fc9.jpg",
    "creado": "2026-12-05T22:50:27.115Z",
@@ -1723,19 +1735,6 @@
    "foto": "fotos/39b0d40848a35ffab0055bffa685beb2.jpg",
    "foto2": "fotos/3086f70392004be4aa692add3c003dd8.jpg",
    "creado": "2026-12-11T20:09:36.588Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ARE-00202",
-   "nombre": "Huggies Flor Fucsia",
-   "categoria": "ARE",
-   "material": "Oro Laminado",
-   "precio": 35,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/4173f94783c43f928985c0be8d2d942d.jpg",
-   "foto2": "fotos/6a8ea8b9ad70bd6c6afe88a132eb9a07.jpg",
-   "creado": "2026-12-11T20:10:02.632Z",
    "disponible": true
   },
   {
@@ -2786,6 +2785,18 @@
    "disponible": true
   },
   {
+   "codigo": "COL-00052",
+   "nombre": "Collar de Chicle Verde Doble",
+   "categoria": "COL",
+   "material": "Yakli",
+   "precio": 80,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/976803b49b730e6e78910e0a8b98c89b.jpg",
+   "creado": "2026-10-20T18:59:12.568Z",
+   "disponible": true
+  },
+  {
    "codigo": "COL-00054",
    "nombre": "Collar de Caracol Turbo",
    "categoria": "COL",
@@ -2803,7 +2814,7 @@
    "categoria": "COL",
    "material": "Acero Inoxidable",
    "precio": 100,
-   "etiqueta": "Favoritos del Live",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/031e0c1612b353c50877c2116a047278.jpg",
    "creado": "2026-11-17T20:06:10.658Z",
@@ -3619,7 +3630,7 @@
    "categoria": "PUL",
    "material": "Oro Laminado",
    "precio": 50,
-   "etiqueta": "Últimas piezas",
+   "etiqueta": "",
    "notas": "",
    "foto": "fotos/91cfa2dbe38bb98b89636c81ce6f2042.jpg",
    "foto2": "fotos/e838835c694fe05ff0454371699a75b5.jpg",
