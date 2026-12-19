@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-18T23:50:05.210Z",
+ "actualizado": "2026-12-19T00:05:04.478Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -975,18 +975,6 @@
    "notas": "",
    "foto": "fotos/3381139ec490a66319471e67b736bc37.jpg",
    "creado": "2026-10-20T23:34:00.795Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ARE-00051",
-   "nombre": "Aretes Xuping  Verde con Dorado",
-   "categoria": "ARE",
-   "material": "Acero Inoxidable",
-   "precio": 25,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/69ef185dce151cb9e3596ac3a7b4c7a3.jpg",
-   "creado": "2026-10-20T23:34:37.725Z",
    "disponible": true
   },
   {
@@ -3694,7 +3682,7 @@
    "categoria": "PUL",
    "material": "Oro Laminado",
    "precio": 50,
-   "etiqueta": "",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/91cfa2dbe38bb98b89636c81ce6f2042.jpg",
    "foto2": "fotos/e838835c694fe05ff0454371699a75b5.jpg",
