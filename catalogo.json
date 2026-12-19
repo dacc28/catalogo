@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-19T14:40:04.096Z",
+ "actualizado": "2026-12-19T14:55:14.262Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -134,6 +134,18 @@
    "disponible": true
   },
   {
+   "codigo": "ANI-00057",
+   "nombre": "Anillo Piedras Ajustable",
+   "categoria": "ANI",
+   "material": "Oro Laminado",
+   "precio": 35,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/943cbdac858a21919634890e1148b4a4.jpg",
+   "creado": "2026-11-21T22:17:54.357Z",
+   "disponible": true
+  },
+  {
    "codigo": "ANI-00059",
    "nombre": "Anillo Giratorio Mariposa Ajustable",
    "categoria": "ANI",
@@ -219,12 +231,24 @@
    "disponible": true
   },
   {
+   "codigo": "ANI-00071",
+   "nombre": "Anillo Marquesa Ajustable",
+   "categoria": "ANI",
+   "material": "Oro Laminado",
+   "precio": 35,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/368b33905174c156a84532547f0e5fe3.jpg",
+   "creado": "2026-11-27T21:10:22.917Z",
+   "disponible": true
+  },
+  {
    "codigo": "ANI-00072",
    "nombre": "Anillo Cadena Ajustable",
    "categoria": "ANI",
    "material": "Oro Laminado",
    "precio": 35,
-   "etiqueta": "Últimas piezas",
+   "etiqueta": "",
    "notas": "",
    "foto": "fotos/cd08be813b6ccca01251a88f892ec2aa.jpg",
    "creado": "2026-11-27T21:11:36.727Z",
@@ -248,7 +272,7 @@
    "categoria": "ANI",
    "material": "Oro Laminado",
    "precio": 40,
-   "etiqueta": "Últimas piezas",
+   "etiqueta": "",
    "notas": "",
    "foto": "fotos/c0791eb7c26d8cc669a4ccc3397488d3.jpg",
    "creado": "2026-11-27T21:17:57.100Z",
@@ -309,7 +333,7 @@
    "categoria": "ANI",
    "material": "Chapa De Oro",
    "precio": 30,
-   "etiqueta": "Últimas piezas",
+   "etiqueta": "",
    "notas": "",
    "foto": "fotos/a9f4e78d3ac697ceeaac4c4f9d0bd1d5.jpg",
    "creado": "2026-12-01T23:48:11.851Z",
@@ -551,6 +575,19 @@
    "disponible": true
   },
   {
+   "codigo": "ANI-00135",
+   "nombre": "Churumbela Ovales Acostados Dorado Ajustable",
+   "categoria": "ANI",
+   "material": "Oro Laminado",
+   "precio": 35,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/7f90000fa2b3f48595f255812afd1750.jpg",
+   "foto2": "fotos/a8a7ea01e8d55b9c2602ad6888826ebc.jpg",
+   "creado": "2026-12-08T23:29:32.854Z",
+   "disponible": true
+  },
+  {
    "codigo": "ANI-00136",
    "nombre": "Anillo Chunky Ajustable",
    "categoria": "ANI",
@@ -561,6 +598,19 @@
    "foto": "fotos/4924c01274de0d56bcb33bf8a6eb56ec.jpg",
    "foto2": "fotos/d330d46d7689c49ea47f3b3085068642.jpg",
    "creado": "2026-12-08T23:32:50.759Z",
+   "disponible": true
+  },
+  {
+   "codigo": "ANI-00137",
+   "nombre": "Media Churumbela Cuadrados Ajustable",
+   "categoria": "ANI",
+   "material": "Oro Laminado",
+   "precio": 30,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/8560d1892c29c6f80602b0ee9e586f59.jpg",
+   "foto2": "fotos/b4e2a0b68ad61859f3dabb0b027ad5a8.jpg",
+   "creado": "2026-12-08T23:35:22.062Z",
    "disponible": true
   },
   {
