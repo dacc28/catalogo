@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-19T20:05:03.854Z",
+ "actualizado": "2026-12-19T21:45:05.106Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -2309,19 +2309,6 @@
    "disponible": true
   },
   {
-   "codigo": "ARE-00257",
-   "nombre": "Arracada 3 líneas Colores",
-   "categoria": "ARE",
-   "material": "Oro Laminado",
-   "precio": 35,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/65a1332bb070c5ec7b6feb70c4329304.jpg",
-   "foto2": "fotos/3392e382e6c7b64dc380b827ce5604fc.jpg",
-   "creado": "2026-12-15T20:34:51.521Z",
-   "disponible": true
-  },
-  {
    "codigo": "ARE-00258",
    "nombre": "Arracada Cadena Brillosas",
    "categoria": "ARE",
@@ -4214,7 +4201,7 @@
    "categoria": "PUL",
    "material": "Acero Inoxidable",
    "precio": 35,
-   "etiqueta": "",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/4ecafa54b861038e06832aad7cc68d23.jpg",
    "foto2": "fotos/f969c4fd8c9907eaad68b4137970d9de.jpg",
