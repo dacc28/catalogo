@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-19T00:05:04.478Z",
+ "actualizado": "2026-12-19T00:20:05.324Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -2834,18 +2834,6 @@
    "notas": "",
    "foto": "fotos/e520723526255e45d383115a128c0a80.jpg",
    "creado": "2026-10-20T18:55:48.308Z",
-   "disponible": true
-  },
-  {
-   "codigo": "COL-00052",
-   "nombre": "Collar de Chicle Verde Doble",
-   "categoria": "COL",
-   "material": "Yakli",
-   "precio": 80,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/976803b49b730e6e78910e0a8b98c89b.jpg",
-   "creado": "2026-10-20T18:59:12.568Z",
    "disponible": true
   },
   {
