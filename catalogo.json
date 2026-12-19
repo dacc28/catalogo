@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-19T03:05:03.689Z",
+ "actualizado": "2026-12-19T03:20:04.159Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -67,7 +67,7 @@
    "categoria": "ANI",
    "material": "Acero Inoxidable",
    "precio": 35,
-   "etiqueta": "Dupe Alert",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/0cea7a46c4415de7defb1685bc8f6a51.jpg",
    "creado": "2026-11-17T23:29:26.247Z",
@@ -155,19 +155,6 @@
    "notas": "",
    "foto": "fotos/daabfdcae3e36607b4641fb0692b4839.jpg",
    "creado": "2026-11-24T19:01:09.644Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ANI-00060",
-   "nombre": "Anillo Giratorio Esmeralda Ajustable",
-   "categoria": "ANI",
-   "material": "Chapa De Oro",
-   "precio": 45,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/66d50daddc93936483d37b5cdb37b0eb.jpg",
-   "foto2": "fotos/9b369609a3fb9e812b4749dd1f219378.jpg",
-   "creado": "2026-11-24T19:01:59.058Z",
    "disponible": true
   },
   {
@@ -497,19 +484,6 @@
    "disponible": true
   },
   {
-   "codigo": "ANI-00127",
-   "nombre": "Churumbela Oval Plata #7",
-   "categoria": "ANI",
-   "material": "Oro Laminado",
-   "precio": 40,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/13546b067cbc18debfb1f67b1be73b8d.jpg",
-   "foto2": "fotos/d8eb9d392ae332634df725a41da35ea9.jpg",
-   "creado": "2026-12-08T22:54:50.522Z",
-   "disponible": true
-  },
-  {
    "codigo": "ANI-00129",
    "nombre": "Anillo Cushion Doble Ajustable",
    "categoria": "ANI",
@@ -640,18 +614,6 @@
    "disponible": true
   },
   {
-   "codigo": "ANI-00140",
-   "nombre": "Churumbela Completa Esmeralda #7",
-   "categoria": "ANI",
-   "material": "Oro Laminado",
-   "precio": 40,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/f6325a498f0c9f29a7cf8c7973cf5957.jpg",
-   "creado": "2026-12-08T23:38:33.128Z",
-   "disponible": true
-  },
-  {
    "codigo": "ANI-00141",
    "nombre": "Media Churumbela Multishape Ajustable",
    "categoria": "ANI",
@@ -669,7 +631,7 @@
    "categoria": "ANI",
    "material": "Oro Laminado",
    "precio": 35,
-   "etiqueta": "",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/2db59f25c32f3be08ba7a632369b7021.jpg",
    "foto2": "fotos/211cc599e9a5fb811d625f9031448fb2.jpg",
@@ -1218,18 +1180,6 @@
    "disponible": true
   },
   {
-   "codigo": "ARE-00097",
-   "nombre": "Huggies Flor",
-   "categoria": "ARE",
-   "material": "Acero Inoxidable",
-   "precio": 35,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/253e4c20b464d45cd9b47a04e0af9693.jpg",
-   "creado": "2026-11-07T21:48:20.046Z",
-   "disponible": true
-  },
-  {
    "codigo": "ARE-00099",
    "nombre": "Huggie Brillo",
    "categoria": "ARE",
@@ -1378,19 +1328,6 @@
    "disponible": true
   },
   {
-   "codigo": "ARE-00127",
-   "nombre": "Arracadas brillosas pequeñas",
-   "categoria": "ARE",
-   "material": "Oro Laminado",
-   "precio": 40,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/b47b59f65b8c4d41b082c3f10a02b281.jpg",
-   "foto2": "fotos/ba4440fbe5f3cb9ec583009a1bde3edf.jpg",
-   "creado": "2026-11-24T21:07:06.712Z",
-   "disponible": true
-  },
-  {
    "codigo": "ARE-00129",
    "nombre": "Huggies Corazon Rojo",
    "categoria": "ARE",
@@ -1408,7 +1345,7 @@
    "categoria": "ARE",
    "material": "Oro Laminado",
    "precio": 40,
-   "etiqueta": "",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/3f8a06393b9df32054622131939a5859.jpg",
    "creado": "2026-11-27T21:41:25.413Z",
@@ -1437,18 +1374,6 @@
    "foto": "fotos/49b348d9364129aba56a524ea1094dcc.jpg",
    "foto2": "fotos/c95ed99aa16eeffdfcea7f2bf53477a5.jpg",
    "creado": "2026-11-28T22:14:59.205Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ARE-00145",
-   "nombre": "Aretes Corazones Bitono",
-   "categoria": "ARE",
-   "material": "Acero Inoxidable",
-   "precio": 35,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/64b3bc5f80d5b8d6017d102dcdce589c.jpg",
-   "creado": "2026-11-28T22:17:10.723Z",
    "disponible": true
   },
   {
@@ -1622,18 +1547,6 @@
    "disponible": true
   },
   {
-   "codigo": "ARE-00187",
-   "nombre": "Mini arracadas doradas",
-   "categoria": "ARE",
-   "material": "Acero Inoxidable",
-   "precio": 30,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/8cfcd394e5427b5180eb308b01c7b5cb.jpg",
-   "creado": "2026-12-08T20:26:20.711Z",
-   "disponible": true
-  },
-  {
    "codigo": "ARE-00188",
    "nombre": "Mini arracadas Bitono",
    "categoria": "ARE",
@@ -1729,7 +1642,7 @@
    "categoria": "ARE",
    "material": "Oro Laminado",
    "precio": 35,
-   "etiqueta": "",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/cefa87fabfdb94e36f4dfb04ce37fa4b.jpg",
    "foto2": "fotos/12b4971b447b2fdb7ee523facd55d9a0.jpg",
@@ -1773,19 +1686,6 @@
    "foto": "fotos/39b0d40848a35ffab0055bffa685beb2.jpg",
    "foto2": "fotos/3086f70392004be4aa692add3c003dd8.jpg",
    "creado": "2026-12-11T20:09:36.588Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ARE-00202",
-   "nombre": "Huggies Flor Fucsia",
-   "categoria": "ARE",
-   "material": "Oro Laminado",
-   "precio": 35,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/4173f94783c43f928985c0be8d2d942d.jpg",
-   "foto2": "fotos/6a8ea8b9ad70bd6c6afe88a132eb9a07.jpg",
-   "creado": "2026-12-11T20:10:02.632Z",
    "disponible": true
   },
   {
@@ -3830,22 +3730,10 @@
    "categoria": "PUL",
    "material": "Oro Laminado",
    "precio": 45,
-   "etiqueta": "",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/659a45c7796685ec3f2d3200ab138ce7.jpg",
    "creado": "2026-11-27T21:30:11.849Z",
-   "disponible": true
-  },
-  {
-   "codigo": "PUL-00106",
-   "nombre": "Pulsera Ajustable Rosa",
-   "categoria": "PUL",
-   "material": "Oro Laminado",
-   "precio": 45,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/c977fb5619dade99643a464de01e146f.jpg",
-   "creado": "2026-11-27T21:31:04.828Z",
    "disponible": true
   },
   {
@@ -3858,18 +3746,6 @@
    "notas": "",
    "foto": "fotos/0c40dde8cc790a0ef1f643b9bd9efb4e.jpg",
    "creado": "2026-11-27T21:50:28.184Z",
-   "disponible": true
-  },
-  {
-   "codigo": "PUL-00111",
-   "nombre": "Brazalete Trebol VanC",
-   "categoria": "PUL",
-   "material": "Oro Laminado",
-   "precio": 50,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/a2817d0e29224af5cb5730272a3de42c.jpg",
-   "creado": "2026-12-02T00:50:29.824Z",
    "disponible": true
   },
   {
