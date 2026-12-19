@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-19T01:05:04.774Z",
+ "actualizado": "2026-12-19T01:20:04.253Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -228,18 +228,6 @@
    "notas": "",
    "foto": "fotos/a2452db38a6b13fabe62406b49d71215.jpg",
    "creado": "2026-11-27T21:06:59.126Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ANI-00071",
-   "nombre": "Anillo Marquesa Ajustable",
-   "categoria": "ANI",
-   "material": "Oro Laminado",
-   "precio": 35,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/368b33905174c156a84532547f0e5fe3.jpg",
-   "creado": "2026-11-27T21:10:22.917Z",
    "disponible": true
   },
   {
@@ -494,19 +482,6 @@
    "foto": "fotos/3ce1dac536a7826fc090caf73c4741be.jpg",
    "foto2": "fotos/1f262167a2275e28fbf1cc324c051703.jpg",
    "creado": "2026-12-08T22:51:02.578Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ANI-00127",
-   "nombre": "Churumbela Oval Plata #7",
-   "categoria": "ANI",
-   "material": "Oro Laminado",
-   "precio": 40,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/13546b067cbc18debfb1f67b1be73b8d.jpg",
-   "foto2": "fotos/d8eb9d392ae332634df725a41da35ea9.jpg",
-   "creado": "2026-12-08T22:54:50.522Z",
    "disponible": true
   },
   {
@@ -1366,19 +1341,6 @@
    "disponible": true
   },
   {
-   "codigo": "ARE-00127",
-   "nombre": "Arracadas brillosas pequeñas",
-   "categoria": "ARE",
-   "material": "Oro Laminado",
-   "precio": 40,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/b47b59f65b8c4d41b082c3f10a02b281.jpg",
-   "foto2": "fotos/ba4440fbe5f3cb9ec583009a1bde3edf.jpg",
-   "creado": "2026-11-24T21:07:06.712Z",
-   "disponible": true
-  },
-  {
    "codigo": "ARE-00129",
    "nombre": "Huggies Corazon Rojo",
    "categoria": "ARE",
@@ -1982,19 +1944,6 @@
    "foto": "fotos/ceb5941130d3453cec2b907307a9e7b4.jpg",
    "foto2": "fotos/bcc3ca8565fcf0d53c94fe8e59e933dc.jpg",
    "creado": "2026-12-11T21:58:24.416Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ARE-00226",
-   "nombre": "Broqueles Flores de color",
-   "categoria": "ARE",
-   "material": "Oro Laminado",
-   "precio": 45,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/21e8424ef95adb9b65c54350bdb901d2.jpg",
-   "foto2": "fotos/50e18db55f4c0c824b685e07244f3975.jpg",
-   "creado": "2026-12-11T23:01:35.579Z",
    "disponible": true
   },
   {
