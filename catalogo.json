@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-19T18:10:04.540Z",
+ "actualizado": "2026-12-19T20:05:03.854Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -2218,6 +2218,19 @@
    "disponible": true
   },
   {
+   "codigo": "ARE-00248",
+   "nombre": "Arracadas Flor Giratoria",
+   "categoria": "ARE",
+   "material": "Oro Laminado",
+   "precio": 35,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/5b1be9738430cdac8ffd03788fdd78dd.jpg",
+   "foto2": "fotos/a33bccdc18ddc4e109e6531d26063288.jpg",
+   "creado": "2026-12-15T20:03:40.842Z",
+   "disponible": true
+  },
+  {
    "codigo": "ARE-00250",
    "nombre": "Arracadas Largas Diamante",
    "categoria": "ARE",
@@ -2296,6 +2309,19 @@
    "disponible": true
   },
   {
+   "codigo": "ARE-00257",
+   "nombre": "Arracada 3 líneas Colores",
+   "categoria": "ARE",
+   "material": "Oro Laminado",
+   "precio": 35,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/65a1332bb070c5ec7b6feb70c4329304.jpg",
+   "foto2": "fotos/3392e382e6c7b64dc380b827ce5604fc.jpg",
+   "creado": "2026-12-15T20:34:51.521Z",
+   "disponible": true
+  },
+  {
    "codigo": "ARE-00258",
    "nombre": "Arracada Cadena Brillosas",
    "categoria": "ARE",
@@ -2306,6 +2332,19 @@
    "foto": "fotos/4ca4ea5cbb2b2ee33c7a852f78ae1c21.jpg",
    "foto2": "fotos/5282590660d598252ddaecf6b73e8b07.jpg",
    "creado": "2026-12-15T20:35:08.458Z",
+   "disponible": true
+  },
+  {
+   "codigo": "ARE-00259",
+   "nombre": "Arracada U Brillosas",
+   "categoria": "ARE",
+   "material": "Oro Laminado",
+   "precio": 35,
+   "etiqueta": "",
+   "notas": "",
+   "foto": "fotos/70cdf008ca0ed4ac02ebbc99276d6415.jpg",
+   "foto2": "fotos/44964d2b40989822f61f425aaf09dbaf.jpg",
+   "creado": "2026-12-15T20:35:40.693Z",
    "disponible": true
   },
   {
