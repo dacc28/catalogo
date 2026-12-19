@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-19T01:50:03.921Z",
+ "actualizado": "2026-12-19T02:20:03.931Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -228,18 +228,6 @@
    "notas": "",
    "foto": "fotos/a2452db38a6b13fabe62406b49d71215.jpg",
    "creado": "2026-11-27T21:06:59.126Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ANI-00071",
-   "nombre": "Anillo Marquesa Ajustable",
-   "categoria": "ANI",
-   "material": "Oro Laminado",
-   "precio": 35,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/368b33905174c156a84532547f0e5fe3.jpg",
-   "creado": "2026-11-27T21:10:22.917Z",
    "disponible": true
   },
   {
@@ -497,19 +485,6 @@
    "disponible": true
   },
   {
-   "codigo": "ANI-00127",
-   "nombre": "Churumbela Oval Plata #7",
-   "categoria": "ANI",
-   "material": "Oro Laminado",
-   "precio": 40,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/13546b067cbc18debfb1f67b1be73b8d.jpg",
-   "foto2": "fotos/d8eb9d392ae332634df725a41da35ea9.jpg",
-   "creado": "2026-12-08T22:54:50.522Z",
-   "disponible": true
-  },
-  {
    "codigo": "ANI-00129",
    "nombre": "Anillo Cushion Doble Ajustable",
    "categoria": "ANI",
@@ -575,19 +550,6 @@
    "disponible": true
   },
   {
-   "codigo": "ANI-00135",
-   "nombre": "Churumbela Ovales Acostados Dorado Ajustable",
-   "categoria": "ANI",
-   "material": "Oro Laminado",
-   "precio": 35,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/7f90000fa2b3f48595f255812afd1750.jpg",
-   "foto2": "fotos/a8a7ea01e8d55b9c2602ad6888826ebc.jpg",
-   "creado": "2026-12-08T23:29:32.854Z",
-   "disponible": true
-  },
-  {
    "codigo": "ANI-00136",
    "nombre": "Anillo Chunky Ajustable",
    "categoria": "ANI",
@@ -637,18 +599,6 @@
    "foto": "fotos/d18743f2c553d86d958a909802ada8f7.jpg",
    "foto2": "fotos/c04408949f3f1842d73257a9c77572be.jpg",
    "creado": "2026-12-08T23:37:30.330Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ANI-00140",
-   "nombre": "Churumbela Completa Esmeralda #7",
-   "categoria": "ANI",
-   "material": "Oro Laminado",
-   "precio": 40,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/f6325a498f0c9f29a7cf8c7973cf5957.jpg",
-   "creado": "2026-12-08T23:38:33.128Z",
    "disponible": true
   },
   {
@@ -721,7 +671,7 @@
    "categoria": "ANI",
    "material": "Oro Laminado",
    "precio": 35,
-   "etiqueta": "",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/ed00084d7bebc0631ffb0c51456d9b47.jpg",
    "foto2": "fotos/8f62961845b1b918f170f026aec0a2c4.jpg",
@@ -1191,18 +1141,6 @@
    "notas": "",
    "foto": "fotos/6f6da1486e517d9eaae752131b29dc10.jpg",
    "creado": "2026-11-07T21:39:43.453Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ARE-00094",
-   "nombre": "Arracadas Planas",
-   "categoria": "ARE",
-   "material": "Acero Inoxidable",
-   "precio": 35,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/70d30cbc064b5a2e2cbb1562fe64b3cc.jpg",
-   "creado": "2026-11-07T21:41:09.711Z",
    "disponible": true
   },
   {
