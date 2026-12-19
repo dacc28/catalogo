@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-19T03:35:03.265Z",
+ "actualizado": "2026-12-19T03:50:04.009Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -1327,31 +1327,6 @@
    "disponible": true
   },
   {
-   "codigo": "ARE-00119",
-   "nombre": "Paquete Duo Bvlgari - Dos pares (dorado y plateado)",
-   "categoria": "ARE",
-   "material": "Acero Inoxidable",
-   "precio": 45,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/8c8b355566d9a6378846e172d346480e.jpg",
-   "foto2": "fotos/9a41407ed6e912f790e82c977e175315.jpg",
-   "creado": "2026-11-24T19:08:59.729Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ARE-00121",
-   "nombre": "Arracadas lisas medianas",
-   "categoria": "ARE",
-   "material": "Acero Inoxidable",
-   "precio": 15,
-   "etiqueta": "",
-   "notas": "",
-   "foto": "fotos/14fea444ff1c2ebf100b9ce3980e3f75.jpg",
-   "creado": "2026-11-24T19:24:23.793Z",
-   "disponible": true
-  },
-  {
    "codigo": "ARE-00125",
    "nombre": "Arracadas con espejo",
    "categoria": "ARE",
@@ -1724,19 +1699,6 @@
    "disponible": true
   },
   {
-   "codigo": "ARE-00198",
-   "nombre": "Huggies Lineas de Brillos",
-   "categoria": "ARE",
-   "material": "Oro Laminado",
-   "precio": 35,
-   "etiqueta": "",
-   "notas": "",
-   "foto": "fotos/cefa87fabfdb94e36f4dfb04ce37fa4b.jpg",
-   "foto2": "fotos/12b4971b447b2fdb7ee523facd55d9a0.jpg",
-   "creado": "2026-12-08T22:11:36.988Z",
-   "disponible": true
-  },
-  {
    "codigo": "ARE-00199",
    "nombre": "Huggies Flor de Diamante",
    "categoria": "ARE",
@@ -1768,7 +1730,7 @@
    "categoria": "ARE",
    "material": "Oro Laminado",
    "precio": 35,
-   "etiqueta": "",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/39b0d40848a35ffab0055bffa685beb2.jpg",
    "foto2": "fotos/3086f70392004be4aa692add3c003dd8.jpg",
@@ -3837,15 +3799,15 @@
    "disponible": true
   },
   {
-   "codigo": "PUL-00109",
-   "nombre": "Semanario Lisa",
+   "codigo": "PUL-00106",
+   "nombre": "Pulsera Ajustable Rosa",
    "categoria": "PUL",
-   "material": "Acero Inoxidable",
-   "precio": 90,
+   "material": "Oro Laminado",
+   "precio": 45,
    "etiqueta": "Últimas piezas",
    "notas": "",
-   "foto": "fotos/0c40dde8cc790a0ef1f643b9bd9efb4e.jpg",
-   "creado": "2026-11-27T21:50:28.184Z",
+   "foto": "fotos/c977fb5619dade99643a464de01e146f.jpg",
+   "creado": "2026-11-27T21:31:04.828Z",
    "disponible": true
   },
   {
@@ -4042,19 +4004,6 @@
    "disponible": true
   },
   {
-   "codigo": "PUL-00136",
-   "nombre": "Pulsera VanC brillo Amarillo",
-   "categoria": "PUL",
-   "material": "Acero Inoxidable",
-   "precio": 45,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/4e07188f7a7ab958c118d49369d495fd.jpg",
-   "foto2": "fotos/a9632fcdc6e7f33bdb728788dfe0f890.jpg",
-   "creado": "2026-12-11T20:03:59.447Z",
-   "disponible": true
-  },
-  {
    "codigo": "PUL-00140",
    "nombre": "Pulsera Placa Perla",
    "categoria": "PUL",
@@ -4091,19 +4040,6 @@
    "foto": "fotos/2fac987be76b07ef93585dfd730b9460.jpg",
    "foto2": "fotos/b7da06aabafaca41de61d60e0f27de5d.jpg",
    "creado": "2026-12-11T21:40:32.357Z",
-   "disponible": true
-  },
-  {
-   "codigo": "PUL-00143",
-   "nombre": "Pulsera Tenis Turquesa Plata",
-   "categoria": "PUL",
-   "material": "Acero Inoxidable",
-   "precio": 45,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/6ccfd3eae8c521b2e9173b26c6eb8a68.jpg",
-   "foto2": "fotos/0c6f6293c7a61b9fb564a0d315fbb91c.jpg",
-   "creado": "2026-12-11T21:40:56.816Z",
    "disponible": true
   },
   {
@@ -4195,19 +4131,6 @@
    "foto": "fotos/d075da8d3ece44f7966184afcbeca291.jpg",
    "foto2": "fotos/a43646579e00dabeaa4a232904722621.jpg",
    "creado": "2026-12-16T20:50:25.890Z",
-   "disponible": true
-  },
-  {
-   "codigo": "PUL-00155",
-   "nombre": "Pulsera Tenis Puntos Doble Dorada",
-   "categoria": "PUL",
-   "material": "Acero Inoxidable",
-   "precio": 45,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/d0e4f75e6618a22cf4be8a3a84368bdf.jpg",
-   "foto2": "fotos/0140ea76ebbd302638160da199547c14.jpg",
-   "creado": "2026-12-16T20:52:26.635Z",
    "disponible": true
   },
   {
