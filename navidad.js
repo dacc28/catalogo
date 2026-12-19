@@ -75,6 +75,7 @@
       var s=el('<span class="nv-av" role="button" tabindex="0"><i class="fa-solid fa-snowflake"></i><b>Horario navideño:</b> pide y paga como siempre; se atiende en días hábiles <u>Ver horario</u></span>');
       s.onclick=irHorario; av.insertBefore(s,av.firstChild);
     }
+    var mca=document.querySelector('.marca a'); if(mca&&!mca.querySelector('.nv-gorro-a')) mca.insertAdjacentHTML('beforeend',GORRO.replace('class="nv-gorro"','class="nv-gorro-a"'));
     var med=document.querySelector('.pr-medal'); if(med&&!med.querySelector('.nv-gorro')) med.insertAdjacentHTML('beforeend',GORRO);
     var ban=document.getElementById('banner');
     if(ban&&!ban.querySelector('.nv-ban')){

@@ -23,6 +23,10 @@
 .nv-av u{margin-left:6px;text-underline-offset:3px;color:#fff}
 .nv-av:hover u{color:var(--amarillo)}
 
+/* gorro en la última «a» de Marvea */
+.nav .marca a{position:relative}
+.nv-gorro-a{position:absolute;left:80%;top:-22%;width:22%;height:auto;transform:rotate(13deg);transform-origin:40% 80%;filter:drop-shadow(0 3px 4px rgba(35,26,32,.22));pointer-events:none}
+
 /* portada */
 .nv-gorro{position:absolute;width:58px;height:auto;left:50%;top:-29px;margin-left:-14px;transform:rotate(14deg);filter:drop-shadow(0 4px 6px rgba(35,26,32,.25));pointer-events:none;z-index:2}
 @media(max-width:820px){.nv-gorro{width:46px;top:-23px;margin-left:-11px}}
