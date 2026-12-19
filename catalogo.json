@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-19T04:05:04.018Z",
+ "actualizado": "2026-12-19T04:30:05.385Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -1218,18 +1218,6 @@
    "disponible": true
   },
   {
-   "codigo": "ARE-00097",
-   "nombre": "Huggies Flor",
-   "categoria": "ARE",
-   "material": "Acero Inoxidable",
-   "precio": 35,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/253e4c20b464d45cd9b47a04e0af9693.jpg",
-   "creado": "2026-11-07T21:48:20.046Z",
-   "disponible": true
-  },
-  {
    "codigo": "ARE-00099",
    "nombre": "Huggie Brillo",
    "categoria": "ARE",
@@ -1307,7 +1295,7 @@
    "categoria": "ARE",
    "material": "Chapa De Oro",
    "precio": 135,
-   "etiqueta": "",
+   "etiqueta": "Últimas piezas",
    "notas": "Cada par te sale en $22.50!",
    "foto": "fotos/cc9ec1aed719cdd8afcbc9aceccf403f.jpg",
    "creado": "2026-11-21T23:50:41.132Z",
@@ -1622,18 +1610,6 @@
    "disponible": true
   },
   {
-   "codigo": "ARE-00187",
-   "nombre": "Mini arracadas doradas",
-   "categoria": "ARE",
-   "material": "Acero Inoxidable",
-   "precio": 30,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/8cfcd394e5427b5180eb308b01c7b5cb.jpg",
-   "creado": "2026-12-08T20:26:20.711Z",
-   "disponible": true
-  },
-  {
    "codigo": "ARE-00188",
    "nombre": "Mini arracadas Bitono",
    "categoria": "ARE",
@@ -1729,7 +1705,7 @@
    "categoria": "ARE",
    "material": "Oro Laminado",
    "precio": 35,
-   "etiqueta": "",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/cefa87fabfdb94e36f4dfb04ce37fa4b.jpg",
    "foto2": "fotos/12b4971b447b2fdb7ee523facd55d9a0.jpg",
@@ -1924,7 +1900,7 @@
    "categoria": "ARE",
    "material": "",
    "precio": 35,
-   "etiqueta": "",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/ad9531883d088aa86440968d12ecb59f.jpg",
    "foto2": "fotos/e316b405fa7112d9022a56d01b6cca78.jpg",
@@ -2319,19 +2295,6 @@
    "foto": "fotos/ba3103e8d0fbd4eb1cca187486e783a9.jpg",
    "foto2": "fotos/84190c5b7ac6cfa22c3a7febfdf14903.jpg",
    "creado": "2026-12-15T21:31:43.230Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ARE-00261",
-   "nombre": "Huggies 3 Piedras",
-   "categoria": "ARE",
-   "material": "Oro Laminado",
-   "precio": 35,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/0b5d30ad9a3c7e6f67f97223bf685b16.jpg",
-   "foto2": "fotos/7436b323fa2b277c51d6999c6c854e27.jpg",
-   "creado": "2026-12-15T21:32:02.246Z",
    "disponible": true
   },
   {
