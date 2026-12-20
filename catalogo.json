@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-20T04:45:05.877Z",
+ "actualizado": "2026-12-20T05:00:04.742Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -551,6 +551,19 @@
    "disponible": true
   },
   {
+   "codigo": "ANI-00134",
+   "nombre": "Anillo Oval Dorado Ajustable",
+   "categoria": "ANI",
+   "material": "",
+   "precio": 30,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/d90df4d785a472678ce4b98ea47b703e.jpg",
+   "foto2": "fotos/a11f77e7c7bb1877a6db974f66048d18.jpg",
+   "creado": "2026-12-08T23:26:07.908Z",
+   "disponible": true
+  },
+  {
    "codigo": "ANI-00136",
    "nombre": "Anillo Chunky Ajustable",
    "categoria": "ANI",
@@ -587,18 +600,6 @@
    "foto": "fotos/d18743f2c553d86d958a909802ada8f7.jpg",
    "foto2": "fotos/c04408949f3f1842d73257a9c77572be.jpg",
    "creado": "2026-12-08T23:37:30.330Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ANI-00140",
-   "nombre": "Churumbela Completa Esmeralda #7",
-   "categoria": "ANI",
-   "material": "Oro Laminado",
-   "precio": 40,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/f6325a498f0c9f29a7cf8c7973cf5957.jpg",
-   "creado": "2026-12-08T23:38:33.128Z",
    "disponible": true
   },
   {
@@ -796,18 +797,6 @@
    "disponible": true
   },
   {
-   "codigo": "ARE-00004",
-   "nombre": "Aretes Verde Manzana",
-   "categoria": "ARE",
-   "material": "Acero Inoxidable",
-   "precio": 55,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/a5debac664f188ea1a64b42f06beb857.jpg",
-   "creado": "2026-10-19T01:50:35.213Z",
-   "disponible": true
-  },
-  {
    "codigo": "ARE-00013",
    "nombre": "Arracadas Bicolor",
    "categoria": "ARE",
@@ -841,18 +830,6 @@
    "notas": "",
    "foto": "fotos/2efc4e38768544719976c06b59927940.jpg",
    "creado": "2026-10-20T23:08:48.845Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ARE-00028",
-   "nombre": "Aretes Xuping Marmoleados",
-   "categoria": "ARE",
-   "material": "Acero Inoxidable",
-   "precio": 25,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/5feed9707890ac67c83d2085fad5b4c0.jpg",
-   "creado": "2026-10-20T23:10:20.995Z",
    "disponible": true
   },
   {
@@ -1767,19 +1744,6 @@
    "disponible": true
   },
   {
-   "codigo": "ARE-00208",
-   "nombre": "Aretes Marron",
-   "categoria": "ARE",
-   "material": "Chapa De Oro",
-   "precio": 35,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/28e91f8ac60cbc479fa98003bb344133.jpg",
-   "foto2": "fotos/2bfbf7caab50314e5ae8448bf16c8528.jpg",
-   "creado": "2026-12-11T20:15:19.115Z",
-   "disponible": true
-  },
-  {
    "codigo": "ARE-00209",
    "nombre": "Arracadas CD con Brillo",
    "categoria": "ARE",
@@ -2481,19 +2445,6 @@
    "disponible": true
   },
   {
-   "codigo": "ARE-00290",
-   "nombre": "Aretes Flor Giratoria",
-   "categoria": "ARE",
-   "material": "Acero Inoxidable",
-   "precio": 35,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/f5f826cb6269ce65350dbb1c25f1f395.jpg",
-   "foto2": "fotos/72dca207fca0d18a3267b2e16887a888.jpg",
-   "creado": "2026-12-16T20:30:35.195Z",
-   "disponible": true
-  },
-  {
    "codigo": "ARE-00291",
    "nombre": "Aretes Trenza Plata",
    "categoria": "ARE",
@@ -2789,19 +2740,6 @@
    "disponible": true
   },
   {
-   "codigo": "COL-00076",
-   "nombre": "Collar Cisne Swarov",
-   "categoria": "COL",
-   "material": "Oro Laminado",
-   "precio": 50,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/3af04be0fcfcce71e55e8f54f3b7e0c4.jpg",
-   "foto2": "fotos/b890a482f621e02e1dc68228dc4704f9.jpg",
-   "creado": "2026-11-24T18:49:13.889Z",
-   "disponible": true
-  },
-  {
    "codigo": "COL-00081",
    "nombre": "Corbatin de nudo",
    "categoria": "COL",
@@ -2907,30 +2845,6 @@
    "notas": "",
    "foto": "fotos/e3e588b2ce49f83bd8c7ca37d525b7df.jpg",
    "creado": "2026-12-05T20:24:36.768Z",
-   "disponible": true
-  },
-  {
-   "codigo": "COL-00097",
-   "nombre": "Collar Gota Roja",
-   "categoria": "COL",
-   "material": "Baño de Rodio",
-   "precio": 35,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/2d1b2b87521d7753a6b835f85a73dbf4.jpg",
-   "creado": "2026-12-05T21:02:22.000Z",
-   "disponible": true
-  },
-  {
-   "codigo": "COL-00114",
-   "nombre": "Corbatin Panza de Vibora",
-   "categoria": "COL",
-   "material": "Acero Inoxidable",
-   "precio": 35,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/20ebfac707cc40bbc3c293888297cbb3.jpg",
-   "creado": "2026-12-08T20:14:58.517Z",
    "disponible": true
   },
   {
@@ -3589,18 +3503,6 @@
    "disponible": true
   },
   {
-   "codigo": "PUL-00111",
-   "nombre": "Brazalete Trebol VanC",
-   "categoria": "PUL",
-   "material": "Oro Laminado",
-   "precio": 50,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/a2817d0e29224af5cb5730272a3de42c.jpg",
-   "creado": "2026-12-02T00:50:29.824Z",
-   "disponible": true
-  },
-  {
    "codigo": "PUL-00112",
    "nombre": "Brazalete CH",
    "categoria": "PUL",
@@ -3637,18 +3539,6 @@
    "disponible": true
   },
   {
-   "codigo": "PUL-00115",
-   "nombre": "Pulsera Ajustable VanC Cristal",
-   "categoria": "PUL",
-   "material": "Oro Laminado",
-   "precio": 50,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/4d7fdb2a0a3fe2ca59390cc62def7f50.jpg",
-   "creado": "2026-12-02T00:57:21.653Z",
-   "disponible": true
-  },
-  {
    "codigo": "PUL-00116",
    "nombre": "Pulsera Cristal Corazon Ajustable",
    "categoria": "PUL",
@@ -3658,18 +3548,6 @@
    "notas": "",
    "foto": "fotos/2b1972dd118d7ffe8cf105b38ea829c8.jpg",
    "creado": "2026-12-02T00:58:57.481Z",
-   "disponible": true
-  },
-  {
-   "codigo": "PUL-00117",
-   "nombre": "Brazalete H blanco/rojo/negro",
-   "categoria": "PUL",
-   "material": "Acero Inoxidable",
-   "precio": 60,
-   "etiqueta": "Últimas piezas",
-   "notas": "ESPECIFICAR COLOR",
-   "foto": "fotos/7beb025e2703d9aa0027225534d38ad3.jpg",
-   "creado": "2026-12-02T01:03:34.539Z",
    "disponible": true
   },
   {
