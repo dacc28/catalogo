@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-20T06:05:03.962Z",
+ "actualizado": "2026-12-20T06:20:04.134Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -470,6 +470,19 @@
    "foto": "fotos/3ce1dac536a7826fc090caf73c4741be.jpg",
    "foto2": "fotos/1f262167a2275e28fbf1cc324c051703.jpg",
    "creado": "2026-12-08T22:51:02.578Z",
+   "disponible": true
+  },
+  {
+   "codigo": "ANI-00127",
+   "nombre": "Churumbela Oval Plata #7",
+   "categoria": "ANI",
+   "material": "Oro Laminado",
+   "precio": 40,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/13546b067cbc18debfb1f67b1be73b8d.jpg",
+   "foto2": "fotos/d8eb9d392ae332634df725a41da35ea9.jpg",
+   "creado": "2026-12-08T22:54:50.522Z",
    "disponible": true
   },
   {
@@ -3343,6 +3356,18 @@
    "disponible": true
   },
   {
+   "codigo": "PUL-00076",
+   "nombre": "Pulsera Tenis Grande",
+   "categoria": "PUL",
+   "material": "Oro Laminado",
+   "precio": 78,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/0f7cccc4454465e330a6b1ed4f66780b.jpg",
+   "creado": "2026-11-21T21:29:59.756Z",
+   "disponible": true
+  },
+  {
    "codigo": "PUL-00078",
    "nombre": "pulsera Panza de Vibora Laminado CM",
    "categoria": "PUL",
@@ -3373,7 +3398,7 @@
    "categoria": "PUL",
    "material": "Oro Laminado",
    "precio": 40,
-   "etiqueta": "Últimas piezas",
+   "etiqueta": "",
    "notas": "",
    "foto": "fotos/2ee6d97371b56e7ad8e499a8dbcb4abc.jpg",
    "creado": "2026-11-24T19:42:07.834Z",
@@ -3453,6 +3478,18 @@
    "disponible": true
   },
   {
+   "codigo": "PUL-00109",
+   "nombre": "Semanario Lisa",
+   "categoria": "PUL",
+   "material": "Acero Inoxidable",
+   "precio": 90,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/0c40dde8cc790a0ef1f643b9bd9efb4e.jpg",
+   "creado": "2026-11-27T21:50:28.184Z",
+   "disponible": true
+  },
+  {
    "codigo": "PUL-00112",
    "nombre": "Brazalete CH",
    "categoria": "PUL",
@@ -3482,7 +3519,7 @@
    "categoria": "PUL",
    "material": "Oro Laminado",
    "precio": 50,
-   "etiqueta": "Últimas piezas",
+   "etiqueta": "Dupe Alert",
    "notas": "",
    "foto": "fotos/656a8291d9ca16e3b76e35da41311b77.jpg",
    "creado": "2026-12-02T00:56:20.441Z",
@@ -3674,6 +3711,19 @@
    "disponible": true
   },
   {
+   "codigo": "PUL-00143",
+   "nombre": "Pulsera Tenis Turquesa Plata",
+   "categoria": "PUL",
+   "material": "Acero Inoxidable",
+   "precio": 45,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/6ccfd3eae8c521b2e9173b26c6eb8a68.jpg",
+   "foto2": "fotos/0c6f6293c7a61b9fb564a0d315fbb91c.jpg",
+   "creado": "2026-12-11T21:40:56.816Z",
+   "disponible": true
+  },
+  {
    "codigo": "PUL-00145",
    "nombre": "Pulsera GG",
    "categoria": "PUL",
@@ -3744,7 +3794,7 @@
    "categoria": "PUL",
    "material": "Acero Inoxidable",
    "precio": 35,
-   "etiqueta": "Últimas piezas",
+   "etiqueta": "",
    "notas": "",
    "foto": "fotos/a82091a34ce087bc4e4634ceb9617a5d.jpg",
    "foto2": "fotos/e5eb6b0834e81dbcce1d1ceb55df6fcc.jpg",
