@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-20T05:00:04.742Z",
+ "actualizado": "2026-12-20T05:15:07.626Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -548,19 +548,6 @@
    "foto": "fotos/6eb975a4431398d0dd053a49df5dc122.jpg",
    "foto2": "fotos/06975a99e69c16321cdf03607842a2b9.jpg",
    "creado": "2026-12-08T23:23:34.257Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ANI-00134",
-   "nombre": "Anillo Oval Dorado Ajustable",
-   "categoria": "ANI",
-   "material": "",
-   "precio": 30,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/d90df4d785a472678ce4b98ea47b703e.jpg",
-   "foto2": "fotos/a11f77e7c7bb1877a6db974f66048d18.jpg",
-   "creado": "2026-12-08T23:26:07.908Z",
    "disponible": true
   },
   {
