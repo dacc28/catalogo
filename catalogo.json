@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-20T03:45:05.887Z",
+ "actualizado": "2026-12-20T04:00:05.984Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -3326,54 +3326,6 @@
    "disponible": true
   },
   {
-   "codigo": "DIJ-00028",
-   "nombre": "Dije Brillante Plateado Xuping",
-   "categoria": "DIJ",
-   "material": "Oro Laminado",
-   "precio": 45,
-   "etiqueta": "",
-   "notas": "",
-   "foto": "fotos/eb0ab25a619981eadaf6536ede0c54ab.jpg",
-   "creado": "2026-11-21T20:07:26.204Z",
-   "disponible": true
-  },
-  {
-   "codigo": "DIJ-00030",
-   "nombre": "Dije Gota con Halo Dorado",
-   "categoria": "DIJ",
-   "material": "Oro Laminado",
-   "precio": 45,
-   "etiqueta": "",
-   "notas": "",
-   "foto": "fotos/1102c4d944397af54859683f710d4120.jpg",
-   "creado": "2026-12-01T22:21:58.537Z",
-   "disponible": true
-  },
-  {
-   "codigo": "DIJ-00034",
-   "nombre": "Dije Corazon con Tortuga",
-   "categoria": "DIJ",
-   "material": "Oro Laminado",
-   "precio": 45,
-   "etiqueta": "",
-   "notas": "",
-   "foto": "fotos/59b6f30cb7330c4383d57ba8383db5ca.jpg",
-   "creado": "2026-12-01T22:28:30.326Z",
-   "disponible": true
-  },
-  {
-   "codigo": "DIJ-00035",
-   "nombre": "Dije Zapatilla",
-   "categoria": "DIJ",
-   "material": "Oro Laminado",
-   "precio": 35,
-   "etiqueta": "",
-   "notas": "",
-   "foto": "fotos/ac4b5f486479670696569360f9dc9961.jpg",
-   "creado": "2026-12-01T22:32:34.220Z",
-   "disponible": true
-  },
-  {
    "codigo": "DIJ-00036",
    "nombre": "Dije Pajaro",
    "categoria": "DIJ",
@@ -3383,18 +3335,6 @@
    "notas": "",
    "foto": "fotos/128a23f1d825943f0fd2c38f800ea4d0.jpg",
    "creado": "2026-12-01T22:35:34.689Z",
-   "disponible": true
-  },
-  {
-   "codigo": "DIJ-00037",
-   "nombre": "Dije Corazon Punto",
-   "categoria": "DIJ",
-   "material": "",
-   "precio": 35,
-   "etiqueta": "",
-   "notas": "",
-   "foto": "fotos/292b72ef3d08133a2579d8f89e67389a.jpg",
-   "creado": "2026-12-01T22:37:51.183Z",
    "disponible": true
   },
   {
