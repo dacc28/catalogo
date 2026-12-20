@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-20T04:00:05.984Z",
+ "actualizado": "2026-12-20T04:15:05.159Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -2467,19 +2467,6 @@
    "disponible": true
   },
   {
-   "codigo": "ARE-00278",
-   "nombre": "Paquete VanC Mini",
-   "categoria": "ARE",
-   "material": "Oro Laminado",
-   "precio": 35,
-   "etiqueta": "",
-   "notas": "",
-   "foto": "fotos/b72e61c6fc5a5b8c4d80d7a32e7267c6.jpg",
-   "foto2": "fotos/116477a17f2b6950fb6679e7c9d29750.jpg",
-   "creado": "2026-12-16T19:38:55.702Z",
-   "disponible": true
-  },
-  {
    "codigo": "ARE-00279",
    "nombre": "Arracadas Infinito Surtidas",
    "categoria": "ARE",
@@ -2493,19 +2480,6 @@
    "disponible": true
   },
   {
-   "codigo": "ARE-00281",
-   "nombre": "Arracadas VanC Surtido",
-   "categoria": "ARE",
-   "material": "Oro Laminado",
-   "precio": 35,
-   "etiqueta": "",
-   "notas": "",
-   "foto": "fotos/f7f6584a325b5b39684b5035410aa439.jpg",
-   "foto2": "fotos/f0dfdf24da8c1b7c999f63c86bd45316.jpg",
-   "creado": "2026-12-16T19:53:41.261Z",
-   "disponible": true
-  },
-  {
    "codigo": "ARE-00284",
    "nombre": "Arracadas Mariposa Brillosa Lineas",
    "categoria": "ARE",
@@ -2516,19 +2490,6 @@
    "foto": "fotos/e53cb36ecb3fd49f6efad3812b8c7d3b.jpg",
    "foto2": "fotos/683eacc96b8f806ceb99e1a7bde735d6.jpg",
    "creado": "2026-12-16T19:54:51.995Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ARE-00285",
-   "nombre": "Aretes Flores Variedad Colores",
-   "categoria": "ARE",
-   "material": "Acero Inoxidable",
-   "precio": 35,
-   "etiqueta": "",
-   "notas": "",
-   "foto": "fotos/0d0906405dcb07b7a43efbd312e73178.jpg",
-   "foto2": "fotos/3d32fba71d1ef773cb8d78ddc37b35bf.jpg",
-   "creado": "2026-12-16T20:11:53.402Z",
    "disponible": true
   },
   {
