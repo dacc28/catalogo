@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-20T01:50:04.464Z",
+ "actualizado": "2026-12-20T03:45:05.887Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -3467,19 +3467,6 @@
    "notas": "",
    "foto": "fotos/cff5fcafc5919df0667d8d34338be23d.jpg",
    "creado": "2026-12-01T22:49:13.689Z",
-   "disponible": true
-  },
-  {
-   "codigo": "DIJ-00044",
-   "nombre": "Dije Jirafa",
-   "categoria": "DIJ",
-   "material": "Oro Laminado",
-   "precio": 45,
-   "etiqueta": "",
-   "notas": "",
-   "foto": "fotos/b1ff83becc1b6bf943b1dc63c5d692d7.jpg",
-   "foto2": "fotos/088bda485435bf61459b2f3c9c46c9cd.jpg",
-   "creado": "2026-12-01T22:49:51.220Z",
    "disponible": true
   },
   {
