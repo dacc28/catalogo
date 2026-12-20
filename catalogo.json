@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-20T04:15:05.159Z",
+ "actualizado": "2026-12-20T04:30:04.434Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -2477,19 +2477,6 @@
    "foto": "fotos/115add6d75404556ccfe21d9bb2633ca.jpg",
    "foto2": "fotos/f6ae731bad6bd359157c1e3354d72c13.jpg",
    "creado": "2026-12-16T19:40:32.336Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ARE-00284",
-   "nombre": "Arracadas Mariposa Brillosa Lineas",
-   "categoria": "ARE",
-   "material": "Acero Inoxidable",
-   "precio": 35,
-   "etiqueta": "",
-   "notas": "",
-   "foto": "fotos/e53cb36ecb3fd49f6efad3812b8c7d3b.jpg",
-   "foto2": "fotos/683eacc96b8f806ceb99e1a7bde735d6.jpg",
-   "creado": "2026-12-16T19:54:51.995Z",
    "disponible": true
   },
   {
