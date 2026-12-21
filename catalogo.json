@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-21T01:50:04.551Z",
+ "actualizado": "2026-12-21T02:05:06.642Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -2276,19 +2276,6 @@
    "disponible": true
   },
   {
-   "codigo": "ARE-00267",
-   "nombre": "Huggies Flor Estrella",
-   "categoria": "ARE",
-   "material": "Oro Laminado",
-   "precio": 35,
-   "etiqueta": "",
-   "notas": "",
-   "foto": "fotos/6580dd3ce71f82882d817ece97fdea3f.jpg",
-   "foto2": "fotos/98580b79c0dd947055638089ddf84c99.jpg",
-   "creado": "2026-12-15T22:59:42.283Z",
-   "disponible": true
-  },
-  {
    "codigo": "ARE-00268",
    "nombre": "Paquete de Aretes VANC Claro",
    "categoria": "ARE",
@@ -2333,7 +2320,7 @@
    "categoria": "ARE",
    "material": "Acero Inoxidable",
    "precio": 35,
-   "etiqueta": "",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/1fdfb84c140523008d6b34de983c2642.jpg",
    "foto2": "fotos/c22816a18afd5441c06dd9816701d164.jpg",
