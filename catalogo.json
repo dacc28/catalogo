@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-21T02:40:04.807Z",
+ "actualizado": "2026-12-21T03:10:04.347Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -2889,18 +2889,6 @@
    "notas": "",
    "foto": "fotos/0b49b1ae8e3e0ffe37b850c7c549f3ec.jpg",
    "creado": "2026-12-08T21:41:22.156Z",
-   "disponible": true
-  },
-  {
-   "codigo": "COL-00133",
-   "nombre": "Collar Bitono",
-   "categoria": "COL",
-   "material": "Acero Inoxidable",
-   "precio": 40,
-   "etiqueta": "",
-   "notas": "",
-   "foto": "fotos/215fa1834f0998ac88b5ba3598bfca2f.jpg",
-   "creado": "2026-12-08T21:45:18.567Z",
    "disponible": true
   },
   {
