@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-21T23:05:04.274Z",
+ "actualizado": "2026-12-21T23:20:05.480Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -3033,19 +3033,6 @@
    "foto": "fotos/c4a290e9ae5594ca436a16a0f9105421.jpg",
    "foto2": "fotos/76af80239c2b054f97fb87810ecfec4f.jpg",
    "creado": "2026-11-21T22:58:25.747Z",
-   "disponible": true
-  },
-  {
-   "codigo": "COL-00072",
-   "nombre": "Collar Cartie 3 aros",
-   "categoria": "COL",
-   "material": "Acero Inoxidable",
-   "precio": 55,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/4fd85e6f900409f62ddff21b24fe7b50.jpg",
-   "foto2": "fotos/3c919d45806c6b634c3e114771175aef.jpg",
-   "creado": "2026-11-21T23:28:23.157Z",
    "disponible": true
   },
   {
