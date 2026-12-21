@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-21T14:20:04.482Z",
+ "actualizado": "2026-12-21T14:35:03.473Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -1138,7 +1138,7 @@
    "categoria": "ARE",
    "material": "Acero Inoxidable",
    "precio": 35,
-   "etiqueta": "",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/a8abec68a174ff5251035156521a10c9.jpg",
    "creado": "2026-11-07T21:09:57.966Z",
@@ -1154,18 +1154,6 @@
    "notas": "",
    "foto": "fotos/34fde1cb58d2aa0a1ea552ec4a3b2b5c.jpg",
    "creado": "2026-11-07T21:10:55.202Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ARE-00080",
-   "nombre": "Arracadas Hexágono Rosa",
-   "categoria": "ARE",
-   "material": "cero",
-   "precio": 35,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/10471cdc49b5e2380b46b3706fe7be98.jpg",
-   "creado": "2026-11-07T21:13:21.343Z",
    "disponible": true
   },
   {
@@ -1238,18 +1226,6 @@
    "notas": "",
    "foto": "fotos/db00969dca4979a4371ccc2acc536be3.jpg",
    "creado": "2026-11-07T21:43:50.581Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ARE-00097",
-   "nombre": "Huggies Flor",
-   "categoria": "ARE",
-   "material": "Acero Inoxidable",
-   "precio": 35,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/253e4c20b464d45cd9b47a04e0af9693.jpg",
-   "creado": "2026-11-07T21:48:20.046Z",
    "disponible": true
   },
   {
@@ -1894,19 +1870,6 @@
    "disponible": true
   },
   {
-   "codigo": "ARE-00231",
-   "nombre": "Broqueles Corazon",
-   "categoria": "ARE",
-   "material": "Oro Laminado",
-   "precio": 35,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/4d78cefe3a360646af3da62581106967.jpg",
-   "foto2": "fotos/fdf557075aa0715d51019c86709919a4.jpg",
-   "creado": "2026-12-11T23:10:14.506Z",
-   "disponible": true
-  },
-  {
    "codigo": "ARE-00232",
    "nombre": "Broqueles Flor con Piedra",
    "categoria": "ARE",
@@ -2089,19 +2052,6 @@
    "disponible": true
   },
   {
-   "codigo": "ARE-00250",
-   "nombre": "Arracadas Largas Diamante",
-   "categoria": "ARE",
-   "material": "Oro Laminado",
-   "precio": 35,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/b212b58ee886a8e222c41a204966a1d3.jpg",
-   "foto2": "fotos/f041d921815fc659086a457fb9203177.jpg",
-   "creado": "2026-12-15T20:12:53.648Z",
-   "disponible": true
-  },
-  {
    "codigo": "ARE-00251",
    "nombre": "Arete Rosa Viejo",
    "categoria": "ARE",
@@ -2185,7 +2135,7 @@
    "categoria": "ARE",
    "material": "Oro Laminado",
    "precio": 35,
-   "etiqueta": "",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/70cdf008ca0ed4ac02ebbc99276d6415.jpg",
    "foto2": "fotos/44964d2b40989822f61f425aaf09dbaf.jpg",
@@ -2280,19 +2230,6 @@
    "foto": "fotos/99123fde8fb2a2af820242ed102d5eae.jpg",
    "foto2": "fotos/910f74fbb4dfba96436cc9eb25942d58.jpg",
    "creado": "2026-12-15T22:56:57.004Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ARE-00268",
-   "nombre": "Paquete de Aretes VANC Claro",
-   "categoria": "ARE",
-   "material": "Oro Laminado",
-   "precio": 35,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/f20b4103cdd72d044464b29ddbe4d156.jpg",
-   "foto2": "fotos/2a8f423499e50aae5c6122d7d5c33b50.jpg",
-   "creado": "2026-12-15T23:03:25.320Z",
    "disponible": true
   },
   {
