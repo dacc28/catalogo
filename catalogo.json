@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-21T03:40:05.014Z",
+ "actualizado": "2026-12-21T03:55:03.853Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -1021,18 +1021,6 @@
    "notas": "",
    "foto": "fotos/bda144d22cf6aeebbf9f6b910055564b.jpg",
    "creado": "2026-11-07T21:24:15.224Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ARE-00089",
-   "nombre": "Aretes Ovalados con Brillo",
-   "categoria": "ARE",
-   "material": "Acero Inoxidable",
-   "precio": 35,
-   "etiqueta": "",
-   "notas": "",
-   "foto": "fotos/32f6c9b7a4232aaedccf51e6a7d4edb8.jpg",
-   "creado": "2026-11-07T21:31:11.009Z",
    "disponible": true
   },
   {
@@ -2899,18 +2887,6 @@
    "disponible": true
   },
   {
-   "codigo": "PUL-00006",
-   "nombre": "Pulsera de Piedra Natural",
-   "categoria": "PUL",
-   "material": "Piedra Natural con Acero Inoxidable",
-   "precio": 50,
-   "etiqueta": "",
-   "notas": "",
-   "foto": "fotos/3e0d1e3fca44183699703386541a4ee8.jpg",
-   "creado": "2026-10-19T02:26:57.277Z",
-   "disponible": true
-  },
-  {
    "codigo": "PUL-00047",
    "nombre": "Pulsera Rigida Oro Florentino",
    "categoria": "PUL",
@@ -2956,31 +2932,6 @@
    "notas": "",
    "foto": "fotos/4b78f88b80e55a64f07447f4be519abb.jpg",
    "creado": "2026-11-17T20:20:22.564Z",
-   "disponible": true
-  },
-  {
-   "codigo": "PUL-00068",
-   "nombre": "Pulsera Diamantes con Esmeralda",
-   "categoria": "PUL",
-   "material": "Oro Laminado",
-   "precio": 50,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/0dfe552cb26104cd3ab0d1e3faa0740a.jpg",
-   "creado": "2026-11-21T20:23:35.486Z",
-   "disponible": true
-  },
-  {
-   "codigo": "PUL-00071",
-   "nombre": "Pulsera Diamantes con Zafiro",
-   "categoria": "PUL",
-   "material": "Oro Laminado",
-   "precio": 50,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/91cfa2dbe38bb98b89636c81ce6f2042.jpg",
-   "foto2": "fotos/e838835c694fe05ff0454371699a75b5.jpg",
-   "creado": "2026-11-21T20:37:11.744Z",
    "disponible": true
   },
   {
@@ -3080,18 +3031,6 @@
    "notas": "",
    "foto": "fotos/74d38bfcc82b762c37cdfb272996bcf3.jpg",
    "creado": "2026-11-27T21:28:22.705Z",
-   "disponible": true
-  },
-  {
-   "codigo": "PUL-00105",
-   "nombre": "Pulsera Ajustable Colores",
-   "categoria": "PUL",
-   "material": "Oro Laminado",
-   "precio": 45,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/659a45c7796685ec3f2d3200ab138ce7.jpg",
-   "creado": "2026-11-27T21:30:11.849Z",
    "disponible": true
   },
   {
@@ -3264,18 +3203,6 @@
    "disponible": true
   },
   {
-   "codigo": "PUL-00130",
-   "nombre": "Pulsera Colores con Dije",
-   "categoria": "PUL",
-   "material": "Yakli",
-   "precio": 30,
-   "etiqueta": "",
-   "notas": "",
-   "foto": "fotos/d4e664394811e278265ea3db3cdf4905.jpg",
-   "creado": "2026-12-08T20:11:43.050Z",
-   "disponible": true
-  },
-  {
    "codigo": "PUL-00135",
    "nombre": "Pulsera Panza de Vibora Plata",
    "categoria": "PUL",
@@ -3311,32 +3238,6 @@
    "foto": "fotos/65638de562708f8b0c87a4457fd1a79b.jpg",
    "foto2": "fotos/1060fc03ef04ab2f9cb7a3b288916e74.jpg",
    "creado": "2026-12-11T21:37:52.935Z",
-   "disponible": true
-  },
-  {
-   "codigo": "PUL-00141",
-   "nombre": "Pulsera Roja Con Estrella",
-   "categoria": "PUL",
-   "material": "Acero Inoxidable",
-   "precio": 45,
-   "etiqueta": "",
-   "notas": "",
-   "foto": "fotos/5990629939e096fd85b9dd268407da3b.jpg",
-   "foto2": "fotos/398077103c7d1402c9b5e46e3a0a5869.jpg",
-   "creado": "2026-12-11T21:38:41.857Z",
-   "disponible": true
-  },
-  {
-   "codigo": "PUL-00142",
-   "nombre": "Pulsera Tenis Turquesa Dorada",
-   "categoria": "PUL",
-   "material": "Acero Inoxidable",
-   "precio": 45,
-   "etiqueta": "",
-   "notas": "",
-   "foto": "fotos/2fac987be76b07ef93585dfd730b9460.jpg",
-   "foto2": "fotos/b7da06aabafaca41de61d60e0f27de5d.jpg",
-   "creado": "2026-12-11T21:40:32.357Z",
    "disponible": true
   },
   {
@@ -3379,19 +3280,6 @@
    "disponible": true
   },
   {
-   "codigo": "PUL-00147",
-   "nombre": "Pulsera Chunky Dorada",
-   "categoria": "PUL",
-   "material": "Acero Inoxidable",
-   "precio": 45,
-   "etiqueta": "",
-   "notas": "",
-   "foto": "fotos/54509eb1e548bd9f7f2bec53fbeb6030.jpg",
-   "foto2": "fotos/6ab3e56583432d6953ceb672a2f6ec11.jpg",
-   "creado": "2026-12-11T21:43:08.049Z",
-   "disponible": true
-  },
-  {
    "codigo": "PUL-00148",
    "nombre": "Pulsera Mariposas",
    "categoria": "PUL",
@@ -3423,7 +3311,7 @@
    "categoria": "PUL",
    "material": "Acero Inoxidable",
    "precio": 35,
-   "etiqueta": "",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/a82091a34ce087bc4e4634ceb9617a5d.jpg",
    "foto2": "fotos/e5eb6b0834e81dbcce1d1ceb55df6fcc.jpg",
