@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-21T03:10:04.347Z",
+ "actualizado": "2026-12-21T03:25:04.354Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -2610,19 +2610,6 @@
    "disponible": true
   },
   {
-   "codigo": "COL-00066",
-   "nombre": "Collar Conchita",
-   "categoria": "COL",
-   "material": "Oro Laminado",
-   "precio": 40,
-   "etiqueta": "",
-   "notas": "",
-   "foto": "fotos/9266570cb7adc6acb79db88ce7a36161.jpg",
-   "foto2": "fotos/48b381be07ef93e5e4f08aaa44cd109e.jpg",
-   "creado": "2026-11-21T21:37:41.034Z",
-   "disponible": true
-  },
-  {
    "codigo": "COL-00069",
    "nombre": "Rosario Plateado",
    "categoria": "ROS",
@@ -2700,42 +2687,6 @@
    "disponible": true
   },
   {
-   "codigo": "COL-00084",
-   "nombre": "Collar Triple Largo",
-   "categoria": "COL",
-   "material": "Acero Inoxidable",
-   "precio": 55,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/b2b1f943d9a6ab398c30f3101db59ba4.jpg",
-   "creado": "2026-11-25T19:16:02.849Z",
-   "disponible": true
-  },
-  {
-   "codigo": "COL-00087",
-   "nombre": "Corbatin Plateado",
-   "categoria": "COL",
-   "material": "Acero Inoxidable",
-   "precio": 45,
-   "etiqueta": "",
-   "notas": "",
-   "foto": "fotos/aad51cf18697550333bad6c2cde53dd1.jpg",
-   "creado": "2026-11-25T19:24:49.553Z",
-   "disponible": true
-  },
-  {
-   "codigo": "COL-00089",
-   "nombre": "Collar de cuentas con perla",
-   "categoria": "COL",
-   "material": "Chakiras",
-   "precio": 30,
-   "etiqueta": "",
-   "notas": "",
-   "foto": "fotos/6127f71a73d8e231b2acc0d852ce2147.jpg",
-   "creado": "2026-11-25T19:29:02.534Z",
-   "disponible": true
-  },
-  {
    "codigo": "COL-00090",
    "nombre": "Omega Rigida",
    "categoria": "COL",
@@ -2772,66 +2723,6 @@
    "disponible": true
   },
   {
-   "codigo": "COL-00093",
-   "nombre": "Gargantilla Plana Lineas",
-   "categoria": "COL",
-   "material": "Acero Inoxidable",
-   "precio": 55,
-   "etiqueta": "",
-   "notas": "",
-   "foto": "fotos/2680c99a50fd6b771667dcbf688f4637.jpg",
-   "creado": "2026-11-28T20:58:05.046Z",
-   "disponible": true
-  },
-  {
-   "codigo": "COL-00096",
-   "nombre": "Collar CD Dorado",
-   "categoria": "COL",
-   "material": "Acero Inoxidable",
-   "precio": 35,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/e3e588b2ce49f83bd8c7ca37d525b7df.jpg",
-   "creado": "2026-12-05T20:24:36.768Z",
-   "disponible": true
-  },
-  {
-   "codigo": "COL-00116",
-   "nombre": "Collar Corazon",
-   "categoria": "COL",
-   "material": "Acero Inoxidable",
-   "precio": 30,
-   "etiqueta": "",
-   "notas": "",
-   "foto": "fotos/ff6f8b2532a83a2203888b7fce80abb4.jpg",
-   "creado": "2026-12-08T20:23:44.672Z",
-   "disponible": true
-  },
-  {
-   "codigo": "COL-00118",
-   "nombre": "Collar Cruz Plata",
-   "categoria": "COL",
-   "material": "Acero Inoxidable",
-   "precio": 30,
-   "etiqueta": "",
-   "notas": "",
-   "foto": "fotos/1ac8c28b25d0160fcc8c5222c22795eb.jpg",
-   "creado": "2026-12-08T20:29:29.452Z",
-   "disponible": true
-  },
-  {
-   "codigo": "COL-00125",
-   "nombre": "Corbatin Tory Plata",
-   "categoria": "COL",
-   "material": "Acero Inoxidable",
-   "precio": 35,
-   "etiqueta": "",
-   "notas": "",
-   "foto": "fotos/5c5ce7464c3263596ced9f46b5ec2fae.jpg",
-   "creado": "2026-12-08T20:59:38.317Z",
-   "disponible": true
-  },
-  {
    "codigo": "COL-00126",
    "nombre": "Corbatin Gota Dorada",
    "categoria": "COL",
@@ -2841,18 +2732,6 @@
    "notas": "",
    "foto": "fotos/96f0b19d5826ce6bec592ff024546f6b.jpg",
    "creado": "2026-12-08T21:02:23.754Z",
-   "disponible": true
-  },
-  {
-   "codigo": "COL-00127",
-   "nombre": "Collar Bibiana Plata",
-   "categoria": "COL",
-   "material": "Acero Inoxidable",
-   "precio": 35,
-   "etiqueta": "",
-   "notas": "",
-   "foto": "fotos/7e339e5ff3358ad6abb67a138de66325.jpg",
-   "creado": "2026-12-08T21:18:26.839Z",
    "disponible": true
   },
   {
@@ -2880,43 +2759,6 @@
    "disponible": true
   },
   {
-   "codigo": "COL-00131",
-   "nombre": "Collar CDior Dorado Liso",
-   "categoria": "COL",
-   "material": "Acero Inoxidable",
-   "precio": 35,
-   "etiqueta": "",
-   "notas": "",
-   "foto": "fotos/0b49b1ae8e3e0ffe37b850c7c549f3ec.jpg",
-   "creado": "2026-12-08T21:41:22.156Z",
-   "disponible": true
-  },
-  {
-   "codigo": "COL-00134",
-   "nombre": "Collar Tenis Blanco Grande",
-   "categoria": "COL",
-   "material": "Acero Inoxidable",
-   "precio": 55,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/ba13c3b39c7906a2c0b7b283cf5c153d.jpg",
-   "creado": "2026-12-11T20:00:27.177Z",
-   "disponible": true
-  },
-  {
-   "codigo": "COL-00136",
-   "nombre": "Collar Tenis Cuadrado Grande",
-   "categoria": "COL",
-   "material": "Acero Inoxidable",
-   "precio": 55,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/0dfb441820edbf09d2cbd810ae11299d.jpg",
-   "foto2": "fotos/8f077c47481cb951279ed063e385ae9a.jpg",
-   "creado": "2026-12-11T20:02:58.996Z",
-   "disponible": true
-  },
-  {
    "codigo": "COL-00137",
    "nombre": "Arete Fiesta Largo Champagne",
    "categoria": "COL",
@@ -2926,32 +2768,6 @@
    "notas": "",
    "foto": "fotos/ecea5258b7da6933cbf920bdf70d0746.jpg",
    "creado": "2026-12-11T20:12:58.344Z",
-   "disponible": true
-  },
-  {
-   "codigo": "COL-00139",
-   "nombre": "Collar Chan",
-   "categoria": "COL",
-   "material": "Acero Inoxidable",
-   "precio": 35,
-   "etiqueta": "Dupe Alert",
-   "notas": "",
-   "foto": "fotos/6bdc5effd18bc3464578e78186930314.jpg",
-   "foto2": "fotos/9943f7436d6077a3197d97837c8b56ec.jpg",
-   "creado": "2026-12-11T21:48:43.209Z",
-   "disponible": true
-  },
-  {
-   "codigo": "COL-00140",
-   "nombre": "Collar Cisne Rosa",
-   "categoria": "COL",
-   "material": "Acero Inoxidable",
-   "precio": 35,
-   "etiqueta": "Dupe Alert",
-   "notas": "",
-   "foto": "fotos/26198800b810f9599e4dbf32cd577e55.jpg",
-   "foto2": "fotos/be7ee0b0199afe245b35cecd5934b77c.jpg",
-   "creado": "2026-12-11T21:49:37.069Z",
    "disponible": true
   },
   {
