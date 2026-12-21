@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-21T22:50:06.160Z",
+ "actualizado": "2026-12-21T23:05:04.274Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -3516,18 +3516,6 @@
    "notas": "",
    "foto": "fotos/e919260706470dc42a69ba837d4496db.jpg",
    "creado": "2026-11-17T20:19:27.054Z",
-   "disponible": true
-  },
-  {
-   "codigo": "PUL-00076",
-   "nombre": "Pulsera Tenis Grande",
-   "categoria": "PUL",
-   "material": "Oro Laminado",
-   "precio": 78,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/0f7cccc4454465e330a6b1ed4f66780b.jpg",
-   "creado": "2026-11-21T21:29:59.756Z",
    "disponible": true
   },
   {
