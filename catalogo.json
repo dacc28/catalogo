@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-21T18:20:04.896Z",
+ "actualizado": "2026-12-21T18:35:03.677Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -3750,19 +3750,6 @@
    "notas": "",
    "foto": "fotos/b9ab4e606a048a340c53c03fb4ca12cf.jpg",
    "creado": "2026-12-08T21:46:29.213Z",
-   "disponible": true
-  },
-  {
-   "codigo": "PUL-00136",
-   "nombre": "Pulsera VanC brillo Amarillo",
-   "categoria": "PUL",
-   "material": "Acero Inoxidable",
-   "precio": 45,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/4e07188f7a7ab958c118d49369d495fd.jpg",
-   "foto2": "fotos/a9632fcdc6e7f33bdb728788dfe0f890.jpg",
-   "creado": "2026-12-11T20:03:59.447Z",
    "disponible": true
   },
   {
