@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-21T04:10:03.736Z",
+ "actualizado": "2026-12-21T04:25:03.849Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -1622,19 +1622,6 @@
    "disponible": true
   },
   {
-   "codigo": "ARE-00214",
-   "nombre": "Arracadas Corazones Plata",
-   "categoria": "ARE",
-   "material": "Chapa De Oro",
-   "precio": 35,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/628db545590cfb8288193faac5d7b4fc.jpg",
-   "foto2": "fotos/7a20cac26fc2da4c23fdfc1d2a1c44ef.jpg",
-   "creado": "2026-12-11T21:05:33.107Z",
-   "disponible": true
-  },
-  {
    "codigo": "ARE-00215",
    "nombre": "Arracadas Barbadas",
    "categoria": "ARE",
@@ -1978,7 +1965,7 @@
    "categoria": "ARE",
    "material": "Oro Laminado",
    "precio": 35,
-   "etiqueta": "",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/b0c75e627fa3af933c5cc695b00e66e6.jpg",
    "foto2": "fotos/7108773927d235a7690d7bccdb2a57ad.jpg",
@@ -2339,18 +2326,6 @@
    "notas": "",
    "foto": "fotos/8cdfcd265e808a582cfa2b422c59cc15.jpg",
    "creado": "2026-11-20T03:13:41.340Z",
-   "disponible": true
-  },
-  {
-   "codigo": "COL-00003",
-   "nombre": "Collar de Piedra Natural Oscura",
-   "categoria": "COL",
-   "material": "Acero Inoxidable",
-   "precio": 35,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/67f76e0fc9d23f0091171fc4b30eb030.jpg",
-   "creado": "2026-10-19T00:57:07.111Z",
    "disponible": true
   },
   {
