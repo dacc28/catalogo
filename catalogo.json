@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-21T22:20:06.314Z",
+ "actualizado": "2026-12-21T22:35:08.079Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -1570,6 +1570,18 @@
    "disponible": true
   },
   {
+   "codigo": "ARE-00187",
+   "nombre": "Mini arracadas doradas",
+   "categoria": "ARE",
+   "material": "Acero Inoxidable",
+   "precio": 30,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/8cfcd394e5427b5180eb308b01c7b5cb.jpg",
+   "creado": "2026-12-08T20:26:20.711Z",
+   "disponible": true
+  },
+  {
    "codigo": "ARE-00188",
    "nombre": "Mini arracadas Bitono",
    "categoria": "ARE",
@@ -1782,7 +1794,7 @@
    "categoria": "ARE",
    "material": "",
    "precio": 35,
-   "etiqueta": "",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/ad9531883d088aa86440968d12ecb59f.jpg",
    "foto2": "fotos/e316b405fa7112d9022a56d01b6cca78.jpg",
