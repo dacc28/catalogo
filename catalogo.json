@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-21T19:55:04.283Z",
+ "actualizado": "2026-12-21T20:10:04.450Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -228,18 +228,6 @@
    "notas": "",
    "foto": "fotos/a2452db38a6b13fabe62406b49d71215.jpg",
    "creado": "2026-11-27T21:06:59.126Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ANI-00071",
-   "nombre": "Anillo Marquesa Ajustable",
-   "categoria": "ANI",
-   "material": "Oro Laminado",
-   "precio": 35,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/368b33905174c156a84532547f0e5fe3.jpg",
-   "creado": "2026-11-27T21:10:22.917Z",
    "disponible": true
   },
   {
@@ -523,6 +511,19 @@
    "disponible": true
   },
   {
+   "codigo": "ANI-00131",
+   "nombre": "Anillo Lineas Plata Ajustable",
+   "categoria": "ANI",
+   "material": "Baño de Rodio",
+   "precio": 35,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/45a2a04043bf9bbdc3f81ef9d52b2897.jpg",
+   "foto2": "fotos/2cd5bcda0f05bca5ad1d908986aa1e93.jpg",
+   "creado": "2026-12-08T23:13:13.396Z",
+   "disponible": true
+  },
+  {
    "codigo": "ANI-00132",
    "nombre": "Anillo Bolita con estrellas Ajustable",
    "categoria": "ANI",
@@ -575,19 +576,6 @@
    "disponible": true
   },
   {
-   "codigo": "ANI-00137",
-   "nombre": "Media Churumbela Cuadrados Ajustable",
-   "categoria": "ANI",
-   "material": "Oro Laminado",
-   "precio": 30,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/8560d1892c29c6f80602b0ee9e586f59.jpg",
-   "foto2": "fotos/b4e2a0b68ad61859f3dabb0b027ad5a8.jpg",
-   "creado": "2026-12-08T23:35:22.062Z",
-   "disponible": true
-  },
-  {
    "codigo": "ANI-00138",
    "nombre": "Anillo Piedras Dorado Ajustable",
    "categoria": "ANI",
@@ -598,19 +586,6 @@
    "foto": "fotos/5136614c3e9b1727be8b18fd4130585e.jpg",
    "foto2": "fotos/df3f0f0b348ef0ace8d209806d07ab7b.jpg",
    "creado": "2026-12-08T23:36:19.609Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ANI-00139",
-   "nombre": "Anillo Oval con Halo Ajustable",
-   "categoria": "ANI",
-   "material": "Oro Laminado",
-   "precio": 40,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/d18743f2c553d86d958a909802ada8f7.jpg",
-   "foto2": "fotos/c04408949f3f1842d73257a9c77572be.jpg",
-   "creado": "2026-12-08T23:37:30.330Z",
    "disponible": true
   },
   {
@@ -683,7 +658,7 @@
    "categoria": "ANI",
    "material": "Oro Laminado",
    "precio": 35,
-   "etiqueta": "",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/ed00084d7bebc0631ffb0c51456d9b47.jpg",
    "foto2": "fotos/8f62961845b1b918f170f026aec0a2c4.jpg",
@@ -2113,19 +2088,6 @@
    "disponible": true
   },
   {
-   "codigo": "ARE-00250",
-   "nombre": "Arracadas Largas Diamante",
-   "categoria": "ARE",
-   "material": "Oro Laminado",
-   "precio": 35,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/b212b58ee886a8e222c41a204966a1d3.jpg",
-   "foto2": "fotos/f041d921815fc659086a457fb9203177.jpg",
-   "creado": "2026-12-15T20:12:53.648Z",
-   "disponible": true
-  },
-  {
    "codigo": "ARE-00251",
    "nombre": "Arete Rosa Viejo",
    "categoria": "ARE",
@@ -2421,18 +2383,6 @@
    "foto": "fotos/8db012b1513869ed922964e28357c1d9.jpg",
    "foto2": "fotos/5010d74d9ccc8fe3e50a5e01939e6172.jpg",
    "creado": "2026-12-16T20:32:26.253Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ARE-00294",
-   "nombre": "Aretes Perla",
-   "categoria": "ARE",
-   "material": "Oro Laminado",
-   "precio": 55,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/23a80f2c2a26cdcaa8cf215759e875d8.jpg",
-   "creado": "2026-12-20T01:24:22.283Z",
    "disponible": true
   },
   {
@@ -3419,7 +3369,7 @@
    "categoria": "DIJ",
    "material": "Oro Laminado",
    "precio": 30,
-   "etiqueta": "",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/43669f40e1de795953bc2216e382b040.jpg",
    "creado": "2026-11-17T23:44:20.213Z",
@@ -4068,7 +4018,7 @@
    "categoria": "PUL",
    "material": "Oro Laminado",
    "precio": 45,
-   "etiqueta": "",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/c4839b1c499e70282f6ef2efc997678e.jpg",
    "creado": "2026-12-20T01:03:34.182Z",
