@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-21T22:05:13.674Z",
+ "actualizado": "2026-12-21T22:20:06.314Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -321,7 +321,7 @@
    "categoria": "ANI",
    "material": "Chapa De Oro",
    "precio": 30,
-   "etiqueta": "",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/a9f4e78d3ac697ceeaac4c4f9d0bd1d5.jpg",
    "creado": "2026-12-01T23:48:11.851Z",
@@ -3602,18 +3602,6 @@
    "notas": "",
    "foto": "fotos/74d38bfcc82b762c37cdfb272996bcf3.jpg",
    "creado": "2026-11-27T21:28:22.705Z",
-   "disponible": true
-  },
-  {
-   "codigo": "PUL-00106",
-   "nombre": "Pulsera Ajustable Rosa",
-   "categoria": "PUL",
-   "material": "Oro Laminado",
-   "precio": 45,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/c977fb5619dade99643a464de01e146f.jpg",
-   "creado": "2026-11-27T21:31:04.828Z",
    "disponible": true
   },
   {
