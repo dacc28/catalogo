@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-21T14:50:04.173Z",
+ "actualizado": "2026-12-21T17:55:03.375Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -1651,7 +1651,7 @@
    "categoria": "ARE",
    "material": "Acero Inoxidable",
    "precio": 35,
-   "etiqueta": "",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/eb1b6160aa18d3d1255a5af3ebcfe937.jpg",
    "foto2": "fotos/a29f465177f1cb3c0740179ed818d96a.jpg",
@@ -1690,7 +1690,7 @@
    "categoria": "ARE",
    "material": "Oro Laminado",
    "precio": 35,
-   "etiqueta": "",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/cefa87fabfdb94e36f4dfb04ce37fa4b.jpg",
    "foto2": "fotos/12b4971b447b2fdb7ee523facd55d9a0.jpg",
@@ -3519,18 +3519,6 @@
    "notas": "",
    "foto": "fotos/e919260706470dc42a69ba837d4496db.jpg",
    "creado": "2026-11-17T20:19:27.054Z",
-   "disponible": true
-  },
-  {
-   "codigo": "PUL-00056",
-   "nombre": "Pulsera 3 oros cruz",
-   "categoria": "PUL",
-   "material": "Oro Laminado",
-   "precio": 60,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/4b78f88b80e55a64f07447f4be519abb.jpg",
-   "creado": "2026-11-17T20:20:22.564Z",
    "disponible": true
   },
   {
