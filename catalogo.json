@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-21T01:20:05.487Z",
+ "actualizado": "2026-12-21T01:35:04.835Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -2325,19 +2325,6 @@
    "foto": "fotos/b25b9455e0fd2ac29979129f9fdb35fb.jpg",
    "foto2": "fotos/abd3d6b4960efa04759c0eadb6491025.jpg",
    "creado": "2026-12-15T23:06:46.500Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ARE-00271",
-   "nombre": "Arracadas CM Brillosas",
-   "categoria": "ARE",
-   "material": "Oro Laminado",
-   "precio": 35,
-   "etiqueta": "",
-   "notas": "",
-   "foto": "fotos/04c9645c013f65e60dee91b166b197f6.jpg",
-   "foto2": "fotos/59797b4d0f059c4b4601c8efaa8b0e34.jpg",
-   "creado": "2026-12-15T23:10:01.813Z",
    "disponible": true
   },
   {
