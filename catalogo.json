@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-21T06:45:07.814Z",
+ "actualizado": "2026-12-21T07:10:03.696Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -1205,6 +1205,18 @@
    "disponible": true
   },
   {
+   "codigo": "ARE-00088",
+   "nombre": "Aretes Mariposa",
+   "categoria": "ARE",
+   "material": "Acero Inoxidable",
+   "precio": 35,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/bda144d22cf6aeebbf9f6b910055564b.jpg",
+   "creado": "2026-11-07T21:24:15.224Z",
+   "disponible": true
+  },
+  {
    "codigo": "ARE-00092",
    "nombre": "Huggies colores",
    "categoria": "ARE",
@@ -1907,6 +1919,19 @@
    "disponible": true
   },
   {
+   "codigo": "ARE-00231",
+   "nombre": "Broqueles Corazon",
+   "categoria": "ARE",
+   "material": "Oro Laminado",
+   "precio": 35,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/4d78cefe3a360646af3da62581106967.jpg",
+   "foto2": "fotos/fdf557075aa0715d51019c86709919a4.jpg",
+   "creado": "2026-12-11T23:10:14.506Z",
+   "disponible": true
+  },
+  {
    "codigo": "ARE-00232",
    "nombre": "Broqueles Flor con Piedra",
    "categoria": "ARE",
@@ -1925,7 +1950,7 @@
    "categoria": "ARE",
    "material": "Oro Laminado",
    "precio": 40,
-   "etiqueta": "Últimas piezas",
+   "etiqueta": "Favoritos del Live",
    "notas": "",
    "foto": "fotos/e6f450a24279143dc2d89f247aff5ec5.jpg",
    "foto2": "fotos/625fc3505d2525827b97bb1768b2acb9.jpg",
