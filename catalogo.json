@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-21T19:25:04.398Z",
+ "actualizado": "2026-12-21T19:40:05.949Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -460,19 +460,6 @@
    "disponible": true
   },
   {
-   "codigo": "ANI-00126",
-   "nombre": "Anillo Marquesa Dorado Ajustable",
-   "categoria": "ANI",
-   "material": "",
-   "precio": 40,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/3ce1dac536a7826fc090caf73c4741be.jpg",
-   "foto2": "fotos/1f262167a2275e28fbf1cc324c051703.jpg",
-   "creado": "2026-12-08T22:51:02.578Z",
-   "disponible": true
-  },
-  {
    "codigo": "ANI-00127",
    "nombre": "Churumbela Oval Plata #7",
    "categoria": "ANI",
@@ -509,19 +496,6 @@
    "foto": "fotos/94909bffc36f20ac26aea88c65a5adf9.jpg",
    "foto2": "fotos/f0b29b194d5221ee6d6e8609526fc332.jpg",
    "creado": "2026-12-08T23:08:18.842Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ANI-00131",
-   "nombre": "Anillo Lineas Plata Ajustable",
-   "categoria": "ANI",
-   "material": "Baño de Rodio",
-   "precio": 35,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/45a2a04043bf9bbdc3f81ef9d52b2897.jpg",
-   "foto2": "fotos/2cd5bcda0f05bca5ad1d908986aa1e93.jpg",
-   "creado": "2026-12-08T23:13:13.396Z",
    "disponible": true
   },
   {
@@ -1487,19 +1461,6 @@
    "disponible": true
   },
   {
-   "codigo": "ARE-00153",
-   "nombre": "Aretes Kitty",
-   "categoria": "ARE",
-   "material": "Acero Inoxidable",
-   "precio": 35,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/42b95335d7117f34fde44821149b08fa.jpg",
-   "foto2": "fotos/3968925162467594d55951b60f45bec0.jpg",
-   "creado": "2026-12-02T00:11:46.442Z",
-   "disponible": true
-  },
-  {
    "codigo": "ARE-00155",
    "nombre": "Huggies Placa",
    "categoria": "ARE",
@@ -1920,19 +1881,6 @@
    "disponible": true
   },
   {
-   "codigo": "ARE-00231",
-   "nombre": "Broqueles Corazon",
-   "categoria": "ARE",
-   "material": "Oro Laminado",
-   "precio": 35,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/4d78cefe3a360646af3da62581106967.jpg",
-   "foto2": "fotos/fdf557075aa0715d51019c86709919a4.jpg",
-   "creado": "2026-12-11T23:10:14.506Z",
-   "disponible": true
-  },
-  {
    "codigo": "ARE-00232",
    "nombre": "Broqueles Flor con Piedra",
    "categoria": "ARE",
@@ -2309,19 +2257,6 @@
    "disponible": true
   },
   {
-   "codigo": "ARE-00268",
-   "nombre": "Paquete de Aretes VANC Claro",
-   "categoria": "ARE",
-   "material": "Oro Laminado",
-   "precio": 35,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/f20b4103cdd72d044464b29ddbe4d156.jpg",
-   "foto2": "fotos/2a8f423499e50aae5c6122d7d5c33b50.jpg",
-   "creado": "2026-12-15T23:03:25.320Z",
-   "disponible": true
-  },
-  {
    "codigo": "ARE-00269",
    "nombre": "Paquete de Aretes VANC Oscuro",
    "categoria": "ARE",
@@ -2444,7 +2379,7 @@
    "categoria": "ARE",
    "material": "Oro Laminado",
    "precio": 55,
-   "etiqueta": "",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/23a80f2c2a26cdcaa8cf215759e875d8.jpg",
    "creado": "2026-12-20T01:24:22.283Z",
@@ -2908,18 +2843,6 @@
    "disponible": true
   },
   {
-   "codigo": "CAD-00019",
-   "nombre": "Cadena Brillosa 45cm",
-   "categoria": "CAD",
-   "material": "Oro Laminado",
-   "precio": 45,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/8ae10d1dc231a454531c8d914a6d1b82.jpg",
-   "creado": "2026-11-07T20:37:01.164Z",
-   "disponible": true
-  },
-  {
    "codigo": "CAD-00021",
    "nombre": "Cadena Torzal Brillosa 45cm",
    "categoria": "CAD",
@@ -2949,7 +2872,7 @@
    "categoria": "CAD",
    "material": "Acero Inoxidable",
    "precio": 35,
-   "etiqueta": "",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/50dc915677dcbf20c8caa2f75850477e.jpg",
    "creado": "2026-11-20T03:08:56.379Z",
@@ -3308,19 +3231,6 @@
    "disponible": true
   },
   {
-   "codigo": "COL-00140",
-   "nombre": "Collar Cisne Rosa",
-   "categoria": "COL",
-   "material": "Acero Inoxidable",
-   "precio": 35,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/26198800b810f9599e4dbf32cd577e55.jpg",
-   "foto2": "fotos/be7ee0b0199afe245b35cecd5934b77c.jpg",
-   "creado": "2026-12-11T21:49:37.069Z",
-   "disponible": true
-  },
-  {
    "codigo": "COL-00142",
    "nombre": "Collar Chan Noche",
    "categoria": "COL",
@@ -3495,7 +3405,7 @@
    "categoria": "DIJ",
    "material": "Oro Laminado",
    "precio": 45,
-   "etiqueta": "",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/ae83f1be03d9cca30297547a3bd793e1.jpg",
    "creado": "2026-12-01T22:41:05.540Z",
@@ -3559,18 +3469,6 @@
    "notas": "",
    "foto": "fotos/cff5fcafc5919df0667d8d34338be23d.jpg",
    "creado": "2026-12-01T22:49:13.689Z",
-   "disponible": true
-  },
-  {
-   "codigo": "JUE-00018",
-   "nombre": "Juego Mariposa Blanca",
-   "categoria": "JUE",
-   "material": "Oro Laminado",
-   "precio": 40,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/21d996c707718388d1fc046f0d5d3b70.jpg",
-   "creado": "2026-12-20T00:35:52.388Z",
    "disponible": true
   },
   {
@@ -4059,7 +3957,7 @@
    "categoria": "PUL",
    "material": "Oro Laminado",
    "precio": 45,
-   "etiqueta": "",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/0dea7856283ab04ddc5ab303854bf7e9.jpg",
    "creado": "2026-12-20T00:38:42.915Z",
