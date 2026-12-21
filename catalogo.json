@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-20T22:55:04.524Z",
+ "actualizado": "2026-12-21T01:20:05.487Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -2053,19 +2053,6 @@
    "foto": "fotos/058fbe704dd9c30a9885841096f446f1.jpg",
    "foto2": "fotos/2f8c19731c87f9f16018d957047a29ee.jpg",
    "creado": "2026-12-15T19:49:54.725Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ARE-00245",
-   "nombre": "Arracada CD Medianas",
-   "categoria": "ARE",
-   "material": "Oro Laminado",
-   "precio": 35,
-   "etiqueta": "",
-   "notas": "",
-   "foto": "fotos/1d540378e444a9ac26d72aa21292c63a.jpg",
-   "foto2": "fotos/f62d445c24e552665e769c35ba438876.jpg",
-   "creado": "2026-12-15T19:54:00.948Z",
    "disponible": true
   },
   {
