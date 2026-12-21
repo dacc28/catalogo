@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-21T03:55:03.853Z",
+ "actualizado": "2026-12-21T04:10:03.736Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -1036,18 +1036,6 @@
    "disponible": true
   },
   {
-   "codigo": "ARE-00093",
-   "nombre": "Aretes con Piedra",
-   "categoria": "ARE",
-   "material": "Acero Inoxidable",
-   "precio": 35,
-   "etiqueta": "",
-   "notas": "",
-   "foto": "fotos/6f6da1486e517d9eaae752131b29dc10.jpg",
-   "creado": "2026-11-07T21:39:43.453Z",
-   "disponible": true
-  },
-  {
    "codigo": "ARE-00094",
    "nombre": "Arracadas Planas",
    "categoria": "ARE",
@@ -1256,18 +1244,6 @@
    "disponible": true
   },
   {
-   "codigo": "ARE-00131",
-   "nombre": "Huggies Doble Noche",
-   "categoria": "ARE",
-   "material": "Oro Laminado",
-   "precio": 40,
-   "etiqueta": "",
-   "notas": "",
-   "foto": "fotos/547a82e007eb0eaf106b03d98029b02c.jpg",
-   "creado": "2026-11-27T21:42:31.627Z",
-   "disponible": true
-  },
-  {
    "codigo": "ARE-00142",
    "nombre": "Aretes Chunky Libelula",
    "categoria": "ARE",
@@ -1451,19 +1427,6 @@
    "disponible": true
   },
   {
-   "codigo": "ARE-00191",
-   "nombre": "Arete Trebol",
-   "categoria": "ARE",
-   "material": "Acero Inoxidable",
-   "precio": 35,
-   "etiqueta": "",
-   "notas": "",
-   "foto": "fotos/3a8d396e7dfaad3e3f1a9162db05907e.jpg",
-   "foto2": "fotos/1c1e31510a4a735160f860e0d6af7740.jpg",
-   "creado": "2026-12-08T22:03:51.110Z",
-   "disponible": true
-  },
-  {
    "codigo": "ARE-00192",
    "nombre": "Arete bolita con brillos color",
    "categoria": "ARE",
@@ -1643,19 +1606,6 @@
    "foto": "fotos/5d10dc6df486e95005bb3d0a6bcdc5d2.jpg",
    "foto2": "fotos/a6cbad763f77f3b8d14bcafc4d494bf6.jpg",
    "creado": "2026-12-11T20:17:38.694Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ARE-00211",
-   "nombre": "Arracadas Eslabon",
-   "categoria": "ARE",
-   "material": "Chapa De Oro",
-   "precio": 35,
-   "etiqueta": "",
-   "notas": "",
-   "foto": "fotos/910750d3bbbd48bc5f0231a357144057.jpg",
-   "foto2": "fotos/19f37e92a0a13f96b9935fbefd6f1020.jpg",
-   "creado": "2026-12-11T21:02:02.825Z",
    "disponible": true
   },
   {
@@ -2887,18 +2837,6 @@
    "disponible": true
   },
   {
-   "codigo": "PUL-00047",
-   "nombre": "Pulsera Rigida Oro Florentino",
-   "categoria": "PUL",
-   "material": "Oro Laminado",
-   "precio": 75,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/25957caa0773ea114908fde3253ff26d.jpg",
-   "creado": "2026-11-17T19:58:22.171Z",
-   "disponible": true
-  },
-  {
    "codigo": "PUL-00053",
    "nombre": "Pulsera 3 oros Dije Libelula",
    "categoria": "PUL",
@@ -2932,19 +2870,6 @@
    "notas": "",
    "foto": "fotos/4b78f88b80e55a64f07447f4be519abb.jpg",
    "creado": "2026-11-17T20:20:22.564Z",
-   "disponible": true
-  },
-  {
-   "codigo": "PUL-00073",
-   "nombre": "Pulsera Diamantes con Esmeralda colombiana",
-   "categoria": "PUL",
-   "material": "Oro Laminado",
-   "precio": 50,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/476c89059ee6581d703a9725080705da.jpg",
-   "foto2": "fotos/22c282b11a5467acc35217862b849229.jpg",
-   "creado": "2026-11-21T20:39:22.916Z",
    "disponible": true
   },
   {
@@ -3155,24 +3080,12 @@
    "disponible": true
   },
   {
-   "codigo": "PUL-00123",
-   "nombre": "Pulsera Brillante Virgencita",
-   "categoria": "PUL",
-   "material": "Oro Laminado",
-   "precio": 60,
-   "etiqueta": "",
-   "notas": "",
-   "foto": "fotos/88d24f042972ddb131f20a9614905e4b.jpg",
-   "creado": "2026-12-02T01:09:53.461Z",
-   "disponible": true
-  },
-  {
    "codigo": "PUL-00125",
    "nombre": "Pulsera Brillante Corazon",
    "categoria": "PUL",
    "material": "Oro Laminado",
    "precio": 60,
-   "etiqueta": "",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/54257dcc0b00a21fa5c51cdd2f373158.jpg",
    "creado": "2026-12-02T01:11:03.655Z",
@@ -3298,7 +3211,7 @@
    "categoria": "PUL",
    "material": "Acero Inoxidable",
    "precio": 35,
-   "etiqueta": "",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/dae33197287c983188c8319a2ac2d498.jpg",
    "foto2": "fotos/1e4883e87f42c655543a6fd51d6a5297.jpg",
