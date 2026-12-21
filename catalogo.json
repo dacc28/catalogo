@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-21T03:25:04.354Z",
+ "actualizado": "2026-12-21T03:40:05.014Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -784,18 +784,6 @@
    "disponible": true
   },
   {
-   "codigo": "ARE-00013",
-   "nombre": "Arracadas Bicolor",
-   "categoria": "ARE",
-   "material": "Acero Inoxidable",
-   "precio": 35,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/5fd8dbbbc4f34a1ef0209b8ca511ae76.jpg",
-   "creado": "2026-10-19T02:09:50.151Z",
-   "disponible": true
-  },
-  {
    "codigo": "ARE-00022",
    "nombre": "Aretes Xuping  triangulo blanco",
    "categoria": "ARE",
@@ -916,18 +904,6 @@
    "disponible": true
   },
   {
-   "codigo": "ARE-00069",
-   "nombre": "Aretes Corazón",
-   "categoria": "ARE",
-   "material": "Acero Inoxidable",
-   "precio": 35,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/949f76ea748996695f32dfc75c9ecaac.jpg",
-   "creado": "2026-11-07T20:56:49.776Z",
-   "disponible": true
-  },
-  {
    "codigo": "ARE-00070",
    "nombre": "Arracadas brillantes",
    "categoria": "ARE",
@@ -985,18 +961,6 @@
    "notas": "",
    "foto": "fotos/34fde1cb58d2aa0a1ea552ec4a3b2b5c.jpg",
    "creado": "2026-11-07T21:10:55.202Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ARE-00079",
-   "nombre": "Aretes mano de fatima",
-   "categoria": "ARE",
-   "material": "Acero Inoxidable",
-   "precio": 35,
-   "etiqueta": "",
-   "notas": "",
-   "foto": "fotos/c18dff5fbd2048f35e297f54337cb8c7.jpg",
-   "creado": "2026-11-07T21:11:38.121Z",
    "disponible": true
   },
   {
@@ -1426,18 +1390,6 @@
    "disponible": true
   },
   {
-   "codigo": "ARE-00162",
-   "nombre": "Huggies Corazon Azul",
-   "categoria": "ARE",
-   "material": "Oro Laminado",
-   "precio": 35,
-   "etiqueta": "",
-   "notas": "",
-   "foto": "fotos/ee00dcc3498dc7f36d6a28d6a224c3dd.jpg",
-   "creado": "2026-12-02T00:20:21.557Z",
-   "disponible": true
-  },
-  {
    "codigo": "ARE-00163",
    "nombre": "Arracadas Blanco Marmol",
    "categoria": "ARE",
@@ -1484,18 +1436,6 @@
    "foto": "fotos/a97d09ef65bc690a93bb6399623a7628.jpg",
    "foto2": "fotos/ab2dc244b18924ff9315a0dbe305bead.jpg",
    "creado": "2026-12-02T00:32:23.533Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ARE-00182",
-   "nombre": "Aretes CD",
-   "categoria": "ARE",
-   "material": "Acero Inoxidable",
-   "precio": 35,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/a28ed9e67d9526e9d9c5750b1e684fc9.jpg",
-   "creado": "2026-12-05T22:50:27.115Z",
    "disponible": true
   },
   {
@@ -1640,19 +1580,6 @@
    "disponible": true
   },
   {
-   "codigo": "ARE-00201",
-   "nombre": "Huggies Flor Olivo",
-   "categoria": "ARE",
-   "material": "Oro Laminado",
-   "precio": 35,
-   "etiqueta": "",
-   "notas": "",
-   "foto": "fotos/39b0d40848a35ffab0055bffa685beb2.jpg",
-   "foto2": "fotos/3086f70392004be4aa692add3c003dd8.jpg",
-   "creado": "2026-12-11T20:09:36.588Z",
-   "disponible": true
-  },
-  {
    "codigo": "ARE-00202",
    "nombre": "Huggies Flor Fucsia",
    "categoria": "ARE",
@@ -1715,19 +1642,6 @@
    "foto": "fotos/d668e3a9324b55e8d44d59293d0ae2f6.jpg",
    "foto2": "fotos/5c60c93420902f9ab73055673e5d09d3.jpg",
    "creado": "2026-12-11T20:13:59.016Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ARE-00207",
-   "nombre": "Aretes Mariposa con Pedreria",
-   "categoria": "ARE",
-   "material": "Chapa De Oro",
-   "precio": 35,
-   "etiqueta": "",
-   "notas": "",
-   "foto": "fotos/0fa810922e578c6e5c2965a40896e8f6.jpg",
-   "foto2": "fotos/064208fbb45f9cbf8457368c94ab18f3.jpg",
-   "creado": "2026-12-11T20:14:41.364Z",
    "disponible": true
   },
   {
@@ -2459,7 +2373,7 @@
    "categoria": "CAD",
    "material": "Oro Laminado",
    "precio": 40,
-   "etiqueta": "",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/15d30a3678868c1f37ceb3ef2878cf61.jpg",
    "creado": "2026-11-07T20:40:10.008Z",
@@ -2636,32 +2550,6 @@
    "disponible": true
   },
   {
-   "codigo": "COL-00071",
-   "nombre": "Collar Anillo doble con logo",
-   "categoria": "COL",
-   "material": "Acero Inoxidable",
-   "precio": 65,
-   "etiqueta": "Dupe Alert",
-   "notas": "",
-   "foto": "fotos/e2de6bd434702a161ea46b1b3baffd3f.jpg",
-   "foto2": "fotos/a3d0c157046f769c90dd971f55cb5fb3.jpg",
-   "creado": "2026-11-21T23:27:39.976Z",
-   "disponible": true
-  },
-  {
-   "codigo": "COL-00072",
-   "nombre": "Collar Cartie 3 aros",
-   "categoria": "COL",
-   "material": "Acero Inoxidable",
-   "precio": 55,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/4fd85e6f900409f62ddff21b24fe7b50.jpg",
-   "foto2": "fotos/3c919d45806c6b634c3e114771175aef.jpg",
-   "creado": "2026-11-21T23:28:23.157Z",
-   "disponible": true
-  },
-  {
    "codigo": "COL-00073",
    "nombre": "Collar 2 aros con brillos",
    "categoria": "COL",
@@ -2720,18 +2608,6 @@
    "notas": "",
    "foto": "fotos/96d4cc4158bdfd3b45aeed06a7a8b1c1.jpg",
    "creado": "2026-11-28T20:55:07.696Z",
-   "disponible": true
-  },
-  {
-   "codigo": "COL-00126",
-   "nombre": "Corbatin Gota Dorada",
-   "categoria": "COL",
-   "material": "Acero Inoxidable",
-   "precio": 45,
-   "etiqueta": "",
-   "notas": "",
-   "foto": "fotos/96f0b19d5826ce6bec592ff024546f6b.jpg",
-   "creado": "2026-12-08T21:02:23.754Z",
    "disponible": true
   },
   {
@@ -3180,18 +3056,6 @@
    "foto": "fotos/21252f4ebbfe5e81492f09b93149d372.jpg",
    "foto2": "fotos/1c7789b1b60d86d12ad4a030a9420046.jpg",
    "creado": "2026-11-24T19:43:00.846Z",
-   "disponible": true
-  },
-  {
-   "codigo": "PUL-00101",
-   "nombre": "Pulsera Ajustable Gris Oxford",
-   "categoria": "PUL",
-   "material": "Oro Laminado",
-   "precio": 45,
-   "etiqueta": "",
-   "notas": "",
-   "foto": "fotos/6b9a7dbe4796f57fed9f922be08a5dfe.jpg",
-   "creado": "2026-11-27T21:26:35.319Z",
    "disponible": true
   },
   {
