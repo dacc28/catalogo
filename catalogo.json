@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-21T20:10:04.450Z",
+ "actualizado": "2026-12-21T20:25:10.215Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -1345,19 +1345,6 @@
    "notas": "Cada par te sale en $22.50!",
    "foto": "fotos/cc9ec1aed719cdd8afcbc9aceccf403f.jpg",
    "creado": "2026-11-21T23:50:41.132Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ARE-00114",
-   "nombre": "Arete Violador Colores",
-   "categoria": "ARE",
-   "material": "Oro Laminado",
-   "precio": 35,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/2e3fa8b9b21c667b87fdd0c4a407a8e1.jpg",
-   "foto2": "fotos/ceab2112819b2a780b7ab8db7827175d.jpg",
-   "creado": "2026-11-24T18:34:22.135Z",
    "disponible": true
   },
   {
