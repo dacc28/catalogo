@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-21T17:55:03.375Z",
+ "actualizado": "2026-12-21T18:20:04.896Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -91,7 +91,7 @@
    "categoria": "ANI",
    "material": "Acero Inoxidable",
    "precio": 35,
-   "etiqueta": "Dupe Alert",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/97d7b50ad711d9f6474879b33faf7ed7.jpg",
    "creado": "2026-11-17T23:31:35.723Z",
@@ -103,7 +103,7 @@
    "categoria": "ANI",
    "material": "Acero Inoxidable",
    "precio": 35,
-   "etiqueta": "Dupe Alert",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/980ced2ee8daa06fce7fdf2b5e9d6091.jpg",
    "creado": "2026-11-17T23:32:24.987Z",
@@ -176,7 +176,7 @@
    "categoria": "ANI",
    "material": "Oro Laminado",
    "precio": 30,
-   "etiqueta": "",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/183636d4f507aea08751e4fb2996cf4b.jpg",
    "creado": "2026-11-27T20:58:40.336Z",
@@ -1511,18 +1511,6 @@
    "disponible": true
   },
   {
-   "codigo": "ARE-00158",
-   "nombre": "Aretes Corazon Plata",
-   "categoria": "ARE",
-   "material": "Acero3",
-   "precio": 35,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/3eb5981a01ecba1fcdd2178e5a027a45.jpg",
-   "creado": "2026-12-02T00:17:34.085Z",
-   "disponible": true
-  },
-  {
    "codigo": "ARE-00159",
    "nombre": "Huggies Corazon Blanco",
    "categoria": "ARE",
@@ -1950,7 +1938,7 @@
    "categoria": "ARE",
    "material": "Oro Laminado",
    "precio": 40,
-   "etiqueta": "Favoritos del Live",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/e6f450a24279143dc2d89f247aff5ec5.jpg",
    "foto2": "fotos/625fc3505d2525827b97bb1768b2acb9.jpg",
@@ -3632,18 +3620,6 @@
    "disponible": true
   },
   {
-   "codigo": "PUL-00112",
-   "nombre": "Brazalete CH",
-   "categoria": "PUL",
-   "material": "Oro Laminado",
-   "precio": 55,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/c7990e84d28eef270a6ef0a777be20c4.jpg",
-   "creado": "2026-12-02T00:54:08.593Z",
-   "disponible": true
-  },
-  {
    "codigo": "PUL-00113",
    "nombre": "Brazalete Ferr.",
    "categoria": "PUL",
@@ -3839,19 +3815,6 @@
    "foto": "fotos/10adaa6740aa7cc16ea0ca54d997b288.jpg",
    "foto2": "fotos/95ae34514c9921360ebbba2bfb00b13d.jpg",
    "creado": "2026-12-11T21:42:30.316Z",
-   "disponible": true
-  },
-  {
-   "codigo": "PUL-00148",
-   "nombre": "Pulsera Mariposas",
-   "categoria": "TOB",
-   "material": "Acero Inoxidable",
-   "precio": 35,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/4ecafa54b861038e06832aad7cc68d23.jpg",
-   "foto2": "fotos/f969c4fd8c9907eaad68b4137970d9de.jpg",
-   "creado": "2026-12-15T21:36:43.878Z",
    "disponible": true
   },
   {
