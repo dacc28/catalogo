@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-21T07:10:03.696Z",
+ "actualizado": "2026-12-21T14:20:04.482Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -1205,18 +1205,6 @@
    "disponible": true
   },
   {
-   "codigo": "ARE-00088",
-   "nombre": "Aretes Mariposa",
-   "categoria": "ARE",
-   "material": "Acero Inoxidable",
-   "precio": 35,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/bda144d22cf6aeebbf9f6b910055564b.jpg",
-   "creado": "2026-11-07T21:24:15.224Z",
-   "disponible": true
-  },
-  {
    "codigo": "ARE-00092",
    "nombre": "Huggies colores",
    "categoria": "ARE",
@@ -1690,7 +1678,7 @@
    "categoria": "ARE",
    "material": "Oro Laminado",
    "precio": 35,
-   "etiqueta": "",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/cefa87fabfdb94e36f4dfb04ce37fa4b.jpg",
    "foto2": "fotos/12b4971b447b2fdb7ee523facd55d9a0.jpg",
@@ -1721,19 +1709,6 @@
    "foto": "fotos/c776723f15a71abb1ca9901844ff27b2.jpg",
    "foto2": "fotos/c1227fb9f0c773a24ca0238b39b26923.jpg",
    "creado": "2026-12-11T20:09:06.526Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ARE-00202",
-   "nombre": "Huggies Flor Fucsia",
-   "categoria": "ARE",
-   "material": "Oro Laminado",
-   "precio": 35,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/4173f94783c43f928985c0be8d2d942d.jpg",
-   "foto2": "fotos/6a8ea8b9ad70bd6c6afe88a132eb9a07.jpg",
-   "creado": "2026-12-11T20:10:02.632Z",
    "disponible": true
   },
   {
