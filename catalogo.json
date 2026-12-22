@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-22T21:10:04.168Z",
+ "actualizado": "2026-12-22T21:25:03.225Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -2286,18 +2286,6 @@
    "disponible": true
   },
   {
-   "codigo": "ARE-00300",
-   "nombre": "Par Huggies VanC Dorado",
-   "categoria": "ARE",
-   "material": "Oro Laminado",
-   "precio": 35,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/48906464b10a522478ea0afa05effae4.jpg",
-   "creado": "2026-12-20T01:33:22.471Z",
-   "disponible": true
-  },
-  {
    "codigo": "ARE-00303",
    "nombre": "Huggies Elefante",
    "categoria": "ARE",
@@ -2655,18 +2643,6 @@
    "foto": "fotos/4458ada00e24cf9a38058c9983d776b8.jpg",
    "foto2": "fotos/b921013ef369ad2c733d678832ced7c9.jpg",
    "creado": "2026-12-20T18:26:54.932Z",
-   "disponible": true
-  },
-  {
-   "codigo": "CAD-00004",
-   "nombre": "Cadena Eslabon 45cm",
-   "categoria": "CAD",
-   "material": "Oro Laminado",
-   "precio": 35,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/fb96bcac6bb1baaabfd06ba2b19364fd.jpg",
-   "creado": "2026-11-07T20:04:16.939Z",
    "disponible": true
   },
   {
