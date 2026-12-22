@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-22T03:35:04.292Z",
+ "actualizado": "2026-12-22T03:50:05.239Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -594,7 +594,7 @@
    "categoria": "ANI",
    "material": "Oro Laminado",
    "precio": 35,
-   "etiqueta": "",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/545cc5ce711f22c049fe8278381d27de.jpg",
    "creado": "2026-12-08T23:39:52.197Z",
@@ -606,7 +606,7 @@
    "categoria": "ANI",
    "material": "Oro Laminado",
    "precio": 35,
-   "etiqueta": "",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/2db59f25c32f3be08ba7a632369b7021.jpg",
    "foto2": "fotos/211cc599e9a5fb811d625f9031448fb2.jpg",
@@ -3096,18 +3096,6 @@
    "disponible": true
   },
   {
-   "codigo": "COL-00125",
-   "nombre": "Corbatin Tory Plata",
-   "categoria": "COL",
-   "material": "Acero Inoxidable",
-   "precio": 35,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/5c5ce7464c3263596ced9f46b5ec2fae.jpg",
-   "creado": "2026-12-08T20:59:38.317Z",
-   "disponible": true
-  },
-  {
    "codigo": "COL-00127",
    "nombre": "Collar Bibiana Plata",
    "categoria": "COL",
@@ -3117,18 +3105,6 @@
    "notas": "",
    "foto": "fotos/7e339e5ff3358ad6abb67a138de66325.jpg",
    "creado": "2026-12-08T21:18:26.839Z",
-   "disponible": true
-  },
-  {
-   "codigo": "COL-00129",
-   "nombre": "Corbatin con estrella",
-   "categoria": "COL",
-   "material": "Acero Inoxidable",
-   "precio": 40,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/3ba53e366a08805fa89bfcd831722540.jpg",
-   "creado": "2026-12-08T21:27:35.710Z",
    "disponible": true
   },
   {
