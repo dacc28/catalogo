@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-22T17:40:04.830Z",
+ "actualizado": "2026-12-22T17:55:04.882Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -219,18 +219,6 @@
    "disponible": true
   },
   {
-   "codigo": "ANI-00067",
-   "nombre": "Anillo Compromiso Dorado Ajustable",
-   "categoria": "ANI",
-   "material": "Oro Laminado",
-   "precio": 35,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/a2452db38a6b13fabe62406b49d71215.jpg",
-   "creado": "2026-11-27T21:06:59.126Z",
-   "disponible": true
-  },
-  {
    "codigo": "ANI-00072",
    "nombre": "Anillo Cadena Ajustable",
    "categoria": "ANI",
@@ -296,7 +284,7 @@
    "categoria": "ANI",
    "material": "Chapa De Oro",
    "precio": 30,
-   "etiqueta": "",
+   "etiqueta": "Últimas piezas",
    "notas": "ESPECIFICAR COLOR",
    "foto": "fotos/5a0080f12fa3256aa2eb99a744141a6f.jpg",
    "foto2": "fotos/d5052da3d85178d1125c886c1c31d616.jpg",
