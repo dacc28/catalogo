@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-22T03:50:05.239Z",
+ "actualizado": "2026-12-22T04:05:04.100Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -59,30 +59,6 @@
    "notas": "",
    "foto": "fotos/ff05cb89eee4acd1aa3cada802bbf177.jpg",
    "creado": "2026-10-19T01:28:52.775Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ANI-00034",
-   "nombre": "Anillo Cartie Dorado con brillo Talla7",
-   "categoria": "ANI",
-   "material": "Acero Inoxidable",
-   "precio": 35,
-   "etiqueta": "Dupe Alert",
-   "notas": "",
-   "foto": "fotos/0cea7a46c4415de7defb1685bc8f6a51.jpg",
-   "creado": "2026-11-17T23:29:26.247Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ANI-00035",
-   "nombre": "Anillo Cartie plata con flor Talla7",
-   "categoria": "ANI",
-   "material": "Acero Inoxidable",
-   "precio": 35,
-   "etiqueta": "Dupe Alert",
-   "notas": "",
-   "foto": "fotos/054c849f89290f08ab19afcad22ddc0b.jpg",
-   "creado": "2026-11-17T23:30:17.572Z",
    "disponible": true
   },
   {
@@ -594,7 +570,7 @@
    "categoria": "ANI",
    "material": "Oro Laminado",
    "precio": 35,
-   "etiqueta": "Últimas piezas",
+   "etiqueta": "",
    "notas": "",
    "foto": "fotos/545cc5ce711f22c049fe8278381d27de.jpg",
    "creado": "2026-12-08T23:39:52.197Z",
@@ -606,7 +582,7 @@
    "categoria": "ANI",
    "material": "Oro Laminado",
    "precio": 35,
-   "etiqueta": "Últimas piezas",
+   "etiqueta": "",
    "notas": "",
    "foto": "fotos/2db59f25c32f3be08ba7a632369b7021.jpg",
    "foto2": "fotos/211cc599e9a5fb811d625f9031448fb2.jpg",
@@ -1228,6 +1204,18 @@
    "disponible": true
   },
   {
+   "codigo": "ARE-00094",
+   "nombre": "Arracadas Planas",
+   "categoria": "ARE",
+   "material": "Acero Inoxidable",
+   "precio": 35,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/70d30cbc064b5a2e2cbb1562fe64b3cc.jpg",
+   "creado": "2026-11-07T21:41:09.711Z",
+   "disponible": true
+  },
+  {
    "codigo": "ARE-00095",
    "nombre": "Aretes Corazon Esmeralda",
    "categoria": "ARE",
@@ -1269,7 +1257,7 @@
    "categoria": "ANI",
    "material": "Acero Inoxidable",
    "precio": 35,
-   "etiqueta": "Dupe Alert",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/7df8c5096941f7c301ccd8c06260d3b7.jpg",
    "creado": "2026-11-17T23:26:20.300Z",
@@ -1354,7 +1342,7 @@
    "categoria": "ARE",
    "material": "Acero Inoxidable",
    "precio": 15,
-   "etiqueta": "Últimas piezas",
+   "etiqueta": "",
    "notas": "",
    "foto": "fotos/14fea444ff1c2ebf100b9ce3980e3f75.jpg",
    "creado": "2026-11-24T19:24:23.793Z",
@@ -1809,7 +1797,7 @@
    "categoria": "ARE",
    "material": "Acero Inoxidable",
    "precio": 35,
-   "etiqueta": "Más Vendido",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/e08342da3c636909f18da7847254e601.jpg",
    "foto2": "fotos/fc44919018908d590bda0f449874c6b3.jpg",
@@ -2877,18 +2865,6 @@
    "disponible": true
   },
   {
-   "codigo": "COL-00005",
-   "nombre": "Collar Yakli Azul",
-   "categoria": "COL",
-   "material": "Yakli con Acero Inoxidable",
-   "precio": 45,
-   "etiqueta": "En Tendencia",
-   "notas": "",
-   "foto": "fotos/5d9c078db8e30f32ea9249cc76180c63.jpg",
-   "creado": "2026-10-19T01:04:03.209Z",
-   "disponible": true
-  },
-  {
    "codigo": "COL-00021",
    "nombre": "Cadena Cartier",
    "categoria": "CAD",
@@ -3096,6 +3072,18 @@
    "disponible": true
   },
   {
+   "codigo": "COL-00125",
+   "nombre": "Corbatin Tory Plata",
+   "categoria": "COL",
+   "material": "Acero Inoxidable",
+   "precio": 35,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/5c5ce7464c3263596ced9f46b5ec2fae.jpg",
+   "creado": "2026-12-08T20:59:38.317Z",
+   "disponible": true
+  },
+  {
    "codigo": "COL-00127",
    "nombre": "Collar Bibiana Plata",
    "categoria": "COL",
@@ -3105,6 +3093,18 @@
    "notas": "",
    "foto": "fotos/7e339e5ff3358ad6abb67a138de66325.jpg",
    "creado": "2026-12-08T21:18:26.839Z",
+   "disponible": true
+  },
+  {
+   "codigo": "COL-00129",
+   "nombre": "Corbatin con estrella",
+   "categoria": "COL",
+   "material": "Acero Inoxidable",
+   "precio": 40,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/3ba53e366a08805fa89bfcd831722540.jpg",
+   "creado": "2026-12-08T21:27:35.710Z",
    "disponible": true
   },
   {
@@ -3695,7 +3695,7 @@
    "categoria": "PUL",
    "material": "Acero Inoxidable",
    "precio": 45,
-   "etiqueta": "Dupe Alert",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/abeb85180dc5986304ccd94b9940ace3.jpg",
    "foto2": "fotos/e3b8b6f7e59f2493e2d45d47579c5362.jpg",
