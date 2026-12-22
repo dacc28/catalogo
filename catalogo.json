@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-22T20:55:03.913Z",
+ "actualizado": "2026-12-22T21:10:04.168Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -2347,19 +2347,6 @@
    "disponible": true
   },
   {
-   "codigo": "ARE-00311",
-   "nombre": "Paquete 3 pares Vino",
-   "categoria": "ARE",
-   "material": "Oro Laminado",
-   "precio": 35,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/d9902e3a2a292419acc1f4b457043673.jpg",
-   "foto2": "fotos/6ae5d7a66b40bbaa465aacffeb9051bc.jpg",
-   "creado": "2026-12-20T17:49:43.754Z",
-   "disponible": true
-  },
-  {
    "codigo": "ARE-00312",
    "nombre": "Paquete 3 pares tamaños rosas",
    "categoria": "ARE",
@@ -2390,7 +2377,7 @@
    "categoria": "ARE",
    "material": "Oro Laminado",
    "precio": 35,
-   "etiqueta": "",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/c938cc8be6c7631dbb6579e20c20a801.jpg",
    "foto2": "fotos/1abc23b29e5562addef3831875c5b8c9.jpg",
@@ -3625,19 +3612,6 @@
    "foto": "fotos/10adaa6740aa7cc16ea0ca54d997b288.jpg",
    "foto2": "fotos/95ae34514c9921360ebbba2bfb00b13d.jpg",
    "creado": "2026-12-11T21:42:30.316Z",
-   "disponible": true
-  },
-  {
-   "codigo": "PUL-00149",
-   "nombre": "Pulsera luna y ojos",
-   "categoria": "TOB",
-   "material": "Acero Inoxidable",
-   "precio": 35,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/dae33197287c983188c8319a2ac2d498.jpg",
-   "foto2": "fotos/1e4883e87f42c655543a6fd51d6a5297.jpg",
-   "creado": "2026-12-15T21:37:11.550Z",
    "disponible": true
   },
   {
