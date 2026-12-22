@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-22T19:55:04.599Z",
+ "actualizado": "2026-12-22T20:10:04.152Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -3067,19 +3067,6 @@
    "notas": "",
    "foto": "fotos/ecea5258b7da6933cbf920bdf70d0746.jpg",
    "creado": "2026-12-11T20:12:58.344Z",
-   "disponible": true
-  },
-  {
-   "codigo": "COL-00142",
-   "nombre": "Collar Chan Noche",
-   "categoria": "COL",
-   "material": "Acero Inoxidable",
-   "precio": 35,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/31ebd2bd95f7df44eabf70de8ae4f9a9.jpg",
-   "foto2": "fotos/4394e7776512d2d00968fc8161a1af5d.jpg",
-   "creado": "2026-12-11T21:52:46.173Z",
    "disponible": true
   },
   {
