@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-22T00:15:05.442Z",
+ "actualizado": "2026-12-22T00:30:06.027Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -1348,19 +1348,6 @@
    "disponible": true
   },
   {
-   "codigo": "ARE-00119",
-   "nombre": "Paquete Duo Bvlgari - Dos pares (dorado y plateado)",
-   "categoria": "ARE",
-   "material": "Acero Inoxidable",
-   "precio": 45,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/8c8b355566d9a6378846e172d346480e.jpg",
-   "foto2": "fotos/9a41407ed6e912f790e82c977e175315.jpg",
-   "creado": "2026-11-24T19:08:59.729Z",
-   "disponible": true
-  },
-  {
    "codigo": "ARE-00121",
    "nombre": "Arracadas lisas medianas",
    "categoria": "ARE",
@@ -2447,18 +2434,6 @@
    "disponible": true
   },
   {
-   "codigo": "ARE-00313",
-   "nombre": "Pulsera Doble Flor",
-   "categoria": "ARE",
-   "material": "Acero Inoxidable",
-   "precio": 45,
-   "etiqueta": "",
-   "notas": "",
-   "foto": "fotos/b79f5e286dd36b351f61e591b90b5343.jpg",
-   "creado": "2026-12-20T17:52:29.964Z",
-   "disponible": true
-  },
-  {
    "codigo": "ARE-00315",
    "nombre": "Paquete 3 pares Lila Tornasol",
    "categoria": "ARE",
@@ -2982,18 +2957,6 @@
    "notas": "",
    "foto": "fotos/08e27f249b39f543211f068bae6a8e10.jpg",
    "creado": "2026-10-21T22:43:28.806Z",
-   "disponible": true
-  },
-  {
-   "codigo": "COL-00063",
-   "nombre": "Collar colgante piedras pasteles",
-   "categoria": "COL",
-   "material": "Acero Inoxidable",
-   "precio": 100,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/031e0c1612b353c50877c2116a047278.jpg",
-   "creado": "2026-11-17T20:06:10.658Z",
    "disponible": true
   },
   {
@@ -3710,19 +3673,6 @@
    "foto": "fotos/65638de562708f8b0c87a4457fd1a79b.jpg",
    "foto2": "fotos/1060fc03ef04ab2f9cb7a3b288916e74.jpg",
    "creado": "2026-12-11T21:37:52.935Z",
-   "disponible": true
-  },
-  {
-   "codigo": "PUL-00143",
-   "nombre": "Pulsera Tenis Turquesa Plata",
-   "categoria": "PUL",
-   "material": "Acero Inoxidable",
-   "precio": 45,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/6ccfd3eae8c521b2e9173b26c6eb8a68.jpg",
-   "foto2": "fotos/0c6f6293c7a61b9fb564a0d315fbb91c.jpg",
-   "creado": "2026-12-11T21:40:56.816Z",
    "disponible": true
   },
   {
