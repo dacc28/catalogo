@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-22T06:25:03.816Z",
+ "actualizado": "2026-12-22T17:25:03.357Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -188,7 +188,7 @@
    "categoria": "ANI",
    "material": "Oro Laminado",
    "precio": 30,
-   "etiqueta": "Últimas piezas",
+   "etiqueta": "",
    "notas": "",
    "foto": "fotos/183636d4f507aea08751e4fb2996cf4b.jpg",
    "creado": "2026-11-27T20:58:40.336Z",
@@ -676,19 +676,6 @@
    "foto": "fotos/d6cb2d6ce3f5afc629b03e782025cd97.jpg",
    "foto2": "fotos/d86b39bf652463fd1fdf34a67ca359d1.jpg",
    "creado": "2026-12-16T21:11:47.034Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ANI-00154",
-   "nombre": "Anillo Media Churumbela Puntos",
-   "categoria": "ANI",
-   "material": "Oro Laminado",
-   "precio": 35,
-   "etiqueta": "",
-   "notas": "",
-   "foto": "fotos/b12cb24576913dbdc024ed8d0a2840d2.jpg",
-   "foto2": "fotos/1ec602991de5326fe328caa510569eca.jpg",
-   "creado": "2026-12-16T21:14:00.434Z",
    "disponible": true
   },
   {
