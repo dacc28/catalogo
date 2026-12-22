@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-22T19:10:03.854Z",
+ "actualizado": "2026-12-22T19:25:03.624Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -279,19 +279,6 @@
    "disponible": true
   },
   {
-   "codigo": "ANI-00084",
-   "nombre": "Anillo Ajustable Corazon Colores",
-   "categoria": "ANI",
-   "material": "Chapa De Oro",
-   "precio": 30,
-   "etiqueta": "Últimas piezas",
-   "notas": "ESPECIFICAR COLOR",
-   "foto": "fotos/5a0080f12fa3256aa2eb99a744141a6f.jpg",
-   "foto2": "fotos/d5052da3d85178d1125c886c1c31d616.jpg",
-   "creado": "2026-12-01T23:46:32.809Z",
-   "disponible": true
-  },
-  {
    "codigo": "ANI-00085",
    "nombre": "Anillo CD plateado Ajustable",
    "categoria": "ANI",
@@ -349,18 +336,6 @@
    "notas": "",
    "foto": "fotos/4807ec3ddf84958b7b3f37108de166e2.jpg",
    "creado": "2026-12-01T23:52:10.209Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ANI-00091",
-   "nombre": "Anillos Plata con Colores Ajustables",
-   "categoria": "ANI",
-   "material": "Chapa De Oro",
-   "precio": 30,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/cf657d6f1117b98e3559d850e6245b8c.jpg",
-   "creado": "2026-12-01T23:56:15.165Z",
    "disponible": true
   },
   {
