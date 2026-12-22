@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-22T00:00:10.355Z",
+ "actualizado": "2026-12-22T00:15:05.442Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -272,7 +272,7 @@
    "categoria": "ANI",
    "material": "Chapa De Oro",
    "precio": 30,
-   "etiqueta": "",
+   "etiqueta": "Últimas piezas",
    "notas": "ESPECIFICAR EL MODELO DESEADO",
    "foto": "fotos/5e0569b07ced1c6ae6b70e7c1b8833fa.jpg",
    "creado": "2026-11-28T22:07:51.719Z",
@@ -333,7 +333,7 @@
    "categoria": "ANI",
    "material": "Chapa De Oro",
    "precio": 30,
-   "etiqueta": "",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/46ca6536dcc70e9d0b3dbf833be0d9fb.jpg",
    "creado": "2026-12-01T23:49:36.747Z",
@@ -1886,24 +1886,11 @@
    "categoria": "ARE",
    "material": "Oro Laminado",
    "precio": 35,
-   "etiqueta": "Últimas piezas",
+   "etiqueta": "",
    "notas": "",
    "foto": "fotos/b26638b5737b9ec2e986d65606f25029.jpg",
    "foto2": "fotos/e979accfc63f604f4840c1bed60cf93c.jpg",
    "creado": "2026-12-11T23:10:58.863Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ARE-00233",
-   "nombre": "Broquel Diamante",
-   "categoria": "ARE",
-   "material": "Oro Laminado",
-   "precio": 40,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/e6f450a24279143dc2d89f247aff5ec5.jpg",
-   "foto2": "fotos/625fc3505d2525827b97bb1768b2acb9.jpg",
-   "creado": "2026-12-11T23:11:49.713Z",
    "disponible": true
   },
   {
@@ -3491,6 +3478,18 @@
    "notas": "",
    "foto": "fotos/e919260706470dc42a69ba837d4496db.jpg",
    "creado": "2026-11-17T20:19:27.054Z",
+   "disponible": true
+  },
+  {
+   "codigo": "PUL-00056",
+   "nombre": "Pulsera 3 oros cruz",
+   "categoria": "PUL",
+   "material": "Oro Laminado",
+   "precio": 60,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/4b78f88b80e55a64f07447f4be519abb.jpg",
+   "creado": "2026-11-17T20:20:22.564Z",
    "disponible": true
   },
   {
