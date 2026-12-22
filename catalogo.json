@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-22T18:35:04.362Z",
+ "actualizado": "2026-12-22T19:10:03.854Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -3698,19 +3698,6 @@
    "foto": "fotos/65638de562708f8b0c87a4457fd1a79b.jpg",
    "foto2": "fotos/1060fc03ef04ab2f9cb7a3b288916e74.jpg",
    "creado": "2026-12-11T21:37:52.935Z",
-   "disponible": true
-  },
-  {
-   "codigo": "PUL-00143",
-   "nombre": "Pulsera Tenis Turquesa Plata",
-   "categoria": "PUL",
-   "material": "Acero Inoxidable",
-   "precio": 45,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/6ccfd3eae8c521b2e9173b26c6eb8a68.jpg",
-   "foto2": "fotos/0c6f6293c7a61b9fb564a0d315fbb91c.jpg",
-   "creado": "2026-12-11T21:40:56.816Z",
    "disponible": true
   },
   {
