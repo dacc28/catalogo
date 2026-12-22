@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-22T04:05:04.100Z",
+ "actualizado": "2026-12-22T04:30:06.341Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -59,6 +59,30 @@
    "notas": "",
    "foto": "fotos/ff05cb89eee4acd1aa3cada802bbf177.jpg",
    "creado": "2026-10-19T01:28:52.775Z",
+   "disponible": true
+  },
+  {
+   "codigo": "ANI-00034",
+   "nombre": "Anillo Cartie Dorado con brillo Talla7",
+   "categoria": "ANI",
+   "material": "Acero Inoxidable",
+   "precio": 35,
+   "etiqueta": "Dupe Alert",
+   "notas": "",
+   "foto": "fotos/0cea7a46c4415de7defb1685bc8f6a51.jpg",
+   "creado": "2026-11-17T23:29:26.247Z",
+   "disponible": true
+  },
+  {
+   "codigo": "ANI-00035",
+   "nombre": "Anillo Cartie plata con flor Talla7",
+   "categoria": "ANI",
+   "material": "Acero Inoxidable",
+   "precio": 35,
+   "etiqueta": "Dupe Alert",
+   "notas": "",
+   "foto": "fotos/054c849f89290f08ab19afcad22ddc0b.jpg",
+   "creado": "2026-11-17T23:30:17.572Z",
    "disponible": true
   },
   {
@@ -1257,7 +1281,7 @@
    "categoria": "ANI",
    "material": "Acero Inoxidable",
    "precio": 35,
-   "etiqueta": "Últimas piezas",
+   "etiqueta": "Dupe Alert",
    "notas": "",
    "foto": "fotos/7df8c5096941f7c301ccd8c06260d3b7.jpg",
    "creado": "2026-11-17T23:26:20.300Z",
@@ -1797,7 +1821,7 @@
    "categoria": "ARE",
    "material": "Acero Inoxidable",
    "precio": 35,
-   "etiqueta": "Últimas piezas",
+   "etiqueta": "Más Vendido",
    "notas": "",
    "foto": "fotos/e08342da3c636909f18da7847254e601.jpg",
    "foto2": "fotos/fc44919018908d590bda0f449874c6b3.jpg",
@@ -2865,6 +2889,18 @@
    "disponible": true
   },
   {
+   "codigo": "COL-00005",
+   "nombre": "Collar Yakli Azul",
+   "categoria": "COL",
+   "material": "Yakli con Acero Inoxidable",
+   "precio": 45,
+   "etiqueta": "En Tendencia",
+   "notas": "",
+   "foto": "fotos/5d9c078db8e30f32ea9249cc76180c63.jpg",
+   "creado": "2026-10-19T01:04:03.209Z",
+   "disponible": true
+  },
+  {
    "codigo": "COL-00021",
    "nombre": "Cadena Cartier",
    "categoria": "CAD",
@@ -3695,7 +3731,7 @@
    "categoria": "PUL",
    "material": "Acero Inoxidable",
    "precio": 45,
-   "etiqueta": "Últimas piezas",
+   "etiqueta": "Dupe Alert",
    "notas": "",
    "foto": "fotos/abeb85180dc5986304ccd94b9940ace3.jpg",
    "foto2": "fotos/e3b8b6f7e59f2493e2d45d47579c5362.jpg",
