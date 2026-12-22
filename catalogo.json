@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-22T19:40:05.670Z",
+ "actualizado": "2026-12-22T19:55:04.599Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -288,30 +288,6 @@
    "notas": "",
    "foto": "fotos/e0d49c7393c2457fe3313b50d17c4833.jpg",
    "creado": "2026-12-01T23:47:23.950Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ANI-00086",
-   "nombre": "Anillo CD Dorado Ajustable",
-   "categoria": "ANI",
-   "material": "Chapa De Oro",
-   "precio": 30,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/a9f4e78d3ac697ceeaac4c4f9d0bd1d5.jpg",
-   "creado": "2026-12-01T23:48:11.851Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ANI-00088",
-   "nombre": "Anillo Serpiente Ajustable",
-   "categoria": "ANI",
-   "material": "Chapa De Oro",
-   "precio": 30,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/46ca6536dcc70e9d0b3dbf833be0d9fb.jpg",
-   "creado": "2026-12-01T23:49:36.747Z",
    "disponible": true
   },
   {
@@ -3046,18 +3022,6 @@
    "disponible": true
   },
   {
-   "codigo": "COL-00118",
-   "nombre": "Collar Cruz Plata",
-   "categoria": "COL",
-   "material": "Acero Inoxidable",
-   "precio": 30,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/1ac8c28b25d0160fcc8c5222c22795eb.jpg",
-   "creado": "2026-12-08T20:29:29.452Z",
-   "disponible": true
-  },
-  {
    "codigo": "COL-00125",
    "nombre": "Corbatin Tory Plata",
    "categoria": "COL",
@@ -3067,18 +3031,6 @@
    "notas": "",
    "foto": "fotos/5c5ce7464c3263596ced9f46b5ec2fae.jpg",
    "creado": "2026-12-08T20:59:38.317Z",
-   "disponible": true
-  },
-  {
-   "codigo": "COL-00127",
-   "nombre": "Collar Bibiana Plata",
-   "categoria": "COL",
-   "material": "Acero Inoxidable",
-   "precio": 35,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/7e339e5ff3358ad6abb67a138de66325.jpg",
-   "creado": "2026-12-08T21:18:26.839Z",
    "disponible": true
   },
   {
@@ -3689,19 +3641,6 @@
    "disponible": true
   },
   {
-   "codigo": "PUL-00147",
-   "nombre": "Pulsera Chunky Dorada",
-   "categoria": "PUL",
-   "material": "Acero Inoxidable",
-   "precio": 45,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/54509eb1e548bd9f7f2bec53fbeb6030.jpg",
-   "foto2": "fotos/6ab3e56583432d6953ceb672a2f6ec11.jpg",
-   "creado": "2026-12-11T21:43:08.049Z",
-   "disponible": true
-  },
-  {
    "codigo": "PUL-00149",
    "nombre": "Pulsera luna y ojos",
    "categoria": "TOB",
@@ -3800,18 +3739,6 @@
    "notas": "",
    "foto": "fotos/fd9e28a5b77d09b9a6298b06e531cc98.jpg",
    "creado": "2026-12-20T00:31:04.057Z",
-   "disponible": true
-  },
-  {
-   "codigo": "PUL-00161",
-   "nombre": "Pulsera Fany",
-   "categoria": "PUL",
-   "material": "Oro Laminado",
-   "precio": 45,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/0dea7856283ab04ddc5ab303854bf7e9.jpg",
-   "creado": "2026-12-20T00:38:42.915Z",
    "disponible": true
   },
   {
