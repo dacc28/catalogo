@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-21T23:35:04.474Z",
+ "actualizado": "2026-12-22T00:00:10.355Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -3094,18 +3094,6 @@
    "notas": "",
    "foto": "fotos/96d4cc4158bdfd3b45aeed06a7a8b1c1.jpg",
    "creado": "2026-11-28T20:55:07.696Z",
-   "disponible": true
-  },
-  {
-   "codigo": "COL-00096",
-   "nombre": "Collar CD Dorado",
-   "categoria": "COL",
-   "material": "Acero Inoxidable",
-   "precio": 35,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/e3e588b2ce49f83bd8c7ca37d525b7df.jpg",
-   "creado": "2026-12-05T20:24:36.768Z",
    "disponible": true
   },
   {
