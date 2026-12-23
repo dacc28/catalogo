@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-23T18:20:05.726Z",
+ "actualizado": "2026-12-23T18:35:05.168Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -586,18 +586,6 @@
    "notas": "",
    "foto": "fotos/51a53b17a81350f51a6aef2fb26c301f.jpg",
    "creado": "2026-12-19T23:51:23.703Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ANI-00187",
-   "nombre": "Anillo Triangulo Rosa Ajustable",
-   "categoria": "ANI",
-   "material": "Baño de Rodio",
-   "precio": 25,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/ea9ee41dedf3562eefd39d831ebe77b4.jpg",
-   "creado": "2026-12-19T23:52:37.257Z",
    "disponible": true
   },
   {
