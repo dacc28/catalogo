@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-23T18:35:05.168Z",
+ "actualizado": "2026-12-23T18:50:06.300Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -2311,7 +2311,7 @@
    "categoria": "PUL",
    "material": "Acero Inoxidable",
    "precio": 45,
-   "etiqueta": "",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/dbdef753ae8c0ec8caa81a2235c6d086.jpg",
    "foto2": "fotos/7793046d3f6c85392fd4469d483429c8.jpg",
