@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-23T07:00:06.830Z",
+ "actualizado": "2026-12-23T07:15:05.032Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -372,45 +372,6 @@
    "notas": "",
    "foto": "fotos/f39bfc2e3f2d2d4e91620b732f77d2e6.jpg",
    "creado": "2026-12-06T00:26:27.282Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ANI-00127",
-   "nombre": "Churumbela Oval Plata #7",
-   "categoria": "ANI",
-   "material": "Oro Laminado",
-   "precio": 40,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/13546b067cbc18debfb1f67b1be73b8d.jpg",
-   "foto2": "fotos/d8eb9d392ae332634df725a41da35ea9.jpg",
-   "creado": "2026-12-08T22:54:50.522Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ANI-00130",
-   "nombre": "Anillo Serpiente Bvlgar Ajustable",
-   "categoria": "ANI",
-   "material": "Oro Laminado",
-   "precio": 40,
-   "etiqueta": "",
-   "notas": "",
-   "foto": "fotos/94909bffc36f20ac26aea88c65a5adf9.jpg",
-   "foto2": "fotos/f0b29b194d5221ee6d6e8609526fc332.jpg",
-   "creado": "2026-12-08T23:08:18.842Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ANI-00131",
-   "nombre": "Anillo Lineas Plata Ajustable",
-   "categoria": "ANI",
-   "material": "Baño de Rodio",
-   "precio": 35,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/45a2a04043bf9bbdc3f81ef9d52b2897.jpg",
-   "foto2": "fotos/2cd5bcda0f05bca5ad1d908986aa1e93.jpg",
-   "creado": "2026-12-08T23:13:13.396Z",
    "disponible": true
   },
   {
