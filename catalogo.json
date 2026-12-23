@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-23T03:30:04.423Z",
+ "actualizado": "2026-12-23T03:45:06.854Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -1131,18 +1131,6 @@
    "disponible": true
   },
   {
-   "codigo": "ARE-00099",
-   "nombre": "Huggie Brillo",
-   "categoria": "ARE",
-   "material": "",
-   "precio": 40,
-   "etiqueta": "",
-   "notas": "",
-   "foto": "fotos/d872c201e14c5d3e1d58524aa80cdf5e.jpg",
-   "creado": "2026-11-17T20:21:41.345Z",
-   "disponible": true
-  },
-  {
    "codigo": "ARE-00102",
    "nombre": "Anillo Cartie plata Talla7",
    "categoria": "ANI",
@@ -1241,30 +1229,6 @@
    "disponible": true
   },
   {
-   "codigo": "ARE-00129",
-   "nombre": "Huggies Corazon Rojo",
-   "categoria": "ARE",
-   "material": "Oro Laminado",
-   "precio": 35,
-   "etiqueta": "",
-   "notas": "",
-   "foto": "fotos/1dd7bb02379b9ed384c3ad742cb4e7cd.jpg",
-   "creado": "2026-11-27T21:39:58.098Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ARE-00130",
-   "nombre": "Aretes Chedron",
-   "categoria": "ARE",
-   "material": "Oro Laminado",
-   "precio": 40,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/3f8a06393b9df32054622131939a5859.jpg",
-   "creado": "2026-11-27T21:41:25.413Z",
-   "disponible": true
-  },
-  {
    "codigo": "ARE-00142",
    "nombre": "Aretes Chunky Libelula",
    "categoria": "ARE",
@@ -1350,18 +1314,6 @@
    "disponible": true
   },
   {
-   "codigo": "ARE-00170",
-   "nombre": "Huggies lisas con Piedras",
-   "categoria": "ARE",
-   "material": "Oro Laminado",
-   "precio": 35,
-   "etiqueta": "",
-   "notas": "",
-   "foto": "fotos/c79abfccea92dda989e6ec0fa9d4dfa1.jpg",
-   "creado": "2026-12-02T00:28:02.815Z",
-   "disponible": true
-  },
-  {
    "codigo": "ARE-00171",
    "nombre": "Aretes Serpiente Bitono",
    "categoria": "ARE",
@@ -1444,7 +1396,7 @@
    "categoria": "ARE",
    "material": "Oro Laminado",
    "precio": 35,
-   "etiqueta": "",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/107e5ac44e6ccf788d7dd2d6995df564.jpg",
    "foto2": "fotos/451a52023badcf0f70e960ba4e4688ec.jpg",
@@ -1738,19 +1690,6 @@
    "disponible": true
   },
   {
-   "codigo": "ARE-00247",
-   "nombre": "Arracadas Gota Brillosa",
-   "categoria": "ARE",
-   "material": "Oro Laminado",
-   "precio": 35,
-   "etiqueta": "",
-   "notas": "",
-   "foto": "fotos/9f5f02d84551b10c9750f87d9081d4a7.jpg",
-   "foto2": "fotos/ab04d39f7c988a1181005ba4fb1a27c3.jpg",
-   "creado": "2026-12-15T20:03:10.362Z",
-   "disponible": true
-  },
-  {
    "codigo": "ARE-00248",
    "nombre": "Arracadas Flor Giratoria",
    "categoria": "ARE",
@@ -1821,7 +1760,7 @@
    "categoria": "ARE",
    "material": "Oro Laminado",
    "precio": 35,
-   "etiqueta": "Últimas piezas",
+   "etiqueta": "",
    "notas": "",
    "foto": "fotos/ba3103e8d0fbd4eb1cca187486e783a9.jpg",
    "foto2": "fotos/84190c5b7ac6cfa22c3a7febfdf14903.jpg",
@@ -1916,19 +1855,6 @@
    "foto": "fotos/fb1d59b55bf381415cb96a9bfedbc6e5.jpg",
    "foto2": "fotos/4f9ed1e661138e28130904a29415af7c.jpg",
    "creado": "2026-12-15T23:04:54.969Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ARE-00270",
-   "nombre": "Arracadas Tortugas",
-   "categoria": "ARE",
-   "material": "Oro Laminado",
-   "precio": 35,
-   "etiqueta": "",
-   "notas": "",
-   "foto": "fotos/b25b9455e0fd2ac29979129f9fdb35fb.jpg",
-   "foto2": "fotos/abd3d6b4960efa04759c0eadb6491025.jpg",
-   "creado": "2026-12-15T23:06:46.500Z",
    "disponible": true
   },
   {
@@ -3188,18 +3114,6 @@
    "disponible": true
   },
   {
-   "codigo": "PUL-00135",
-   "nombre": "Pulsera Panza de Vibora Plata",
-   "categoria": "PUL",
-   "material": "Acero Inoxidable",
-   "precio": 30,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/b9ab4e606a048a340c53c03fb4ca12cf.jpg",
-   "creado": "2026-12-08T21:46:29.213Z",
-   "disponible": true
-  },
-  {
    "codigo": "PUL-00140",
    "nombre": "Pulsera Placa Perla",
    "categoria": "PUL",
@@ -3432,18 +3346,6 @@
    "notas": "",
    "foto": "fotos/e705f58ad62e736413e5eb43f1c533fc.jpg",
    "creado": "2026-12-20T01:20:39.010Z",
-   "disponible": true
-  },
-  {
-   "codigo": "PUL-00174",
-   "nombre": "Esclava Cartier",
-   "categoria": "PUL",
-   "material": "Oro Laminado",
-   "precio": 55,
-   "etiqueta": "",
-   "notas": "",
-   "foto": "fotos/77607ab73920897eb509747f60e6bd0d.jpg",
-   "creado": "2026-12-20T01:21:25.492Z",
    "disponible": true
   },
   {
