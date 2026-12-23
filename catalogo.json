@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-23T22:40:03.911Z",
+ "actualizado": "2026-12-23T22:55:03.026Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -1968,7 +1968,7 @@
    "categoria": "DIJ",
    "material": "Oro Laminado",
    "precio": 30,
-   "etiqueta": "Últimas piezas",
+   "etiqueta": "",
    "notas": "",
    "foto": "fotos/5e4f080c9f6f98d9f417d0e67ef9b702.jpg",
    "creado": "2026-11-17T23:41:21.402Z",
@@ -2035,12 +2035,24 @@
    "disponible": true
   },
   {
+   "codigo": "DIJ-00038",
+   "nombre": "Dije Candado",
+   "categoria": "DIJ",
+   "material": "Oro Laminado",
+   "precio": 45,
+   "etiqueta": "",
+   "notas": "",
+   "foto": "fotos/ae83f1be03d9cca30297547a3bd793e1.jpg",
+   "creado": "2026-12-01T22:41:05.540Z",
+   "disponible": true
+  },
+  {
    "codigo": "DIJ-00041",
    "nombre": "Dije Flechita",
    "categoria": "DIJ",
    "material": "Oro Laminado",
    "precio": 35,
-   "etiqueta": "Últimas piezas",
+   "etiqueta": "",
    "notas": "",
    "foto": "fotos/21e05ae14ded17741bdc6e855a7a4a16.jpg",
    "creado": "2026-12-01T22:47:41.417Z",
