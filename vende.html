@@ -404,7 +404,7 @@ body.rol-vendedor #tab-dash,body.rol-vendedor #tab-inv,body.rol-vendedor #tab-ne
   function guardarBandeja() { try { localStorage.setItem(BANDEJA, JSON.stringify(bandeja)); } catch (e) { console.warn("bandeja", e); } }
   window.__marveaBandeja = () => bandeja.length; window.__subirBandeja = () => subirBandeja();
   /* mvAG: una petición colgada se corta a los 10 s y se reintenta (antes podía detener la fila sin límite) */
-  const corta = (q, ms) => { try { return AbortSignal.timeout ? q.abortSignal(AbortSignal.timeout(ms || 10000)) : q; } catch (e) { return q; } };
+  const corta = (q, ms) => { try { return AbortSignal.timeout ? q.abortSignal(AbortSignal.timeout(ms || 25000)) : q; } catch (e) { return q; } };
   async function ejecutarOp(op) {
     if (op.t === "set") return exige(await corta(sb.from(TABLE).upsert({ col: op.c, id: op.i, data: op.d, actualizado: new Date().toISOString() })));
     if (op.t === "upd") { const r = await corta(sb.rpc("marvea_update", { p_col: op.c, p_id: op.i, p_patch: op.d }));
@@ -499,17 +499,19 @@ body.rol-vendedor #tab-dash,body.rol-vendedor #tab-inv,body.rol-vendedor #tab-ne
     };
   }
   // existencias: suma/resta segura en la nube (dos ventas al mismo tiempo no se pisan)
+  const opsDudosas = new Map(); // mvAG: descuentos que se quedaron sin respuesta (pudieron o no aplicarse)
   async function stock(codigo, delta) {
     await ready; delta = Number(delta) || 0;
     const c = store.productos || {}; const cur = Math.max(0, Number(c[codigo] && c[codigo].existencia) || 0);
     if (!delta) return { existencia: cur, aplicado: 0 };
-    const info = window.__mvMov || {}; const op = "w" + Date.now().toString(36) + "-" + Math.random().toString(36).slice(2, 10);
+    const info = window.__mvMov || {}; const kOp = [codigo, delta, info.motivo || "", info.ref || ""].join("|"), previa = opsDudosas.get(kOp); opsDudosas.delete(kOp); /* mvAG */
+    const op = previa && Date.now() - previa.t < 180000 ? previa.op : "w" + Date.now().toString(36) + "-" + Math.random().toString(36).slice(2, 10);
     const r = await enCola("productos", codigo, async () => { /* mvInv: número de operación; si se corta el internet se reintenta sin aplicar dos veces */
       let ultimo; for (let n = 0; n < 3; n++) { try {
-        if (!window.__mvSinMov) { const x = await corta(sb.rpc("marvea_stock_mov", { p_codigo: codigo, p_delta: delta, p_op: op, p_motivo: String(info.motivo || "").slice(0, 40), p_ref: String(info.ref || "").slice(0, 160), p_origen: "sistema" }), 6000);
+        if (!window.__mvSinMov) { const x = await corta(sb.rpc("marvea_stock_mov", { p_codigo: codigo, p_delta: delta, p_op: op, p_motivo: String(info.motivo || "").slice(0, 40), p_ref: String(info.ref || "").slice(0, 160), p_origen: "sistema" }), 20000);
           if (x.error && (x.error.code === "PGRST202" || x.error.code === "42883")) window.__mvSinMov = true; else return exige(x); }
         return exige(await sb.rpc("marvea_stock", { p_codigo: codigo, p_delta: delta }));
-      } catch (e) { ultimo = e; if (window.__mvSinMov || !N.esRed(e)) throw e; await new Promise(ok => setTimeout(ok, 800 * (n + 1))); } } throw ultimo; });
+      } catch (e) { ultimo = e; if (window.__mvSinMov || !(N.esRed(e) || (e && (e.code === "23505" || e.code === "57014" || e.code === "55P03")))) throw e; await new Promise(ok => setTimeout(ok, 800 * (n + 1))); } } opsDudosas.set(kOp, { op, t: Date.now() }); throw ultimo; });
     if (c[codigo]) { c[codigo] = Object.assign({}, c[codigo], { existencia: r.existencia }); notify("productos"); }
     return { existencia: Number(r.existencia) || 0, aplicado: Number(r.aplicado) || 0 };
   }
@@ -7413,7 +7415,7 @@ body:has(.mvwl-back) .toast{z-index:96}
   document.addEventListener("click",e=>{ const b=e.target&&e.target.closest&&e.target.closest("nav.tabs [data-view=web]"); if(b) setTimeout(()=>{ try{ setView("web"); }catch(x){} },0); },true);
 })();
 </script>
-<script id="catAssets" type="application/json">null</script><script id="mv-cat-js">/* mvLigero: los recursos del catálogo PDF se bajan aparte, en segundo plano */(function(){var V="7a17d5503c",p=null;function carga(){if(p)return p;p=fetch("cat-recursos.json?v="+V).then(function(r){if(!r.ok)throw new Error("HTTP "+r.status);return r.text()}).then(function(t){if(!t||t.charAt(0)!=="{"||t.length<1000)throw new Error("incompleto");document.getElementById("catAssets").textContent=t;return true}).catch(function(e){p=null;try{console.warn("recursos del catalogo",e)}catch(x){}return false});return p}window.mvCatRecursos=carga;function pronto(){setTimeout(carga,2500)}if(document.readyState==="complete")pronto();else window.addEventListener("load",pronto);/* si alguien pide el catálogo antes de que lleguen, se piden en ese momento */var k=0,t=setInterval(function(){if(typeof window.catAssets==="function"&&!window.catAssets.__mv){var o=window.catAssets;var n=function(){var r=o();if(!r){carga();try{if(typeof toast==="function")toast("Preparando los recursos del catálogo… vuelve a intentar en unos segundos",true)}catch(e){}}return r};n.__mv=true;window.catAssets=n;clearInterval(t)}else if(++k>200)clearInterval(t)},250)})();</script><script id="mv-ver-js">window.__mvVer="20261223a";</script>
+<script id="catAssets" type="application/json">null</script><script id="mv-cat-js">/* mvLigero: los recursos del catálogo PDF se bajan aparte, en segundo plano */(function(){var V="7a17d5503c",p=null;function carga(){if(p)return p;p=fetch("cat-recursos.json?v="+V).then(function(r){if(!r.ok)throw new Error("HTTP "+r.status);return r.text()}).then(function(t){if(!t||t.charAt(0)!=="{"||t.length<1000)throw new Error("incompleto");document.getElementById("catAssets").textContent=t;return true}).catch(function(e){p=null;try{console.warn("recursos del catalogo",e)}catch(x){}return false});return p}window.mvCatRecursos=carga;function pronto(){setTimeout(carga,2500)}if(document.readyState==="complete")pronto();else window.addEventListener("load",pronto);/* si alguien pide el catálogo antes de que lleguen, se piden en ese momento */var k=0,t=setInterval(function(){if(typeof window.catAssets==="function"&&!window.catAssets.__mv){var o=window.catAssets;var n=function(){var r=o();if(!r){carga();try{if(typeof toast==="function")toast("Preparando los recursos del catálogo… vuelve a intentar en unos segundos",true)}catch(e){}}return r};n.__mv=true;window.catAssets=n;clearInterval(t)}else if(++k>200)clearInterval(t)},250)})();</script><script id="mv-ver-js">window.__mvVer="20261223b";</script>
 <script src="jspdf.umd.min.js" defer></script>
 <script src="xlsx.full.min.js" defer></script>
 <style id="mv0711lista">
@@ -18032,7 +18034,7 @@ body.vx-on #vxCamWrap{display:block!important}
 
 
   /* ===== mvMN · menú ☰, Reservas, Página y catálogo, deslizar para actualizar (20-nov-2026) ===== */
-  const VX_VER = "20261223a";
+  const VX_VER = "20261223b";
   const nPend = () => { try { return esAdmin() && window.mvNotas ? window.mvNotas.pendientes() : 0; } catch (e) { return 0; } };
   if (window.mvNotas) window.mvNotas.alCambiar(() => render());
   const nCamb = () => { try { return esAdmin() && window.mvCambio ? window.mvCambio.pendientes() : 0; } catch (e) { return 0; } }; /* mvCambio */
