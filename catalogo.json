@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-23T20:45:05.152Z",
+ "actualizado": "2026-12-23T21:10:03.319Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -990,19 +990,6 @@
    "disponible": true
   },
   {
-   "codigo": "ARE-00198",
-   "nombre": "Huggies Lineas de Brillos",
-   "categoria": "ARE",
-   "material": "Oro Laminado",
-   "precio": 35,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/cefa87fabfdb94e36f4dfb04ce37fa4b.jpg",
-   "foto2": "fotos/12b4971b447b2fdb7ee523facd55d9a0.jpg",
-   "creado": "2026-12-08T22:11:36.988Z",
-   "disponible": true
-  },
-  {
    "codigo": "ARE-00203",
    "nombre": "Aretes Fiesta Largos",
    "categoria": "ARE",
@@ -1107,12 +1094,25 @@
    "disponible": true
   },
   {
+   "codigo": "ARE-00236",
+   "nombre": "Broquel Ferrag.",
+   "categoria": "ARE",
+   "material": "Oro Laminado",
+   "precio": 35,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/7afa0f8ddadcee423d210cadf173dac1.jpg",
+   "foto2": "fotos/70abaa2461d64c15c21d070a641f5a29.jpg",
+   "creado": "2026-12-11T23:14:40.611Z",
+   "disponible": true
+  },
+  {
    "codigo": "ARE-00237",
    "nombre": "Broqueles Rosa",
    "categoria": "ARE",
    "material": "Oro Laminado",
    "precio": 35,
-   "etiqueta": "Últimas piezas",
+   "etiqueta": "",
    "notas": "",
    "foto": "fotos/1c40e6ecdeda5871b6292c01c7f72ada.jpg",
    "foto2": "fotos/4b5f6a5745fb8167d67863a78216bfd6.jpg",
