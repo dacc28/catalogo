@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-23T21:10:03.319Z",
+ "actualizado": "2026-12-23T21:25:02.491Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -769,18 +769,6 @@
    "disponible": true
   },
   {
-   "codigo": "ARE-00088",
-   "nombre": "Aretes Mariposa",
-   "categoria": "ARE",
-   "material": "Acero Inoxidable",
-   "precio": 35,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/bda144d22cf6aeebbf9f6b910055564b.jpg",
-   "creado": "2026-11-07T21:24:15.224Z",
-   "disponible": true
-  },
-  {
    "codigo": "ARE-00095",
    "nombre": "Aretes Corazon Esmeralda",
    "categoria": "ARE",
@@ -790,18 +778,6 @@
    "notas": "",
    "foto": "fotos/db00969dca4979a4371ccc2acc536be3.jpg",
    "creado": "2026-11-07T21:43:50.581Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ARE-00097",
-   "nombre": "Huggies Flor",
-   "categoria": "ARE",
-   "material": "Acero Inoxidable",
-   "precio": 35,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/253e4c20b464d45cd9b47a04e0af9693.jpg",
-   "creado": "2026-11-07T21:48:20.046Z",
    "disponible": true
   },
   {
@@ -1525,7 +1501,7 @@
    "categoria": "ARE",
    "material": "Chapa De Oro",
    "precio": 35,
-   "etiqueta": "",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/1b25085f96790588582bb2a0fc2ae07e.jpg",
    "foto2": "fotos/3f839abbfbe97e0dd3a84309d3c32e19.jpg",
