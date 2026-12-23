@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-23T19:20:06.327Z",
+ "actualizado": "2026-12-23T19:35:04.819Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -224,7 +224,7 @@
    "categoria": "ANI",
    "material": "Chapa De Oro",
    "precio": 30,
-   "etiqueta": "",
+   "etiqueta": "Últimas piezas",
    "notas": "ESPECIFICAR EL COLOR DESEADO",
    "foto": "fotos/8342bb484480ed42dbde66cbd5e79a8c.jpg",
    "creado": "2026-11-28T22:09:53.939Z",
@@ -497,7 +497,7 @@
    "categoria": "ANI",
    "material": "Oro Laminado",
    "precio": 40,
-   "etiqueta": "",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/8d66cfe7a556e6019782c6008eaa710e.jpg",
    "foto2": "fotos/3a688f8a157b69511ef2ced6d2c9ccde.jpg",
@@ -975,19 +975,6 @@
    "foto": "fotos/95bb8f6af31620248ae7fe0cb1e5f05d.jpg",
    "foto2": "fotos/a1a3430f532f1efb81eb62da8cf22c4d.jpg",
    "creado": "2026-12-08T22:10:18.332Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ARE-00198",
-   "nombre": "Huggies Lineas de Brillos",
-   "categoria": "ARE",
-   "material": "Oro Laminado",
-   "precio": 35,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/cefa87fabfdb94e36f4dfb04ce37fa4b.jpg",
-   "foto2": "fotos/12b4971b447b2fdb7ee523facd55d9a0.jpg",
-   "creado": "2026-12-08T22:11:36.988Z",
    "disponible": true
   },
   {
