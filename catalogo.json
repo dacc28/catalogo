@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-23T02:30:04.561Z",
+ "actualizado": "2026-12-23T02:45:03.857Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -1047,18 +1047,6 @@
    "disponible": true
   },
   {
-   "codigo": "ARE-00077",
-   "nombre": "Arracadas Craqueleadas",
-   "categoria": "ARE",
-   "material": "Acero Inoxidable",
-   "precio": 35,
-   "etiqueta": "",
-   "notas": "",
-   "foto": "fotos/a8abec68a174ff5251035156521a10c9.jpg",
-   "creado": "2026-11-07T21:09:57.966Z",
-   "disponible": true
-  },
-  {
    "codigo": "ARE-00078",
    "nombre": "Aretes Perla con Luna",
    "categoria": "ARE",
@@ -1068,30 +1056,6 @@
    "notas": "",
    "foto": "fotos/34fde1cb58d2aa0a1ea552ec4a3b2b5c.jpg",
    "creado": "2026-11-07T21:10:55.202Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ARE-00080",
-   "nombre": "Arracadas Hexágono Rosa",
-   "categoria": "ARE",
-   "material": "cero",
-   "precio": 35,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/10471cdc49b5e2380b46b3706fe7be98.jpg",
-   "creado": "2026-11-07T21:13:21.343Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ARE-00081",
-   "nombre": "Arracadas Bicolor Bola",
-   "categoria": "ARE",
-   "material": "Acero Inoxidable",
-   "precio": 35,
-   "etiqueta": "",
-   "notas": "",
-   "foto": "fotos/170ead2d1ba47099d6630b7574563a86.jpg",
-   "creado": "2026-11-07T21:13:58.327Z",
    "disponible": true
   },
   {
@@ -1128,18 +1092,6 @@
    "notas": "",
    "foto": "fotos/bda144d22cf6aeebbf9f6b910055564b.jpg",
    "creado": "2026-11-07T21:24:15.224Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ARE-00092",
-   "nombre": "Huggies colores",
-   "categoria": "ARE",
-   "material": "Acero Inoxidable",
-   "precio": 35,
-   "etiqueta": "",
-   "notas": "",
-   "foto": "fotos/7ae5622a6d06510f553e057a4eea15fc.jpg",
-   "creado": "2026-11-07T21:38:20.759Z",
    "disponible": true
   },
   {
@@ -1244,7 +1196,7 @@
    "categoria": "ARE",
    "material": "Oro Laminado",
    "precio": 45,
-   "etiqueta": "",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/e113e137f6bf9f18064935350f27cae6.jpg",
    "creado": "2026-11-21T21:52:16.467Z",
@@ -1285,19 +1237,6 @@
    "notas": "",
    "foto": "fotos/14fea444ff1c2ebf100b9ce3980e3f75.jpg",
    "creado": "2026-11-24T19:24:23.793Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ARE-00125",
-   "nombre": "Arracadas con espejo",
-   "categoria": "ARE",
-   "material": "Oro Laminado",
-   "precio": 45,
-   "etiqueta": "",
-   "notas": "",
-   "foto": "fotos/10311ef2c2a928768dd4e8b2bef2efc6.jpg",
-   "foto2": "fotos/5b89de0d196fcf7fde1c70bd370d3095.jpg",
-   "creado": "2026-11-24T21:03:54.312Z",
    "disponible": true
   },
   {
@@ -1397,18 +1336,6 @@
    "notas": "",
    "foto": "fotos/210569a9662871b6f9a511fe5ce5c36c.jpg",
    "creado": "2026-12-02T00:14:12.460Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ARE-00157",
-   "nombre": "Aretes Dobles Osito",
-   "categoria": "ARE",
-   "material": "Acero Inoxidable",
-   "precio": 35,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/7fc4163343bac9617bb3923322e855e9.jpg",
-   "creado": "2026-12-02T00:16:09.664Z",
    "disponible": true
   },
   {
@@ -1663,19 +1590,6 @@
    "foto": "fotos/d668e3a9324b55e8d44d59293d0ae2f6.jpg",
    "foto2": "fotos/5c60c93420902f9ab73055673e5d09d3.jpg",
    "creado": "2026-12-11T20:13:59.016Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ARE-00209",
-   "nombre": "Arracadas CD con Brillo",
-   "categoria": "ARE",
-   "material": "",
-   "precio": 45,
-   "etiqueta": "Dupe Alert",
-   "notas": "",
-   "foto": "fotos/5d10dc6df486e95005bb3d0a6bcdc5d2.jpg",
-   "foto2": "fotos/a6cbad763f77f3b8d14bcafc4d494bf6.jpg",
-   "creado": "2026-12-11T20:17:38.694Z",
    "disponible": true
   },
   {
@@ -2004,19 +1918,6 @@
    "disponible": true
   },
   {
-   "codigo": "ARE-00258",
-   "nombre": "Arracada Cadena Brillosas",
-   "categoria": "ARE",
-   "material": "Oro Laminado",
-   "precio": 35,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/4ca4ea5cbb2b2ee33c7a852f78ae1c21.jpg",
-   "foto2": "fotos/5282590660d598252ddaecf6b73e8b07.jpg",
-   "creado": "2026-12-15T20:35:08.458Z",
-   "disponible": true
-  },
-  {
    "codigo": "ARE-00259",
    "nombre": "Arracada U Brillosas",
    "categoria": "ARE",
@@ -2208,18 +2109,6 @@
    "foto": "fotos/8db012b1513869ed922964e28357c1d9.jpg",
    "foto2": "fotos/5010d74d9ccc8fe3e50a5e01939e6172.jpg",
    "creado": "2026-12-16T20:32:26.253Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ARE-00296",
-   "nombre": "Par Broquel Fiesta",
-   "categoria": "ARE",
-   "material": "Oro Laminado",
-   "precio": 35,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/e09b4c5c9898b2d103f3fb4d3cf440a3.jpg",
-   "creado": "2026-12-20T01:26:48.335Z",
    "disponible": true
   },
   {
