@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-23T19:05:05.160Z",
+ "actualizado": "2026-12-23T19:20:06.327Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -180,18 +180,6 @@
    "notas": "",
    "foto": "fotos/4b1c2943792612d0c84ed7df1f36d032.jpg",
    "creado": "2026-11-27T21:04:51.724Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ANI-00072",
-   "nombre": "Anillo Cadena Ajustable",
-   "categoria": "ANI",
-   "material": "Oro Laminado",
-   "precio": 35,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/cd08be813b6ccca01251a88f892ec2aa.jpg",
-   "creado": "2026-11-27T21:11:36.727Z",
    "disponible": true
   },
   {
@@ -2323,7 +2311,7 @@
    "categoria": "PUL",
    "material": "Oro Laminado",
    "precio": 55,
-   "etiqueta": "",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/759865ac1b4c42cd0ba5045d5cc07de8.jpg",
    "creado": "2026-12-20T00:53:40.587Z",
