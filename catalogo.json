@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-23T03:00:06.173Z",
+ "actualizado": "2026-12-23T03:15:03.907Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -2109,19 +2109,6 @@
    "disponible": true
   },
   {
-   "codigo": "ARE-00310",
-   "nombre": "Paquete 3 pares Zafiro",
-   "categoria": "ARE",
-   "material": "Oro Laminado",
-   "precio": 35,
-   "etiqueta": "",
-   "notas": "",
-   "foto": "fotos/1e4dd83eceedcdd96fc42a4f1898e259.jpg",
-   "foto2": "fotos/a240011129954e85e900be76622bf266.jpg",
-   "creado": "2026-12-20T17:49:00.419Z",
-   "disponible": true
-  },
-  {
    "codigo": "ARE-00312",
    "nombre": "Paquete 3 pares tamaños rosas",
    "categoria": "ARE",
@@ -2144,19 +2131,6 @@
    "notas": "",
    "foto": "fotos/b79f5e286dd36b351f61e591b90b5343.jpg",
    "creado": "2026-12-20T17:52:29.964Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ARE-00315",
-   "nombre": "Paquete 3 pares Lila Tornasol",
-   "categoria": "ARE",
-   "material": "Oro Laminado",
-   "precio": 35,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/c938cc8be6c7631dbb6579e20c20a801.jpg",
-   "foto2": "fotos/1abc23b29e5562addef3831875c5b8c9.jpg",
-   "creado": "2026-12-20T17:58:30.180Z",
    "disponible": true
   },
   {
@@ -2183,19 +2157,6 @@
    "foto": "fotos/f1700cec037102b947f5807dcccb5f1d.jpg",
    "foto2": "fotos/41bb2cebf481843aec250e2964172578.jpg",
    "creado": "2026-12-20T18:02:35.364Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ARE-00321",
-   "nombre": "Paquete 3 pares Tornasol",
-   "categoria": "ARE",
-   "material": "Oro Laminado",
-   "precio": 35,
-   "etiqueta": "",
-   "notas": "",
-   "foto": "fotos/4813ac2b5bf526dc1e066e457933946d.jpg",
-   "foto2": "fotos/807669bdc02c062d04c5228270cdf665.jpg",
-   "creado": "2026-12-20T18:03:26.211Z",
    "disponible": true
   },
   {
@@ -3308,7 +3269,7 @@
    "categoria": "PUL",
    "material": "Acero Inoxidable",
    "precio": 30,
-   "etiqueta": "",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/b9ab4e606a048a340c53c03fb4ca12cf.jpg",
    "creado": "2026-12-08T21:46:29.213Z",
@@ -3406,18 +3367,6 @@
    "disponible": true
   },
   {
-   "codigo": "PUL-00158",
-   "nombre": "Pulsera Carey",
-   "categoria": "PUL",
-   "material": "Oro Laminado",
-   "precio": 80,
-   "etiqueta": "",
-   "notas": "",
-   "foto": "fotos/65ac87692479b8be68d477e3c4c53b68.jpg",
-   "creado": "2026-12-20T00:29:20.956Z",
-   "disponible": true
-  },
-  {
    "codigo": "PUL-00159",
    "nombre": "Pulsera Noche",
    "categoria": "PUL",
@@ -3430,24 +3379,12 @@
    "disponible": true
   },
   {
-   "codigo": "PUL-00160",
-   "nombre": "Pulsera Marmol",
-   "categoria": "PUL",
-   "material": "Oro Laminado",
-   "precio": 80,
-   "etiqueta": "",
-   "notas": "",
-   "foto": "fotos/fd9e28a5b77d09b9a6298b06e531cc98.jpg",
-   "creado": "2026-12-20T00:31:04.057Z",
-   "disponible": true
-  },
-  {
    "codigo": "PUL-00163",
    "nombre": "Pulsera Hojas",
    "categoria": "PUL",
    "material": "Oro Laminado",
    "precio": 45,
-   "etiqueta": "",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/f00deddfe5d6e6b6e9c46b4cfd1b8d6c.jpg",
    "creado": "2026-12-20T00:56:24.729Z",
@@ -3483,7 +3420,7 @@
    "categoria": "PUL",
    "material": "Oro Laminado",
    "precio": 45,
-   "etiqueta": "Últimas piezas",
+   "etiqueta": "",
    "notas": "",
    "foto": "fotos/c4839b1c499e70282f6ef2efc997678e.jpg",
    "creado": "2026-12-20T01:03:34.182Z",
