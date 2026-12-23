@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-23T18:50:06.300Z",
+ "actualizado": "2026-12-23T19:05:05.160Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -1740,19 +1740,6 @@
    "foto": "fotos/1f472151b682ec3e04577ec1d0ef909b.jpg",
    "foto2": "fotos/af5a49d42cd6108b7e4c5d9e4fb386bc.jpg",
    "creado": "2026-11-21T22:56:55.223Z",
-   "disponible": true
-  },
-  {
-   "codigo": "COL-00070",
-   "nombre": "Rosario Dorado",
-   "categoria": "ROS",
-   "material": "Acero Inoxidable",
-   "precio": 45,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/c4a290e9ae5594ca436a16a0f9105421.jpg",
-   "foto2": "fotos/76af80239c2b054f97fb87810ecfec4f.jpg",
-   "creado": "2026-11-21T22:58:25.747Z",
    "disponible": true
   },
   {
