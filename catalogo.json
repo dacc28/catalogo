@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-23T03:15:03.907Z",
+ "actualizado": "2026-12-23T03:30:04.423Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -992,7 +992,7 @@
    "categoria": "ARE",
    "material": "Acero Inoxidable",
    "precio": 25,
-   "etiqueta": "",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/618a126f18dfc39531e088b44e04f4fb.jpg",
    "creado": "2026-10-20T23:35:05.610Z",
@@ -1228,18 +1228,6 @@
    "disponible": true
   },
   {
-   "codigo": "ARE-00121",
-   "nombre": "Arracadas lisas medianas",
-   "categoria": "ARE",
-   "material": "Acero Inoxidable",
-   "precio": 15,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/14fea444ff1c2ebf100b9ce3980e3f75.jpg",
-   "creado": "2026-11-24T19:24:23.793Z",
-   "disponible": true
-  },
-  {
    "codigo": "ARE-00127",
    "nombre": "Arracadas brillosas pequeñas",
    "categoria": "ARE",
@@ -1287,18 +1275,6 @@
    "foto": "fotos/49b348d9364129aba56a524ea1094dcc.jpg",
    "foto2": "fotos/c95ed99aa16eeffdfcea7f2bf53477a5.jpg",
    "creado": "2026-11-28T22:14:59.205Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ARE-00151",
-   "nombre": "Aretes fiesta Espacial",
-   "categoria": "ARE",
-   "material": "Acero Inoxidable",
-   "precio": 35,
-   "etiqueta": "",
-   "notas": "",
-   "foto": "fotos/3b84d62d5b13f6a0a50ba46fea4178bf.jpg",
-   "creado": "2026-12-02T00:09:01.466Z",
    "disponible": true
   },
   {
@@ -1645,42 +1621,16 @@
    "disponible": true
   },
   {
-   "codigo": "ARE-00226",
-   "nombre": "Broqueles Flores de color",
-   "categoria": "ARE",
-   "material": "Oro Laminado",
-   "precio": 45,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/21e8424ef95adb9b65c54350bdb901d2.jpg",
-   "foto2": "fotos/50e18db55f4c0c824b685e07244f3975.jpg",
-   "creado": "2026-12-11T23:01:35.579Z",
-   "disponible": true
-  },
-  {
    "codigo": "ARE-00229",
    "nombre": "Broqueles Rosas",
    "categoria": "ARE",
    "material": "Oro Laminado",
    "precio": 35,
-   "etiqueta": "",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/ae29658cdc13d2cf08c72b6e173010d1.jpg",
    "foto2": "fotos/7c91d5d7bb26a15acd4c8851d32fe11d.jpg",
    "creado": "2026-12-11T23:07:24.942Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ARE-00232",
-   "nombre": "Broqueles Flor con Piedra",
-   "categoria": "ARE",
-   "material": "Oro Laminado",
-   "precio": 35,
-   "etiqueta": "",
-   "notas": "",
-   "foto": "fotos/b26638b5737b9ec2e986d65606f25029.jpg",
-   "foto2": "fotos/e979accfc63f604f4840c1bed60cf93c.jpg",
-   "creado": "2026-12-11T23:10:58.863Z",
    "disponible": true
   },
   {
@@ -1697,25 +1647,12 @@
    "disponible": true
   },
   {
-   "codigo": "ARE-00235",
-   "nombre": "Broqueles Virgencita",
-   "categoria": "ARE",
-   "material": "Oro Laminado",
-   "precio": 40,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/9e465661309d85d0ca5168b6e89dc1c3.jpg",
-   "foto2": "fotos/69ce09281a6075508a94f00236002b4d.jpg",
-   "creado": "2026-12-11T23:14:01.288Z",
-   "disponible": true
-  },
-  {
    "codigo": "ARE-00236",
    "nombre": "Broquel Ferrag.",
    "categoria": "ARE",
    "material": "Oro Laminado",
    "precio": 35,
-   "etiqueta": "Dupe Alert",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/7afa0f8ddadcee423d210cadf173dac1.jpg",
    "foto2": "fotos/70abaa2461d64c15c21d070a641f5a29.jpg",
@@ -1754,7 +1691,7 @@
    "categoria": "ARE",
    "material": "Oro Laminado",
    "precio": 35,
-   "etiqueta": "",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/26091d89542e1287dd1459006ddd11a4.jpg",
    "foto2": "fotos/1fb687df237acdc1466b64dc6ac1b25f.jpg",
@@ -1772,19 +1709,6 @@
    "foto": "fotos/3dd56db438c38fbe1da27d2154759a9e.jpg",
    "foto2": "fotos/0594f0bfa04f6766b88d3f06672bb0d2.jpg",
    "creado": "2026-12-11T23:18:49.668Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ARE-00242",
-   "nombre": "Broquel Corazon de Perla",
-   "categoria": "ARE",
-   "material": "Oro Laminado",
-   "precio": 35,
-   "etiqueta": "",
-   "notas": "",
-   "foto": "fotos/9a9688536ef691bd3e843eef29c31981.jpg",
-   "foto2": "fotos/535333c42272ff4186e34e5dd49a35e9.jpg",
-   "creado": "2026-12-11T23:19:57.294Z",
    "disponible": true
   },
   {
