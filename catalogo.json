@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-23T21:25:02.491Z",
+ "actualizado": "2026-12-23T21:40:03.416Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -59,6 +59,30 @@
    "notas": "",
    "foto": "fotos/ff05cb89eee4acd1aa3cada802bbf177.jpg",
    "creado": "2026-10-19T01:28:52.775Z",
+   "disponible": true
+  },
+  {
+   "codigo": "ANI-00020",
+   "nombre": "Anillo Cartier Talla 7",
+   "categoria": "ANI",
+   "material": "Chapa De Oro",
+   "precio": 33,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/d035794c8f69081f8c1e3abc9759a9c8.jpg",
+   "creado": "2026-10-27T00:54:27.042Z",
+   "disponible": true
+  },
+  {
+   "codigo": "ANI-00028",
+   "nombre": "Anillo Ajustable Churumbela Dorado",
+   "categoria": "ANI",
+   "material": "Chapa De Oro",
+   "precio": 40,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/88ad23468ff109625a124a376a311557.jpg",
+   "creado": "2026-10-27T01:11:58.964Z",
    "disponible": true
   },
   {
@@ -260,7 +284,7 @@
    "categoria": "ANI",
    "material": "Chapa De Oro",
    "precio": 30,
-   "etiqueta": "Últimas piezas",
+   "etiqueta": "",
    "notas": "",
    "foto": "fotos/4807ec3ddf84958b7b3f37108de166e2.jpg",
    "creado": "2026-12-01T23:52:10.209Z",
@@ -376,6 +400,32 @@
    "disponible": true
   },
   {
+   "codigo": "ANI-00133",
+   "nombre": "Anillo Plata Esmeralda Ajustable",
+   "categoria": "ANI",
+   "material": "Baño de Rodio",
+   "precio": 35,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/6eb975a4431398d0dd053a49df5dc122.jpg",
+   "foto2": "fotos/06975a99e69c16321cdf03607842a2b9.jpg",
+   "creado": "2026-12-08T23:23:34.257Z",
+   "disponible": true
+  },
+  {
+   "codigo": "ANI-00138",
+   "nombre": "Anillo Piedras Dorado Ajustable",
+   "categoria": "ANI",
+   "material": "Oro Laminado",
+   "precio": 30,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/5136614c3e9b1727be8b18fd4130585e.jpg",
+   "foto2": "fotos/df3f0f0b348ef0ace8d209806d07ab7b.jpg",
+   "creado": "2026-12-08T23:36:19.609Z",
+   "disponible": true
+  },
+  {
    "codigo": "ANI-00141",
    "nombre": "Media Churumbela Multishape Ajustable",
    "categoria": "ANI",
@@ -453,6 +503,19 @@
    "disponible": true
   },
   {
+   "codigo": "ANI-00157",
+   "nombre": "Media Churumbela Grande",
+   "categoria": "ANI",
+   "material": "Oro Laminado",
+   "precio": 35,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/c6016838f68e6f1c9eb80899741def16.jpg",
+   "foto2": "fotos/5dd2fcf8caa362ce7d9ba57f418c6c83.jpg",
+   "creado": "2026-12-16T21:17:47.979Z",
+   "disponible": true
+  },
+  {
    "codigo": "ANI-00158",
    "nombre": "Anillo Brilloso V",
    "categoria": "ANI",
@@ -502,6 +565,19 @@
    "foto": "fotos/8d66cfe7a556e6019782c6008eaa710e.jpg",
    "foto2": "fotos/3a688f8a157b69511ef2ced6d2c9ccde.jpg",
    "creado": "2026-12-16T21:22:04.449Z",
+   "disponible": true
+  },
+  {
+   "codigo": "ANI-00162",
+   "nombre": "Anillo Diamantes onda",
+   "categoria": "ANI",
+   "material": "Oro Laminado",
+   "precio": 35,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/1babc8e87eeb01b6b89c7dedbe479810.jpg",
+   "foto2": "fotos/05028560ddada60349daab694d0f86c7.jpg",
+   "creado": "2026-12-16T21:23:24.567Z",
    "disponible": true
   },
   {
@@ -940,6 +1016,18 @@
    "disponible": true
   },
   {
+   "codigo": "ARE-00188",
+   "nombre": "Mini arracadas Bitono",
+   "categoria": "ARE",
+   "material": "Acero Inoxidable",
+   "precio": 30,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/d9a504d79094e717f57d3305d4a3ef57.jpg",
+   "creado": "2026-12-08T20:44:57.910Z",
+   "disponible": true
+  },
+  {
    "codigo": "ARE-00193",
    "nombre": "Huggies Estrella brillo",
    "categoria": "ARE",
@@ -1218,7 +1306,7 @@
    "categoria": "ARE",
    "material": "Oro Laminado",
    "precio": 35,
-   "etiqueta": "",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/0fba4f77ea94645727d491ac881b56ce.jpg",
    "foto2": "fotos/2d8623e4b5e4f2c0512a34e785118b6c.jpg",
@@ -2062,7 +2150,7 @@
    "categoria": "PUL",
    "material": "Oro LAMINADO",
    "precio": 45,
-   "etiqueta": "",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/12d93eabf9382b265c125f32cc868cf4.jpg",
    "foto2": "fotos/58b39934cf1da716a99c408cd2e91847.jpg",
