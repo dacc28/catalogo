@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-23T04:45:03.796Z",
+ "actualizado": "2026-12-23T05:00:05.465Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -661,7 +661,7 @@
    "categoria": "ANI",
    "material": "Baño de Rodio",
    "precio": 35,
-   "etiqueta": "",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/c25e724cf7a26750eb4696567684beae.jpg",
    "creado": "2026-12-19T23:03:50.881Z",
@@ -1197,19 +1197,6 @@
    "foto": "fotos/a97d09ef65bc690a93bb6399623a7628.jpg",
    "foto2": "fotos/ab2dc244b18924ff9315a0dbe305bead.jpg",
    "creado": "2026-12-02T00:32:23.533Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ARE-00192",
-   "nombre": "Arete bolita con brillos color",
-   "categoria": "ARE",
-   "material": "Acero Inoxidable",
-   "precio": 35,
-   "etiqueta": "",
-   "notas": "",
-   "foto": "fotos/f81b4a71891265a2e70b063b44f8ccab.jpg",
-   "foto2": "fotos/6c5e5e0aa1a42fd546dbbc713a85c78e.jpg",
-   "creado": "2026-12-08T22:05:49.079Z",
    "disponible": true
   },
   {
@@ -1770,18 +1757,6 @@
    "disponible": true
   },
   {
-   "codigo": "ARE-00305",
-   "nombre": "Huggies Figuras",
-   "categoria": "ARE",
-   "material": "Oro Laminado",
-   "precio": 35,
-   "etiqueta": "",
-   "notas": "",
-   "foto": "fotos/cc4313f3e4f3c1859f4ba25180c78fba.jpg",
-   "creado": "2026-12-20T01:41:08.593Z",
-   "disponible": true
-  },
-  {
    "codigo": "ARE-00307",
    "nombre": "Huggies Oval",
    "categoria": "ARE",
@@ -1998,19 +1973,6 @@
    "foto": "fotos/1b25085f96790588582bb2a0fc2ae07e.jpg",
    "foto2": "fotos/3f839abbfbe97e0dd3a84309d3c32e19.jpg",
    "creado": "2026-12-20T18:16:12.806Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ARE-00334",
-   "nombre": "Arete de fiesta celeste",
-   "categoria": "ARE",
-   "material": "Chapa de Oro",
-   "precio": 35,
-   "etiqueta": "",
-   "notas": "",
-   "foto": "fotos/e84dcfe8ada809e1ac95232044979e29.jpg",
-   "foto2": "fotos/5b95e3aaed08535346fd648f3ebd05c3.jpg",
-   "creado": "2026-12-20T18:16:53.195Z",
    "disponible": true
   },
   {
@@ -2989,6 +2951,18 @@
    "notas": "",
    "foto": "fotos/419e68817a93e130464cb2c8d13025c4.jpg",
    "creado": "2026-12-20T00:29:49.491Z",
+   "disponible": true
+  },
+  {
+   "codigo": "PUL-00162",
+   "nombre": "Brazalete Lunas",
+   "categoria": "PUL",
+   "material": "Oro Laminado",
+   "precio": 55,
+   "etiqueta": "",
+   "notas": "",
+   "foto": "fotos/759865ac1b4c42cd0ba5045d5cc07de8.jpg",
+   "creado": "2026-12-20T00:53:40.587Z",
    "disponible": true
   },
   {
