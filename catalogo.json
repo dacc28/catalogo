@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-23T05:28:17.930Z",
+ "actualizado": "2026-12-23T06:30:05.743Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -595,30 +595,6 @@
    "disponible": true
   },
   {
-   "codigo": "ANI-00165",
-   "nombre": "Anillo Triologia Dorado Ajustable",
-   "categoria": "ANI",
-   "material": "Oro Laminado",
-   "precio": 40,
-   "etiqueta": "",
-   "notas": "",
-   "foto": "fotos/59b10d8b2fb822edadcdc5400287e6e7.jpg",
-   "creado": "2026-12-19T22:54:42.075Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ANI-00166",
-   "nombre": "Anillo Hilos Ajustable",
-   "categoria": "ANI",
-   "material": "Oro Laminado",
-   "precio": 35,
-   "etiqueta": "",
-   "notas": "",
-   "foto": "fotos/b40c89c193325d3559fa5e4e6dce6f78.jpg",
-   "creado": "2026-12-19T22:55:25.500Z",
-   "disponible": true
-  },
-  {
    "codigo": "ANI-00167",
    "nombre": "Anillo Chunky Rosa Ajustable",
    "categoria": "ANI",
@@ -640,19 +616,6 @@
    "notas": "",
    "foto": "fotos/742b42372c0739936dc9c80884399d87.jpg",
    "creado": "2026-12-19T22:59:10.229Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ANI-00170",
-   "nombre": "Anillo Grande Ajustable",
-   "categoria": "ANI",
-   "material": "Oro Laminado",
-   "precio": 35,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/930d8ed51d85591fa3a6176cb975224f.jpg",
-   "foto2": "fotos/670048d5afc9597f5baf6062b0a6682e.jpg",
-   "creado": "2026-12-19T23:02:06.060Z",
    "disponible": true
   },
   {
@@ -1680,19 +1643,6 @@
    "disponible": true
   },
   {
-   "codigo": "ARE-00275",
-   "nombre": "Huggies Corazon Surtido",
-   "categoria": "ARE",
-   "material": "Oro Laminado",
-   "precio": 35,
-   "etiqueta": "",
-   "notas": "",
-   "foto": "fotos/e810d700d91c13fc77cfde50b5b491d4.jpg",
-   "foto2": "fotos/4066d44810f37006a643cab69bd31e72.jpg",
-   "creado": "2026-12-15T23:20:14.433Z",
-   "disponible": true
-  },
-  {
    "codigo": "ARE-00279",
    "nombre": "Arracadas Infinito Surtidas",
    "categoria": "ARE",
@@ -1729,19 +1679,6 @@
    "foto": "fotos/042240721c258620d6eaf4df02476276.jpg",
    "foto2": "fotos/fa47c6b4708f36f99eb0360fb18b3573.jpg",
    "creado": "2026-12-16T20:25:53.998Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ARE-00291",
-   "nombre": "Aretes Trenza Plata",
-   "categoria": "ARE",
-   "material": "Acero Inoxidable",
-   "precio": 35,
-   "etiqueta": "",
-   "notas": "",
-   "foto": "fotos/8db012b1513869ed922964e28357c1d9.jpg",
-   "foto2": "fotos/5010d74d9ccc8fe3e50a5e01939e6172.jpg",
-   "creado": "2026-12-16T20:32:26.253Z",
    "disponible": true
   },
   {
