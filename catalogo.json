@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-23T02:00:04.632Z",
+ "actualizado": "2026-12-23T02:15:04.005Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -804,18 +804,6 @@
    "notas": "",
    "foto": "fotos/e3f1abe9e2cd7452e6ed1193642cfb83.jpg",
    "creado": "2026-12-19T23:45:57.079Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ANI-00183",
-   "nombre": "Anillo Vino Ajustable",
-   "categoria": "ANI",
-   "material": "Oro Laminado",
-   "precio": 25,
-   "etiqueta": "",
-   "notas": "",
-   "foto": "fotos/734cb1081aad2258935b0e0fc160cb4a.jpg",
-   "creado": "2026-12-19T23:46:48.277Z",
    "disponible": true
   },
   {
@@ -2124,7 +2112,7 @@
    "categoria": "ARE",
    "material": "Oro Laminado",
    "precio": 35,
-   "etiqueta": "",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/99123fde8fb2a2af820242ed102d5eae.jpg",
    "foto2": "fotos/910f74fbb4dfba96436cc9eb25942d58.jpg",
