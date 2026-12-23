@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-23T22:55:03.026Z",
+ "actualizado": "2026-12-23T23:10:03.532Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -296,7 +296,7 @@
    "categoria": "ANI",
    "material": "Acero Inoxidable",
    "precio": 40,
-   "etiqueta": "",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/96c00487b658f540c7d002be938e9b60.jpg",
    "creado": "2026-12-05T22:36:15.592Z",
@@ -457,7 +457,7 @@
    "categoria": "ANI",
    "material": "Oro Laminado",
    "precio": 35,
-   "etiqueta": "Últimas piezas",
+   "etiqueta": "",
    "notas": "",
    "foto": "fotos/ed00084d7bebc0631ffb0c51456d9b47.jpg",
    "foto2": "fotos/8f62961845b1b918f170f026aec0a2c4.jpg",
@@ -556,6 +556,18 @@
    "disponible": true
   },
   {
+   "codigo": "ANI-00166",
+   "nombre": "Anillo Hilos Ajustable",
+   "categoria": "ANI",
+   "material": "Oro Laminado",
+   "precio": 35,
+   "etiqueta": "",
+   "notas": "",
+   "foto": "fotos/b40c89c193325d3559fa5e4e6dce6f78.jpg",
+   "creado": "2026-12-19T22:55:25.500Z",
+   "disponible": true
+  },
+  {
    "codigo": "ANI-00167",
    "nombre": "Anillo Chunky Rosa Ajustable",
    "categoria": "ANI",
@@ -580,12 +592,25 @@
    "disponible": true
   },
   {
+   "codigo": "ANI-00170",
+   "nombre": "Anillo Grande Ajustable",
+   "categoria": "ANI",
+   "material": "Oro Laminado",
+   "precio": 35,
+   "etiqueta": "",
+   "notas": "",
+   "foto": "fotos/930d8ed51d85591fa3a6176cb975224f.jpg",
+   "foto2": "fotos/670048d5afc9597f5baf6062b0a6682e.jpg",
+   "creado": "2026-12-19T23:02:06.060Z",
+   "disponible": true
+  },
+  {
    "codigo": "ANI-00173",
    "nombre": "Anillo Marquesa Biselada Plata Ajustable",
    "categoria": "ANI",
    "material": "Baño de Rodio",
    "precio": 35,
-   "etiqueta": "",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/c25e724cf7a26750eb4696567684beae.jpg",
    "creado": "2026-12-19T23:03:50.881Z",
