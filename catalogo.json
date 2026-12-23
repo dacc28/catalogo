@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-23T01:45:03.120Z",
+ "actualizado": "2026-12-23T02:00:04.632Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -972,18 +972,6 @@
    "notas": "",
    "foto": "fotos/3c090beb932e26d6e3e3da6d7587f74a.jpg",
    "creado": "2026-10-20T23:19:58.813Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ARE-00040",
-   "nombre": "Aretes Xuping  Colgante Marmol Oscuro",
-   "categoria": "ARE",
-   "material": "Acero Inoxidable",
-   "precio": 35,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/d74c0777b16440cb6dbff036b3bdcd45.jpg",
-   "creado": "2026-10-20T23:25:24.722Z",
    "disponible": true
   },
   {
@@ -1989,32 +1977,6 @@
    "disponible": true
   },
   {
-   "codigo": "ARE-00251",
-   "nombre": "Arete Rosa Viejo",
-   "categoria": "ARE",
-   "material": "Oro Laminado",
-   "precio": 35,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/30af28177ccb6f76fd6d28f061920e86.jpg",
-   "foto2": "fotos/5f266f512dab1bb41ff4a488e4cfb4d7.jpg",
-   "creado": "2026-12-15T20:14:46.866Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ARE-00252",
-   "nombre": "Arete Cuadrado Rojo",
-   "categoria": "ARE",
-   "material": "Oro Laminado",
-   "precio": 35,
-   "etiqueta": "",
-   "notas": "",
-   "foto": "fotos/1904963be06b6033b20b7470f7e68a43.jpg",
-   "foto2": "fotos/127f8caaed255cf452f0abff68dcc55a.jpg",
-   "creado": "2026-12-15T20:15:04.215Z",
-   "disponible": true
-  },
-  {
    "codigo": "ARE-00253",
    "nombre": "Arracadas Cuadradas Diamantinos",
    "categoria": "ARE",
@@ -2150,7 +2112,7 @@
    "categoria": "ARE",
    "material": "Oro Laminado",
    "precio": 35,
-   "etiqueta": "",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/f3cf957ce1725f848607481be2608fc4.jpg",
    "creado": "2026-12-15T22:49:51.646Z",
