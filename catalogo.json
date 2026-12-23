@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-23T03:45:06.854Z",
+ "actualizado": "2026-12-23T04:00:04.423Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -308,7 +308,7 @@
    "categoria": "ANI",
    "material": "Chapa De Oro",
    "precio": 30,
-   "etiqueta": "",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/4807ec3ddf84958b7b3f37108de166e2.jpg",
    "creado": "2026-12-01T23:52:10.209Z",
@@ -1271,7 +1271,7 @@
    "categoria": "ARE",
    "material": "Acero Inoxidable",
    "precio": 35,
-   "etiqueta": "",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/b46194ad1b4aa9058037ce45816a6728.jpg",
    "creado": "2026-12-02T00:18:26.310Z",
@@ -1682,7 +1682,7 @@
    "categoria": "ARE",
    "material": "Oro Laminado",
    "precio": 35,
-   "etiqueta": "",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/058fbe704dd9c30a9885841096f446f1.jpg",
    "foto2": "fotos/2f8c19731c87f9f16018d957047a29ee.jpg",
@@ -2244,18 +2244,6 @@
    "disponible": true
   },
   {
-   "codigo": "CAD-00012",
-   "nombre": "Cadena diseño 45cm",
-   "categoria": "CAD",
-   "material": "Oro Laminado",
-   "precio": 45,
-   "etiqueta": "",
-   "notas": "",
-   "foto": "fotos/8ced7cf37625e68fe9e093117f3ada90.jpg",
-   "creado": "2026-11-07T20:24:20.656Z",
-   "disponible": true
-  },
-  {
    "codigo": "CAD-00013",
    "nombre": "Cadena Tendencia 45cm",
    "categoria": "CAD",
@@ -2292,18 +2280,6 @@
    "disponible": true
   },
   {
-   "codigo": "CAD-00021",
-   "nombre": "Cadena Torzal Brillosa 45cm",
-   "categoria": "CAD",
-   "material": "Oro Laminado",
-   "precio": 40,
-   "etiqueta": "",
-   "notas": "",
-   "foto": "fotos/cd23432cee9c67a327c6c73bf159dfb4.jpg",
-   "creado": "2026-11-07T20:39:26.376Z",
-   "disponible": true
-  },
-  {
    "codigo": "CAD-00022",
    "nombre": "cadena Eslabon con diseño 45cm",
    "categoria": "CAD",
@@ -2325,18 +2301,6 @@
    "notas": "",
    "foto": "fotos/50dc915677dcbf20c8caa2f75850477e.jpg",
    "creado": "2026-11-20T03:08:56.379Z",
-   "disponible": true
-  },
-  {
-   "codigo": "CAD-00024",
-   "nombre": "Cadena Plana",
-   "categoria": "CAD",
-   "material": "Oro Laminado",
-   "precio": 40,
-   "etiqueta": "",
-   "notas": "",
-   "foto": "fotos/8cdfcd265e808a582cfa2b422c59cc15.jpg",
-   "creado": "2026-11-20T03:13:41.340Z",
    "disponible": true
   },
   {
@@ -2373,18 +2337,6 @@
    "notas": "",
    "foto": "fotos/5d9c078db8e30f32ea9249cc76180c63.jpg",
    "creado": "2026-10-19T01:04:03.209Z",
-   "disponible": true
-  },
-  {
-   "codigo": "COL-00021",
-   "nombre": "Cadena Cartier",
-   "categoria": "CAD",
-   "material": "Acero Inoxidable",
-   "precio": 30,
-   "etiqueta": "",
-   "notas": "",
-   "foto": "fotos/b78c9b18648a9665b9cd45b2fabd39ab.jpg",
-   "creado": "2026-10-19T02:21:15.687Z",
    "disponible": true
   },
   {
@@ -2956,28 +2908,16 @@
    "disponible": true
   },
   {
-   "codigo": "PUL-00097",
-   "nombre": "Esclava Eslabon CM",
+   "codigo": "PUL-00096",
+   "nombre": "Esclava CM",
    "categoria": "PUL",
    "material": "Oro Laminado",
-   "precio": 40,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/2ee6d97371b56e7ad8e499a8dbcb4abc.jpg",
-   "creado": "2026-11-24T19:42:07.834Z",
-   "disponible": true
-  },
-  {
-   "codigo": "PUL-00098",
-   "nombre": "Esclava cartier CM",
-   "categoria": "PUL",
-   "material": "Oro Laminado",
-   "precio": 35,
+   "precio": 45,
    "etiqueta": "",
    "notas": "",
-   "foto": "fotos/21252f4ebbfe5e81492f09b93149d372.jpg",
-   "foto2": "fotos/1c7789b1b60d86d12ad4a030a9420046.jpg",
-   "creado": "2026-11-24T19:43:00.846Z",
+   "foto": "fotos/14e274f77e92ae313a73746a622e1eef.jpg",
+   "foto2": "fotos/6ba79e0327a7394188808807095da0bc.jpg",
+   "creado": "2026-11-24T19:40:52.984Z",
    "disponible": true
   },
   {
