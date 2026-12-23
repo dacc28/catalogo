@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-23T01:30:05.257Z",
+ "actualizado": "2026-12-23T01:45:03.120Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -2766,18 +2766,6 @@
    "disponible": true
   },
   {
-   "codigo": "CAD-00032",
-   "nombre": "Cadena Bibiana",
-   "categoria": "CAD",
-   "material": "Oro Laminado",
-   "precio": 35,
-   "etiqueta": "",
-   "notas": "",
-   "foto": "fotos/09047a1548b19179b1efc605efdb5f59.jpg",
-   "creado": "2026-12-20T01:28:50.224Z",
-   "disponible": true
-  },
-  {
    "codigo": "COL-00005",
    "nombre": "Collar Yakli Azul",
    "categoria": "COL",
@@ -3242,7 +3230,7 @@
    "categoria": "DIJ",
    "material": "Oro Laminado",
    "precio": 40,
-   "etiqueta": "",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/252c3fe6367684d0f505109256aed8a5.jpg",
    "creado": "2026-12-01T22:48:26.163Z",
@@ -3254,7 +3242,7 @@
    "categoria": "DIJ",
    "material": "Oro Laminado",
    "precio": 40,
-   "etiqueta": "",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/cff5fcafc5919df0667d8d34338be23d.jpg",
    "creado": "2026-12-01T22:49:13.689Z",
