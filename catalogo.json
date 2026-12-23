@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-23T05:00:05.465Z",
+ "actualizado": "2026-12-23T05:28:17.930Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -47,7 +47,7 @@
    "p": "ROS"
   }
  ],
- "piezas": 1908,
+ "piezas": 1205,
  "productos": [
   {
    "codigo": "ANI-00002",
@@ -238,7 +238,7 @@
    "precio": 30,
    "etiqueta": "",
    "notas": "ESPECIFICAR EL COLOR DESEADO",
-   "foto": "fotos/1f8ceb512c1a01b579f74f766b4bc331.jpg",
+   "foto": "fotos/8342bb484480ed42dbde66cbd5e79a8c.jpg",
    "creado": "2026-11-28T22:09:53.939Z",
    "disponible": true
   },
@@ -766,7 +766,7 @@
   {
    "codigo": "ANI-00195",
    "nombre": "Cadena Cartier Xuping",
-   "categoria": "ANI",
+   "categoria": "CAD",
    "material": "Oro Laminado",
    "precio": 55,
    "etiqueta": "",
