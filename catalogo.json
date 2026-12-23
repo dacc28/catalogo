@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-23T02:45:03.857Z",
+ "actualizado": "2026-12-23T03:00:06.173Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -1240,19 +1240,6 @@
    "disponible": true
   },
   {
-   "codigo": "ARE-00126",
-   "nombre": "Arracadas trenzadas pequeñas",
-   "categoria": "ARE",
-   "material": "oro laminado",
-   "precio": 40,
-   "etiqueta": "",
-   "notas": "",
-   "foto": "fotos/c33858cf82af5443538e4ec1ee2b66c9.jpg",
-   "foto2": "fotos/f54ca195709d87b7fd84500f0bc2f680.jpg",
-   "creado": "2026-11-24T21:05:44.061Z",
-   "disponible": true
-  },
-  {
    "codigo": "ARE-00127",
    "nombre": "Arracadas brillosas pequeñas",
    "categoria": "ARE",
@@ -1295,7 +1282,7 @@
    "categoria": "ARE",
    "material": "Acero Inoxidable",
    "precio": 35,
-   "etiqueta": "",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/49b348d9364129aba56a524ea1094dcc.jpg",
    "foto2": "fotos/c95ed99aa16eeffdfcea7f2bf53477a5.jpg",
@@ -1554,19 +1541,6 @@
    "disponible": true
   },
   {
-   "codigo": "ARE-00204",
-   "nombre": "Arete Flor blanca",
-   "categoria": "ARE",
-   "material": "Chapa De Oro",
-   "precio": 35,
-   "etiqueta": "",
-   "notas": "",
-   "foto": "fotos/ea255d9c97dc9244a7dabf183781b19b.jpg",
-   "foto2": "fotos/6f8c9b31827df3c1a416e62b4a4fee5a.jpg",
-   "creado": "2026-12-11T20:12:02.245Z",
-   "disponible": true
-  },
-  {
    "codigo": "ARE-00205",
    "nombre": "Aretes SemiGrande Blanco",
    "categoria": "ARE",
@@ -1577,19 +1551,6 @@
    "foto": "fotos/a5838992e7c842c617c1e59f81930496.jpg",
    "foto2": "fotos/14593a26cfa5901082e0075e2f8af432.jpg",
    "creado": "2026-12-11T20:13:29.123Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ARE-00206",
-   "nombre": "Aretes Petalo Beige",
-   "categoria": "ARE",
-   "material": "Chapa De Oro",
-   "precio": 35,
-   "etiqueta": "",
-   "notas": "",
-   "foto": "fotos/d668e3a9324b55e8d44d59293d0ae2f6.jpg",
-   "foto2": "fotos/5c60c93420902f9ab73055673e5d09d3.jpg",
-   "creado": "2026-12-11T20:13:59.016Z",
    "disponible": true
   },
   {
@@ -3245,18 +3206,6 @@
    "disponible": true
   },
   {
-   "codigo": "PUL-00114",
-   "nombre": "Pulsera Dup3",
-   "categoria": "PUL",
-   "material": "Oro Laminado",
-   "precio": 50,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/656a8291d9ca16e3b76e35da41311b77.jpg",
-   "creado": "2026-12-02T00:56:20.441Z",
-   "disponible": true
-  },
-  {
    "codigo": "PUL-00116",
    "nombre": "Pulsera Cristal Corazon Ajustable",
    "categoria": "PUL",
@@ -3650,19 +3599,6 @@
    "disponible": true
   },
   {
-   "codigo": "PUL-00177",
-   "nombre": "Pulsera CD con perla",
-   "categoria": "PUL",
-   "material": "Acero Inoxidable",
-   "precio": 35,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/fe4d90560afce3948b7493f2f360a34a.jpg",
-   "foto2": "fotos/69ca2dd577838bd6dbb2672a87dcd77d.jpg",
-   "creado": "2026-12-20T17:53:33.299Z",
-   "disponible": true
-  },
-  {
    "codigo": "PUL-00178",
    "nombre": "Pulsera Chan",
    "categoria": "PUL",
@@ -3686,19 +3622,6 @@
    "foto": "fotos/5b7bfbde914658ef2c293591e7fd7791.jpg",
    "foto2": "fotos/b0636478ae6d6836845f2262c9a80914.jpg",
    "creado": "2026-12-20T18:05:33.508Z",
-   "disponible": true
-  },
-  {
-   "codigo": "PUL-00181",
-   "nombre": "Arete de fiesta Esmerlada",
-   "categoria": "PUL",
-   "material": "Chapa de Oro",
-   "precio": 35,
-   "etiqueta": "",
-   "notas": "",
-   "foto": "fotos/d4a234f11bc91e29885bf9dc823b281d.jpg",
-   "foto2": "fotos/481cf3b3b14799a808bd118aeb178195.jpg",
-   "creado": "2026-12-20T18:17:55.324Z",
    "disponible": true
   },
   {
