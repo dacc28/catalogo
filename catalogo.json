@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-23T04:30:03.902Z",
+ "actualizado": "2026-12-23T04:45:03.796Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -86,18 +86,6 @@
    "disponible": true
   },
   {
-   "codigo": "ANI-00036",
-   "nombre": "Anillo Cartie Clavo Plata con brillo Talla7",
-   "categoria": "ANI",
-   "material": "Acero Inoxidable",
-   "precio": 35,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/97d7b50ad711d9f6474879b33faf7ed7.jpg",
-   "creado": "2026-11-17T23:31:35.723Z",
-   "disponible": true
-  },
-  {
    "codigo": "ANI-00037",
    "nombre": "Anillo Cartie Dorado Flor Talla7",
    "categoria": "ANI",
@@ -151,7 +139,7 @@
    "categoria": "ANI",
    "material": "Chapa De Oro",
    "precio": 40,
-   "etiqueta": "",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/daabfdcae3e36607b4641fb0692b4839.jpg",
    "creado": "2026-11-24T19:01:09.644Z",
@@ -168,30 +156,6 @@
    "foto": "fotos/66d50daddc93936483d37b5cdb37b0eb.jpg",
    "foto2": "fotos/9b369609a3fb9e812b4749dd1f219378.jpg",
    "creado": "2026-11-24T19:01:59.058Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ANI-00061",
-   "nombre": "Anillo Infinito Ajustable",
-   "categoria": "ANI",
-   "material": "Oro Laminado",
-   "precio": 35,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/ae983ea86b16bddcfa06284edeba6799.jpg",
-   "creado": "2026-11-27T20:57:32.726Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ANI-00062",
-   "nombre": "Anillo Media Banda Diamantes Ajustable",
-   "categoria": "ANI",
-   "material": "Oro Laminado",
-   "precio": 30,
-   "etiqueta": "",
-   "notas": "",
-   "foto": "fotos/183636d4f507aea08751e4fb2996cf4b.jpg",
-   "creado": "2026-11-27T20:58:40.336Z",
    "disponible": true
   },
   {
@@ -248,7 +212,7 @@
    "categoria": "ANI",
    "material": "Oro Laminado",
    "precio": 40,
-   "etiqueta": "Últimas piezas",
+   "etiqueta": "",
    "notas": "",
    "foto": "fotos/c0791eb7c26d8cc669a4ccc3397488d3.jpg",
    "creado": "2026-11-27T21:17:57.100Z",
@@ -424,19 +388,6 @@
    "disponible": true
   },
   {
-   "codigo": "ANI-00129",
-   "nombre": "Anillo Cushion Doble Ajustable",
-   "categoria": "ANI",
-   "material": "Oro Laminado",
-   "precio": 40,
-   "etiqueta": "",
-   "notas": "",
-   "foto": "fotos/d4b87f9bc3101a89a03cf2caee67aad5.jpg",
-   "foto2": "fotos/23a2ccfe032613347ac3a44e50e08a14.jpg",
-   "creado": "2026-12-08T23:04:54.294Z",
-   "disponible": true
-  },
-  {
    "codigo": "ANI-00130",
    "nombre": "Anillo Serpiente Bvlgar Ajustable",
    "categoria": "ANI",
@@ -553,32 +504,6 @@
    "disponible": true
   },
   {
-   "codigo": "ANI-00146",
-   "nombre": "Anillo Piedra Grande",
-   "categoria": "ANI",
-   "material": "Oro Laminado",
-   "precio": 35,
-   "etiqueta": "",
-   "notas": "",
-   "foto": "fotos/4fa4c1b7b0d47423a364f6c866449236.jpg",
-   "foto2": "fotos/fdf196b0d2f55a2123a724eb7441829c.jpg",
-   "creado": "2026-12-16T21:03:56.771Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ANI-00149",
-   "nombre": "Anillo Dos Lineas Brillosas Cuadradas",
-   "categoria": "ANI",
-   "material": "Oro Laminado",
-   "precio": 35,
-   "etiqueta": "",
-   "notas": "",
-   "foto": "fotos/0aa3ae548dd867099fe1b7d5e68726eb.jpg",
-   "foto2": "fotos/4948caf587609acbc78836eec6861fb2.jpg",
-   "creado": "2026-12-16T21:08:47.249Z",
-   "disponible": true
-  },
-  {
    "codigo": "ANI-00151",
    "nombre": "Anillo Brilloso Circular",
    "categoria": "ANI",
@@ -605,19 +530,6 @@
    "disponible": true
   },
   {
-   "codigo": "ANI-00154",
-   "nombre": "Anillo Media Churumbela Puntos",
-   "categoria": "ANI",
-   "material": "Oro Laminado",
-   "precio": 35,
-   "etiqueta": "",
-   "notas": "",
-   "foto": "fotos/b12cb24576913dbdc024ed8d0a2840d2.jpg",
-   "foto2": "fotos/1ec602991de5326fe328caa510569eca.jpg",
-   "creado": "2026-12-16T21:14:00.434Z",
-   "disponible": true
-  },
-  {
    "codigo": "ANI-00156",
    "nombre": "Anillo Circulo Puntos",
    "categoria": "ANI",
@@ -628,19 +540,6 @@
    "foto": "fotos/427794fd85241de18bb5ee441a0a4a00.jpg",
    "foto2": "fotos/b7447ae7c9ef64a09b0c2c7aafb2def6.jpg",
    "creado": "2026-12-16T21:16:23.808Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ANI-00157",
-   "nombre": "Media Churumbela Grande",
-   "categoria": "ANI",
-   "material": "Oro Laminado",
-   "precio": 35,
-   "etiqueta": "",
-   "notas": "",
-   "foto": "fotos/c6016838f68e6f1c9eb80899741def16.jpg",
-   "foto2": "fotos/5dd2fcf8caa362ce7d9ba57f418c6c83.jpg",
-   "creado": "2026-12-16T21:17:47.979Z",
    "disponible": true
   },
   {
@@ -693,19 +592,6 @@
    "foto": "fotos/8d66cfe7a556e6019782c6008eaa710e.jpg",
    "foto2": "fotos/3a688f8a157b69511ef2ced6d2c9ccde.jpg",
    "creado": "2026-12-16T21:22:04.449Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ANI-00162",
-   "nombre": "Anillo Diamantes onda",
-   "categoria": "ANI",
-   "material": "Oro Laminado",
-   "precio": 35,
-   "etiqueta": "",
-   "notas": "",
-   "foto": "fotos/1babc8e87eeb01b6b89c7dedbe479810.jpg",
-   "foto2": "fotos/05028560ddada60349daab694d0f86c7.jpg",
-   "creado": "2026-12-16T21:23:24.567Z",
    "disponible": true
   },
   {
@@ -1675,19 +1561,6 @@
    "foto": "fotos/b0c75e627fa3af933c5cc695b00e66e6.jpg",
    "foto2": "fotos/7108773927d235a7690d7bccdb2a57ad.jpg",
    "creado": "2026-12-15T20:23:06.283Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ARE-00254",
-   "nombre": "Arracadas Diamante Circular",
-   "categoria": "ARE",
-   "material": "Oro Laminado",
-   "precio": 35,
-   "etiqueta": "",
-   "notas": "",
-   "foto": "fotos/dccd1d75e1648ea9b678de9a0215fe9c.jpg",
-   "foto2": "fotos/07f14dc6315c61e3d827cc79f7f8b437.jpg",
-   "creado": "2026-12-15T20:23:35.080Z",
    "disponible": true
   },
   {
