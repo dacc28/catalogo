@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-23T19:35:04.819Z",
+ "actualizado": "2026-12-23T20:15:05.641Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -497,7 +497,7 @@
    "categoria": "ANI",
    "material": "Oro Laminado",
    "precio": 40,
-   "etiqueta": "Últimas piezas",
+   "etiqueta": "",
    "notas": "",
    "foto": "fotos/8d66cfe7a556e6019782c6008eaa710e.jpg",
    "foto2": "fotos/3a688f8a157b69511ef2ced6d2c9ccde.jpg",
@@ -534,7 +534,7 @@
    "categoria": "ANI",
    "material": "Baño de Rodio",
    "precio": 35,
-   "etiqueta": "Últimas piezas",
+   "etiqueta": "",
    "notas": "",
    "foto": "fotos/c25e724cf7a26750eb4696567684beae.jpg",
    "creado": "2026-12-19T23:03:50.881Z",
@@ -891,6 +891,18 @@
    "disponible": true
   },
   {
+   "codigo": "ARE-00151",
+   "nombre": "Aretes fiesta Espacial",
+   "categoria": "ARE",
+   "material": "Acero Inoxidable",
+   "precio": 35,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/3b84d62d5b13f6a0a50ba46fea4178bf.jpg",
+   "creado": "2026-12-02T00:09:01.466Z",
+   "disponible": true
+  },
+  {
    "codigo": "ARE-00152",
    "nombre": "Aretes colgante turquesa",
    "categoria": "ARE",
@@ -975,6 +987,19 @@
    "foto": "fotos/95bb8f6af31620248ae7fe0cb1e5f05d.jpg",
    "foto2": "fotos/a1a3430f532f1efb81eb62da8cf22c4d.jpg",
    "creado": "2026-12-08T22:10:18.332Z",
+   "disponible": true
+  },
+  {
+   "codigo": "ARE-00198",
+   "nombre": "Huggies Lineas de Brillos",
+   "categoria": "ARE",
+   "material": "Oro Laminado",
+   "precio": 35,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/cefa87fabfdb94e36f4dfb04ce37fa4b.jpg",
+   "foto2": "fotos/12b4971b447b2fdb7ee523facd55d9a0.jpg",
+   "creado": "2026-12-08T22:11:36.988Z",
    "disponible": true
   },
   {
@@ -1113,7 +1138,7 @@
    "categoria": "ARE",
    "material": "Oro Laminado",
    "precio": 35,
-   "etiqueta": "Últimas piezas",
+   "etiqueta": "",
    "notas": "",
    "foto": "fotos/26091d89542e1287dd1459006ddd11a4.jpg",
    "foto2": "fotos/1fb687df237acdc1466b64dc6ac1b25f.jpg",
@@ -1144,6 +1169,19 @@
    "foto": "fotos/487cbda0f22dab33f5f2087688a696da.jpg",
    "foto2": "fotos/72593bfbf012ad2a6519c7d0224e18dd.jpg",
    "creado": "2026-12-11T23:20:43.558Z",
+   "disponible": true
+  },
+  {
+   "codigo": "ARE-00247",
+   "nombre": "Arracadas Gota Brillosa",
+   "categoria": "ARE",
+   "material": "Oro Laminado",
+   "precio": 35,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/9f5f02d84551b10c9750f87d9081d4a7.jpg",
+   "foto2": "fotos/ab04d39f7c988a1181005ba4fb1a27c3.jpg",
+   "creado": "2026-12-15T20:03:10.362Z",
    "disponible": true
   },
   {
@@ -1508,6 +1546,19 @@
    "disponible": true
   },
   {
+   "codigo": "ARE-00334",
+   "nombre": "Arete de fiesta celeste",
+   "categoria": "ARE",
+   "material": "Chapa de Oro",
+   "precio": 35,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/e84dcfe8ada809e1ac95232044979e29.jpg",
+   "foto2": "fotos/5b95e3aaed08535346fd648f3ebd05c3.jpg",
+   "creado": "2026-12-20T18:16:53.195Z",
+   "disponible": true
+  },
+  {
    "codigo": "ARE-00335",
    "nombre": "Aretes de fiesta rectangulo Fucsia",
    "categoria": "ARE",
@@ -1582,6 +1633,18 @@
    "notas": "",
    "foto": "fotos/cbb13247c0a53f341d38b6b0d4cec126.jpg",
    "creado": "2026-11-07T20:27:31.336Z",
+   "disponible": true
+  },
+  {
+   "codigo": "CAD-00016",
+   "nombre": "Cadena Barbada 45cm",
+   "categoria": "CAD",
+   "material": "Oro Laminado",
+   "precio": 45,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/d7717972eca12dfd873984ba82b99014.jpg",
+   "creado": "2026-11-07T20:28:26.089Z",
    "disponible": true
   },
   {
@@ -1728,6 +1791,18 @@
    "foto": "fotos/43fed7c5a4fae633b16219b479b412ee.jpg",
    "foto2": "fotos/e71c48e42a1961628f5fd9ab4aa5d615.jpg",
    "creado": "2026-11-21T23:30:21.652Z",
+   "disponible": true
+  },
+  {
+   "codigo": "COL-00088",
+   "nombre": "Corbatin Dorado",
+   "categoria": "COL",
+   "material": "Acero Inoxidable",
+   "precio": 35,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/ad6a1ef28a3b1177920be2c7ec602a52.jpg",
+   "creado": "2026-11-25T19:25:59.667Z",
    "disponible": true
   },
   {
@@ -2057,6 +2132,18 @@
    "disponible": true
   },
   {
+   "codigo": "PUL-00097",
+   "nombre": "Esclava Eslabon CM",
+   "categoria": "PUL",
+   "material": "Oro Laminado",
+   "precio": 40,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/2ee6d97371b56e7ad8e499a8dbcb4abc.jpg",
+   "creado": "2026-11-24T19:42:07.834Z",
+   "disponible": true
+  },
+  {
    "codigo": "PUL-00102",
    "nombre": "Pulsera Ajustable Celeste",
    "categoria": "PUL",
@@ -2298,7 +2385,7 @@
    "categoria": "PUL",
    "material": "Oro Laminado",
    "precio": 55,
-   "etiqueta": "Últimas piezas",
+   "etiqueta": "",
    "notas": "",
    "foto": "fotos/759865ac1b4c42cd0ba5045d5cc07de8.jpg",
    "creado": "2026-12-20T00:53:40.587Z",
