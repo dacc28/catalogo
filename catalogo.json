@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-23T04:15:03.828Z",
+ "actualizado": "2026-12-23T04:30:03.902Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -515,19 +515,6 @@
    "disponible": true
   },
   {
-   "codigo": "ANI-00138",
-   "nombre": "Anillo Piedras Dorado Ajustable",
-   "categoria": "ANI",
-   "material": "Oro Laminado",
-   "precio": 30,
-   "etiqueta": "",
-   "notas": "",
-   "foto": "fotos/5136614c3e9b1727be8b18fd4130585e.jpg",
-   "foto2": "fotos/df3f0f0b348ef0ace8d209806d07ab7b.jpg",
-   "creado": "2026-12-08T23:36:19.609Z",
-   "disponible": true
-  },
-  {
    "codigo": "ANI-00141",
    "nombre": "Media Churumbela Multishape Ajustable",
    "categoria": "ANI",
@@ -688,7 +675,7 @@
    "categoria": "ANI",
    "material": "Oro Laminado",
    "precio": 40,
-   "etiqueta": "",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/1b700d7990d5c97f6b6e693663d68e28.jpg",
    "foto2": "fotos/b186f4d272684729240d47dae684f5b0.jpg",
