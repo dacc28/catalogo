@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-23T06:30:05.743Z",
+ "actualizado": "2026-12-23T06:45:03.890Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -2188,7 +2188,7 @@
    "categoria": "ROS",
    "material": "Acero Inoxidable",
    "precio": 45,
-   "etiqueta": "",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/c4a290e9ae5594ca436a16a0f9105421.jpg",
    "foto2": "fotos/76af80239c2b054f97fb87810ecfec4f.jpg",
@@ -2470,18 +2470,6 @@
    "notas": "",
    "foto": "fotos/ae83f1be03d9cca30297547a3bd793e1.jpg",
    "creado": "2026-12-01T22:41:05.540Z",
-   "disponible": true
-  },
-  {
-   "codigo": "DIJ-00039",
-   "nombre": "Dije candado de Corazón",
-   "categoria": "DIJ",
-   "material": "",
-   "precio": 25,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/9cb78c333652dfb45b4548b2194123f7.jpg",
-   "creado": "2026-12-01T22:43:44.440Z",
    "disponible": true
   },
   {
