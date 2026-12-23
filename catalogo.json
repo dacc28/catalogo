@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-23T23:10:03.532Z",
+ "actualizado": "2026-12-23T23:25:03.165Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -535,7 +535,7 @@
    "categoria": "ANI",
    "material": "Oro Laminado",
    "precio": 40,
-   "etiqueta": "Últimas piezas",
+   "etiqueta": "",
    "notas": "",
    "foto": "fotos/8d66cfe7a556e6019782c6008eaa710e.jpg",
    "foto2": "fotos/3a688f8a157b69511ef2ced6d2c9ccde.jpg",
@@ -553,6 +553,18 @@
    "foto": "fotos/1babc8e87eeb01b6b89c7dedbe479810.jpg",
    "foto2": "fotos/05028560ddada60349daab694d0f86c7.jpg",
    "creado": "2026-12-16T21:23:24.567Z",
+   "disponible": true
+  },
+  {
+   "codigo": "ANI-00165",
+   "nombre": "Anillo Triologia Dorado Ajustable",
+   "categoria": "ANI",
+   "material": "Oro Laminado",
+   "precio": 40,
+   "etiqueta": "",
+   "notas": "",
+   "foto": "fotos/59b10d8b2fb822edadcdc5400287e6e7.jpg",
+   "creado": "2026-12-19T22:54:42.075Z",
    "disponible": true
   },
   {
