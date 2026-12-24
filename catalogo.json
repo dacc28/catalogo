@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-24T17:30:06.995Z",
+ "actualizado": "2026-12-24T17:45:04.247Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -730,7 +730,7 @@
    "categoria": "ARE",
    "material": "Acero Inoxidable",
    "precio": 35,
-   "etiqueta": "Últimas piezas",
+   "etiqueta": "",
    "notas": "",
    "foto": "fotos/2efc4e38768544719976c06b59927940.jpg",
    "creado": "2026-10-20T23:08:48.845Z",
@@ -782,6 +782,18 @@
    "notas": "",
    "foto": "fotos/226b326b9a21cb3f7d1ddc83439d3d46.jpg",
    "creado": "2026-10-20T23:28:18.658Z",
+   "disponible": true
+  },
+  {
+   "codigo": "ARE-00050",
+   "nombre": "Aretes Xuping  Verde Manzana",
+   "categoria": "ARE",
+   "material": "Acero Inoxidable",
+   "precio": 25,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/3381139ec490a66319471e67b736bc37.jpg",
+   "creado": "2026-10-20T23:34:00.795Z",
    "disponible": true
   },
   {
@@ -1390,6 +1402,18 @@
    "disponible": true
   },
   {
+   "codigo": "ARE-00296",
+   "nombre": "Par Broquel Fiesta",
+   "categoria": "ARE",
+   "material": "Oro Laminado",
+   "precio": 35,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/e09b4c5c9898b2d103f3fb4d3cf440a3.jpg",
+   "creado": "2026-12-20T01:26:48.335Z",
+   "disponible": true
+  },
+  {
    "codigo": "ARE-00303",
    "nombre": "Huggies Elefante",
    "categoria": "ARE",
@@ -1411,6 +1435,18 @@
    "notas": "",
    "foto": "fotos/d7a714d846c28dc4ea755d4aa0760f38.jpg",
    "creado": "2026-12-20T01:45:46.426Z",
+   "disponible": true
+  },
+  {
+   "codigo": "ARE-00309",
+   "nombre": "Aretes Tou",
+   "categoria": "ARE",
+   "material": "Acero Inoxidable",
+   "precio": 35,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/b667ab073bfd591b39b95da23e371dbf.jpg",
+   "creado": "2026-12-20T17:47:54.145Z",
    "disponible": true
   },
   {
@@ -1621,6 +1657,19 @@
    "disponible": true
   },
   {
+   "codigo": "ARE-00333",
+   "nombre": "Arete de fiesta Blanco",
+   "categoria": "ARE",
+   "material": "Chapa De Oro",
+   "precio": 35,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/1b25085f96790588582bb2a0fc2ae07e.jpg",
+   "foto2": "fotos/3f839abbfbe97e0dd3a84309d3c32e19.jpg",
+   "creado": "2026-12-20T18:16:12.806Z",
+   "disponible": true
+  },
+  {
    "codigo": "ARE-00334",
    "nombre": "Arete de fiesta celeste",
    "categoria": "ARE",
@@ -1691,7 +1740,7 @@
    "categoria": "ARE",
    "material": "Chapa De Oro",
    "precio": 35,
-   "etiqueta": "Últimas piezas",
+   "etiqueta": "",
    "notas": "",
    "foto": "fotos/4458ada00e24cf9a38058c9983d776b8.jpg",
    "foto2": "fotos/b921013ef369ad2c733d678832ced7c9.jpg",
@@ -2073,6 +2122,18 @@
    "disponible": true
   },
   {
+   "codigo": "DIJ-00030",
+   "nombre": "Dije Gota con Halo Dorado",
+   "categoria": "DIJ",
+   "material": "Oro Laminado",
+   "precio": 45,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/1102c4d944397af54859683f710d4120.jpg",
+   "creado": "2026-12-01T22:21:58.537Z",
+   "disponible": true
+  },
+  {
    "codigo": "DIJ-00036",
    "nombre": "Dije Pajaro",
    "categoria": "DIJ",
@@ -2106,6 +2167,18 @@
    "notas": "",
    "foto": "fotos/21e05ae14ded17741bdc6e855a7a4a16.jpg",
    "creado": "2026-12-01T22:47:41.417Z",
+   "disponible": true
+  },
+  {
+   "codigo": "DIJ-00042",
+   "nombre": "Dije Nota Musical",
+   "categoria": "DIJ",
+   "material": "Oro Laminado",
+   "precio": 40,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/252c3fe6367684d0f505109256aed8a5.jpg",
+   "creado": "2026-12-01T22:48:26.163Z",
    "disponible": true
   },
   {
