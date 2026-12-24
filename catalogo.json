@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-24T18:15:03.667Z",
+ "actualizado": "2026-12-24T18:30:05.057Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -1165,6 +1165,19 @@
    "disponible": true
   },
   {
+   "codigo": "ARE-00216",
+   "nombre": "Aretes Rectangulo Bitono",
+   "categoria": "ARE",
+   "material": "Acero Inoxidable",
+   "precio": 35,
+   "etiqueta": "",
+   "notas": "",
+   "foto": "fotos/e87f65bfb2c284456b91ee53f6638f33.jpg",
+   "foto2": "fotos/2af134c2ca7799248dcf586cecfe0a59.jpg",
+   "creado": "2026-12-11T21:44:02.277Z",
+   "disponible": true
+  },
+  {
    "codigo": "ARE-00218",
    "nombre": "Aretes Tendencia Flor",
    "categoria": "ARE",
@@ -1836,12 +1849,24 @@
    "disponible": true
   },
   {
+   "codigo": "CAD-00004",
+   "nombre": "Cadena Eslabon 45cm",
+   "categoria": "CAD",
+   "material": "Oro Laminado",
+   "precio": 35,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/fb96bcac6bb1baaabfd06ba2b19364fd.jpg",
+   "creado": "2026-11-07T20:04:16.939Z",
+   "disponible": true
+  },
+  {
    "codigo": "CAD-00015",
    "nombre": "Cadena Diseño 45cm",
    "categoria": "CAD",
    "material": "Oro Laminado",
    "precio": 45,
-   "etiqueta": "Últimas piezas",
+   "etiqueta": "",
    "notas": "",
    "foto": "fotos/cbb13247c0a53f341d38b6b0d4cec126.jpg",
    "creado": "2026-11-07T20:27:31.336Z",
@@ -1857,6 +1882,30 @@
    "notas": "",
    "foto": "fotos/d7717972eca12dfd873984ba82b99014.jpg",
    "creado": "2026-11-07T20:28:26.089Z",
+   "disponible": true
+  },
+  {
+   "codigo": "CAD-00023",
+   "nombre": "Cadena cartier pequeña",
+   "categoria": "CAD",
+   "material": "Acero Inoxidable",
+   "precio": 35,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/50dc915677dcbf20c8caa2f75850477e.jpg",
+   "creado": "2026-11-20T03:08:56.379Z",
+   "disponible": true
+  },
+  {
+   "codigo": "CAD-00029",
+   "nombre": "Cadena Huesitos Xuping 40cm",
+   "categoria": "CAD",
+   "material": "Oro Laminado",
+   "precio": 40,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/492567fcb27c1bcc3b7461f836f0a160.jpg",
+   "creado": "2026-12-20T00:20:25.260Z",
    "disponible": true
   },
   {
