@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-24T20:46:40.791Z",
+ "actualizado": "2026-12-24T21:00:04.565Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -856,10 +856,22 @@
    "categoria": "ARE",
    "material": "Oro Laminado",
    "precio": 45,
-   "etiqueta": "Últimas piezas",
+   "etiqueta": "",
    "notas": "",
    "foto": "fotos/35065a14862e3f4660766b7848589edc.jpg",
    "creado": "2026-11-21T21:50:02.839Z",
+   "disponible": true
+  },
+  {
+   "codigo": "ARE-00104",
+   "nombre": "Huggies Diamante blanco",
+   "categoria": "ARE",
+   "material": "Oro Laminado",
+   "precio": 45,
+   "etiqueta": "",
+   "notas": "",
+   "foto": "fotos/0bd00a0abbf880b01d3ad3ede940df27.jpg",
+   "creado": "2026-11-21T21:50:47.883Z",
    "disponible": true
   },
   {
@@ -1059,6 +1071,19 @@
    "foto": "fotos/5b1159273086b3a4fa8b53cceb4bfbf8.jpg",
    "foto2": "fotos/5189ccac525a20984b2aded3146fbb58.jpg",
    "creado": "2026-12-11T20:11:30.271Z",
+   "disponible": true
+  },
+  {
+   "codigo": "ARE-00213",
+   "nombre": "Arracadas VanC",
+   "categoria": "ARE",
+   "material": "Chapa De Oro",
+   "precio": 35,
+   "etiqueta": "Dupe Alert",
+   "notas": "",
+   "foto": "fotos/db1ff4b6c31fef88a91b7eefd1b85b44.jpg",
+   "foto2": "fotos/e70e5a076c0f6576ef50ef284e9a2af1.jpg",
+   "creado": "2026-12-11T21:04:24.637Z",
    "disponible": true
   },
   {
@@ -1748,6 +1773,30 @@
    "disponible": true
   },
   {
+   "codigo": "CAD-00015",
+   "nombre": "Cadena Diseño 45cm",
+   "categoria": "CAD",
+   "material": "Oro Laminado",
+   "precio": 45,
+   "etiqueta": "",
+   "notas": "",
+   "foto": "fotos/cbb13247c0a53f341d38b6b0d4cec126.jpg",
+   "creado": "2026-11-07T20:27:31.336Z",
+   "disponible": true
+  },
+  {
+   "codigo": "CAD-00016",
+   "nombre": "Cadena Barbada 45cm",
+   "categoria": "CAD",
+   "material": "Oro Laminado",
+   "precio": 45,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/d7717972eca12dfd873984ba82b99014.jpg",
+   "creado": "2026-11-07T20:28:26.089Z",
+   "disponible": true
+  },
+  {
    "codigo": "CAD-00023",
    "nombre": "Cadena cartier pequeña",
    "categoria": "CAD",
@@ -2335,7 +2384,7 @@
    "categoria": "PUL",
    "material": "Oro Laminado",
    "precio": 45,
-   "etiqueta": "Últimas piezas",
+   "etiqueta": "",
    "notas": "",
    "foto": "fotos/74d38bfcc82b762c37cdfb272996bcf3.jpg",
    "creado": "2026-11-27T21:28:22.705Z",
