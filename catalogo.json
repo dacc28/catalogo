@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-24T18:45:04.215Z",
+ "actualizado": "2026-12-24T19:00:04.286Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -2065,6 +2065,18 @@
    "foto": "fotos/43fed7c5a4fae633b16219b479b412ee.jpg",
    "foto2": "fotos/e71c48e42a1961628f5fd9ab4aa5d615.jpg",
    "creado": "2026-11-21T23:30:21.652Z",
+   "disponible": true
+  },
+  {
+   "codigo": "COL-00081",
+   "nombre": "Corbatin de nudo",
+   "categoria": "COL",
+   "material": "Acero Inoxidable",
+   "precio": 45,
+   "etiqueta": "",
+   "notas": "",
+   "foto": "fotos/fb76d2ec49779f5f7af7f861d3a17c88.jpg",
+   "creado": "2026-11-25T19:05:00.007Z",
    "disponible": true
   },
   {
