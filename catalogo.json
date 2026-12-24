@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-24T17:45:04.247Z",
+ "actualizado": "2026-12-24T18:00:06.667Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -797,6 +797,18 @@
    "disponible": true
   },
   {
+   "codigo": "ARE-00052",
+   "nombre": "Aretes Xuping  Zebra con Dorado.",
+   "categoria": "ARE",
+   "material": "Acero Inoxidable",
+   "precio": 25,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/618a126f18dfc39531e088b44e04f4fb.jpg",
+   "creado": "2026-10-20T23:35:05.610Z",
+   "disponible": true
+  },
+  {
    "codigo": "ARE-00068",
    "nombre": "Arete D",
    "categoria": "ARE",
@@ -854,6 +866,18 @@
    "notas": "",
    "foto": "fotos/34fde1cb58d2aa0a1ea552ec4a3b2b5c.jpg",
    "creado": "2026-11-07T21:10:55.202Z",
+   "disponible": true
+  },
+  {
+   "codigo": "ARE-00082",
+   "nombre": "Arracadas Elegantes",
+   "categoria": "ARE",
+   "material": "Acero Inoxidable",
+   "precio": 35,
+   "etiqueta": "",
+   "notas": "",
+   "foto": "fotos/05e4d1d1317d07b601990cfa1aa362dd.jpg",
+   "creado": "2026-11-07T21:14:48.951Z",
    "disponible": true
   },
   {
@@ -1272,6 +1296,19 @@
    "disponible": true
   },
   {
+   "codigo": "ARE-00251",
+   "nombre": "Arete Rosa Viejo",
+   "categoria": "ARE",
+   "material": "Oro Laminado",
+   "precio": 35,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/30af28177ccb6f76fd6d28f061920e86.jpg",
+   "foto2": "fotos/5f266f512dab1bb41ff4a488e4cfb4d7.jpg",
+   "creado": "2026-12-15T20:14:46.866Z",
+   "disponible": true
+  },
+  {
    "codigo": "ARE-00253",
    "nombre": "Arracadas Cuadradas Diamantinos",
    "categoria": "ARE",
@@ -1347,6 +1384,19 @@
    "foto": "fotos/0fba4f77ea94645727d491ac881b56ce.jpg",
    "foto2": "fotos/2d8623e4b5e4f2c0512a34e785118b6c.jpg",
    "creado": "2026-12-15T22:49:36.013Z",
+   "disponible": true
+  },
+  {
+   "codigo": "ARE-00266",
+   "nombre": "Huggies Diamantes Blancas",
+   "categoria": "ARE",
+   "material": "Oro Laminado",
+   "precio": 35,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/99123fde8fb2a2af820242ed102d5eae.jpg",
+   "foto2": "fotos/910f74fbb4dfba96436cc9eb25942d58.jpg",
+   "creado": "2026-12-15T22:56:57.004Z",
    "disponible": true
   },
   {
