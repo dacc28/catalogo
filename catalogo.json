@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-24T21:00:04.565Z",
+ "actualizado": "2026-12-24T21:20:03.432Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -192,18 +192,6 @@
    "notas": "",
    "foto": "fotos/784439dc7a773c7890d8d9a28b8a6d67.jpg",
    "creado": "2026-11-27T21:17:57.100Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ANI-00082",
-   "nombre": "Anillos Pedreria Fina Ajustables",
-   "categoria": "ANI",
-   "material": "Chapa De Oro",
-   "precio": 30,
-   "etiqueta": "Últimas piezas",
-   "notas": "ESPECIFICAR EL MODELO DESEADO",
-   "foto": "fotos/5e0569b07ced1c6ae6b70e7c1b8833fa.jpg",
-   "creado": "2026-11-28T22:07:51.719Z",
    "disponible": true
   },
   {
