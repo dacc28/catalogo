@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-24T20:17:59.405Z",
+ "actualizado": "2026-12-24T20:25:44.604Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -47,7 +47,7 @@
    "p": "ROS"
   }
  ],
- "piezas": 1128,
+ "piezas": 1094,
  "productos": [
   {
    "codigo": "ANI-00002",
@@ -722,18 +722,6 @@
    "disponible": true
   },
   {
-   "codigo": "ARE-00022",
-   "nombre": "Aretes Xuping  triangulo blanco",
-   "categoria": "ARE",
-   "material": "Acero Inoxidable",
-   "precio": 25,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/d0f74768f08a10e1721efd0f75841208.jpg",
-   "creado": "2026-10-20T23:05:34.760Z",
-   "disponible": true
-  },
-  {
    "codigo": "ARE-00026",
    "nombre": "Aretes Xuping  Corazón Negro",
    "categoria": "ARE",
@@ -955,22 +943,10 @@
    "categoria": "ARE",
    "material": "Oro Laminado",
    "precio": 45,
-   "etiqueta": "",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/35065a14862e3f4660766b7848589edc.jpg",
    "creado": "2026-11-21T21:50:02.839Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ARE-00104",
-   "nombre": "Huggies Diamante blanco",
-   "categoria": "ARE",
-   "material": "Oro Laminado",
-   "precio": 45,
-   "etiqueta": "",
-   "notas": "",
-   "foto": "fotos/0bd00a0abbf880b01d3ad3ede940df27.jpg",
-   "creado": "2026-11-21T21:50:47.883Z",
    "disponible": true
   },
   {
@@ -1173,19 +1149,6 @@
    "disponible": true
   },
   {
-   "codigo": "ARE-00213",
-   "nombre": "Arracadas VanC",
-   "categoria": "ARE",
-   "material": "Chapa De Oro",
-   "precio": 35,
-   "etiqueta": "Dupe Alert",
-   "notas": "",
-   "foto": "fotos/db1ff4b6c31fef88a91b7eefd1b85b44.jpg",
-   "foto2": "fotos/e70e5a076c0f6576ef50ef284e9a2af1.jpg",
-   "creado": "2026-12-11T21:04:24.637Z",
-   "disponible": true
-  },
-  {
    "codigo": "ARE-00215",
    "nombre": "Arracadas Barbadas",
    "categoria": "ARE",
@@ -1339,19 +1302,6 @@
    "foto": "fotos/487cbda0f22dab33f5f2087688a696da.jpg",
    "foto2": "fotos/72593bfbf012ad2a6519c7d0224e18dd.jpg",
    "creado": "2026-12-11T23:20:43.558Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ARE-00244",
-   "nombre": "Arracadas Infinito",
-   "categoria": "ARE",
-   "material": "Oro Laminado",
-   "precio": 35,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/058fbe704dd9c30a9885841096f446f1.jpg",
-   "foto2": "fotos/2f8c19731c87f9f16018d957047a29ee.jpg",
-   "creado": "2026-12-15T19:49:54.725Z",
    "disponible": true
   },
   {
@@ -1556,7 +1506,7 @@
    "precio": 35,
    "etiqueta": "Últimas piezas",
    "notas": "",
-   "foto": "fotos/e09b4c5c9898b2d103f3fb4d3cf440a3.jpg",
+   "foto": "fotos/1d63dc131dc18c3dff9a8944800b1adf.jpg",
    "creado": "2026-12-20T01:26:48.335Z",
    "disponible": true
   },
@@ -1568,20 +1518,8 @@
    "precio": 35,
    "etiqueta": "",
    "notas": "",
-   "foto": "fotos/0605ea2f130fd90abafe65c97d0f2559.jpg",
+   "foto": "fotos/60883a22b470cb4473acc204e7c51cd3.jpg",
    "creado": "2026-12-20T01:37:18.520Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ARE-00307",
-   "nombre": "Huggies Oval",
-   "categoria": "ARE",
-   "material": "Oro Laminado",
-   "precio": 35,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/d7a714d846c28dc4ea755d4aa0760f38.jpg",
-   "creado": "2026-12-20T01:45:46.426Z",
    "disponible": true
   },
   {
@@ -1897,30 +1835,6 @@
    "disponible": true
   },
   {
-   "codigo": "CAD-00015",
-   "nombre": "Cadena Diseño 45cm",
-   "categoria": "CAD",
-   "material": "Oro Laminado",
-   "precio": 45,
-   "etiqueta": "",
-   "notas": "",
-   "foto": "fotos/cbb13247c0a53f341d38b6b0d4cec126.jpg",
-   "creado": "2026-11-07T20:27:31.336Z",
-   "disponible": true
-  },
-  {
-   "codigo": "CAD-00016",
-   "nombre": "Cadena Barbada 45cm",
-   "categoria": "CAD",
-   "material": "Oro Laminado",
-   "precio": 45,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/d7717972eca12dfd873984ba82b99014.jpg",
-   "creado": "2026-11-07T20:28:26.089Z",
-   "disponible": true
-  },
-  {
    "codigo": "CAD-00023",
    "nombre": "Cadena cartier pequeña",
    "categoria": "CAD",
@@ -2113,18 +2027,6 @@
    "notas": "",
    "foto": "fotos/fb76d2ec49779f5f7af7f861d3a17c88.jpg",
    "creado": "2026-11-25T19:05:00.007Z",
-   "disponible": true
-  },
-  {
-   "codigo": "COL-00088",
-   "nombre": "Corbatin Dorado",
-   "categoria": "COL",
-   "material": "Acero Inoxidable",
-   "precio": 35,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/ad6a1ef28a3b1177920be2c7ec602a52.jpg",
-   "creado": "2026-11-25T19:25:59.667Z",
    "disponible": true
   },
   {
@@ -2411,7 +2313,7 @@
    "precio": 40,
    "etiqueta": "",
    "notas": "",
-   "foto": "fotos/8f76903091c3a6fa59fec7ca7a640740.jpg",
+   "foto": "fotos/d194bad18e80041f946abc40933b66ee.jpg",
    "creado": "2026-12-20T00:37:46.391Z",
    "disponible": true
   },
@@ -2520,7 +2422,7 @@
    "categoria": "PUL",
    "material": "Oro Laminado",
    "precio": 45,
-   "etiqueta": "",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/74d38bfcc82b762c37cdfb272996bcf3.jpg",
    "creado": "2026-11-27T21:28:22.705Z",
