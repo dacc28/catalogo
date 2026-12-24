@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-24T19:00:04.286Z",
+ "actualizado": "2026-12-24T19:15:04.612Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -180,6 +180,18 @@
    "foto": "fotos/66d50daddc93936483d37b5cdb37b0eb.jpg",
    "foto2": "fotos/9b369609a3fb9e812b4749dd1f219378.jpg",
    "creado": "2026-11-24T19:01:59.058Z",
+   "disponible": true
+  },
+  {
+   "codigo": "ANI-00064",
+   "nombre": "Anillo Media Churmbela  con Pera Ajustable",
+   "categoria": "ANI",
+   "material": "Oro Laminado",
+   "precio": 40,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/532f9370bfc2b7dd3a4c374ad4b629e6.jpg",
+   "creado": "2026-11-27T21:02:48.257Z",
    "disponible": true
   },
   {
@@ -514,19 +526,6 @@
    "foto": "fotos/dbf6b8629e596308d00d5dac90eb5055.jpg",
    "foto2": "fotos/38e5d3362cd0d99227c4170418dc2836.jpg",
    "creado": "2026-12-16T21:20:00.632Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ANI-00160",
-   "nombre": "Anillo Pera Larga",
-   "categoria": "ANI",
-   "material": "Oro Laminado",
-   "precio": 40,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/1b700d7990d5c97f6b6e693663d68e28.jpg",
-   "foto2": "fotos/b186f4d272684729240d47dae684f5b0.jpg",
-   "creado": "2026-12-16T21:20:58.216Z",
    "disponible": true
   },
   {
@@ -1015,6 +1014,19 @@
    "disponible": true
   },
   {
+   "codigo": "ARE-00149",
+   "nombre": "Arracadas Canasta con Pedreria",
+   "categoria": "ARE",
+   "material": "Acero Inoxidable",
+   "precio": 35,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/79455f1b3b8289785de0e0cf458dfe09.jpg",
+   "foto2": "fotos/73b71f521815f8e3707a5ddddbc30044.jpg",
+   "creado": "2026-12-02T00:05:32.463Z",
+   "disponible": true
+  },
+  {
    "codigo": "ARE-00151",
    "nombre": "Aretes fiesta Espacial",
    "categoria": "ARE",
@@ -1097,6 +1109,18 @@
    "foto": "fotos/a97d09ef65bc690a93bb6399623a7628.jpg",
    "foto2": "fotos/ab2dc244b18924ff9315a0dbe305bead.jpg",
    "creado": "2026-12-02T00:32:23.533Z",
+   "disponible": true
+  },
+  {
+   "codigo": "ARE-00187",
+   "nombre": "Mini arracadas doradas",
+   "categoria": "ARE",
+   "material": "Acero Inoxidable",
+   "precio": 30,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/8cfcd394e5427b5180eb308b01c7b5cb.jpg",
+   "creado": "2026-12-08T20:26:20.711Z",
    "disponible": true
   },
   {
@@ -1422,6 +1446,18 @@
    "foto": "fotos/0fba4f77ea94645727d491ac881b56ce.jpg",
    "foto2": "fotos/2d8623e4b5e4f2c0512a34e785118b6c.jpg",
    "creado": "2026-12-15T22:49:36.013Z",
+   "disponible": true
+  },
+  {
+   "codigo": "ARE-00265",
+   "nombre": "Arracadas Filas Blancos",
+   "categoria": "ARE",
+   "material": "Oro Laminado",
+   "precio": 35,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/f3cf957ce1725f848607481be2608fc4.jpg",
+   "creado": "2026-12-15T22:49:51.646Z",
    "disponible": true
   },
   {
