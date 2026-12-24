@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-24T02:55:03.162Z",
+ "actualizado": "2026-12-24T03:25:03.013Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -1739,7 +1739,7 @@
    "categoria": "COL",
    "material": "Yakli con Acero Inoxidable",
    "precio": 45,
-   "etiqueta": "Últimas piezas",
+   "etiqueta": "En Tendencia",
    "notas": "",
    "foto": "fotos/5d9c078db8e30f32ea9249cc76180c63.jpg",
    "creado": "2026-10-19T01:04:03.209Z",
@@ -1840,6 +1840,31 @@
    "foto": "fotos/1f472151b682ec3e04577ec1d0ef909b.jpg",
    "foto2": "fotos/af5a49d42cd6108b7e4c5d9e4fb386bc.jpg",
    "creado": "2026-11-21T22:56:55.223Z",
+   "disponible": true
+  },
+  {
+   "codigo": "COL-00073",
+   "nombre": "Collar 2 aros con brillos",
+   "categoria": "COL",
+   "material": "Acero Inoxidable",
+   "precio": 55,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/43fed7c5a4fae633b16219b479b412ee.jpg",
+   "foto2": "fotos/e71c48e42a1961628f5fd9ab4aa5d615.jpg",
+   "creado": "2026-11-21T23:30:21.652Z",
+   "disponible": true
+  },
+  {
+   "codigo": "COL-00088",
+   "nombre": "Corbatin Dorado",
+   "categoria": "COL",
+   "material": "Acero Inoxidable",
+   "precio": 35,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/ad6a1ef28a3b1177920be2c7ec602a52.jpg",
+   "creado": "2026-11-25T19:25:59.667Z",
    "disponible": true
   },
   {
