@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-24T04:30:04.071Z",
+ "actualizado": "2026-12-24T04:45:04.769Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -713,6 +713,18 @@
    "disponible": true
   },
   {
+   "codigo": "ARE-00022",
+   "nombre": "Aretes Xuping  triangulo blanco",
+   "categoria": "ARE",
+   "material": "Acero Inoxidable",
+   "precio": 25,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/d0f74768f08a10e1721efd0f75841208.jpg",
+   "creado": "2026-10-20T23:05:34.760Z",
+   "disponible": true
+  },
+  {
    "codigo": "ARE-00026",
    "nombre": "Aretes Xuping  Corazón Negro",
    "categoria": "ARE",
@@ -842,6 +854,18 @@
    "notas": "",
    "foto": "fotos/dc5b9637b2a393f35f6f44c166c4faea.jpg",
    "creado": "2026-11-07T21:22:26.865Z",
+   "disponible": true
+  },
+  {
+   "codigo": "ARE-00088",
+   "nombre": "Aretes Mariposa",
+   "categoria": "ARE",
+   "material": "Acero Inoxidable",
+   "precio": 35,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/bda144d22cf6aeebbf9f6b910055564b.jpg",
+   "creado": "2026-11-07T21:24:15.224Z",
    "disponible": true
   },
   {
@@ -2427,6 +2451,18 @@
    "notas": "",
    "foto": "fotos/759865ac1b4c42cd0ba5045d5cc07de8.jpg",
    "creado": "2026-12-20T00:53:40.587Z",
+   "disponible": true
+  },
+  {
+   "codigo": "PUL-00163",
+   "nombre": "Pulsera Hojas",
+   "categoria": "PUL",
+   "material": "Oro Laminado",
+   "precio": 45,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/f00deddfe5d6e6b6e9c46b4cfd1b8d6c.jpg",
+   "creado": "2026-12-20T00:56:24.729Z",
    "disponible": true
   },
   {
