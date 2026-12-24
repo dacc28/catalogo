@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-24T20:38:12.529Z",
+ "actualizado": "2026-12-24T20:46:40.791Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -47,7 +47,7 @@
    "p": "ROS"
   }
  ],
- "piezas": 1094,
+ "piezas": 1123,
  "productos": [
   {
    "codigo": "ANI-00002",
@@ -620,6 +620,18 @@
    "notas": "",
    "foto": "fotos/d2632bc981ac40230a03ee5aca32dfce.jpg",
    "creado": "2026-12-20T00:22:26.629Z",
+   "disponible": true
+  },
+  {
+   "codigo": "ANI-00196",
+   "nombre": "Anillo Pedreria Plata Ajustable",
+   "categoria": "ANI",
+   "material": "Baño de Rodio",
+   "precio": 25,
+   "etiqueta": "",
+   "notas": "",
+   "foto": "fotos/32997a73fb9ed308d110789bd9d0c925.jpg",
+   "creado": "2026-12-22T17:56:09.982Z",
    "disponible": true
   },
   {
