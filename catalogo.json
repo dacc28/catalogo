@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-24T18:00:06.667Z",
+ "actualizado": "2026-12-24T18:15:03.667Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -1039,6 +1039,18 @@
    "disponible": true
   },
   {
+   "codigo": "ARE-00159",
+   "nombre": "Huggies Corazon Blanco",
+   "categoria": "ARE",
+   "material": "Acero Inoxidable",
+   "precio": 35,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/b46194ad1b4aa9058037ce45816a6728.jpg",
+   "creado": "2026-12-02T00:18:26.310Z",
+   "disponible": true
+  },
+  {
    "codigo": "ARE-00160",
    "nombre": "Aretes Gota Plata Colores",
    "categoria": "ARE",
@@ -1283,6 +1295,19 @@
    "disponible": true
   },
   {
+   "codigo": "ARE-00244",
+   "nombre": "Arracadas Infinito",
+   "categoria": "ARE",
+   "material": "Oro Laminado",
+   "precio": 35,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/058fbe704dd9c30a9885841096f446f1.jpg",
+   "foto2": "fotos/2f8c19731c87f9f16018d957047a29ee.jpg",
+   "creado": "2026-12-15T19:49:54.725Z",
+   "disponible": true
+  },
+  {
    "codigo": "ARE-00247",
    "nombre": "Arracadas Gota Brillosa",
    "categoria": "ARE",
@@ -1340,7 +1365,7 @@
    "categoria": "ARE",
    "material": "Oro Laminado",
    "precio": 35,
-   "etiqueta": "Últimas piezas",
+   "etiqueta": "",
    "notas": "",
    "foto": "fotos/ba3103e8d0fbd4eb1cca187486e783a9.jpg",
    "foto2": "fotos/84190c5b7ac6cfa22c3a7febfdf14903.jpg",
@@ -1379,7 +1404,7 @@
    "categoria": "ARE",
    "material": "Oro Laminado",
    "precio": 35,
-   "etiqueta": "Últimas piezas",
+   "etiqueta": "",
    "notas": "",
    "foto": "fotos/0fba4f77ea94645727d491ac881b56ce.jpg",
    "foto2": "fotos/2d8623e4b5e4f2c0512a34e785118b6c.jpg",
@@ -1449,6 +1474,19 @@
    "foto": "fotos/042240721c258620d6eaf4df02476276.jpg",
    "foto2": "fotos/fa47c6b4708f36f99eb0360fb18b3573.jpg",
    "creado": "2026-12-16T20:25:53.998Z",
+   "disponible": true
+  },
+  {
+   "codigo": "ARE-00291",
+   "nombre": "Aretes Trenza Plata",
+   "categoria": "ARE",
+   "material": "Acero Inoxidable",
+   "precio": 35,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/8db012b1513869ed922964e28357c1d9.jpg",
+   "foto2": "fotos/5010d74d9ccc8fe3e50a5e01939e6172.jpg",
+   "creado": "2026-12-16T20:32:26.253Z",
    "disponible": true
   },
   {
