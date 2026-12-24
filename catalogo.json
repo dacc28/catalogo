@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-24T20:25:44.604Z",
+ "actualizado": "2026-12-24T20:38:12.529Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -146,18 +146,6 @@
    "disponible": true
   },
   {
-   "codigo": "ANI-00057",
-   "nombre": "Anillo Piedras Ajustable",
-   "categoria": "ANI",
-   "material": "Oro Laminado",
-   "precio": 35,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/943cbdac858a21919634890e1148b4a4.jpg",
-   "creado": "2026-11-21T22:17:54.357Z",
-   "disponible": true
-  },
-  {
    "codigo": "ANI-00059",
    "nombre": "Anillo Giratorio Mariposa Ajustable",
    "categoria": "ANI",
@@ -165,7 +153,7 @@
    "precio": 40,
    "etiqueta": "Últimas piezas",
    "notas": "",
-   "foto": "fotos/daabfdcae3e36607b4641fb0692b4839.jpg",
+   "foto": "fotos/31b31474a0fdd6fc666548889db0b56d.jpg",
    "creado": "2026-11-24T19:01:09.644Z",
    "disponible": true
   },
@@ -177,7 +165,7 @@
    "precio": 45,
    "etiqueta": "Últimas piezas",
    "notas": "",
-   "foto": "fotos/66d50daddc93936483d37b5cdb37b0eb.jpg",
+   "foto": "fotos/e68ae9647065dd673dc0890273004393.jpg",
    "foto2": "fotos/9b369609a3fb9e812b4749dd1f219378.jpg",
    "creado": "2026-11-24T19:01:59.058Z",
    "disponible": true
@@ -190,32 +178,8 @@
    "precio": 40,
    "etiqueta": "Últimas piezas",
    "notas": "",
-   "foto": "fotos/532f9370bfc2b7dd3a4c374ad4b629e6.jpg",
+   "foto": "fotos/c60b96b0db6db13d2a691e8db131c013.jpg",
    "creado": "2026-11-27T21:02:48.257Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ANI-00065",
-   "nombre": "Anillo Corona de Peras Ajustable",
-   "categoria": "ANI",
-   "material": "Oro Laminado",
-   "precio": 30,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/4b1c2943792612d0c84ed7df1f36d032.jpg",
-   "creado": "2026-11-27T21:04:51.724Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ANI-00073",
-   "nombre": "Churumbela Completa Dorada Ajustable",
-   "categoria": "ANI",
-   "material": "Oro Laminado",
-   "precio": 35,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/f402e2c9bc25abcd218346c13792b9fd.jpg",
-   "creado": "2026-11-27T21:12:18.637Z",
    "disponible": true
   },
   {
@@ -224,9 +188,9 @@
    "categoria": "ANI",
    "material": "Oro Laminado",
    "precio": 40,
-   "etiqueta": "Últimas piezas",
+   "etiqueta": "",
    "notas": "",
-   "foto": "fotos/c0791eb7c26d8cc669a4ccc3397488d3.jpg",
+   "foto": "fotos/784439dc7a773c7890d8d9a28b8a6d67.jpg",
    "creado": "2026-11-27T21:17:57.100Z",
    "disponible": true
   },
@@ -252,18 +216,6 @@
    "notas": "ESPECIFICAR EL COLOR DESEADO",
    "foto": "fotos/8342bb484480ed42dbde66cbd5e79a8c.jpg",
    "creado": "2026-11-28T22:09:53.939Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ANI-00085",
-   "nombre": "Anillo CD plateado Ajustable",
-   "categoria": "ANI",
-   "material": "Chapa De Oro",
-   "precio": 30,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/e0d49c7393c2457fe3313b50d17c4833.jpg",
-   "creado": "2026-12-01T23:47:23.950Z",
    "disponible": true
   },
   {
@@ -308,7 +260,7 @@
    "categoria": "ANI",
    "material": "Acero Inoxidable",
    "precio": 40,
-   "etiqueta": "Últimas piezas",
+   "etiqueta": "",
    "notas": "",
    "foto": "fotos/96c00487b658f540c7d002be938e9b60.jpg",
    "creado": "2026-12-05T22:36:15.592Z",
@@ -394,47 +346,9 @@
    "precio": 35,
    "etiqueta": "",
    "notas": "",
-   "foto": "fotos/2a42fb4ac208f82a5c7a492c927095bf.jpg",
+   "foto": "fotos/049a51bfe59caa2634aedabf034469a8.jpg",
    "foto2": "fotos/031f02afb20d6a83d0743fa3ab7284c3.jpg",
    "creado": "2026-12-08T23:17:50.623Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ANI-00133",
-   "nombre": "Anillo Plata Esmeralda Ajustable",
-   "categoria": "ANI",
-   "material": "Baño de Rodio",
-   "precio": 35,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/6eb975a4431398d0dd053a49df5dc122.jpg",
-   "foto2": "fotos/06975a99e69c16321cdf03607842a2b9.jpg",
-   "creado": "2026-12-08T23:23:34.257Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ANI-00138",
-   "nombre": "Anillo Piedras Dorado Ajustable",
-   "categoria": "ANI",
-   "material": "Oro Laminado",
-   "precio": 30,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/5136614c3e9b1727be8b18fd4130585e.jpg",
-   "foto2": "fotos/df3f0f0b348ef0ace8d209806d07ab7b.jpg",
-   "creado": "2026-12-08T23:36:19.609Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ANI-00141",
-   "nombre": "Media Churumbela Multishape Ajustable",
-   "categoria": "ANI",
-   "material": "Oro Laminado",
-   "precio": 35,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/545cc5ce711f22c049fe8278381d27de.jpg",
-   "creado": "2026-12-08T23:39:52.197Z",
    "disponible": true
   },
   {
@@ -445,7 +359,7 @@
    "precio": 35,
    "etiqueta": "",
    "notas": "",
-   "foto": "fotos/2db59f25c32f3be08ba7a632369b7021.jpg",
+   "foto": "fotos/2f200f263062825d6766059df8dd6f5a.jpg",
    "foto2": "fotos/211cc599e9a5fb811d625f9031448fb2.jpg",
    "creado": "2026-12-16T21:01:25.166Z",
    "disponible": true
@@ -458,7 +372,7 @@
    "precio": 35,
    "etiqueta": "",
    "notas": "",
-   "foto": "fotos/8d0403467a403d3a625b03eed32fc7ec.jpg",
+   "foto": "fotos/1f30f6f4af1df21ce76efa925c4bd08b.jpg",
    "foto2": "fotos/03c61dcac29400d9efe67339e713bf4d.jpg",
    "creado": "2026-12-16T21:02:40.130Z",
    "disponible": true
@@ -471,7 +385,7 @@
    "precio": 35,
    "etiqueta": "",
    "notas": "",
-   "foto": "fotos/ed00084d7bebc0631ffb0c51456d9b47.jpg",
+   "foto": "fotos/8ce0cc3d418ef4d234af699366836dac.jpg",
    "foto2": "fotos/8f62961845b1b918f170f026aec0a2c4.jpg",
    "creado": "2026-12-16T21:10:46.841Z",
    "disponible": true
@@ -484,7 +398,7 @@
    "precio": 35,
    "etiqueta": "",
    "notas": "",
-   "foto": "fotos/d6cb2d6ce3f5afc629b03e782025cd97.jpg",
+   "foto": "fotos/332c748fcff4e97bd0f81db51ee73875.jpg",
    "foto2": "fotos/d86b39bf652463fd1fdf34a67ca359d1.jpg",
    "creado": "2026-12-16T21:11:47.034Z",
    "disponible": true
@@ -497,7 +411,7 @@
    "precio": 35,
    "etiqueta": "",
    "notas": "",
-   "foto": "fotos/427794fd85241de18bb5ee441a0a4a00.jpg",
+   "foto": "fotos/b01d55a787fe7d82e8760b883f79f50d.jpg",
    "foto2": "fotos/b7447ae7c9ef64a09b0c2c7aafb2def6.jpg",
    "creado": "2026-12-16T21:16:23.808Z",
    "disponible": true
@@ -510,7 +424,7 @@
    "precio": 35,
    "etiqueta": "",
    "notas": "",
-   "foto": "fotos/303a652b04af1406a2069d1c46fc069a.jpg",
+   "foto": "fotos/233a793673a4e2677562dbcd12aa9257.jpg",
    "foto2": "fotos/e01311ab47c2f8d186a2745d84fe99d2.jpg",
    "creado": "2026-12-16T21:18:58.485Z",
    "disponible": true
@@ -523,7 +437,7 @@
    "precio": 35,
    "etiqueta": "",
    "notas": "",
-   "foto": "fotos/dbf6b8629e596308d00d5dac90eb5055.jpg",
+   "foto": "fotos/a42b11c924273e2892d2548617f21831.jpg",
    "foto2": "fotos/38e5d3362cd0d99227c4170418dc2836.jpg",
    "creado": "2026-12-16T21:20:00.632Z",
    "disponible": true
@@ -542,19 +456,6 @@
    "disponible": true
   },
   {
-   "codigo": "ANI-00162",
-   "nombre": "Anillo Diamantes onda",
-   "categoria": "ANI",
-   "material": "Oro Laminado",
-   "precio": 35,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/1babc8e87eeb01b6b89c7dedbe479810.jpg",
-   "foto2": "fotos/05028560ddada60349daab694d0f86c7.jpg",
-   "creado": "2026-12-16T21:23:24.567Z",
-   "disponible": true
-  },
-  {
    "codigo": "ANI-00165",
    "nombre": "Anillo Triologia Dorado Ajustable",
    "categoria": "ANI",
@@ -562,7 +463,7 @@
    "precio": 40,
    "etiqueta": "",
    "notas": "",
-   "foto": "fotos/a733156fa2a7bbf5e33fa229543ca676.jpg",
+   "foto": "fotos/1ce0e5436372f45775ca2ad9bdf58f48.jpg",
    "foto2": "fotos/5161ec83b595b96ef85539907a9bd87a.jpg",
    "creado": "2026-12-19T22:54:42.075Z",
    "disponible": true
