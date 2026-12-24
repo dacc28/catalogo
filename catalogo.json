@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-24T19:45:03.542Z",
+ "actualizado": "2026-12-24T20:17:59.405Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -47,7 +47,7 @@
    "p": "ROS"
   }
  ],
- "piezas": 1205,
+ "piezas": 1128,
  "productos": [
   {
    "codigo": "ANI-00002",
@@ -562,7 +562,8 @@
    "precio": 40,
    "etiqueta": "",
    "notas": "",
-   "foto": "fotos/59b10d8b2fb822edadcdc5400287e6e7.jpg",
+   "foto": "fotos/a733156fa2a7bbf5e33fa229543ca676.jpg",
+   "foto2": "fotos/5161ec83b595b96ef85539907a9bd87a.jpg",
    "creado": "2026-12-19T22:54:42.075Z",
    "disponible": true
   },
@@ -574,7 +575,8 @@
    "precio": 35,
    "etiqueta": "",
    "notas": "",
-   "foto": "fotos/b40c89c193325d3559fa5e4e6dce6f78.jpg",
+   "foto": "fotos/e10f990b8dac4437f0c575b8f08c9d1a.jpg",
+   "foto2": "fotos/96fe8f3b863864e01e9d4613767f748f.jpg",
    "creado": "2026-12-19T22:55:25.500Z",
    "disponible": true
   },
@@ -586,7 +588,8 @@
    "precio": 35,
    "etiqueta": "",
    "notas": "",
-   "foto": "fotos/8b7898c679aebfbee9314f47cb23c587.jpg",
+   "foto": "fotos/64af082ed0375e01401b56f4869519ab.jpg",
+   "foto2": "fotos/80a6fc7121f18e08a4a0b4838b33e88a.jpg",
    "creado": "2026-12-19T22:56:17.192Z",
    "disponible": true
   },
@@ -598,7 +601,8 @@
    "precio": 35,
    "etiqueta": "",
    "notas": "",
-   "foto": "fotos/742b42372c0739936dc9c80884399d87.jpg",
+   "foto": "fotos/aa9f00c7a94a25aed0538463c64aa82d.jpg",
+   "foto2": "fotos/3d311f15b1f30850554ab767d58e9de8.jpg",
    "creado": "2026-12-19T22:59:10.229Z",
    "disponible": true
   },
@@ -610,8 +614,8 @@
    "precio": 35,
    "etiqueta": "",
    "notas": "",
-   "foto": "fotos/930d8ed51d85591fa3a6176cb975224f.jpg",
-   "foto2": "fotos/670048d5afc9597f5baf6062b0a6682e.jpg",
+   "foto": "fotos/41a8d6492e3215f9e0d4ef036e8aca41.jpg",
+   "foto2": "fotos/06ac6fe80e47f85983ea8d922ba15375.jpg",
    "creado": "2026-12-19T23:02:06.060Z",
    "disponible": true
   },
@@ -623,7 +627,8 @@
    "precio": 35,
    "etiqueta": "Últimas piezas",
    "notas": "",
-   "foto": "fotos/c25e724cf7a26750eb4696567684beae.jpg",
+   "foto": "fotos/db3e4503c83cb35aa261f045dd88b86f.jpg",
+   "foto2": "fotos/7bfc9e602293e6f0f22e1467f56cdc89.jpg",
    "creado": "2026-12-19T23:03:50.881Z",
    "disponible": true
   },
@@ -635,7 +640,8 @@
    "precio": 25,
    "etiqueta": "",
    "notas": "",
-   "foto": "fotos/e3f1abe9e2cd7452e6ed1193642cfb83.jpg",
+   "foto": "fotos/fa52f4c96511169b32ecdd073a417de0.jpg",
+   "foto2": "fotos/aa4d10eb2c3ba79c22025ac6b5460f29.jpg",
    "creado": "2026-12-19T23:45:57.079Z",
    "disponible": true
   },
@@ -647,7 +653,7 @@
    "precio": 25,
    "etiqueta": "",
    "notas": "",
-   "foto": "fotos/5664b648c51ad27270a602884e0fb52f.jpg",
+   "foto": "fotos/8a6f9a6b650a3991aad60a8cec0a26c6.jpg",
    "creado": "2026-12-19T23:48:30.042Z",
    "disponible": true
   },
@@ -659,7 +665,8 @@
    "precio": 25,
    "etiqueta": "",
    "notas": "",
-   "foto": "fotos/51a53b17a81350f51a6aef2fb26c301f.jpg",
+   "foto": "fotos/17408e8738e6ad00aeebd185b4e845ab.jpg",
+   "foto2": "fotos/a56c3672830ce8986852adb9623d20bc.jpg",
    "creado": "2026-12-19T23:51:23.703Z",
    "disponible": true
   },
@@ -671,7 +678,8 @@
    "precio": 25,
    "etiqueta": "",
    "notas": "",
-   "foto": "fotos/3d3ee7b44154f6772b1d438722b5cc8b.jpg",
+   "foto": "fotos/0c2ca68ac726fcb21c9b25724924cc37.jpg",
+   "foto2": "fotos/aa12d0218100a8f6d7c53b782d7f632c.jpg",
    "creado": "2026-12-19T23:54:15.300Z",
    "disponible": true
   },
@@ -683,7 +691,8 @@
    "precio": 25,
    "etiqueta": "",
    "notas": "",
-   "foto": "fotos/43d027bba38f8f2cbb812ba671ef0ec3.jpg",
+   "foto": "fotos/9bad9358ab8ce177558ebe28d0ec54bb.jpg",
+   "foto2": "fotos/e2587eb2e7626f804bd06654c20639f1.jpg",
    "creado": "2026-12-19T23:54:50.398Z",
    "disponible": true
   },
@@ -695,19 +704,20 @@
    "precio": 25,
    "etiqueta": "",
    "notas": "",
-   "foto": "fotos/e018d1be28ac537d027209431c06d38b.jpg",
+   "foto": "fotos/bab99ecf25a37ab8ffc298ed74394b30.jpg",
+   "foto2": "fotos/b5f7a5b883a8df9607b6b835facd4953.jpg",
    "creado": "2026-12-20T00:10:06.819Z",
    "disponible": true
   },
   {
    "codigo": "ANI-00195",
-   "nombre": "Cadena Cartier Xuping",
+   "nombre": "Cadena Cartier Xuping 45cm",
    "categoria": "CAD",
    "material": "Oro Laminado",
    "precio": 55,
    "etiqueta": "",
    "notas": "",
-   "foto": "fotos/0fe99deeef0a480def3857467e732ee1.jpg",
+   "foto": "fotos/d2632bc981ac40230a03ee5aca32dfce.jpg",
    "creado": "2026-12-20T00:22:26.629Z",
    "disponible": true
   },
@@ -1230,7 +1240,7 @@
   {
    "codigo": "ARE-00224",
    "nombre": "Simuladores Perla",
-   "categoria": "ARE",
+   "categoria": "SIM",
    "material": "Acero Inoxidable",
    "precio": 35,
    "etiqueta": "Últimas piezas",
@@ -1582,7 +1592,8 @@
    "precio": 35,
    "etiqueta": "Últimas piezas",
    "notas": "",
-   "foto": "fotos/b667ab073bfd591b39b95da23e371dbf.jpg",
+   "foto": "fotos/7439e636902366e30bcf3e1fa453e0ac.jpg",
+   "foto2": "fotos/8d27b75c1de1c885ee8522f9500b8da0.jpg",
    "creado": "2026-12-20T17:47:54.145Z",
    "disponible": true
   },
@@ -1594,20 +1605,20 @@
    "precio": 35,
    "etiqueta": "",
    "notas": "",
-   "foto": "fotos/ceb7b338aea88ce84229ece1f857a636.jpg",
-   "foto2": "fotos/f8d0ed86f962c69a4dcaa97f98c52bb5.jpg",
+   "foto": "fotos/234048f7d3eac1ca2c47158c1308aada.jpg",
+   "foto2": "fotos/f1d3528f4f22f92a7c90daa5c9b17890.jpg",
    "creado": "2026-12-20T17:51:48.700Z",
    "disponible": true
   },
   {
    "codigo": "ARE-00313",
    "nombre": "Pulsera Doble Flor",
-   "categoria": "ARE",
+   "categoria": "PUL",
    "material": "Acero Inoxidable",
    "precio": 45,
    "etiqueta": "",
    "notas": "",
-   "foto": "fotos/b79f5e286dd36b351f61e591b90b5343.jpg",
+   "foto": "fotos/13668ea1bc9ef65adb89f821796cc957.jpg",
    "creado": "2026-12-20T17:52:29.964Z",
    "disponible": true
   },
@@ -1619,8 +1630,7 @@
    "precio": 35,
    "etiqueta": "",
    "notas": "",
-   "foto": "fotos/f8bd6e84e6b8ded0ad876b22d9699a20.jpg",
-   "foto2": "fotos/ef2f529d76f6458b902c1659b3054f65.jpg",
+   "foto": "fotos/786009ba721d8e4ea918e4fd3f101e8b.jpg",
    "creado": "2026-12-20T18:01:20.949Z",
    "disponible": true
   },
@@ -1632,8 +1642,8 @@
    "precio": 35,
    "etiqueta": "Últimas piezas",
    "notas": "",
-   "foto": "fotos/f1700cec037102b947f5807dcccb5f1d.jpg",
-   "foto2": "fotos/41bb2cebf481843aec250e2964172578.jpg",
+   "foto": "fotos/a54381cf64c298daecb5c75bf89531cf.jpg",
+   "foto2": "fotos/dfaea1d980e7b4804ee17ba1d1771e39.jpg",
    "creado": "2026-12-20T18:02:35.364Z",
    "disponible": true
   },
@@ -1645,8 +1655,7 @@
    "precio": 35,
    "etiqueta": "",
    "notas": "",
-   "foto": "fotos/4813ac2b5bf526dc1e066e457933946d.jpg",
-   "foto2": "fotos/807669bdc02c062d04c5228270cdf665.jpg",
+   "foto": "fotos/73fee0170d432908f930526bf993324c.jpg",
    "creado": "2026-12-20T18:03:26.211Z",
    "disponible": true
   },
@@ -1658,8 +1667,7 @@
    "precio": 35,
    "etiqueta": "",
    "notas": "",
-   "foto": "fotos/0a7cc656ab2ed3f91892b1d5dfb44fc7.jpg",
-   "foto2": "fotos/2fc09d4d78e4a51ab82667d5a9d62283.jpg",
+   "foto": "fotos/e1c23ec1979be2786c2660b668468812.jpg",
    "creado": "2026-12-20T18:04:44.250Z",
    "disponible": true
   },
@@ -1671,8 +1679,7 @@
    "precio": 35,
    "etiqueta": "",
    "notas": "",
-   "foto": "fotos/de9d795ff24a673b4eb3623bb4bd23e5.jpg",
-   "foto2": "fotos/7dfa44eb2032755c4f5375959aecd2bc.jpg",
+   "foto": "fotos/e0b31a489837734c5585fef9baf3e568.jpg",
    "creado": "2026-12-20T18:06:11.374Z",
    "disponible": true
   },
@@ -1684,8 +1691,7 @@
    "precio": 35,
    "etiqueta": "",
    "notas": "",
-   "foto": "fotos/8bbd76a105729810490038954fa1a73f.jpg",
-   "foto2": "fotos/fb404f9364a5d16410085884ceb7e419.jpg",
+   "foto": "fotos/1c3591bc58b918bfaa036c9c9ae000ea.jpg",
    "creado": "2026-12-20T18:06:37.998Z",
    "disponible": true
   },
@@ -1697,8 +1703,7 @@
    "precio": 35,
    "etiqueta": "",
    "notas": "",
-   "foto": "fotos/418ef8d9e3893eb394fe6d09ffec6fef.jpg",
-   "foto2": "fotos/2ae1a728c2ec58f679813d406c325b3e.jpg",
+   "foto": "fotos/96b42206f011e468e6c0667332965502.jpg",
    "creado": "2026-12-20T18:09:07.230Z",
    "disponible": true
   },
@@ -1710,8 +1715,7 @@
    "precio": 35,
    "etiqueta": "",
    "notas": "",
-   "foto": "fotos/8713be4df0774c0d962370deb2bd1c55.jpg",
-   "foto2": "fotos/9e27ff8922e7c3fef69019cb250132ce.jpg",
+   "foto": "fotos/62aeb4022497201d31e2c36774e2e87a.jpg",
    "creado": "2026-12-20T18:09:50.546Z",
    "disponible": true
   },
@@ -1723,8 +1727,8 @@
    "precio": 35,
    "etiqueta": "",
    "notas": "",
-   "foto": "fotos/afebddf722b5f6c433459a8d61f7e4e9.jpg",
-   "foto2": "fotos/66b0381989e624e3a739a5f8d1a2b1f6.jpg",
+   "foto": "fotos/be90104926f8971ae745eddc6d637829.jpg",
+   "foto2": "fotos/5976b9c3b7995f5625fc711ff534d184.jpg",
    "creado": "2026-12-20T18:10:07.141Z",
    "disponible": true
   },
@@ -1736,8 +1740,8 @@
    "precio": 35,
    "etiqueta": "",
    "notas": "",
-   "foto": "fotos/249040273156866616a26cc88a8072d6.jpg",
-   "foto2": "fotos/112f41ad06084b92feaf66642c4c28dc.jpg",
+   "foto": "fotos/b41406ad47e51873b9257635954bdc35.jpg",
+   "foto2": "fotos/e2b0d9cc83d5b10b3506591826edf506.jpg",
    "creado": "2026-12-20T18:10:23.608Z",
    "disponible": true
   },
@@ -1749,8 +1753,7 @@
    "precio": 35,
    "etiqueta": "",
    "notas": "",
-   "foto": "fotos/43290168354320894ce0e35d2b1e3b48.jpg",
-   "foto2": "fotos/93603df36c366d6bf70966cadee49194.jpg",
+   "foto": "fotos/55ae18ccc3f9d61ea915e20f6d5ed7b5.jpg",
    "creado": "2026-12-20T18:11:48.762Z",
    "disponible": true
   },
@@ -1762,8 +1765,8 @@
    "precio": 35,
    "etiqueta": "",
    "notas": "",
-   "foto": "fotos/29e2ab786f2c9edb8f444de8aa7c4bfa.jpg",
-   "foto2": "fotos/c7bdb10af2463408c204e77a62c14474.jpg",
+   "foto": "fotos/b7e4a352ddda1ed35a78ed5fc3260bef.jpg",
+   "foto2": "fotos/ca0d461213e2236fa4c0eccd0e6d32a6.jpg",
    "creado": "2026-12-20T18:12:28.290Z",
    "disponible": true
   },
@@ -1775,8 +1778,8 @@
    "precio": 35,
    "etiqueta": "",
    "notas": "",
-   "foto": "fotos/0f0d9ec7ee987b9edee8a661e7bde197.jpg",
-   "foto2": "fotos/17f88a41feaea48b69de30202176aae2.jpg",
+   "foto": "fotos/df780e9d0eda69f7a42336eeb33bef49.jpg",
+   "foto2": "fotos/8cef24e44afd90bbfdd06fe104727370.jpg",
    "creado": "2026-12-20T18:13:03.411Z",
    "disponible": true
   },
@@ -1788,8 +1791,8 @@
    "precio": 35,
    "etiqueta": "Últimas piezas",
    "notas": "",
-   "foto": "fotos/53dcfd98345c67aa4209a4352bf64205.jpg",
-   "foto2": "fotos/b7f6ed42b459e9e54233807d9c90667f.jpg",
+   "foto": "fotos/bb71d6156d2d88a07e5476c9ed1fd159.jpg",
+   "foto2": "fotos/4253afad299e82b582a9749322145e93.jpg",
    "creado": "2026-12-20T18:15:23.772Z",
    "disponible": true
   },
@@ -1801,7 +1804,7 @@
    "precio": 35,
    "etiqueta": "Últimas piezas",
    "notas": "",
-   "foto": "fotos/1b25085f96790588582bb2a0fc2ae07e.jpg",
+   "foto": "fotos/1fa3c5b749fc1a7e91ae8a45ea9d43f9.jpg",
    "foto2": "fotos/3f839abbfbe97e0dd3a84309d3c32e19.jpg",
    "creado": "2026-12-20T18:16:12.806Z",
    "disponible": true
@@ -1814,8 +1817,7 @@
    "precio": 35,
    "etiqueta": "Últimas piezas",
    "notas": "",
-   "foto": "fotos/e84dcfe8ada809e1ac95232044979e29.jpg",
-   "foto2": "fotos/5b95e3aaed08535346fd648f3ebd05c3.jpg",
+   "foto": "fotos/0bbfe18daedaf04ac9de5cc0ee4a3588.jpg",
    "creado": "2026-12-20T18:16:53.195Z",
    "disponible": true
   },
@@ -1827,8 +1829,7 @@
    "precio": 35,
    "etiqueta": "",
    "notas": "",
-   "foto": "fotos/8945944407a5091e40f3ea02b81501a7.jpg",
-   "foto2": "fotos/124b384d1b75ba7e6ecbd1dab517aefc.jpg",
+   "foto": "fotos/5b34c3ae7203aa9027d01b7094fc68f6.jpg",
    "creado": "2026-12-20T18:18:36.042Z",
    "disponible": true
   },
@@ -1840,8 +1841,8 @@
    "precio": 35,
    "etiqueta": "Últimas piezas",
    "notas": "",
-   "foto": "fotos/f5dbfa701bfc43ade8d01a1241428469.jpg",
-   "foto2": "fotos/156ecc5a4a34fd5c461b5c44c4f1fca6.jpg",
+   "foto": "fotos/462c76046b8a4869c03a0f76f528d7a4.jpg",
+   "foto2": "fotos/762e8b70c4660abcbe284fc322e75eb7.jpg",
    "creado": "2026-12-20T18:21:04.537Z",
    "disponible": true
   },
@@ -1853,8 +1854,7 @@
    "precio": 35,
    "etiqueta": "",
    "notas": "",
-   "foto": "fotos/0899212e8dfbccf15c357bb006756736.jpg",
-   "foto2": "fotos/6055a0c551e6dbac049c434cc47d8d5d.jpg",
+   "foto": "fotos/c7f6812106e672d19438eb399fe1d13e.jpg",
    "creado": "2026-12-20T18:23:32.587Z",
    "disponible": true
   },
@@ -1866,8 +1866,8 @@
    "precio": 35,
    "etiqueta": "",
    "notas": "",
-   "foto": "fotos/cceda09b252021d20754909d15e0a1df.jpg",
-   "foto2": "fotos/1efcc251c098365a5f8923d99cea9dd5.jpg",
+   "foto": "fotos/21d2605ba647e019d98b7c67b39c281c.jpg",
+   "foto2": "fotos/deb172cc20f860488cef4b11b1b26710.jpg",
    "creado": "2026-12-20T18:24:53.568Z",
    "disponible": true
   },
@@ -1879,8 +1879,8 @@
    "precio": 35,
    "etiqueta": "",
    "notas": "",
-   "foto": "fotos/4458ada00e24cf9a38058c9983d776b8.jpg",
-   "foto2": "fotos/b921013ef369ad2c733d678832ced7c9.jpg",
+   "foto": "fotos/11efefa0823b114193fe57b707b1feba.jpg",
+   "foto2": "fotos/8509b7d1402249d207391ef516a6e6bd.jpg",
    "creado": "2026-12-20T18:26:54.932Z",
    "disponible": true
   },
@@ -1940,31 +1940,31 @@
    "precio": 40,
    "etiqueta": "Últimas piezas",
    "notas": "",
-   "foto": "fotos/492567fcb27c1bcc3b7461f836f0a160.jpg",
+   "foto": "fotos/158a0eaf0fc2e1c0da4dc33b0cbf8852.jpg",
    "creado": "2026-12-20T00:20:25.260Z",
    "disponible": true
   },
   {
    "codigo": "CAD-00030",
-   "nombre": "Cadena Cola de Raton Xuping",
+   "nombre": "Cadena Cola de Raton Xuping 45cm",
    "categoria": "CAD",
    "material": "Oro Laminado",
    "precio": 55,
    "etiqueta": "",
    "notas": "",
-   "foto": "fotos/d42213c1d37f343d373379004e7c0756.jpg",
+   "foto": "fotos/b5afb78d52b625cea11fdcef74f16a92.jpg",
    "creado": "2026-12-20T00:21:47.820Z",
    "disponible": true
   },
   {
    "codigo": "CAD-00031",
-   "nombre": "Cadena Eslabon Xuping",
+   "nombre": "Cadena Eslabon Xuping 45cm",
    "categoria": "CAD",
    "material": "Oro Laminado",
    "precio": 35,
    "etiqueta": "",
    "notas": "",
-   "foto": "fotos/57a0a849281385b4940e25ccd65ca9b8.jpg",
+   "foto": "fotos/8474d4ecad940a3560158b7eeb595828.jpg",
    "creado": "2026-12-20T00:23:24.997Z",
    "disponible": true
   },
@@ -2387,7 +2387,7 @@
    "precio": 40,
    "etiqueta": "",
    "notas": "",
-   "foto": "fotos/971bda1efd6e7fac9d255d5797a94630.jpg",
+   "foto": "fotos/98400ca8bb332d030a339a35034a14c9.jpg",
    "creado": "2026-12-20T00:36:34.202Z",
    "disponible": true
   },
@@ -2399,7 +2399,7 @@
    "precio": 40,
    "etiqueta": "",
    "notas": "",
-   "foto": "fotos/bb818f718738fd15d0c67bae35693f42.jpg",
+   "foto": "fotos/74e1e18daee02e241878aec75f1ea1a3.jpg",
    "creado": "2026-12-20T00:37:12.336Z",
    "disponible": true
   },
@@ -2497,7 +2497,7 @@
    "precio": 35,
    "etiqueta": "Últimas piezas",
    "notas": "",
-   "foto": "fotos/21252f4ebbfe5e81492f09b93149d372.jpg",
+   "foto": "fotos/efe39385001659dd4704ba3420d95d5d.jpg",
    "foto2": "fotos/1c7789b1b60d86d12ad4a030a9420046.jpg",
    "creado": "2026-11-24T19:43:00.846Z",
    "disponible": true
@@ -2708,7 +2708,7 @@
    "precio": 45,
    "etiqueta": "",
    "notas": "",
-   "foto": "fotos/43cbe4d9059803e8ebb4597eb0fe8ad4.jpg",
+   "foto": "fotos/2ad937fef78e8faddf2381b1a2db7ae4.jpg",
    "foto2": "fotos/fdea76db4e6a900daddc43702c6ceaf1.jpg",
    "creado": "2026-12-16T20:53:59.824Z",
    "disponible": true
@@ -2721,20 +2721,20 @@
    "precio": 45,
    "etiqueta": "Últimas piezas",
    "notas": "",
-   "foto": "fotos/dbdef753ae8c0ec8caa81a2235c6d086.jpg",
+   "foto": "fotos/d1e29c6c922d4ae9c8aa7d86a82f696d.jpg",
    "foto2": "fotos/7793046d3f6c85392fd4469d483429c8.jpg",
    "creado": "2026-12-16T20:56:13.489Z",
    "disponible": true
   },
   {
    "codigo": "PUL-00159",
-   "nombre": "Pulsera Noche",
+   "nombre": "Pulsera Uva",
    "categoria": "PUL",
    "material": "Oro Laminado",
    "precio": 80,
    "etiqueta": "",
    "notas": "",
-   "foto": "fotos/419e68817a93e130464cb2c8d13025c4.jpg",
+   "foto": "fotos/fa4638626ac83eeb79e62c2f3d306f75.jpg",
    "creado": "2026-12-20T00:29:49.491Z",
    "disponible": true
   },
@@ -2746,7 +2746,7 @@
    "precio": 55,
    "etiqueta": "",
    "notas": "",
-   "foto": "fotos/759865ac1b4c42cd0ba5045d5cc07de8.jpg",
+   "foto": "fotos/38f6271077a87844aba0c51ecaf94b1c.jpg",
    "creado": "2026-12-20T00:53:40.587Z",
    "disponible": true
   },
@@ -2758,7 +2758,7 @@
    "precio": 45,
    "etiqueta": "Últimas piezas",
    "notas": "",
-   "foto": "fotos/f00deddfe5d6e6b6e9c46b4cfd1b8d6c.jpg",
+   "foto": "fotos/65ca43e229b8e5bf393097c3b57aff8e.jpg",
    "creado": "2026-12-20T00:56:24.729Z",
    "disponible": true
   },
@@ -2770,7 +2770,7 @@
    "precio": 55,
    "etiqueta": "",
    "notas": "",
-   "foto": "fotos/0f9dbf4eb6b0c7403ce646aaca6e01dd.jpg",
+   "foto": "fotos/fe396b94190c23bec96198e9ed9330fe.jpg",
    "creado": "2026-12-20T01:00:27.504Z",
    "disponible": true
   },
@@ -2782,7 +2782,7 @@
    "precio": 45,
    "etiqueta": "",
    "notas": "",
-   "foto": "fotos/eca99e81e35f26876f97fabb28499678.jpg",
+   "foto": "fotos/5024b54fdd07bfadb0e838c1a822fcf6.jpg",
    "creado": "2026-12-20T01:01:53.667Z",
    "disponible": true
   },
@@ -2794,7 +2794,7 @@
    "precio": 50,
    "etiqueta": "",
    "notas": "",
-   "foto": "fotos/3d4d880d7416489deb568550e96065cf.jpg",
+   "foto": "fotos/c23539bf5cc25dbfd1d0f9171542e769.jpg",
    "creado": "2026-12-20T01:09:09.301Z",
    "disponible": true
   },
@@ -2806,7 +2806,7 @@
    "precio": 50,
    "etiqueta": "",
    "notas": "",
-   "foto": "fotos/a5e944ec5b2b75c79ace6d3ebd6f7bd8.jpg",
+   "foto": "fotos/ebe4dce8594ce36dc5102dd1abed5b5a.jpg",
    "creado": "2026-12-20T01:11:02.081Z",
    "disponible": true
   },
@@ -2818,7 +2818,7 @@
    "precio": 50,
    "etiqueta": "",
    "notas": "",
-   "foto": "fotos/9faa4d6b11deabc54941d2b6186786bd.jpg",
+   "foto": "fotos/61adcfe76c652ef47d66d463681a1594.jpg",
    "creado": "2026-12-20T01:12:44.307Z",
    "disponible": true
   },
@@ -2830,7 +2830,7 @@
    "precio": 50,
    "etiqueta": "",
    "notas": "",
-   "foto": "fotos/d915d9d6ebae9f0dead1c6ab1858efe4.jpg",
+   "foto": "fotos/85409084cc25ca3e28d0feba67d938fb.jpg",
    "creado": "2026-12-20T01:13:56.201Z",
    "disponible": true
   },
@@ -2842,7 +2842,7 @@
    "precio": 50,
    "etiqueta": "",
    "notas": "",
-   "foto": "fotos/73d12fc52986132171145f5d2905a221.jpg",
+   "foto": "fotos/58bd8b0e3d2f414fad82200643cd8396.jpg",
    "creado": "2026-12-20T01:15:09.481Z",
    "disponible": true
   },
@@ -2854,7 +2854,7 @@
    "precio": 50,
    "etiqueta": "",
    "notas": "",
-   "foto": "fotos/2f3d932064ff001cb681cce6c4d5d7e9.jpg",
+   "foto": "fotos/e3c6b7e9416f05324765e608e518ed83.jpg",
    "creado": "2026-12-20T01:17:56.400Z",
    "disponible": true
   },
@@ -2866,7 +2866,7 @@
    "precio": 60,
    "etiqueta": "",
    "notas": "",
-   "foto": "fotos/e705f58ad62e736413e5eb43f1c533fc.jpg",
+   "foto": "fotos/629de594cdb7b4b19e29f460edd86ca5.jpg",
    "creado": "2026-12-20T01:20:39.010Z",
    "disponible": true
   },
@@ -2878,8 +2878,7 @@
    "precio": 45,
    "etiqueta": "",
    "notas": "",
-   "foto": "fotos/3238094dfe507d7f89059d18df83a943.jpg",
-   "foto2": "fotos/5212a460cd3724784bbe85c61e70291b.jpg",
+   "foto": "fotos/ddfbe33d6047fa490047e9ce5a2caeba.jpg",
    "creado": "2026-12-20T17:53:06.453Z",
    "disponible": true
   },
@@ -2891,21 +2890,20 @@
    "precio": 45,
    "etiqueta": "",
    "notas": "",
-   "foto": "fotos/43090dbad3c37b612c55ccb41c8ec74e.jpg",
-   "foto2": "fotos/cba674703bd787164dc98da942845594.jpg",
+   "foto": "fotos/926b3b2c2a4d4570fdefb3705a0aa534.jpg",
    "creado": "2026-12-20T17:54:24.982Z",
    "disponible": true
   },
   {
    "codigo": "PUL-00180",
    "nombre": "Arete de fiesta Rectangulo Noche",
-   "categoria": "PUL",
+   "categoria": "ARE",
    "material": "Chapa De Oro",
    "precio": 35,
    "etiqueta": "",
    "notas": "",
-   "foto": "fotos/5b7bfbde914658ef2c293591e7fd7791.jpg",
-   "foto2": "fotos/b0636478ae6d6836845f2262c9a80914.jpg",
+   "foto": "fotos/5c3f76b561de6372c627a8e938cfbbdb.jpg",
+   "foto2": "fotos/cddb25707301b6ec73f4339318a7c494.jpg",
    "creado": "2026-12-20T18:05:33.508Z",
    "disponible": true
   },
@@ -2943,7 +2941,8 @@
    "precio": 35,
    "etiqueta": "",
    "notas": "",
-   "foto": "fotos/e6ae4c4914250564dbde2c11aea5cfd0.jpg",
+   "foto": "fotos/bfca465b8842b4ce05e987ceaa56cf64.jpg",
+   "foto2": "fotos/e6ae4c4914250564dbde2c11aea5cfd0.jpg",
    "creado": "2026-11-07T20:58:53.976Z",
    "disponible": true
   },
@@ -2955,19 +2954,20 @@
    "precio": 35,
    "etiqueta": "",
    "notas": "",
-   "foto": "fotos/7a232c0aba63fe32c592bac153baf73f.jpg",
+   "foto": "fotos/c673d2b9bf5e4badbd8d0e18ba4d0478.jpg",
+   "foto2": "fotos/9200b607ba83f2cd9bc09763b407eca1.jpg",
    "creado": "2026-12-20T17:46:27.628Z",
    "disponible": true
   },
   {
    "codigo": "TOB-00001",
    "nombre": "Pulsera Fina Corazon",
-   "categoria": "TOB",
+   "categoria": "PUL",
    "material": "Oro Laminado",
    "precio": 50,
    "etiqueta": "",
    "notas": "",
-   "foto": "fotos/187a2a7f2a5ddd96c75c06718c36500c.jpg",
+   "foto": "fotos/b732d38557a67f595aee30839f0b2fa7.jpg",
    "creado": "2026-12-20T01:16:15.873Z",
    "disponible": true
   }
