@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-24T05:40:03.836Z",
+ "actualizado": "2026-12-24T17:15:05.740Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -1462,6 +1462,19 @@
    "foto": "fotos/f1700cec037102b947f5807dcccb5f1d.jpg",
    "foto2": "fotos/41bb2cebf481843aec250e2964172578.jpg",
    "creado": "2026-12-20T18:02:35.364Z",
+   "disponible": true
+  },
+  {
+   "codigo": "ARE-00321",
+   "nombre": "Paquete 3 pares Tornasol",
+   "categoria": "ARE",
+   "material": "Oro Laminado",
+   "precio": 35,
+   "etiqueta": "",
+   "notas": "",
+   "foto": "fotos/4813ac2b5bf526dc1e066e457933946d.jpg",
+   "foto2": "fotos/807669bdc02c062d04c5228270cdf665.jpg",
+   "creado": "2026-12-20T18:03:26.211Z",
    "disponible": true
   },
   {
