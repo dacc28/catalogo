@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-24T04:15:03.973Z",
+ "actualizado": "2026-12-24T04:30:04.071Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -2427,18 +2427,6 @@
    "notas": "",
    "foto": "fotos/759865ac1b4c42cd0ba5045d5cc07de8.jpg",
    "creado": "2026-12-20T00:53:40.587Z",
-   "disponible": true
-  },
-  {
-   "codigo": "PUL-00163",
-   "nombre": "Pulsera Hojas",
-   "categoria": "PUL",
-   "material": "Oro Laminado",
-   "precio": 45,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/f00deddfe5d6e6b6e9c46b4cfd1b8d6c.jpg",
-   "creado": "2026-12-20T00:56:24.729Z",
    "disponible": true
   },
   {
