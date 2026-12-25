@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-25T21:00:04.670Z",
+ "actualizado": "2026-12-25T21:30:04.870Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -644,6 +644,18 @@
    "notas": "",
    "foto": "fotos/98b12085e470eb7bbf39c893e92558bf.jpg",
    "creado": "2026-10-20T23:11:12.221Z",
+   "disponible": true
+  },
+  {
+   "codigo": "ARE-00030",
+   "nombre": "Aretes Xuping  Figura Rosa",
+   "categoria": "ARE",
+   "material": "Acero Inoxidable",
+   "precio": 35,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/94d3d63f4edd45d5ab77226af5667dc1.jpg",
+   "creado": "2026-10-20T23:11:59.577Z",
    "disponible": true
   },
   {
