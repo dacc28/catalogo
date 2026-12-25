@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-25T21:30:04.870Z",
+ "actualizado": "2026-12-25T21:34:11.681Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -47,7 +47,7 @@
    "p": "ROS"
   }
  ],
- "piezas": 1123,
+ "piezas": 1149,
  "productos": [
   {
    "codigo": "ANI-00002",
