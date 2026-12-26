@@ -258,16 +258,34 @@ body.rol-vendedor #tab-dash,body.rol-vendedor #tab-inv,body.rol-vendedor #tab-ne
   window.__fotoUrl = (id) => { if (!id) return ""; const u = fotos.get(id); if (u) return u; pedirFoto(id); return ""; };
   window.__onProductDeleted = () => {};
   const pidiendo = new Set();
-  async function pedirFoto(id) {
-    if (pidiendo.has(id) || !perfil) return; pidiendo.add(id);
-    try { const { data, error } = await sb.storage.from(BUCKET).createSignedUrl(id, FIRMA_SEG); if (!error && data && data.signedUrl) { fotos.set(id, data.signedUrl); const g = leerFirmas(); g[id] = [data.signedUrl, Date.now() + FIRMA_SEG * 1000]; guardarFirmas(g); rerender(); } }
-    catch (e) {} finally { setTimeout(() => pidiendo.delete(id), 30000); }
+  /* mvOP: las fotos que piden las tarjetas se juntan y se firman en una sola petición (antes salía una por tarjeta: ~190 al abrir) */
+  const porFirmar = new Set(); let tFirma = null, firmando = false, cargandoFotos = null;
+  function pedirFoto(id) { if (pidiendo.has(id) || !perfil) return; pidiendo.add(id); porFirmar.add(id); if (!tFirma) tFirma = setTimeout(firmarTanda, 250); }
+  async function firmarTanda() {
+    tFirma = null; if (firmando || !porFirmar.size) return; firmando = true; let tanda = [], n = 0;
+    try {
+      if (cargandoFotos) await Promise.race([cargandoFotos.catch(() => {}), new Promise(r => setTimeout(r, 8000))]);
+      tanda = [...porFirmar]; porFirmar.clear(); const ids = tanda.filter(i => !fotos.has(i)); const nuevas = {};
+      for (let i = 0; i < ids.length; i += 200) {
+        const { data, error } = await sb.storage.from(BUCKET).createSignedUrls(ids.slice(i, i + 200), FIRMA_SEG); if (error) throw error;
+        for (const r of data || []) if (r && r.signedUrl && r.path) { fotos.set(r.path, r.signedUrl); nuevas[r.path] = [r.signedUrl, Date.now() + FIRMA_SEG * 1000]; n++; }
+      }
+      if (n) guardarFirmas(Object.assign(leerFirmas(), nuevas));
+    } catch (e) { console.warn("fotos", e); }
+    finally { firmando = false; if (tanda.length) setTimeout(() => tanda.forEach(i => pidiendo.delete(i)), 30000); if (n) rerender(); if (porFirmar.size && !tFirma) tFirma = setTimeout(firmarTanda, 250); }
   }
+  /* mvOP: los enlaces que este equipo ya tenía guardados se usan desde el primer momento, sin esperar a la nube */
+  const adelantadas = new Set();
+  function adelantarFotos() { const g = leerFirmas(), lim = Date.now() + 36e5; for (const id of Object.keys(g)) if (g[id] && g[id][1] > lim && !fotos.has(id)) { fotos.set(id, g[id][0]); adelantadas.add(id); } return fotos.size; }
   const FIRMAS = "marvea.fotos.v1";
   function leerFirmas() { try { const o = JSON.parse(localStorage.getItem(FIRMAS) || "{}"); return o && typeof o === "object" ? o : {}; } catch (e) { return {}; } }
   function guardarFirmas(o) { try { localStorage.setItem(FIRMAS, JSON.stringify(o)); } catch (e) { try { localStorage.removeItem(FIRMAS); } catch (x) {} } }
-  async function cargarFotos(forzar) {
-    const ids = [];
+  function cargarFotos(forzar) { /* mvOP: nunca dos a la vez (si el servicio de fotos se atoraba, se encimaban) */
+    if (cargandoFotos) return forzar ? cargandoFotos.catch(() => {}).then(() => cargarFotos(true)) : cargandoFotos;
+    const p = N.conTiempo(cargarFotos0(forzar), 90000).finally(() => { if (cargandoFotos === p) cargandoFotos = null; }); cargandoFotos = p; return p;
+  }
+  async function cargarFotos0(forzar) {
+    const ids = []; let nuevas = 0;
     for (let off = 0; ; off += 1000) {
       const { data, error } = await sb.storage.from(BUCKET).list("", { limit: 1000, offset: off, sortBy: { column: "name", order: "asc" } });
       if (error) throw error; for (const o of data || []) if (o && o.name && o.id) ids.push(o.name);
@@ -276,14 +294,15 @@ body.rol-vendedor #tab-dash,body.rol-vendedor #tab-inv,body.rol-vendedor #tab-ne
     // los enlaces firmados se guardan en este dispositivo: misma dirección = la foto sale del caché del navegador
     // (no se vuelve a descargar de la nube cada vez que se abre el sistema)
     const guardadas = leerFirmas(), ahora = Date.now(), faltan = [];
-    for (const id of ids) { const g = guardadas[id]; if (!forzar && g && g[1] - ahora > 2 * 864e5) fotos.set(id, g[0]); else faltan.push(id); }
+    for (const id of ids) { const g = guardadas[id]; if (!forzar && g && g[1] - ahora > 2 * 864e5) { if (!fotos.has(id)) { fotos.set(id, g[0]); nuevas++; } } else faltan.push(id); }
     for (let i = 0; i < faltan.length; i += 500) {
       const { data, error } = await sb.storage.from(BUCKET).createSignedUrls(faltan.slice(i, i + 500), FIRMA_SEG);
-      if (error) throw error; for (const r of data || []) if (r && r.signedUrl && r.path) { fotos.set(r.path, r.signedUrl); guardadas[r.path] = [r.signedUrl, ahora + FIRMA_SEG * 1000]; }
+      if (error) throw error; for (const r of data || []) if (r && r.signedUrl && r.path) { fotos.set(r.path, r.signedUrl); nuevas++; guardadas[r.path] = [r.signedUrl, ahora + FIRMA_SEG * 1000]; }
     }
     const vivas = new Set(ids); for (const id of Object.keys(guardadas)) if (!vivas.has(id)) delete guardadas[id];
+    for (const id of adelantadas) if (!vivas.has(id)) fotos.delete(id); adelantadas.clear();
     if (faltan.length || Object.keys(guardadas).length !== ids.length) guardarFirmas(guardadas);
-    rerender(); return ids.length;
+    if (nuevas) rerender(); return nuevas; /* mvOP: sin fotos nuevas no se repinta */
   }
 
   /* ---------- datos ---------- */
@@ -363,13 +382,16 @@ body.rol-vendedor #tab-dash,body.rol-vendedor #tab-inv,body.rol-vendedor #tab-ne
     else (store[fila.col] || (store[fila.col] = {}))[fila.id] = fila.data || {};
     notify(fila.col, true);
   }
+  let turnoCanal = 0, tCanal = null;
   function escuchar() {
+    const mio = ++turnoCanal; clearTimeout(tCanal); /* mvOP: una sola reconexión a la vez; los avisos de un canal viejo no cuentan */
     if (canal) { try { sb.removeChannel(canal); } catch (e) {} }
     canal = sb.channel("marvea-sistema-web").on("postgres_changes", { event: "*", schema: "public", table: TABLE }, aplicarRemoto)
       .subscribe((st) => {
+        if (mio !== turnoCanal) return;
         const antes = enLinea; enLinea = st === "SUBSCRIBED"; pintarEstado();
         if (enLinea && !antes) setTimeout(() => recargar().catch(() => {}), 2500); // ponerse al día con lo que pasó mientras se conectaba
-        if (st === "CHANNEL_ERROR" || st === "TIMED_OUT" || st === "CLOSED") setTimeout(() => { if (!enLinea && perfil) escuchar(); }, 5000);
+        if (st === "CHANNEL_ERROR" || st === "TIMED_OUT" || st === "CLOSED") { clearTimeout(tCanal); tCanal = setTimeout(() => { if (!enLinea && perfil) escuchar(); }, 5000); }
       });
   }
   let oculto = 0;
@@ -378,7 +400,9 @@ body.rol-vendedor #tab-dash,body.rol-vendedor #tab-inv,body.rol-vendedor #tab-ne
   window.addEventListener("offline", () => { enLinea = false; pintarEstado(); });
   setInterval(() => { if (perfil) cargarFotos().catch(() => {}); }, 1000 * 60 * 60 * 24);
   // si hay modelos cuya foto todavía no está (p. ej. la Mac la sigue subiendo), se vuelve a buscar cada 45 s
-  setInterval(() => { if (!perfil || document.hidden) return; const faltan = Object.values(store.productos || {}).some(p => p && ((p.fotoId && !fotos.has(p.fotoId)) || (p.fotoId2 && !fotos.has(p.fotoId2)) || (p.fotoId3 && !fotos.has(p.fotoId3)))); if (faltan) cargarFotos().catch(() => {}); }, 45000);
+  // mvOP: si no aparece nada nuevo, espera cada vez más (45 s, 90 s, 3 min… hasta 15 min) y no repinta
+  let esperaF = 45000, proxF = 0;
+  setInterval(() => { if (!perfil || document.hidden || Date.now() < proxF) return; const faltan = Object.values(store.productos || {}).some(p => p && ((p.fotoId && !fotos.has(p.fotoId)) || (p.fotoId2 && !fotos.has(p.fotoId2)) || (p.fotoId3 && !fotos.has(p.fotoId3)))); if (!faltan) { esperaF = 45000; return; } cargarFotos().catch(() => 0).then(n => { esperaF = n ? 45000 : Math.min(esperaF * 2, 9e5); proxF = Date.now() + esperaF - 5000; }); }, 45000);
 
   async function refrescarDoc(c, i) {
     try { const { data, error } = await sb.from(TABLE).select("data").eq("col", c).eq("id", i).maybeSingle(); if (error) return;
@@ -542,7 +566,8 @@ body.rol-vendedor #tab-dash,body.rol-vendedor #tab-inv,body.rol-vendedor #tab-ne
     aplicarBandejaLocal();
     escuchar();
     // las fotos se preparan mientras ya se ve el sistema (máximo 1.5 s de espera; las que falten aparecen solas) · 16-dic-2026
-    await Promise.race([cargarFotos().catch(e => console.warn("fotos", e)), new Promise(r => setTimeout(r, 1500))]);
+    const conFotos = adelantarFotos(), cargaF = cargarFotos().catch(e => console.warn("fotos", e)); /* mvOP: con enlaces guardados ya no se espera */
+    if (!conFotos) await Promise.race([cargaF, new Promise(r => setTimeout(r, 1500))]);
     window.__marveaListo = true;
     return perfil;
   })();
@@ -7415,7 +7440,7 @@ body:has(.mvwl-back) .toast{z-index:96}
   document.addEventListener("click",e=>{ const b=e.target&&e.target.closest&&e.target.closest("nav.tabs [data-view=web]"); if(b) setTimeout(()=>{ try{ setView("web"); }catch(x){} },0); },true);
 })();
 </script>
-<script id="catAssets" type="application/json">null</script><script id="mv-cat-js">/* mvLigero: los recursos del catálogo PDF se bajan aparte, en segundo plano */(function(){var V="7a17d5503c",p=null;function carga(){if(p)return p;p=fetch("cat-recursos.json?v="+V).then(function(r){if(!r.ok)throw new Error("HTTP "+r.status);return r.text()}).then(function(t){if(!t||t.charAt(0)!=="{"||t.length<1000)throw new Error("incompleto");document.getElementById("catAssets").textContent=t;return true}).catch(function(e){p=null;try{console.warn("recursos del catalogo",e)}catch(x){}return false});return p}window.mvCatRecursos=carga;function pronto(){setTimeout(carga,2500)}if(document.readyState==="complete")pronto();else window.addEventListener("load",pronto);/* si alguien pide el catálogo antes de que lleguen, se piden en ese momento */var k=0,t=setInterval(function(){if(typeof window.catAssets==="function"&&!window.catAssets.__mv){var o=window.catAssets;var n=function(){var r=o();if(!r){carga();try{if(typeof toast==="function")toast("Preparando los recursos del catálogo… vuelve a intentar en unos segundos",true)}catch(e){}}return r};n.__mv=true;window.catAssets=n;clearInterval(t)}else if(++k>200)clearInterval(t)},250)})();</script><script id="mv-ver-js">window.__mvVer="20261223b";</script>
+<script id="catAssets" type="application/json">null</script><script id="mv-cat-js">/* mvLigero: los recursos del catálogo PDF se bajan aparte, en segundo plano */(function(){var V="7a17d5503c",p=null;function carga(){if(p)return p;p=fetch("cat-recursos.json?v="+V).then(function(r){if(!r.ok)throw new Error("HTTP "+r.status);return r.text()}).then(function(t){if(!t||t.charAt(0)!=="{"||t.length<1000)throw new Error("incompleto");document.getElementById("catAssets").textContent=t;return true}).catch(function(e){p=null;try{console.warn("recursos del catalogo",e)}catch(x){}return false});return p}window.mvCatRecursos=carga;function pronto(){setTimeout(carga,2500)}if(document.readyState==="complete")pronto();else window.addEventListener("load",pronto);/* si alguien pide el catálogo antes de que lleguen, se piden en ese momento */var k=0,t=setInterval(function(){if(typeof window.catAssets==="function"&&!window.catAssets.__mv){var o=window.catAssets;var n=function(){var r=o();if(!r){carga();try{if(typeof toast==="function")toast("Preparando los recursos del catálogo… vuelve a intentar en unos segundos",true)}catch(e){}}return r};n.__mv=true;window.catAssets=n;clearInterval(t)}else if(++k>200)clearInterval(t)},250)})();</script><script id="mv-ver-js">window.__mvVer="20261226a";</script>
 <script src="jspdf.umd.min.js" defer></script>
 <script src="xlsx.full.min.js" defer></script>
 <style id="mv0711lista">
@@ -13242,9 +13267,10 @@ body.vx-on .vx-topr>*{flex:none}
     const info=document.createElement("span"); info.className="mvpg-info"; info.textContent="Página "+p+" de "+pags+" · "+((p-1)*POR+1)+"–"+Math.min(n,p*POR)+" de "+n+" "+nombre;
     caja.replaceChildren(b("‹ Página anterior",p-1,"",p<=1),info,b("Ver siguiente página ›",p+1,"sig",p>=pags));
   }
-  let ocupado=false, t=0;
+  let ocupado=false, t=0; const TODAS=LISTAS.map(l=>l[0]).join(",");
   function repasa(){ if(ocupado) return; ocupado=true;
-    try{ for(const [c,sel,nombre] of LISTAS){ document.querySelectorAll(c).forEach((el,i)=>{ if(el.closest(".mvpg-no")) return; try{ aplica(el,sel,nombre,c+"#"+i); }catch(e){ console.warn("mvPG",e); } }); }
+    try{ const hay=[...document.querySelectorAll(TODAS)]; /* mvOP: una sola búsqueda en la página, no una por lista */
+      for(const [c,sel,nombre] of LISTAS){ if(!hay.length) break; hay.filter(e=>e.matches(c)).forEach((el,i)=>{ if(el.closest(".mvpg-no")) return; try{ aplica(el,sel,nombre,c+"#"+i); }catch(e){ console.warn("mvPG",e); } }); }
       document.querySelectorAll(".mvpg-pie").forEach(p=>{ const a=p.previousElementSibling; if(!a) p.remove(); }); }
     finally{ try{ mo&&mo.takeRecords(); }catch(e){} ocupado=false; } } /* lo que movió este repaso no cuenta como cambio nuevo */
   /* 7-dic-2026: el corte a 10 se hace en el mismo instante en que la lista se pinta (antes tardaba 40 ms y se alcanzaba a
@@ -13415,7 +13441,7 @@ body.vx-on .vx-topr>*{flex:none}
     host.prepend(bloque); quitaHistorial();
   }
   /* «Lives (historial)» ya no se usa: se quita de la barrita de arriba del Resumen (si solo queda «Resumen», la barrita también) */
-  function quitaHistorial(){ try{ document.querySelectorAll("button,a").forEach(b=>{ if(b.children.length>2||b.textContent.trim()!=="Lives (historial)") return; b.classList.add("mvrs-oc"); const c=b.parentElement; if(c&&[...c.children].filter(x=>!x.classList.contains("mvrs-oc")).length<=1) c.classList.add("mvrs-oc"); }); }catch(e){} }
+  function quitaHistorial(){ try{ document.querySelectorAll("#subtabs button,#subtabs a,#view-dash button,#view-dash a,nav.tabs button,#mvmnPanel button").forEach(b=>{ if(b.children.length>2||b.textContent.trim()!=="Lives (historial)") return; b.classList.add("mvrs-oc"); const c=b.parentElement; if(c&&[...c.children].filter(x=>!x.classList.contains("mvrs-oc")).length<=1) c.classList.add("mvrs-oc"); }); }catch(e){} }
   setInterval(quitaHistorial,1200);
   function envolver(){ const o=window.renderDash; if(typeof o!=="function"||o.__mvRS) return typeof o==="function";
     const n=function(){ const r=o.apply(this,arguments); try{ pintar(); }catch(e){ console.warn("mvRS",e); } return r; }; n.__mvRS=true; window.renderDash=n; try{ if(state.view==="dash") pintar(); }catch(e){} return true; }
@@ -14079,6 +14105,20 @@ body.vx-on>.mvux-menu:not(#_n0):not(#_n1):not(#_n2):not(#_n3):not(#_n4):not(#_n5
     async function entra(lista,nivel,ruta,ses){ const carps=[]; for(const f of lista){ if(esC(f)){ if(!omite(f)&&nivel<2) carps.push(f); else if(nivel>=2&&!omite(f)) out.push(Object.assign({},f,{carpeta:ruta,sesion:ses||""})); } else out.push(Object.assign({},f,{carpeta:ruta,sesion:ses||""})); }
       for(let i=0;i<carps.length;i+=4){ const tanda=carps.slice(i,i+4); const rs=await Promise.all(tanda.map(c=>listarUna(c.id))); for(let j=0;j<tanda.length;j++) await entra(rs[j],nivel+1,tanda[j].name||"",nivel===0?(tanda[j].name||""):(ses||ruta||"")); if(D.ocupado&&!D.prog){ D.msg="Leyendo la carpeta… "+Math.min(carps.length,i+4)+" de "+carps.length+" productos"; pinta(); } } }
     await entra(raiz,0,"",""); return out; }
+  /* mvOP (26-dic): revisión automática ligera. Antes recorría la carpeta de cada producto cada minuto (450–600 consultas) aunque no
+     hubiera nada que poner. Ahora: si a ningún producto de Reservas le falta foto, no consulta nada; si a alguno le falta, lee las 4
+     sesiones más nuevas y entra solo a la carpeta que se llama como él. Cada 10 min mira todas las sesiones y cada hora recorre todo. */
+  let vuelta=0;
+  function faltantes(){ const con=new Set(Object.values(D.hechos).map(v=>String(v).split("|")[0])); return [...state.reservas.values()].filter(p=>{ const n=[p.fotoId,p.fotoId2,p.fotoId3].filter(Boolean).length; return n===0||(n<3&&con.has(p.codigo)); }); }
+  async function listarFaltantes(carpeta,lista){ const k=vuelta++; if(k&&k%60===0) return listar(carpeta);
+    const claves=new Set(); for(const p of lista) for(const c of [norm(p.codigo),norm(p.nombre)]) if(c) claves.add(c);
+    const esC=f=>f.mimeType==="application/vnd.google-apps.folder"; const omite=f=>/^[_.]/.test(f.name||"")||/^(papelera|descartadas)$/i.test(f.name||""); const mia=f=>claves.has(norm(f.name));
+    const out=[], buscar=[]; const raiz=await listarUna(carpeta); for(const f of raiz) if(!esC(f)) out.push(Object.assign({},f,{carpeta:"",sesion:""}));
+    const carps=raiz.filter(f=>esC(f)&&!omite(f)); for(const f of carps) if(mia(f)) buscar.push([f,f.name||""]);
+    let ses=carps.filter(f=>!mia(f)).sort((a,b)=>String(b.name).localeCompare(String(a.name))); if(k%10!==0) ses=ses.slice(0,4);
+    for(let i=0;i<ses.length;i+=4){ const t=ses.slice(i,i+4); const rs=await Promise.all(t.map(s=>listarUna(s.id))); rs.forEach((r,j)=>{ for(const f of r){ if(!esC(f)) out.push(Object.assign({},f,{carpeta:t[j].name||"",sesion:t[j].name||""})); else if(!omite(f)&&mia(f)) buscar.push([f,t[j].name||""]); } }); }
+    for(let i=0;i<buscar.length;i+=4){ const t=buscar.slice(i,i+4); const rs=await Promise.all(t.map(x=>listarUna(x[0].id))); rs.forEach((r,j)=>{ for(const f of r) if(!esC(f)) out.push(Object.assign({},f,{carpeta:t[j][0].name||"",sesion:t[j][1]})); }); }
+    return out; }
   async function baja(id){ const r=await pide(API+"/"+encodeURIComponent(id)+"?alt=media&supportsAllDrives=true&key="+encodeURIComponent(D.llave)); const b=await r.blob(); if(!b||!b.size) throw new Error("La foto llegó vacía"); return b; }
 
   /* ---------- plan: qué foto va a qué producto ---------- */
@@ -14135,9 +14175,10 @@ body.vx-on>.mvux-menu:not(#_n0):not(#_n1):not(#_n2):not(#_n3):not(#_n4):not(#_n5
   async function revisar(silencio){ if(D.ocupado) return; D.err=""; D.msg="";
     const carpeta=carpetaDe(D.liga); if(!D.llave){ D.err="Falta la llave de Google. Toca «Llave» y pégala (solo una vez)."; pinta(); return; }
     if(!carpeta){ D.err="Esa liga no es de una carpeta de Google Drive. Debe verse así: drive.google.com/drive/folders/…"; pinta(); return; }
+    const falt=silencio?faltantes():null; if(falt&&!falt.length){ D.ult=new Date(); return; } /* mvOP */
     D.ocupado=true; if(!silencio){ D.plan=null; D.msg="Leyendo la carpeta…"; } pinta();
-    try{ const arch=await listar(carpeta); const plan=armaPlan(arch,true); D.ult=new Date();
-      if(silencio){ if(plan.total>0){ const r=await aplica(plan,false); if(r.hechas) aviso("Drive: "+r.hechas+(r.hechas===1?" foto nueva puesta":" fotos nuevas puestas")+" en "+r.prods+(r.prods===1?" producto":" productos")); D.plan=armaPlan(arch,true); D.res=r; } else if(D.plan) D.plan=plan; }
+    try{ const arch=silencio?await listarFaltantes(carpeta,falt):await listar(carpeta); const plan=armaPlan(arch,true); D.ult=new Date();
+      if(silencio){ if(plan.total>0){ const r=await aplica(plan,false); if(r.hechas) aviso("Drive: "+r.hechas+(r.hechas===1?" foto nueva puesta":" fotos nuevas puestas")+" en "+r.prods+(r.prods===1?" producto":" productos")); if(D.plan) D.plan=armaPlan(D.plan.arch,true); D.res=r; } }
       else { D.plan=plan; D.res=null; D.msg=""; } }
     catch(e){ D.err=e.message||String(e); if(silencio){ D.auto=false; graba(); } }
     finally{ D.ocupado=false; D.msg=""; pinta(); } }
@@ -16698,6 +16739,81 @@ body.vx-on>.mvvi-fondo:not(#_n0):not(#_n1):not(#_n2):not(#_n3):not(#_n4):not(#_n
 })();
 
 </script>
+<style id="mv-op-css">
+/* ===== mvOP 26-dic-2026 · menú completo en cualquier ancho, sin desenfoques inútiles y fondo parejo ===== */
+/* 1) Tarjetas y paneles ya son blancos sólidos: el desenfoque de atrás no se ve, pero obligaba a Safari a calcularlo en cada
+      tarjeta (hasta 959 en Inventario). Se quita; isolation conserva el mismo orden de capas. */
+.card,.panel,.tile,.cartpanel,.ajpanel,.dashcard,.kpi,.empty,.startlive{-webkit-backdrop-filter:none!important;backdrop-filter:none!important;isolation:isolate}
+:where(.card,.panel,.tile,.cartpanel,.ajpanel,.dashcard,.kpi,.empty,.startlive){position:relative}
+/* 2) Fondo de un solo color: los degradados hacían que la barra fija se notara como un recuadro de otro tono */
+body:not(.vx-on)::before{display:none!important}
+#trashCount{border-radius:999px!important;padding:1px 6px!important}
+@media (min-width:721px){
+  nav.tabs{-webkit-backdrop-filter:none!important;backdrop-filter:none!important}
+  /* de 721 a 900 px (iPad vertical) la pestaña elegida salía con letra ciruela sobre negro */
+  body:not(.vx-on) nav.tabs [role=tab][aria-selected="true"],body:not(.vx-on) nav.tabs [role=tab][data-grupo-on="1"]{background:var(--mvt-ciruela,#5A2748)!important;color:#fff!important}
+  body:not(.vx-on) nav.tabs [role=tab][aria-selected="true"] svg,body:not(.vx-on) nav.tabs [role=tab][data-grupo-on="1"] svg{color:#fff!important}
+  /* 3) el menú se compacta por pasos, solo lo necesario (lo mide sistema_optimo.js) */
+  body:not(.vx-on) #mvHead nav.tabs.mvop-1{gap:1px!important}
+  body:not(.vx-on) #mvHead nav.tabs.mvop-1 button:not(#tab-ajustes){padding:0 8px!important;gap:5px!important;font-size:13.5px!important}
+  body:not(.vx-on) #mvHead nav.tabs.mvop-1 .mvmn-car{width:15px;margin:0 -4px 0 -2px}
+  body:not(.vx-on) #mvHead nav.tabs.mvop-2 .lbl-l{display:none!important}
+  body:not(.vx-on) #mvHead nav.tabs.mvop-2 .lbl-c{display:inline!important}
+  body:not(.vx-on) #mvHead nav.tabs.mvop-3 button:not(#tab-ajustes){padding:0 6px!important;gap:4px!important;font-size:13px!important}
+  body:not(.vx-on) #mvHead nav.tabs.mvop-3 button>span[aria-hidden]:not(.mvmn-car) svg{width:15px!important;height:15px!important}
+  body:not(.vx-on) #mvHead nav.tabs.mvop-3 button>span[aria-hidden]:not(.mvmn-car){width:15px;height:18px}
+  body:not(.vx-on) #mvHead nav.tabs.mvop-3 .mvmn-car{width:12px;margin:0 -2px 0 -1px}
+  body:not(.vx-on) #mvHead nav.tabs.mvop-4 [role=tab]:not(#tab-ajustes)>span[aria-hidden]{display:none!important}
+}
+@media (max-width:720px){
+  /* celular: si caben, las 8 pestañas se ven completas sin deslizar */
+  body:not(.vx-on) nav.tabs.mvop-todas{padding-left:max(2px,env(safe-area-inset-left))!important;padding-right:max(2px,env(safe-area-inset-right))!important}
+  body:not(.vx-on) nav.tabs.mvop-todas button{flex:1 1 0!important;width:auto!important;min-width:0!important;max-width:none!important;padding:0!important;font-size:10px!important;letter-spacing:-.02em!important}
+  /* los avisos salen arriba de la barra de abajo, no encima */
+  body:not(.vx-on) #toastHost .toast{bottom:calc(78px + env(safe-area-inset-bottom))!important;pointer-events:none} /* el dedo pasa a la lista */
+}
+/* 4) filtros de Logística y de Ventas: también completos */
+body:not(.vx-on) .mvl-chips{flex-wrap:wrap!important;overflow:visible!important}
+@media (min-width:721px) and (max-width:960px){
+  body:not(.vx-on) .vx-tabs{padding:0 8px!important;gap:0!important}
+  body:not(.vx-on) .vx-tabs .vx-tab{padding:15px 7px 13px!important;font-size:13.5px!important;gap:5px!important}
+}
+@media (max-width:720px){body:not(.vx-on) .vx-tabs{-webkit-mask-image:linear-gradient(90deg,#000 calc(100% - 34px),transparent);mask-image:linear-gradient(90deg,#000 calc(100% - 34px),transparent);padding-right:34px!important}}
+@media (min-width:721px) and (max-width:800px){body:not(.vx-on) .vx-tabs .vx-tab{padding:15px 5px 13px!important;font-size:13px!important;gap:4px!important}}
+@media (min-width:721px) and (max-width:960px){body:not(.vx-on) .mvl-lg-n b,body:not(.vx-on) .mvl-lg-n small{white-space:normal!important}}
+@media (max-width:720px){body:not(.vx-on) .mvl-chips{gap:5px}body:not(.vx-on) .mvl-chips .mvl-chip{height:34px;padding:0 9px;gap:5px;font-size:12.5px}}
+
+</style><script id="mv-op-js">
+/* ===== mvOP · el menú siempre se ve completo (26-dic-2026) =====
+   Mide el menú y lo compacta por pasos, solo lo necesario, hasta que caben todas las pestañas:
+   1 menos espacio · 2 nombres cortos (Cobro, Tienda, Registro) · 3 más chico · 4 sin íconos.
+   En el celular pone las 8 pestañas a lo ancho si sus nombres caben; si no, la barra se desliza como antes.
+   Todo pasa antes de que la pantalla se pinte, así que no se ve brincar. No corre en Marvea Vende. */
+(function(){
+  if(window.mvOptimo) return;
+  const PASOS=["mvop-1","mvop-2","mvop-3","mvop-4"];
+  const cel=()=>window.matchMedia("(max-width:720px)").matches;
+  const visibles=nav=>[...nav.querySelectorAll("[role=tab]")].filter(b=>b.getClientRects().length);
+  const anchoTexto=b=>{ const r=document.createRange(); r.selectNodeContents(b); let m=0; for(const c of r.getClientRects()) m=Math.max(m,c.width); return m; };
+  function ajusta(){
+    const nav=document.querySelector("nav.tabs"); if(!nav||!document.body||document.body.classList.contains("vx-on")||!nav.clientWidth) return;
+    const x=nav.scrollLeft; nav.classList.remove(...PASOS,"mvop-todas");
+    if(cel()){ nav.classList.add("mvop-todas"); if(!visibles(nav).every(b=>anchoTexto(b)<=b.getBoundingClientRect().width-1)){ nav.classList.remove("mvop-todas"); nav.scrollLeft=x; } return; }
+    for(const p of PASOS){ if(nav.scrollWidth<=nav.clientWidth) break; nav.classList.add(p); }
+    if(nav.scrollWidth>nav.clientWidth) nav.scrollLeft=x;
+  }
+  let ro=null; const vistos=new WeakSet();
+  function vigila(){ const nav=document.querySelector("nav.tabs"); if(!nav) return false;
+    if(typeof ResizeObserver==="function"){ if(!ro) ro=new ResizeObserver(ajusta); for(const e of [nav,...nav.children]) if(!vistos.has(e)){ vistos.add(e); ro.observe(e); } }
+    ajusta(); return true; }
+  function arranca(){ if(!vigila()) return; const nav=document.querySelector("nav.tabs");
+    try{ new MutationObserver(vigila).observe(nav,{childList:true,subtree:true,characterData:true,attributes:true,attributeFilter:["hidden"]}); }catch(e){}
+    window.addEventListener("resize",ajusta); try{ document.fonts&&document.fonts.ready.then(ajusta); document.fonts&&document.fonts.addEventListener("loadingdone",ajusta); }catch(e){} }
+  window.mvOptimo={ajusta};
+  if(document.body&&document.querySelector("nav.tabs")) arranca(); else document.addEventListener("DOMContentLoaded",arranca);
+})();
+
+</script>
 <style>
 /* Marvea Vende · iPhone / iPad · blanco + liquid glass */
 body.vx-on{background:#fff!important;overscroll-behavior-y:none}
@@ -18034,7 +18150,7 @@ body.vx-on #vxCamWrap{display:block!important}
 
 
   /* ===== mvMN · menú ☰, Reservas, Página y catálogo, deslizar para actualizar (20-nov-2026) ===== */
-  const VX_VER = "20261223b";
+  const VX_VER = "20261226a";
   const nPend = () => { try { return esAdmin() && window.mvNotas ? window.mvNotas.pendientes() : 0; } catch (e) { return 0; } };
   if (window.mvNotas) window.mvNotas.alCambiar(() => render());
   const nCamb = () => { try { return esAdmin() && window.mvCambio ? window.mvCambio.pendientes() : 0; } catch (e) { return 0; } }; /* mvCambio */
