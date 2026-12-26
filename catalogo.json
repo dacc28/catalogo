@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-26T17:40:03.984Z",
+ "actualizado": "2026-12-26T21:50:03.753Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -71,18 +71,6 @@
    "notas": "",
    "foto": "fotos/d035794c8f69081f8c1e3abc9759a9c8.jpg",
    "creado": "2026-10-27T00:54:27.042Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ANI-00028",
-   "nombre": "Anillo Ajustable Churumbela Dorado",
-   "categoria": "ANI",
-   "material": "Chapa De Oro",
-   "precio": 40,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/88ad23468ff109625a124a376a311557.jpg",
-   "creado": "2026-10-27T01:11:58.964Z",
    "disponible": true
   },
   {
@@ -647,18 +635,6 @@
    "disponible": true
   },
   {
-   "codigo": "ARE-00030",
-   "nombre": "Aretes Xuping  Figura Rosa",
-   "categoria": "ARE",
-   "material": "Acero Inoxidable",
-   "precio": 35,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/94d3d63f4edd45d5ab77226af5667dc1.jpg",
-   "creado": "2026-10-20T23:11:59.577Z",
-   "disponible": true
-  },
-  {
    "codigo": "ARE-00036",
    "nombre": "Aretes Xuping  Colgante Aqua",
    "categoria": "ARE",
@@ -788,18 +764,6 @@
    "notas": "",
    "foto": "fotos/dc5b9637b2a393f35f6f44c166c4faea.jpg",
    "creado": "2026-11-07T21:22:26.865Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ARE-00088",
-   "nombre": "Aretes Mariposa",
-   "categoria": "ARE",
-   "material": "Acero Inoxidable",
-   "precio": 35,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/bda144d22cf6aeebbf9f6b910055564b.jpg",
-   "creado": "2026-11-07T21:24:15.224Z",
    "disponible": true
   },
   {
@@ -1008,18 +972,6 @@
    "foto": "fotos/a97d09ef65bc690a93bb6399623a7628.jpg",
    "foto2": "fotos/ab2dc244b18924ff9315a0dbe305bead.jpg",
    "creado": "2026-12-02T00:32:23.533Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ARE-00187",
-   "nombre": "Mini arracadas doradas",
-   "categoria": "ARE",
-   "material": "Acero Inoxidable",
-   "precio": 30,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/8cfcd394e5427b5180eb308b01c7b5cb.jpg",
-   "creado": "2026-12-08T20:26:20.711Z",
    "disponible": true
   },
   {
@@ -1425,18 +1377,6 @@
    "disponible": true
   },
   {
-   "codigo": "ARE-00296",
-   "nombre": "Par Broquel Fiesta",
-   "categoria": "ARE",
-   "material": "Oro Laminado",
-   "precio": 35,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/1d63dc131dc18c3dff9a8944800b1adf.jpg",
-   "creado": "2026-12-20T01:26:48.335Z",
-   "disponible": true
-  },
-  {
    "codigo": "ARE-00303",
    "nombre": "Huggies Elefante",
    "categoria": "ARE",
@@ -1770,18 +1710,6 @@
    "notas": "",
    "foto": "fotos/cbb13247c0a53f341d38b6b0d4cec126.jpg",
    "creado": "2026-11-07T20:27:31.336Z",
-   "disponible": true
-  },
-  {
-   "codigo": "CAD-00016",
-   "nombre": "Cadena Barbada 45cm",
-   "categoria": "CAD",
-   "material": "Oro Laminado",
-   "precio": 45,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/d7717972eca12dfd873984ba82b99014.jpg",
-   "creado": "2026-11-07T20:28:26.089Z",
    "disponible": true
   },
   {
