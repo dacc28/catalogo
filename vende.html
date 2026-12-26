@@ -1656,7 +1656,7 @@ nav.tabs button[aria-selected="true"] .beta{background:rgba(248,238,154,.9);colo
           <label for="etiquetaCat">Etiqueta del catálogo <small class="lbl-nota">opcional</small></label>
           <input id="etiquetaCat" list="etiquetaCatList" maxlength="24" placeholder="New in, Dupe Alert, Favoritos del Live…" autocomplete="off">
           <datalist id="etiquetaCatList"></datalist>
-          <small class="lbl-ayuda">La calcomanía sobre la foto. Si la dejas vacía se pone sola («New in» las 2 primeras semanas, «Últimas piezas» con poca existencia). «Ninguna» = sin calcomanía.</small>
+          <small class="lbl-ayuda">La calcomanía sobre la foto. Si la dejas vacía se pone sola («New in» las 2 primeras semanas, «Últimas piezas» con 2 o 3 y «Pieza única» con 1). «Ninguna» = sin calcomanía.</small>
         </div>
         <div class="field full">
           <label for="notas">Notas</label>
@@ -5625,7 +5625,7 @@ async function restoreTrash(t){
   try{
     if(t.tipo==="producto"){ const d=t.data; if(!d) throw new Error("sin datos"); if(state.products.has(d.codigo)){ toast(`Ya existe un producto con el código ${d.codigo}; cámbialo o elimínalo antes de restaurar`,true); return; } await state.db.doc("productos/"+d.codigo).set({...d,actualizado:new Date().toISOString()}); }
     else if(t.tipo==="reserva"){ const d=t.data; if(!d) throw new Error("sin datos"); if(state.products.has(d.codigo)||(state.reservas&&state.reservas.has(d.codigo))){ toast(`Ya existe ${d.codigo}; no se restauró para no encimarlo`,true); return; } await state.db.doc("reservas/"+d.codigo).set({...d,actualizado:new Date().toISOString()}); } /* mvRPE */
-    else if(t.tipo==="carrito"){ const d=t.data; if(!d) throw new Error("sin datos"); if(!state.lives.some(l=>l.id===d.liveId)){ toast("El live de ese carrito ya no existe; restaura primero el live",true); return; } const faltan=t.sinDevolver?0:await retakeStock(d.items||[]); await state.db.doc("carritos/"+d.id).set({...d,actualizado:new Date().toISOString()}); if(faltan) toast(`Carrito restaurado; ${faltan} piezas ya no había en inventario`,true); }
+    else if(t.tipo==="carrito"){ const d=t.data; if(!d) throw new Error("sin datos"); if(!state.lives.some(l=>l.id===d.liveId)){ toast("El live de ese carrito ya no existe; restaura primero el live",true); return; } const faltan=(t.sinDevolver||d.estado==="cancelado")?0:await retakeStock(d.items||[]); /* mvREV: la cancelada ya había devuelto sus piezas */ await state.db.doc("carritos/"+d.id).set({...d,actualizado:new Date().toISOString()}); if(faltan) toast(`Carrito restaurado; ${faltan} piezas ya no había en inventario`,true); }
     else if(t.tipo==="live"){ const d=t.data; if(!d) throw new Error("sin datos"); await state.db.doc("lives/"+d.id).set({nombre:d.nombre,estado:d.estado||"cerrado",creado:d.creado||"",cerrado:d.cerrado||"",actualizado:new Date().toISOString()}); let faltan=0; for(const c of t.carritos){ if(c.estado!=="cancelado"&&t.devuelto!==false) faltan+=await retakeStock(c.items||[]); await state.db.doc("carritos/"+c.id).set({...c}); } if(faltan) toast(`Live restaurado; ${faltan} piezas ya no había en inventario`,true); }
     await state.db.doc("papelera/"+t.id).delete(); state.trash.delete(t.id); const tc=$("#trashCount"); if(tc) tc.textContent=state.trash.size;
     renderAll(); if(state.view==="live") renderLive(); openTrash(); toast(trashLabel(t)+" restaurado");
@@ -5987,11 +5987,12 @@ async function catalogoPdf(){
     if(slot===0){ pdf.addPage(); pdf.setFillColor(242,241,238); pdf.rect(0,0,W,H,"F"); pdf.addImage("data:image/jpeg;base64,"+A.header,"JPEG",0,0,W,W/A.headerRatio,undefined,"FAST");
       const t=cat.toUpperCase(); pdf.setFont("Urbanist","bold"); pdf.setFontSize(14); pdf.setTextColor(60,40,40); pdf.text(t,21,47.6); const tw0=pdf.getTextWidth(t); pdf.setDrawColor(201,169,110); pdf.setLineWidth(0.5); pdf.line(21+tw0+3,45.8,189,45.8); if(pags>1){ pdf.setFont("Urbanist","normal"); pdf.setFontSize(8); pdf.setTextColor(140); pdf.text(pag+" / "+pags,189,47.3,{align:"right"}); } pdf.setTextColor(0); pdf.setLineWidth(0.2); }
     const col=slot%cols, row=Math.floor(slot/cols); const x=colX[col], y=rowY[row];
-    const agotado=(Number(p.existencia)||0)<=0; const ultimas=!agotado&&(Number(p.existencia)||0)<=2;
+    const agotado=(Number(p.existencia)||0)<=0; const ultimas=!agotado&&(Number(p.existencia)||0)<=3; const unica=!agotado&&(Number(p.existencia)||0)<=1; /* mvPU */
     // tarjeta de foto
     pdf.setFillColor(255,255,255); pdf.roundedRect(x,y,cw,imgH,2,2,"F");
     const img=imgs[imgIdx]; if(img){ try{ addImgFit(pdf,img,x+3,y+3,cw-6,imgH-6,false); }catch(e){} }
     if(agotado){ pdf.setFillColor(242,241,238); pdf.setGState&&pdf.setGState(new pdf.GState({opacity:0.55})); pdf.roundedRect(x,y,cw,imgH,2,2,"F"); pdf.setGState&&pdf.setGState(new pdf.GState({opacity:1})); sticker(pdf,x-3,y-4,30,9,"AGOTADO",[219,74,102],[255,255,255],-8); }
+    else if(unica) sticker(pdf,x-3,y-4,30,9,"PIEZA ÚNICA",[90,39,72],[250,224,86],-8);
     else if(ultimas) sticker(pdf,x-3,y-4,34,9,"ÚLTIMAS PIEZAS",[250,224,86],[60,40,40],-8);
     else if(p.etiquetaCat){ const t=normaliza(p.etiquetaCat); if(t!=="ninguna"&&t!=="sin etiqueta"){ const txt=p.etiquetaCat.toUpperCase(); pdf.setFont("Urbanist","bold"); pdf.setFontSize(8.5); const sw=Math.min(cw+6,Math.max(20,pdf.getTextWidth(txt)+9)); sticker(pdf,x-3,y-4,sw,9,txt,[244,143,184],[255,255,255],-8); } }
     else if(ultimas) sticker(pdf,x-3,y-4,34,9,"ÚLTIMAS PIEZAS",[250,224,86],[60,40,40],-8);
@@ -7440,7 +7441,7 @@ body:has(.mvwl-back) .toast{z-index:96}
   document.addEventListener("click",e=>{ const b=e.target&&e.target.closest&&e.target.closest("nav.tabs [data-view=web]"); if(b) setTimeout(()=>{ try{ setView("web"); }catch(x){} },0); },true);
 })();
 </script>
-<script id="catAssets" type="application/json">null</script><script id="mv-cat-js">/* mvLigero: los recursos del catálogo PDF se bajan aparte, en segundo plano */(function(){var V="7a17d5503c",p=null;function carga(){if(p)return p;p=fetch("cat-recursos.json?v="+V).then(function(r){if(!r.ok)throw new Error("HTTP "+r.status);return r.text()}).then(function(t){if(!t||t.charAt(0)!=="{"||t.length<1000)throw new Error("incompleto");document.getElementById("catAssets").textContent=t;return true}).catch(function(e){p=null;try{console.warn("recursos del catalogo",e)}catch(x){}return false});return p}window.mvCatRecursos=carga;function pronto(){setTimeout(carga,2500)}if(document.readyState==="complete")pronto();else window.addEventListener("load",pronto);/* si alguien pide el catálogo antes de que lleguen, se piden en ese momento */var k=0,t=setInterval(function(){if(typeof window.catAssets==="function"&&!window.catAssets.__mv){var o=window.catAssets;var n=function(){var r=o();if(!r){carga();try{if(typeof toast==="function")toast("Preparando los recursos del catálogo… vuelve a intentar en unos segundos",true)}catch(e){}}return r};n.__mv=true;window.catAssets=n;clearInterval(t)}else if(++k>200)clearInterval(t)},250)})();</script><script id="mv-ver-js">window.__mvVer="20261226b";</script>
+<script id="catAssets" type="application/json">null</script><script id="mv-cat-js">/* mvLigero: los recursos del catálogo PDF se bajan aparte, en segundo plano */(function(){var V="7a17d5503c",p=null;function carga(){if(p)return p;p=fetch("cat-recursos.json?v="+V).then(function(r){if(!r.ok)throw new Error("HTTP "+r.status);return r.text()}).then(function(t){if(!t||t.charAt(0)!=="{"||t.length<1000)throw new Error("incompleto");document.getElementById("catAssets").textContent=t;return true}).catch(function(e){p=null;try{console.warn("recursos del catalogo",e)}catch(x){}return false});return p}window.mvCatRecursos=carga;function pronto(){setTimeout(carga,2500)}if(document.readyState==="complete")pronto();else window.addEventListener("load",pronto);/* si alguien pide el catálogo antes de que lleguen, se piden en ese momento */var k=0,t=setInterval(function(){if(typeof window.catAssets==="function"&&!window.catAssets.__mv){var o=window.catAssets;var n=function(){var r=o();if(!r){carga();try{if(typeof toast==="function")toast("Preparando los recursos del catálogo… vuelve a intentar en unos segundos",true)}catch(e){}}return r};n.__mv=true;window.catAssets=n;clearInterval(t)}else if(++k>200)clearInterval(t)},250)})();</script><script id="mv-ver-js">window.__mvVer="20261226e";</script>
 <script src="jspdf.umd.min.js" defer></script>
 <script src="xlsx.full.min.js" defer></script>
 <style id="mv0711lista">
@@ -7932,10 +7933,12 @@ button.dg-f.mvr-a{cursor:pointer}
     const g=async function(c){ try{ for(const x of [].concat(c)) await limpiaFijo(x); }catch(e){} return f.apply(this,arguments); }; g.__mvSE=true; window[n]=g; });
   /* estatus a mano que ya estaban puestos y no coinciden con Logística: se acomodan una vez */
   const fijoIntentado=new Set();
+  /* mvREV: si el pedido salió o se entregó DESPUÉS de elegir el estatus a mano, manda lo más reciente y el estatus a mano se quita */
+  const fijoViejo=c=>[c.enviado,c.entregado].some(f=>f&&String(f)>String(c.estatusFijo.fecha||""));
   function reconciliaFijos(lista){ if(window.__mvSincFijo) return;
     const pend=lista.filter(c=>c&&c.estatusFijo&&c.estatusFijo.t&&FIJO_A[c.estatusFijo.t]&&c.estado==="final"&&lugarLg(c)!==FIJO_A[c.estatusFijo.t]&&!fijoIntentado.has(c.id+"|"+c.estatusFijo.t));
     if(!pend.length) return; pend.forEach(c=>fijoIntentado.add(c.id+"|"+c.estatusFijo.t));
-    setTimeout(async()=>{ for(const c of pend){ try{ await window.mvSyncEstatus(c,c.estatusFijo.t); }catch(e){ console.warn("mvSE",e); } } },0); }
+    setTimeout(async()=>{ for(const c of pend){ try{ if(fijoViejo(c)) await limpiaFijo(c); else await window.mvSyncEstatus(c,c.estatusFijo.t); }catch(e){ console.warn("mvSE",e); } } },0); }
 
   /* primer pedido de una clienta: envío DHL estándar (el más barato) cargado solo, una vez por carrito */
   function envioEstandar(){ const l=((state.ship&&state.ship.length?state.ship:DEFAULT_SHIP)||[]).filter(o=>Number(o.precio)>0); if(!l.length) return null;
@@ -8010,6 +8013,9 @@ button.dg-f.mvr-a{cursor:pointer}
     if(otros.length) toast(t+" · también sus otros "+otros.length+" pedido"+(otros.length===1?"":"s"));
     window.renderLogistica(); }
   async function moverBase(c,dest){
+    if(dest==="enviado"&&c.enviado&&c.entregado){ /* mvREV: regresar de Entregado a Enviado conserva la fecha en que salió */
+      const ent=c.entregado; c.entregado=""; try{ await state.db.doc("carritos/"+c.id).update({entregado:"",actualizado:new Date().toISOString()}); state.allCartsAt=0; toast("Pedido de "+(c.cliente||"")+" regresó a Enviados"); }catch(e){ c.entregado=ent; toast("No se pudo guardar",true); }
+      window.renderLogistica(); return; }
     if(dest==="enviado"){ await yaSalio(c); return; }
     if(dest==="entregado"){ await marcarEntregado(c,true); window.renderLogistica(); return; }
     const now=new Date().toISOString();
@@ -16835,6 +16841,7 @@ body:not(.vx-on) .mvl-chips{flex-wrap:wrap!important;overflow:visible!important}
 @media (min-width:821px) and (max-width:1380px){.vx .vx-tabla .vx-tr{grid-template-columns:minmax(120px,1fr) 76px 66px 40px 78px 78px 78px 96px 106px 204px!important}}
 @media (min-width:821px) and (max-width:1100px){.vx .vx-tabla .vx-tr{grid-template-columns:minmax(120px,1fr) 72px 66px 36px 74px 74px 74px 92px 100px 202px!important;min-width:988px}}
 @media (max-width:820px){.vx .vx-tabla .vx-tr>.vx-tk{gap:5px!important}.vx-tk .vx-tkb{padding:5px 6px}.vx-tk .mvtb-fila{margin:0!important;padding:4px 6px!important}}
+.mvwa-pista{font-weight:500;font-size:12.5px;color:#6B5664}.mvwa-pista:empty{display:none}
 
 </style><script id="mv-wa-js">
 /* ===== mvWA · «Enviar por WhatsApp» (26-dic-2026) =====
@@ -16884,7 +16891,8 @@ body:not(.vx-on) .mvl-chips{flex-wrap:wrap!important;overflow:visible!important}
     ir.querySelector(".mvwa-ic").style.color="#fff";
     const di=(t,cl)=>{ est.textContent=t; est.className="mvwa-est"+(cl?" "+cl:""); };
     const cuerpo=()=>txt.value.trim()+(liga?"\n\nVe tu ticket aquí:\n"+liga:"");
-    let listo=false; const revisa=()=>{ ir.disabled=!listo||!tel(inp.value); };
+    const pista=h("small",{class:"mvwa-pista"}); let listo=false; const revisa=()=>{ const v=inp.value.trim(); ir.disabled=!listo||(!!v&&!tel(v));
+      pista.textContent=!v?"Sin número: WhatsApp te deja elegir a la clienta de tus contactos.":!tel(v)?"Revisa el número: deben ser 10 dígitos.":""; };
     const b=(t,fn)=>h("button",{type:"button",class:"btn sm",onclick:fn},t);
     const marca=async()=>{ if(window.mvTBSetTicket&&await window.mvTBSetTicket(c,true)){ toast("Marcado como «Ticket enviado»"); try{ if(state.view==="cli") window.renderClientas(); }catch(e){} } };
     const pintaMas=()=>{ mas.replaceChildren(...[
@@ -16903,18 +16911,18 @@ body:not(.vx-on) .mvl-chips{flex-wrap:wrap!important;overflow:visible!important}
         irTx.textContent="Abrir su chat sin enlace"; pintaMas(); mas.prepend(b("Reintentar",preparar)); }
       if(msj&&msj.then) await msj; if(!vivo) return; listo=true; revisa();
     }
-    ir.addEventListener("click",()=>{ const t=tel(inp.value); if(!t||!listo) return;
-      window.open("https://wa.me/"+t+"?text="+encodeURIComponent(cuerpo()),"_blank","noopener");
+    ir.addEventListener("click",()=>{ const t=tel(inp.value); if(!listo||(!t&&inp.value.trim())) return;
+      window.open((t?"https://wa.me/"+t:"https://wa.me/")+"?text="+encodeURIComponent(cuerpo()),"_blank","noopener");
       if(liga){ cerrar(); marca(); } });
     inp.addEventListener("input",revisa);
     const caja=h("div",{class:"mvtb-caja mvwa-caja",role:"dialog","aria-modal":"true","aria-label":"Enviar ticket por WhatsApp"},
       h("div",{class:"mvtb-cab"},h("div",null,h("h2",null,"Enviar ticket a "+(c.cliente||"la clienta")),c.ticketEnviado?h("div",{class:"mvtb-meta"},"Ya se había enviado el "+new Date(c.ticketEnviado).toLocaleDateString("es-MX",{day:"numeric",month:"long"})):null),
         h("button",{type:"button",class:"mvtb-x","aria-label":"Cerrar",onclick:()=>cerrar()},"×")),
-      h("label",null,"WhatsApp de la clienta",inp),h("label",null,"Mensaje (puedes cambiarlo)",txt),guarda,est,ir,mas);
+      h("label",null,"WhatsApp de la clienta",inp,pista),h("label",null,"Mensaje (puedes cambiarlo)",txt),guarda,est,ir,mas);
     const fondo=h("div",{class:"mvtb-fondo mvwa-fondo"},caja); fondo.addEventListener("click",e=>{ e.stopPropagation(); if(e.target===fondo) cerrar(); });
     const esc=e=>{ if(e.key==="Escape"){ e.stopPropagation(); cerrar(); } }; document.addEventListener("keydown",esc,true);
     function cerrar(){ vivo=false; fondo.remove(); document.removeEventListener("keydown",esc,true); if(abierta===cerrar) abierta=null; }
-    abierta=cerrar; document.body.append(fondo); if(!tel(inp.value)) inp.focus(); const m=cargaMsj(); preparar(m);
+    abierta=cerrar; document.body.append(fondo); const m=cargaMsj(); preparar(m);
   }
   /* cls = estilo del lugar; texto "" = solo el icono */
   function boton(c,cls,texto,l){
@@ -16924,6 +16932,41 @@ body:not(.vx-on) .mvl-chips{flex-wrap:wrap!important;overflow:visible!important}
   window.mvWA={abrir,boton,tel};
 })();
 
+</script>
+<style id="mv-rev-css">
+/* ===== mvREV · revisión general (26-dic-2026): cosas que se cortaban ===== */
+/* Inventario: «🎥 2 del live» se salía de la tarjeta (heredaba el acomodo de la pantalla Live) */
+.chip.mvdn-c.live.live{display:inline-flex;grid-template-columns:none;max-width:100%}
+/* Clientas en iPad vertical y ventanas angostas: la flecha y «Ticket enviado» quedaban fuera de la tabla */
+@media (min-width:721px) and (max-width:1000px){
+  .mvl-tabla.cli.tb.tb .mvl-th,.mvl-tabla.cli.tb.tb .mvl-fila{grid-template-columns:minmax(108px,1fr) 116px 98px 80px 104px 74px 76px;gap:6px;padding-left:10px;padding-right:10px}
+  .mvl-tabla.cli.tb.tb .mvtb-celda{font-size:11px;padding:4px 4px;gap:3px}.mvl-tabla.cli.tb.tb .mvl-fila{font-size:13px}
+  .mvl-tabla.cli.tb.tb .mvl-quien{gap:8px}.mvl-tabla.cli.tb.tb .mvl-nl{flex-wrap:wrap;row-gap:3px}.mvl-tabla.cli.tb.tb .mvl-nl b{white-space:normal;overflow:visible;flex:0 1 auto}
+}
+@media (max-width:720px){
+  /* Live (carritos): la lista era más ancha que la pantalla */
+  #liveHost .live{grid-template-columns:minmax(0,1fr)}#liveHost .live>*{min-width:0;max-width:100%}
+  /* Live: el nombre completo de cada live */
+  .mvlv-lnom b{white-space:normal!important;overflow:visible!important}
+  /* Inventario: el buscador a todo lo ancho y la categoría sin cortar */
+  #view-inv .toolbar>#q{grid-column:1/-1!important}#view-inv .toolbar>#fcat{width:100%!important;max-width:none!important}
+  /* Ventas: «Bonificación» cabe en su botón */
+  #mvBonoBtn.mvbn-btn{gap:5px;padding-left:6px!important;padding-right:6px!important}
+  /* Cerrar sesión: ícono centrado */
+  #btnSalir{gap:0!important;line-height:0!important;align-content:center!important}
+}
+</style><script id="mv-rev-js">
+/* ===== mvREV · revisión general (26-dic-2026) =====
+   Al abrir o recargar el sistema estando en «Tienda en línea» la lista de pedidos salía vacía, y en «Cobro con tarjeta» abría Inventario:
+   la pantalla se abría antes de que esas partes estuvieran cargadas. Aquí se dibujan en cuanto están listas (una sola vez). */
+(function(){
+  if(window.mvREV) return; window.mvREV=true; let n=0;
+  const t=setInterval(()=>{ if(++n>1200||document.body.classList.contains("vx-on")||window.__vende){ clearInterval(t); return; }
+    const st=window.state||(window.__marveaApi&&window.__marveaApi.state); if(!st||!st.db||typeof window.setView!=="function"||typeof window.renderWeb!=="function"||typeof window.renderCobro!=="function") return;
+    clearInterval(t); let v=""; try{ v=localStorage.getItem("marvea.view")||""; }catch(e){}
+    try{ if(v==="cobro"&&st.view!=="cobro") window.setView("cobro"); else if(st.view==="web") window.renderWeb(); }catch(e){ console.warn("mvREV",e); }
+  },100);
+})();
 </script>
 <style>
 /* Marvea Vende · iPhone / iPad · blanco + liquid glass */
@@ -18263,7 +18306,7 @@ body.vx-on #vxCamWrap{display:block!important}
 
 
   /* ===== mvMN · menú ☰, Reservas, Página y catálogo, deslizar para actualizar (20-nov-2026) ===== */
-  const VX_VER = "20261226b";
+  const VX_VER = "20261226e";
   const nPend = () => { try { return esAdmin() && window.mvNotas ? window.mvNotas.pendientes() : 0; } catch (e) { return 0; } };
   if (window.mvNotas) window.mvNotas.alCambiar(() => render());
   const nCamb = () => { try { return esAdmin() && window.mvCambio ? window.mvCambio.pendientes() : 0; } catch (e) { return 0; } }; /* mvCambio */

@@ -45,8 +45,16 @@ const S={stock:{},cart:{},filtro:'Todos',busca:'',orden:'pop',material:'',client
 const prod=c=>P.find(x=>x.c===c);
 const tarjetas=c=>document.querySelectorAll(`[data-k="${c}"]`);
 function setInp(c,v){ tarjetas(c).forEach(el=>{ const i=el.querySelector('.step input'); if(i&&document.activeElement!==i) i.value=v; }); }
-// nivel público del inventario real (ya descontadas las piezas que esta clienta tiene apartadas): 0 agotado · 1 últimas (≤2) · 2 hay
-const disp=c=>{const s=S.stock[c]; if(!s) return 0; return s.ex===0?0:s.ex===1?2:99;};
+// nivel público del inventario real (ya descontadas las piezas que esta clienta tiene apartadas): 0 agotado · 1 últimas (2 o 3) · 2 hay · 3 pieza única (1)
+const disp=c=>{const s=S.stock[c]; if(!s) return 0; return s.ex===0?0:s.ex===3?Math.max(0,1-Math.max(0,(S.cart[c]||0)-(SRV.cart[c]||0))):s.ex===1?3:99;};
+/* PIEZAS ÚNICAS (mvPU, 26-dic-2026): modelos a los que les queda 1. Si la clienta ya la tiene apartada en su carrito, para ella sigue siendo única. */
+const UNICAS='Piezas únicas';
+const esUnica=c=>{const s=S.stock[c]; return !!s&&(s.ex===3||s.ex===0)&&(s.ex===3?1:0)+(SRV.cart[c]||0)===1;};
+const etiquetaDe=x=>{const s=S.stock[x.c]||{ex:2}; return esUnica(x.c)?'Pieza única':s.ex===2?x.et:(s.ex===0&&!S.cart[x.c])?'':'Últimas piezas';};
+let UNI_N=0;
+function revisarUnicas(){ const n=P.filter(x=>esUnica(x.c)).length; if(n===UNI_N) return; const primera=!UNI_N; UNI_N=n;
+  const tb=document.getElementById('tabsCat'), y=tb?tb.scrollLeft:0; renderFiltros(); if(tb&&!primera) tb.scrollLeft=y;
+  if(primera&&S.vista==='catalogo'&&(S.filtro===UNICAS||(S.filtro==='Todos'&&window.scrollY<300))) renderGrid(false); }
 const pzs=()=>Object.values(S.cart).reduce((a,b)=>a+b,0);
 const subB=()=>Object.entries(S.cart).reduce((a,[c,q])=>a+prod(c).p*q,0);
 /* BUEN FIN 4x3 (mvBF): del 13 al 15-nov-2026. Por cada 4 piezas, 1 gratis: siempre las de menor precio del carrito. El cobro real lo calcula el servidor con la misma regla. */
@@ -96,7 +104,7 @@ function patch(c){
   const x=prod(c); if(!x) return; const d=disp(c),q=S.cart[c]||0,s=S.stock[c]||{ex:2};
   tarjetas(c).forEach(el=>{
     const tg=el.querySelector('.tag');
-    if(tg){ if(s.ex===0&&!q){tg.textContent='Agotado';tg.className='tag ago';} else if(s.ex<=1){tg.textContent='Últimas piezas';tg.className='tag ult';} else if(x.et){tg.textContent=x.et;tg.className='tag';} else tg.className='tag oculto'; }
+    if(tg){ if(s.ex===0&&!q){tg.textContent='Agotado';tg.className='tag ago';} else if(esUnica(c)){tg.textContent='Pieza única';tg.className='tag uni';} else if(s.ex!==2){tg.textContent='Últimas piezas';tg.className='tag ult';} else if(x.et){tg.textContent=x.et;tg.className='tag';} else tg.className='tag oculto'; }
     const ago=s.ex===0&&!q, stp=el.querySelector('.step'); if(!stp) return;
     stp.classList.toggle('oculto',ago); stp.classList.toggle('en',q>0);
     const inp=stp.querySelector('input'); if(document.activeElement!==inp) inp.value=q;
@@ -132,7 +140,7 @@ function abrirFicha(c){
   const x=prod(c); if(!x) return; medir('ver_pieza',{codigo:c});
   abrirModal(`<div class="m-cab"><span class="kicker">${esc(x.cat)} · ${esc(x.c)}</span><button class="x-btn" onclick="cerrarModal()">✕</button></div>
    <div class="m-body"><div class="ficha"><div class="foto-col"><div class="foto-g">${x.foto?`<img id="fichaImg" src="${esc(x.foto)}" alt="${esc(x.n)}">`:ICONOS[x.cat]||ICONOS.Collares}</div>${x.foto&&x.foto2?`<div class="foto-minis"><button type="button" class="on" aria-label="Foto 1" onclick="fichaFoto(this,'${esc(x.foto)}')"><img src="${esc(x.foto)}" alt=""></button><button type="button" aria-label="Foto 2" onclick="fichaFoto(this,'${esc(x.foto2)}')"><img src="${esc(x.foto2)}" alt="" onerror="this.closest('.foto-minis').remove()"></button></div>`:''}</div>
-    <div><h3>${esc(x.n)}</h3><div class="sub" style="margin-top:4px">${esc(x.m)}${x.et?' · <b style="color:var(--coral)">'+esc(x.et)+'</b>':''}</div>
+    <div><h3>${esc(x.n)}</h3><div class="sub" style="margin-top:4px">${esc(x.m)}${etiquetaDe(x)?' · <b style="color:var(--coral)">'+esc(etiquetaDe(x))+'</b>':''}</div>
      <div class="precio">${fmt(x.p)} <small>MXN · precio de mayoreo</small></div>
      <div class="gana">💰 Si la vendes entre <b>${fmt(x.p*2)}</b> y <b>${fmt(x.p*3)}</b>, ganas de <b>${fmt(x.p)}</b> a <b>${fmt(x.p*2)}</b> por pieza.</div>
      ${x.notas?`<div class="notas">${esc(x.notas)}</div>`:''}
@@ -160,7 +168,7 @@ async function stockApi(accion,datos){
 const SRV={cart:{},pend:new Set(),timer:null,enviando:false,avisar:true,rev:0,reloj:0,recuperando:false};
 try{ SRV.reloj=Number(localStorage.getItem('marvea.reloj'))||0; }catch(_){}
 function aplicarDisp(disp){ if(!disp) return; let cambio=[]; Object.entries(disp).forEach(([c,n])=>{ const s=S.stock[c]; if(!s) return; const antes=s.ex; s.ex=Number(n)||0; if(antes!==s.ex){ patch(c); if(antes===0&&s.ex>0&&S.avisos.has(c)){ const av=S.avisos.get(c); S.notis.unshift({c,av}); S.avisos.delete(c); cambio.push(prod(c).n); } } });
-  if(cambio.length){ actualizar(); toast(`¡Ya está disponible <b>${cambio.join(', ')}</b>! Te la dejamos lista en tu carrito.`,'ok'); } }
+  if(cambio.length){ actualizar(); toast(`¡Ya está disponible <b>${cambio.join(', ')}</b>! Te la dejamos lista en tu carrito.`,'ok'); } revisarUnicas(); }
 function sincronizarCarrito(carrito,expira,motivo){ // el servidor manda la verdad: lo que de veras quedó apartado
   const nuevo={}; Object.entries(carrito||{}).forEach(([c,q])=>{ if(prod(c)&&q>0) nuevo[c]=Number(q); });
   const antes=Object.assign({},S.cart);
@@ -168,7 +176,7 @@ function sincronizarCarrito(carrito,expira,motivo){ // el servidor manda la verd
   if(expira){ const t=finLocal(expira); if(t>Date.now()) S.timerFin=t; }
   tocados.forEach(c=>{ patch(c); setInp(c,S.cart[c]||0); });
   if(motivo!==false) anotarSalidas(antes,nuevo,motivo||'venc',motivo==='agot');
-  actualizar(); guardarCarritoLocal();
+  actualizar(); guardarCarritoLocal(); revisarUnicas();
 }
 function guardarCarritoLocal(){ try{ localStorage.setItem('marvea.carrito',JSON.stringify({cart:S.cart,fin:S.timerFin})); }catch(_){} }
 function programar(c){ SRV.rev++; SRV.pend.add(c); clearTimeout(SRV.timer); SRV.timer=setTimeout(enviarApartado,180); }
@@ -185,7 +193,7 @@ async function enviarApartado(){
       patch(c); setInp(c,S.cart[c]||0); });
     SRV.rev++; if(d.expira){ medirReloj(d.expira,d.ahora); const t=finLocal(d.expira); if(t>Date.now()) S.timerFin=t; }
     if(parciales.length&&SRV.avisar) toast('Se ajustó tu carrito a lo que queda en inventario: '+parciales.join(' · '),'alerta');
-    SRV.avisar=true; actualizar(); guardarCarritoLocal();
+    SRV.avisar=true; actualizar(); guardarCarritoLocal(); revisarUnicas();
   }catch(err){
     codes.forEach(c=>{ const v=SRV.cart[c]||0; if(v) S.cart[c]=v; else delete S.cart[c]; patch(c); setInp(c,v); });
     actualizar(); toast('No pudimos apartar las piezas ('+err.message+'). Revisa tu conexión e inténtalo de nuevo.','alerta');
@@ -678,7 +686,8 @@ function leerHash(){
   if(h==='cuidados'||h==='como-comprar'){ irVista('ayuda',h==='cuidados'?'cuidados':'comprar',true); return true; }
   if(h.startsWith('/cuenta')){ irVista('cuenta',h.split('/')[2]||'inicio',true); return true; }
   if(h.startsWith('/p/')){ const c=h.slice(3); irVista('catalogo',null,true); if(prod(c)) setTimeout(()=>abrirFicha(c),200); return true; }
-  if(h.startsWith('cat=')){ const c=h.slice(4); if(P.some(x=>x.cat===c)) S.filtro=c; irVista('catalogo',null,true); return true; }
+  if(h.startsWith('cat=')){ const c=h.slice(4); if(P.some(x=>x.cat===c)||c===UNICAS) S.filtro=c; irVista('catalogo',null,true); return true; }
+  if(h==='unicas'||h==='piezas-unicas'){ S.filtro=UNICAS; irVista('catalogo',null,true); return true; }
   if(h.startsWith('p=')){ const c=h.slice(2); irVista('catalogo',null,true); if(prod(c)) setTimeout(()=>abrirFicha(c),200); return true; }
   if(h==='nuevo'){ S.orden='nuevo'; S.filtro='Todos'; document.getElementById('orden').value='nuevo'; irVista('catalogo',null,true); return true; }
   if(['calculadora','envios','preguntas','como-funciona','ganar','rastreo','contacto','club'].includes(h)){ irVista('inicio',null,true); irSeccion(h==='ganar'?'calculadora':h==='rastreo'?'envios':h==='club'?'calculadora':h); return true; }
@@ -732,6 +741,7 @@ function pintarMega(){
       <button onclick="toggleMega(false);megaOrden('pop')"><i class="fa-solid fa-fire"></i> Lo más vendido</button>
       <button onclick="toggleMega(false);megaOrden('nuevo')"><i class="fa-solid fa-bolt"></i> Acaban de llegar${nuevos?` <em>${nuevos}</em>`:''}</button>
       <button onclick="toggleMega(false);megaOrden('menor')"><i class="fa-solid fa-tag"></i> Precio más bajo</button>
+      ${cnt[UNICAS]?`<button onclick="toggleMega(false);setFiltro(UNICAS)"><i class="fa-solid fa-gem"></i> Piezas únicas <em>${cnt[UNICAS]}</em></button>`:''}
       <h5>Por material</h5>
       <button onclick="toggleMega(false);megaMaterial('acero')"><span class="dot acero"></span> Acero inoxidable</button>
       <button onclick="toggleMega(false);megaMaterial('laminado')"><span class="dot oro"></span> Oro laminado</button>
@@ -865,26 +875,27 @@ function renderCheckout(){
 }
 
 /* ============================================================ CATÁLOGO con pestañas por categoría */
-const ICONO_CAT={'Aretes':'fa-solid fa-star','Pulseras':'fa-solid fa-ring','Collares':'fa-solid fa-gem','Anillos':'fa-solid fa-ring','Juegos':'fa-solid fa-gift','Cadenas':'fa-solid fa-link','Dijes':'fa-solid fa-heart'};
-function infoCats(){ const cnt={},foto={},min={}; P.forEach(x=>{ cnt[x.cat]=(cnt[x.cat]||0)+1; if(x.foto&&(!foto[x.cat]||/vendido|tendencia/i.test(x.et))) foto[x.cat]=x.foto; min[x.cat]=Math.min(min[x.cat]||9999,x.p); }); return {cnt,foto,min,cats:Object.keys(cnt).sort((a,b)=>cnt[b]-cnt[a])}; }
+const ICONO_CAT={'Piezas únicas':'fa-solid fa-gem','Aretes':'fa-solid fa-star','Pulseras':'fa-solid fa-ring','Collares':'fa-solid fa-gem','Anillos':'fa-solid fa-ring','Juegos':'fa-solid fa-gift','Cadenas':'fa-solid fa-link','Dijes':'fa-solid fa-heart'};
+function infoCats(){ const cnt={},foto={},min={}; P.forEach(x=>{ cnt[x.cat]=(cnt[x.cat]||0)+1; if(x.foto&&(!foto[x.cat]||/vendido|tendencia/i.test(x.et))) foto[x.cat]=x.foto; min[x.cat]=Math.min(min[x.cat]||9999,x.p); }); const cats=Object.keys(cnt).sort((a,b)=>cnt[b]-cnt[a]), u=P.filter(x=>esUnica(x.c)); cnt[UNICAS]=u.length; min[UNICAS]=u.length?Math.min(...u.map(x=>x.p)):0; return {cnt,foto,min,cats}; }
 function renderFiltros(){
-  const {cnt,foto,min,cats}=infoCats(), todas=['Todos',...cats], enCat=S.vista==='catalogo';
+  const {cnt,foto,min,cats}=infoCats(), todas=['Todos',...(cnt[UNICAS]||S.filtro===UNICAS?[UNICAS]:[]),...cats], enCat=S.vista==='catalogo';
   pintarBarra(cnt,foto,cats);
   const lat=document.getElementById('catsLat'); if(lat) lat.innerHTML=todas.map(c=>`<label><input type="radio" name="catl" ${S.filtro===c?'checked':''} onchange="setFiltro('${esc(c)}')"> ${c==='Todos'?'Todas':esc(c)}<small>${c==='Todos'?P.length:cnt[c]}</small></label>`).join('');
-  const tb=document.getElementById('tabsCat'); if(tb){ tb.innerHTML=todas.map(c=>{ const f=c==='Todos'?null:foto[c]; return `<button class="${S.filtro===c?'on':''}" onclick="setFiltro('${esc(c)}')"><span class="ph">${f?`<img src="${esc(f)}" alt="" loading="lazy">`:`<i class="${c==='Todos'?'fa-solid fa-table-cells-large':(ICONO_CAT[c]||'fa-solid fa-gem')}"></i>`}</span><span><b>${c==='Todos'?'Todo':esc(c)}</b><small>${c==='Todos'?P.length+' modelos':cnt[c]+' · desde '+fmt(min[c])}</small></span></button>`; }).join('');
+  const tb=document.getElementById('tabsCat'); if(tb){ tb.innerHTML=todas.map(c=>{ const f=c==='Todos'?null:foto[c]; return `<button class="${S.filtro===c?'on':''}" onclick="setFiltro('${esc(c)}')"><span class="ph">${f?`<img src="${esc(f)}" alt="" loading="lazy">`:`<i class="${c==='Todos'?'fa-solid fa-table-cells-large':(ICONO_CAT[c]||'fa-solid fa-gem')}"></i>`}</span><span><b>${c==='Todos'?'Todo':esc(c)}</b><small>${c==='Todos'?P.length+' modelos':cnt[c]?cnt[c]+' · desde '+fmt(min[c]):'0 modelos'}</small></span></button>`; }).join('');
     const on=tb.querySelector('button.on'); if(on&&enCat) centrarH(on,'center'); }
 }
 function renderGrid(anim){
   const g=document.getElementById('grid'),b=norm(S.busca);
   const x=document.getElementById('buscarX'); if(x) x.style.display=b?'block':'none';
-  let l=P.filter(x=>(S.filtro==='Todos'||x.cat===S.filtro)&&matOkSel(x)&&(!b||norm(x.n+' '+x.m+' '+x.cat+' '+x.c+' '+x.et).includes(b)||(b==='dorado'&&norm(x.m).includes('oro'))));
+  let l=P.filter(x=>(S.filtro==='Todos'||(S.filtro===UNICAS?esUnica(x.c):x.cat===S.filtro))&&matOkSel(x)&&(!b||norm(x.n+' '+x.m+' '+x.cat+' '+x.c+' '+x.et+(esUnica(x.c)?' pieza unica piezas unicas':'')).includes(b)||(b==='dorado'&&norm(x.m).includes('oro'))));
   if(S.orden==='pop') l.sort((a,b)=>(disp(b.c)>0)-(disp(a.c)>0)||b.v-a.v); else if(S.orden==='nuevo') l.sort((a,b)=>(b.creado||'').localeCompare(a.creado||'')); else if(S.orden==='menor') l.sort((a,b)=>a.p-b.p); else l.sort((a,b)=>b.p-a.p);
-  document.getElementById('tituloGrid').innerHTML=b?`Resultados para <i>“${esc(S.busca)}”</i>`:S.filtro==='Todos'?(S.orden==='nuevo'?'Lo más <i>nuevo</i>':'Todo el <i>catálogo</i>'):`${esc(S.filtro)}`;
-  document.getElementById('cuentaGrid').textContent=l.length+(l.length===1?' modelo':' modelos');
+  document.getElementById('tituloGrid').innerHTML=b?`Resultados para <i>“${esc(S.busca)}”</i>`:S.filtro==='Todos'?(S.orden==='nuevo'?'Lo más <i>nuevo</i>':'Todo el <i>catálogo</i>'):S.filtro===UNICAS?'Piezas <i>únicas</i>':`${esc(S.filtro)}`;
+  document.getElementById('cuentaGrid').textContent=l.length+(l.length===1?' modelo':' modelos')+(S.filtro===UNICAS&&l.length?' · queda 1 pieza de cada uno':'');
   const agrupar=S.filtro==='Todos'&&!b&&l.length>0;
   g.classList.toggle('agrupado',agrupar); g.classList.toggle('anim',!!anim);
-  if(!l.length) g.innerHTML='<div class="vacio">No encontramos ese modelo. Prueba con otra palabra o <a href="https://wa.me/528132660673" target="_blank" rel="noopener" style="color:var(--coral);font-weight:800">pregúntanos por WhatsApp</a>.</div>';
-  else if(agrupar){ const {cats,min}=infoCats(); g.innerHTML=cats.map(c=>{ const lc=l.filter(x=>x.cat===c); if(!lc.length) return ''; return `<section class="grupo"><div class="g-cab"><h3>${esc(c)}<small>${lc.length} modelos · desde ${fmt(min[c])}</small></h3><button class="link" onclick="setFiltro('${esc(c)}')">Ver solo ${esc(c.toLowerCase())} <i class="fa-solid fa-chevron-right"></i></button></div><div class="grid">${lc.map(card).join('')}</div></section>`; }).join(''); }
+  if(!l.length&&S.filtro===UNICAS&&!b&&!S.material) g.innerHTML='<div class="vacio">Por ahora no hay piezas únicas. <a href="#/catalogo" onclick="setFiltro(\'Todos\');return false" style="color:var(--coral);font-weight:800">Ver todo el catálogo</a>.</div>';
+  else if(!l.length) g.innerHTML='<div class="vacio">No encontramos ese modelo. Prueba con otra palabra o <a href="https://wa.me/528132660673" target="_blank" rel="noopener" style="color:var(--coral);font-weight:800">pregúntanos por WhatsApp</a>.</div>';
+  else if(agrupar){ const {cats,min}=infoCats(), lu=l.filter(x=>esUnica(x.c)); g.innerHTML=(lu.length?`<section class="grupo unicas"><div class="g-cab"><h3>${UNICAS}<small>${lu.length} ${lu.length===1?'modelo':'modelos'}</small></h3><button class="link" onclick="setFiltro(UNICAS)">${lu.length>8?'Ver las '+lu.length:'Ver solo piezas únicas'} <i class="fa-solid fa-chevron-right"></i></button></div><div class="grid">${lu.slice(0,8).map(card).join('')}</div></section>`:'')+cats.map(c=>{ const lc=l.filter(x=>x.cat===c); if(!lc.length) return ''; return `<section class="grupo"><div class="g-cab"><h3>${esc(c)}<small>${lc.length} modelos · desde ${fmt(min[c])}</small></h3><button class="link" onclick="setFiltro('${esc(c)}')">Ver solo ${esc(c.toLowerCase())} <i class="fa-solid fa-chevron-right"></i></button></div><div class="grid">${lc.map(card).join('')}</div></section>`; }).join(''); }
   else g.innerHTML=l.map(card).join('');
   l.forEach(x=>patch(x.c)); if(anim) setTimeout(()=>g.classList.remove('anim'),600);
 }
