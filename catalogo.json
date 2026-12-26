@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-25T22:35:03.288Z",
+ "actualizado": "2026-12-26T17:20:03.905Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -55,7 +55,7 @@
    "categoria": "ANI",
    "material": "Acero Inoxidable",
    "precio": 35,
-   "etiqueta": "",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/ff05cb89eee4acd1aa3cada802bbf177.jpg",
    "creado": "2026-10-19T01:28:52.775Z",
@@ -363,19 +363,6 @@
    "foto": "fotos/1f30f6f4af1df21ce76efa925c4bd08b.jpg",
    "foto2": "fotos/03c61dcac29400d9efe67339e713bf4d.jpg",
    "creado": "2026-12-16T21:02:40.130Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ANI-00151",
-   "nombre": "Anillo Brilloso Circular",
-   "categoria": "ANI",
-   "material": "Oro Laminado",
-   "precio": 35,
-   "etiqueta": "",
-   "notas": "",
-   "foto": "fotos/8ce0cc3d418ef4d234af699366836dac.jpg",
-   "foto2": "fotos/8f62961845b1b918f170f026aec0a2c4.jpg",
-   "creado": "2026-12-16T21:10:46.841Z",
    "disponible": true
   },
   {
@@ -1878,18 +1865,6 @@
    "notas": "",
    "foto": "fotos/67e9cfb8071fcbdab64cd4180946deb6.jpg",
    "creado": "2026-10-20T16:33:54.094Z",
-   "disponible": true
-  },
-  {
-   "codigo": "COL-00048",
-   "nombre": "Collar de Chicle Bicolor Verde",
-   "categoria": "COL",
-   "material": "Yakli",
-   "precio": 45,
-   "etiqueta": "",
-   "notas": "",
-   "foto": "fotos/e621b2c4dfcc2e386ed18fe6423408f6.jpg",
-   "creado": "2026-10-20T18:53:46.055Z",
    "disponible": true
   },
   {
