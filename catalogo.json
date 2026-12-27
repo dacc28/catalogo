@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-27T04:35:03.099Z",
+ "actualizado": "2026-12-27T04:50:03.884Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -887,6 +887,19 @@
    "disponible": true
   },
   {
+   "codigo": "ARE-00127",
+   "nombre": "Arracadas brillosas pequeñas",
+   "categoria": "ARE",
+   "material": "Oro Laminado",
+   "precio": 40,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/b47b59f65b8c4d41b082c3f10a02b281.jpg",
+   "foto2": "fotos/ba4440fbe5f3cb9ec583009a1bde3edf.jpg",
+   "creado": "2026-11-24T21:07:06.712Z",
+   "disponible": true
+  },
+  {
    "codigo": "ARE-00142",
    "nombre": "Aretes Chunky Libelula",
    "categoria": "ARE",
@@ -1184,7 +1197,7 @@
    "categoria": "ARE",
    "material": "Oro Laminado",
    "precio": 35,
-   "etiqueta": "Últimas piezas",
+   "etiqueta": "",
    "notas": "",
    "foto": "fotos/26091d89542e1287dd1459006ddd11a4.jpg",
    "foto2": "fotos/1fb687df237acdc1466b64dc6ac1b25f.jpg",
@@ -1319,6 +1332,31 @@
    "foto": "fotos/0fba4f77ea94645727d491ac881b56ce.jpg",
    "foto2": "fotos/2d8623e4b5e4f2c0512a34e785118b6c.jpg",
    "creado": "2026-12-15T22:49:36.013Z",
+   "disponible": true
+  },
+  {
+   "codigo": "ARE-00265",
+   "nombre": "Arracadas Filas Blancos",
+   "categoria": "ARE",
+   "material": "Oro Laminado",
+   "precio": 35,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/f3cf957ce1725f848607481be2608fc4.jpg",
+   "creado": "2026-12-15T22:49:51.646Z",
+   "disponible": true
+  },
+  {
+   "codigo": "ARE-00266",
+   "nombre": "Huggies Diamantes Blancas",
+   "categoria": "ARE",
+   "material": "Oro Laminado",
+   "precio": 35,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/99123fde8fb2a2af820242ed102d5eae.jpg",
+   "foto2": "fotos/910f74fbb4dfba96436cc9eb25942d58.jpg",
+   "creado": "2026-12-15T22:56:57.004Z",
    "disponible": true
   },
   {
@@ -1732,6 +1770,18 @@
    "notas": "",
    "foto": "fotos/cbb13247c0a53f341d38b6b0d4cec126.jpg",
    "creado": "2026-11-07T20:27:31.336Z",
+   "disponible": true
+  },
+  {
+   "codigo": "CAD-00016",
+   "nombre": "Cadena Barbada 45cm",
+   "categoria": "CAD",
+   "material": "Oro Laminado",
+   "precio": 45,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/d7717972eca12dfd873984ba82b99014.jpg",
+   "creado": "2026-11-07T20:28:26.089Z",
    "disponible": true
   },
   {
@@ -2230,6 +2280,30 @@
    "disponible": true
   },
   {
+   "codigo": "PUL-00053",
+   "nombre": "Pulsera 3 oros Dije Libelula",
+   "categoria": "PUL",
+   "material": "Oro Laminado",
+   "precio": 60,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/d259f8b025d95107639261e7cad6d986.jpg",
+   "creado": "2026-11-17T20:16:49.028Z",
+   "disponible": true
+  },
+  {
+   "codigo": "PUL-00055",
+   "nombre": "Pulsera 3 oros elefante",
+   "categoria": "PUL",
+   "material": "oro laminado",
+   "precio": 60,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/e919260706470dc42a69ba837d4496db.jpg",
+   "creado": "2026-11-17T20:19:27.054Z",
+   "disponible": true
+  },
+  {
    "codigo": "PUL-00078",
    "nombre": "pulsera Panza de Vibora Laminado CM",
    "categoria": "PUL",
@@ -2265,6 +2339,19 @@
    "foto": "fotos/14e274f77e92ae313a73746a622e1eef.jpg",
    "foto2": "fotos/6ba79e0327a7394188808807095da0bc.jpg",
    "creado": "2026-11-24T19:40:52.984Z",
+   "disponible": true
+  },
+  {
+   "codigo": "PUL-00098",
+   "nombre": "Esclava cartier CM",
+   "categoria": "PUL",
+   "material": "Oro Laminado",
+   "precio": 35,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/efe39385001659dd4704ba3420d95d5d.jpg",
+   "foto2": "fotos/1c7789b1b60d86d12ad4a030a9420046.jpg",
+   "creado": "2026-11-24T19:43:00.846Z",
    "disponible": true
   },
   {
@@ -2362,6 +2449,18 @@
    "notas": "",
    "foto": "fotos/2483a8c3e42262f3fc4517fafffed293.jpg",
    "creado": "2026-12-02T01:08:15.478Z",
+   "disponible": true
+  },
+  {
+   "codigo": "PUL-00125",
+   "nombre": "Pulsera Brillante Corazon",
+   "categoria": "PUL",
+   "material": "Oro Laminado",
+   "precio": 60,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/54257dcc0b00a21fa5c51cdd2f373158.jpg",
+   "creado": "2026-12-02T01:11:03.655Z",
    "disponible": true
   },
   {
