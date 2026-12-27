@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-27T15:00:05.932Z",
+ "actualizado": "2026-12-27T16:30:02.833Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -168,18 +168,6 @@
    "foto": "fotos/e68ae9647065dd673dc0890273004393.jpg",
    "foto2": "fotos/9b369609a3fb9e812b4749dd1f219378.jpg",
    "creado": "2026-11-24T19:01:59.058Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ANI-00064",
-   "nombre": "Anillo Media Churmbela  con Pera Ajustable",
-   "categoria": "ANI",
-   "material": "Oro Laminado",
-   "precio": 40,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/c60b96b0db6db13d2a691e8db131c013.jpg",
-   "creado": "2026-11-27T21:02:48.257Z",
    "disponible": true
   },
   {
@@ -1067,7 +1055,7 @@
    "categoria": "ARE",
    "material": "Chapa De Oro",
    "precio": 35,
-   "etiqueta": "Dupe Alert",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/db1ff4b6c31fef88a91b7eefd1b85b44.jpg",
    "foto2": "fotos/e70e5a076c0f6576ef50ef284e9a2af1.jpg",
@@ -1773,18 +1761,6 @@
    "disponible": true
   },
   {
-   "codigo": "CAD-00016",
-   "nombre": "Cadena Barbada 45cm",
-   "categoria": "CAD",
-   "material": "Oro Laminado",
-   "precio": 45,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/d7717972eca12dfd873984ba82b99014.jpg",
-   "creado": "2026-11-07T20:28:26.089Z",
-   "disponible": true
-  },
-  {
    "codigo": "CAD-00023",
    "nombre": "Cadena cartier pequeña",
    "categoria": "CAD",
@@ -2280,18 +2256,6 @@
    "disponible": true
   },
   {
-   "codigo": "PUL-00053",
-   "nombre": "Pulsera 3 oros Dije Libelula",
-   "categoria": "PUL",
-   "material": "Oro Laminado",
-   "precio": 60,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/d259f8b025d95107639261e7cad6d986.jpg",
-   "creado": "2026-11-17T20:16:49.028Z",
-   "disponible": true
-  },
-  {
    "codigo": "PUL-00055",
    "nombre": "Pulsera 3 oros elefante",
    "categoria": "PUL",
@@ -2449,18 +2413,6 @@
    "notas": "",
    "foto": "fotos/2483a8c3e42262f3fc4517fafffed293.jpg",
    "creado": "2026-12-02T01:08:15.478Z",
-   "disponible": true
-  },
-  {
-   "codigo": "PUL-00125",
-   "nombre": "Pulsera Brillante Corazon",
-   "categoria": "PUL",
-   "material": "Oro Laminado",
-   "precio": 60,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/54257dcc0b00a21fa5c51cdd2f373158.jpg",
-   "creado": "2026-12-02T01:11:03.655Z",
    "disponible": true
   },
   {
