@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-27T11:45:02.436Z",
+ "actualizado": "2026-12-27T12:00:04.144Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -1115,19 +1115,6 @@
    "disponible": true
   },
   {
-   "codigo": "ARE-00224",
-   "nombre": "Simuladores Perla",
-   "categoria": "SIM",
-   "material": "Acero Inoxidable",
-   "precio": 35,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/ceb5941130d3453cec2b907307a9e7b4.jpg",
-   "foto2": "fotos/bcc3ca8565fcf0d53c94fe8e59e933dc.jpg",
-   "creado": "2026-12-11T21:58:24.416Z",
-   "disponible": true
-  },
-  {
    "codigo": "ARE-00229",
    "nombre": "Broqueles Rosas",
    "categoria": "ARE",
@@ -1737,18 +1724,6 @@
    "disponible": true
   },
   {
-   "codigo": "CAD-00004",
-   "nombre": "Cadena Eslabon 45cm",
-   "categoria": "CAD",
-   "material": "Oro Laminado",
-   "precio": 35,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/fb96bcac6bb1baaabfd06ba2b19364fd.jpg",
-   "creado": "2026-11-07T20:04:16.939Z",
-   "disponible": true
-  },
-  {
    "codigo": "CAD-00015",
    "nombre": "Cadena Diseño 45cm",
    "categoria": "CAD",
@@ -1770,30 +1745,6 @@
    "notas": "",
    "foto": "fotos/d7717972eca12dfd873984ba82b99014.jpg",
    "creado": "2026-11-07T20:28:26.089Z",
-   "disponible": true
-  },
-  {
-   "codigo": "CAD-00023",
-   "nombre": "Cadena cartier pequeña",
-   "categoria": "CAD",
-   "material": "Acero Inoxidable",
-   "precio": 35,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/50dc915677dcbf20c8caa2f75850477e.jpg",
-   "creado": "2026-11-20T03:08:56.379Z",
-   "disponible": true
-  },
-  {
-   "codigo": "CAD-00029",
-   "nombre": "Cadena Huesitos Xuping 40cm",
-   "categoria": "CAD",
-   "material": "Oro Laminado",
-   "precio": 40,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/158a0eaf0fc2e1c0da4dc33b0cbf8852.jpg",
-   "creado": "2026-12-20T00:20:25.260Z",
    "disponible": true
   },
   {
@@ -1874,7 +1825,7 @@
    "categoria": "COL",
    "material": "Yakli",
    "precio": 45,
-   "etiqueta": "",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/e621b2c4dfcc2e386ed18fe6423408f6.jpg",
    "creado": "2026-10-20T18:53:46.055Z",
@@ -1985,7 +1936,7 @@
    "categoria": "COL",
    "material": "Acero Inoxidable",
    "precio": 65,
-   "etiqueta": "",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/820b34e452f1286bbf2894a73d94b97c.jpg",
    "creado": "2026-11-28T20:48:35.907Z",
@@ -2487,19 +2438,6 @@
    "foto": "fotos/10adaa6740aa7cc16ea0ca54d997b288.jpg",
    "foto2": "fotos/95ae34514c9921360ebbba2bfb00b13d.jpg",
    "creado": "2026-12-11T21:42:30.316Z",
-   "disponible": true
-  },
-  {
-   "codigo": "PUL-00150",
-   "nombre": "Pulsera Corazon y Flor",
-   "categoria": "TOB",
-   "material": "Acero Inoxidable",
-   "precio": 35,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/a82091a34ce087bc4e4634ceb9617a5d.jpg",
-   "foto2": "fotos/e5eb6b0834e81dbcce1d1ceb55df6fcc.jpg",
-   "creado": "2026-12-15T21:37:25.494Z",
    "disponible": true
   },
   {
