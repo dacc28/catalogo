@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-27T06:45:03.438Z",
+ "actualizado": "2026-12-27T11:45:02.436Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -926,18 +926,6 @@
    "disponible": true
   },
   {
-   "codigo": "ARE-00151",
-   "nombre": "Aretes fiesta Espacial",
-   "categoria": "ARE",
-   "material": "Acero Inoxidable",
-   "precio": 35,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/3b84d62d5b13f6a0a50ba46fea4178bf.jpg",
-   "creado": "2026-12-02T00:09:01.466Z",
-   "disponible": true
-  },
-  {
    "codigo": "ARE-00152",
    "nombre": "Aretes colgante turquesa",
    "categoria": "ARE",
@@ -1517,7 +1505,7 @@
    "categoria": "ARE",
    "material": "Oro Laminado",
    "precio": 35,
-   "etiqueta": "",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/73fee0170d432908f930526bf993324c.jpg",
    "creado": "2026-12-20T18:03:26.211Z",
@@ -2342,19 +2330,6 @@
    "disponible": true
   },
   {
-   "codigo": "PUL-00098",
-   "nombre": "Esclava cartier CM",
-   "categoria": "PUL",
-   "material": "Oro Laminado",
-   "precio": 35,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/efe39385001659dd4704ba3420d95d5d.jpg",
-   "foto2": "fotos/1c7789b1b60d86d12ad4a030a9420046.jpg",
-   "creado": "2026-11-24T19:43:00.846Z",
-   "disponible": true
-  },
-  {
    "codigo": "PUL-00102",
    "nombre": "Pulsera Ajustable Celeste",
    "categoria": "PUL",
@@ -2449,18 +2424,6 @@
    "notas": "",
    "foto": "fotos/2483a8c3e42262f3fc4517fafffed293.jpg",
    "creado": "2026-12-02T01:08:15.478Z",
-   "disponible": true
-  },
-  {
-   "codigo": "PUL-00125",
-   "nombre": "Pulsera Brillante Corazon",
-   "categoria": "PUL",
-   "material": "Oro Laminado",
-   "precio": 60,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/54257dcc0b00a21fa5c51cdd2f373158.jpg",
-   "creado": "2026-12-02T01:11:03.655Z",
    "disponible": true
   },
   {
@@ -2563,19 +2526,6 @@
    "foto": "fotos/2ad937fef78e8faddf2381b1a2db7ae4.jpg",
    "foto2": "fotos/fdea76db4e6a900daddc43702c6ceaf1.jpg",
    "creado": "2026-12-16T20:53:59.824Z",
-   "disponible": true
-  },
-  {
-   "codigo": "PUL-00157",
-   "nombre": "Pulsera Pedreria Clara",
-   "categoria": "PUL",
-   "material": "Acero Inoxidable",
-   "precio": 45,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/d1e29c6c922d4ae9c8aa7d86a82f696d.jpg",
-   "foto2": "fotos/7793046d3f6c85392fd4469d483429c8.jpg",
-   "creado": "2026-12-16T20:56:13.489Z",
    "disponible": true
   },
   {
