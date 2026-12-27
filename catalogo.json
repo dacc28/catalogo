@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-27T16:45:03.096Z",
+ "actualizado": "2026-12-27T17:00:05.013Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -168,6 +168,18 @@
    "foto": "fotos/e68ae9647065dd673dc0890273004393.jpg",
    "foto2": "fotos/9b369609a3fb9e812b4749dd1f219378.jpg",
    "creado": "2026-11-24T19:01:59.058Z",
+   "disponible": true
+  },
+  {
+   "codigo": "ANI-00064",
+   "nombre": "Anillo Media Churmbela  con Pera Ajustable",
+   "categoria": "ANI",
+   "material": "Oro Laminado",
+   "precio": 40,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/c60b96b0db6db13d2a691e8db131c013.jpg",
+   "creado": "2026-11-27T21:02:48.257Z",
    "disponible": true
   },
   {
@@ -901,6 +913,19 @@
    "disponible": true
   },
   {
+   "codigo": "ARE-00149",
+   "nombre": "Arracadas Canasta con Pedreria",
+   "categoria": "ARE",
+   "material": "Acero Inoxidable",
+   "precio": 35,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/79455f1b3b8289785de0e0cf458dfe09.jpg",
+   "foto2": "fotos/73b71f521815f8e3707a5ddddbc30044.jpg",
+   "creado": "2026-12-02T00:05:32.463Z",
+   "disponible": true
+  },
+  {
    "codigo": "ARE-00151",
    "nombre": "Aretes fiesta Espacial",
    "categoria": "ARE",
@@ -1206,6 +1231,19 @@
    "disponible": true
   },
   {
+   "codigo": "ARE-00247",
+   "nombre": "Arracadas Gota Brillosa",
+   "categoria": "ARE",
+   "material": "Oro Laminado",
+   "precio": 35,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/9f5f02d84551b10c9750f87d9081d4a7.jpg",
+   "foto2": "fotos/ab04d39f7c988a1181005ba4fb1a27c3.jpg",
+   "creado": "2026-12-15T20:03:10.362Z",
+   "disponible": true
+  },
+  {
    "codigo": "ARE-00251",
    "nombre": "Arete Rosa Viejo",
    "categoria": "ARE",
@@ -1306,6 +1344,19 @@
    "notas": "",
    "foto": "fotos/f3cf957ce1725f848607481be2608fc4.jpg",
    "creado": "2026-12-15T22:49:51.646Z",
+   "disponible": true
+  },
+  {
+   "codigo": "ARE-00266",
+   "nombre": "Huggies Diamantes Blancas",
+   "categoria": "ARE",
+   "material": "Oro Laminado",
+   "precio": 35,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/99123fde8fb2a2af820242ed102d5eae.jpg",
+   "foto2": "fotos/910f74fbb4dfba96436cc9eb25942d58.jpg",
+   "creado": "2026-12-15T22:56:57.004Z",
    "disponible": true
   },
   {
@@ -1719,6 +1770,18 @@
    "notas": "",
    "foto": "fotos/cbb13247c0a53f341d38b6b0d4cec126.jpg",
    "creado": "2026-11-07T20:27:31.336Z",
+   "disponible": true
+  },
+  {
+   "codigo": "CAD-00016",
+   "nombre": "Cadena Barbada 45cm",
+   "categoria": "CAD",
+   "material": "Oro Laminado",
+   "precio": 45,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/d7717972eca12dfd873984ba82b99014.jpg",
+   "creado": "2026-11-07T20:28:26.089Z",
    "disponible": true
   },
   {
@@ -2217,6 +2280,18 @@
    "disponible": true
   },
   {
+   "codigo": "PUL-00053",
+   "nombre": "Pulsera 3 oros Dije Libelula",
+   "categoria": "PUL",
+   "material": "Oro Laminado",
+   "precio": 60,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/d259f8b025d95107639261e7cad6d986.jpg",
+   "creado": "2026-11-17T20:16:49.028Z",
+   "disponible": true
+  },
+  {
    "codigo": "PUL-00055",
    "nombre": "Pulsera 3 oros elefante",
    "categoria": "PUL",
@@ -2374,6 +2449,18 @@
    "notas": "",
    "foto": "fotos/2483a8c3e42262f3fc4517fafffed293.jpg",
    "creado": "2026-12-02T01:08:15.478Z",
+   "disponible": true
+  },
+  {
+   "codigo": "PUL-00125",
+   "nombre": "Pulsera Brillante Corazon",
+   "categoria": "PUL",
+   "material": "Oro Laminado",
+   "precio": 60,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/54257dcc0b00a21fa5c51cdd2f373158.jpg",
+   "creado": "2026-12-02T01:11:03.655Z",
    "disponible": true
   },
   {
