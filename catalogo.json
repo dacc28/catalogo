@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-27T16:30:02.833Z",
+ "actualizado": "2026-12-27T16:45:03.096Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -901,19 +901,6 @@
    "disponible": true
   },
   {
-   "codigo": "ARE-00149",
-   "nombre": "Arracadas Canasta con Pedreria",
-   "categoria": "ARE",
-   "material": "Acero Inoxidable",
-   "precio": 35,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/79455f1b3b8289785de0e0cf458dfe09.jpg",
-   "foto2": "fotos/73b71f521815f8e3707a5ddddbc30044.jpg",
-   "creado": "2026-12-02T00:05:32.463Z",
-   "disponible": true
-  },
-  {
    "codigo": "ARE-00151",
    "nombre": "Aretes fiesta Espacial",
    "categoria": "ARE",
@@ -1055,7 +1042,7 @@
    "categoria": "ARE",
    "material": "Chapa De Oro",
    "precio": 35,
-   "etiqueta": "Últimas piezas",
+   "etiqueta": "Dupe Alert",
    "notas": "",
    "foto": "fotos/db1ff4b6c31fef88a91b7eefd1b85b44.jpg",
    "foto2": "fotos/e70e5a076c0f6576ef50ef284e9a2af1.jpg",
@@ -1219,19 +1206,6 @@
    "disponible": true
   },
   {
-   "codigo": "ARE-00247",
-   "nombre": "Arracadas Gota Brillosa",
-   "categoria": "ARE",
-   "material": "Oro Laminado",
-   "precio": 35,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/9f5f02d84551b10c9750f87d9081d4a7.jpg",
-   "foto2": "fotos/ab04d39f7c988a1181005ba4fb1a27c3.jpg",
-   "creado": "2026-12-15T20:03:10.362Z",
-   "disponible": true
-  },
-  {
    "codigo": "ARE-00251",
    "nombre": "Arete Rosa Viejo",
    "categoria": "ARE",
@@ -1332,19 +1306,6 @@
    "notas": "",
    "foto": "fotos/f3cf957ce1725f848607481be2608fc4.jpg",
    "creado": "2026-12-15T22:49:51.646Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ARE-00266",
-   "nombre": "Huggies Diamantes Blancas",
-   "categoria": "ARE",
-   "material": "Oro Laminado",
-   "precio": 35,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/99123fde8fb2a2af820242ed102d5eae.jpg",
-   "foto2": "fotos/910f74fbb4dfba96436cc9eb25942d58.jpg",
-   "creado": "2026-12-15T22:56:57.004Z",
    "disponible": true
   },
   {
