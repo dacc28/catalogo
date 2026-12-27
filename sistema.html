@@ -5585,7 +5585,7 @@ async function openClienta(id){
   const k=state.clientas.get(id); if(!k) return;
   const host=$("#drawerHost"); const hist=h("div",{style:"color:var(--muted);font-size:13px"},"Cargando compras…"); const editHost=h("div");
   const drawer=h("aside",{class:"drawer",role:"dialog","aria-label":k.nombre},
-    h("div",{class:"head"},h("span",{class:"pill on"},"Clienta"),h("button",{class:"btn sm",onclick:closeDrawer},"Cerrar")),
+    h("div",{class:"head"},h("span",{class:"pill on"},k.nueva?"Clienta nueva":"Clienta"),h("button",{class:"btn sm",onclick:closeDrawer},"Cerrar")),
     h("h2",{style:"margin-top:4px"},k.nombre),
     h("dl",{class:"kv"},k.facebook?[h("dt",null,"Facebook"),h("dd",null,k.facebook)]:null,k.whatsapp?[h("dt",null,"WhatsApp"),h("dd",null,k.whatsapp)]:null,k.ciudad?[h("dt",null,"Ciudad"),h("dd",null,k.ciudad)]:null,k.direccion?[h("dt",null,"Dirección"),h("dd",null,k.direccion)]:null,k.notas?[h("dt",null,"Notas"),h("dd",null,k.notas)]:null,h("dt",null,"Registrada"),h("dd",null,k.creado?new Date(k.creado).toLocaleDateString("es-MX",{day:"numeric",month:"short",year:"numeric"}):"—")),
     h("div",{style:"display:flex;gap:8px;flex-wrap:wrap"},h("button",{class:"btn primary",onclick:()=>{ closeDrawer(); abrirCarritoDe(k); }},"Abrir carrito en el live"),h("button",{class:"btn",onclick:()=>{ editHost.replaceChildren(clientaForm(k,(res)=>{ editHost.replaceChildren(); if(res) openClienta(id); })); }},"Editar"),(typeof window.__clubAcceso==="function"?h("button",{class:"btn",title:"Usuario y contraseña del Marvea Business Club",onclick:()=>window.__clubAcceso(k.id,k.nombre)},"Contraseña Business Club"):null),h("button",{class:"btn danger",onclick:()=>{ editHost.replaceChildren(h("div",{class:"confirm",style:"margin-top:10px"},`¿Eliminar a ${k.nombre}? Sus carritos anteriores se conservan.`,h("button",{class:"btn sm danger",onclick:()=>deleteClienta(k)},"Sí, eliminar"),h("button",{class:"btn sm ghost",onclick:()=>editHost.replaceChildren()},"No"))); }},"Eliminar")),
@@ -5950,8 +5950,45 @@ function sticker(pdf,x,y,w,h,text,fill,color,angle){ // etiqueta tipo calcomaní
   pdf.setFont("Urbanist","bold"); pdf.setFontSize(8.5); pdf.setTextColor(...color); pdf.text(text,cx,cy+1.2,{align:"center"});
   pdf.restoreGraphicsState(); pdf.setTextColor(0);
 }
-/* Enlaces de la página 5 del catálogo (Stay connected): cada zona es [x1,y1,x2,y2] en píxeles de la imagen 993x1404 */
-const CAT_LINKS={5:[
+/*mvCF·ini*/
+/* mvCF: código de la pieza, muy chiquito, en el fondo de su foto (solo en el catálogo PDF; la foto original no se toca).
+   Un solo código por foto (así lo pidió Diego). Sirve para reconocer la pieza en las capturas que mandan las clientas por WhatsApp. */
+const MV_CF={pt:5.5,copias:1,tinta:1};
+/* busca en la foto zonas lisas para un letrero de aw×ah (fracción del ancho y alto): lo más cerca posible de la pieza, sin taparla y en lados distintos */
+async function mvLugaresCodigo(url,aw,ah,copias){
+  try{
+    const im=new Image(); im.src=url; await im.decode();
+    const N=140, W=im.width>=im.height?N:Math.round(N*im.width/im.height), H=im.width>=im.height?Math.round(N*im.height/im.width):N;
+    const c=document.createElement("canvas"); c.width=W; c.height=H; const g=c.getContext("2d",{willReadFrequently:true}); g.imageSmoothingQuality="high"; g.drawImage(im,0,0,W,H);
+    const d=g.getImageData(0,0,W,H).data, S=()=>new Float64Array((W+1)*(H+1)), L=(x,y)=>{ const i=(y*W+x)*4; return .3*d[i]+.59*d[i+1]+.11*d[i+2]; };
+    const sL=S(),sL2=S(),sE=S(),sR=S(),sG=S(),sB=S(), e=new Float64Array(W*H);
+    for(let y=0;y<H;y++) for(let x=0;x<W;x++){ const i=(y*W+x)*4, x1=Math.min(W-1,x+1), y1=Math.min(H-1,y+1); let m=0; for(let k=0;k<3;k++){ m=Math.max(m,Math.abs(d[i+k]-d[(y*W+x1)*4+k]),Math.abs(d[i+k]-d[(y1*W+x)*4+k])); } e[y*W+x]=m; }
+    const suma=(s,f)=>{ for(let y=0;y<H;y++){ let r=0; for(let x=0;x<W;x++){ r+=f(x,y); s[(y+1)*(W+1)+x+1]=s[y*(W+1)+x+1]+r; } } }, caja=(s,x,y,w,h)=>s[(y+h)*(W+1)+x+w]-s[y*(W+1)+x+w]-s[(y+h)*(W+1)+x]+s[y*(W+1)+x];
+    suma(sL,L); suma(sL2,(x,y)=>L(x,y)**2); suma(sE,(x,y)=>Math.max(0,e[y*W+x]-10)); [sR,sG,sB].forEach((s,k)=>suma(s,(x,y)=>d[(y*W+x)*4+k]));
+    // centro de la pieza: donde hay más detalle, dando más peso al centro de la foto
+    let p=0,cx=0,cy=0; for(let y=0;y<H;y++) for(let x=0;x<W;x++){ const v=Math.max(0,e[y*W+x]-18)*Math.exp(-(((x/W-.5)**2)+((y/H-.5)**2))/.09); p+=v; cx+=v*x; cy+=v*y; }
+    if(p>0){ cx/=p; cy/=p; } else { cx=W/2; cy=H/2; }
+    const w=Math.ceil(aw*W), h=Math.ceil(ah*H), a=2, C=[];
+    for(let y=a+1;y+h+a<H;y+=2) for(let x=a+1;x+w+a<W;x+=2){
+      const n=(w+2*a)*(h+2*a), q=[x-a,y-a,w+2*a,h+2*a], m=caja(sL,...q)/n, sd=Math.sqrt(Math.max(0,caja(sL2,...q)/n-m*m)), t=caja(sE,...q)/n;
+      const dx=x+w/2-cx, dy=y+h/2-cy; C.push({x,y,dx,dy,r:Math.hypot(dx,dy)/N,ruido:t*1.2+Math.max(0,sd-4)*.5});
+    }
+    if(!C.length) return [];
+    const min=Math.min(...C.map(o=>o.ruido)), sal=[]; const libres=C.filter(o=>o.ruido<=Math.max(1.2,min+.6)).sort((o,q)=>(o.r+o.ruido*.05)-(q.r+q.ruido*.05));
+    for(const o of libres){ if(sal.length>=copias) break;
+      if(sal.every(q=>Math.hypot(o.x-q.x,o.y-q.y)>N*.27 && (Math.abs(o.y-q.y)>h*2.2||Math.abs(o.x-q.x)>w*1.15)) && sal.every(q=>{ const u=Math.abs(Math.atan2(o.dy,o.dx)-Math.atan2(q.dy,q.dx)); return Math.min(u,2*Math.PI-u)>1.6; })) sal.push(o); }
+    return sal.map(o=>{ const n=w*h, k=s=>caja(s,o.x,o.y,w,h)/n; return {x:(o.x+w/2)/W,y:(o.y+h/2)/H,fondo:[k(sR),k(sG),k(sB)]}; });
+  }catch(err){ return []; }
+}
+function mvPonerCodigo(pdf,img,codigo,lugares,x,y,w,hh){ // mismo encuadre que addImgFit
+  let iw=w,ih=hh; const pr=pdf.getImageProperties(img), r=pr.width/pr.height; if(w/hh>r) iw=hh*r; else ih=w/r; const x0=x+(w-iw)/2, y0=y+(hh-ih)/2;
+  pdf.setFont("Urbanist","bold"); pdf.setFontSize(MV_CF.pt);
+  (lugares||[]).forEach(l=>{ const f=l.fondo, claro=.3*f[0]+.59*f[1]+.11*f[2]>115, t=claro?[45,32,40]:[255,255,255]; pdf.setTextColor(...f.map((v,i)=>Math.round(v+(t[i]-v)*MV_CF.tinta))); pdf.text(codigo,x0+l.x*iw,y0+l.y*ih+MV_CF.pt*.3528*.35,{align:"center"}); });
+  pdf.setTextColor(0);
+}
+/*mvCF·fin*/
+/* Enlaces de la página 8 del catálogo (Stay connected): cada zona es [x1,y1,x2,y2] en píxeles de la imagen 993x1404 */
+const CAT_LINKS={8:[
   {url:"https://wa.me/528132380573",z:[[210,400,880,570]]},
   {url:"https://wa.me/528132660673",z:[[145,630,870,790]]},
   {url:"https://www.instagram.com/marveamayoreo",z:[[240,930,515,1000],[540,895,915,968]]},
@@ -5970,8 +6007,9 @@ async function catalogoPdf(){
   const pdf=new J({orientation:"p",unit:"mm",format:"a4",compress:true}); const W=210,H=297; const money=v=>"$"+fmtMoney(v);
   pdf.addFileToVFS("Urbanist-600.ttf",A.u600); pdf.addFont("Urbanist-600.ttf","Urbanist","normal");
   pdf.addFileToVFS("Urbanist-700.ttf",A.u700); pdf.addFont("Urbanist-700.ttf","Urbanist","bold");
-  // 1) páginas fijas del catálogo de Marvea (portada, presentación, cómo comprar web, cómo comprar WhatsApp, contacto, lives, Business Club, cuidados)
-  A.fixed.forEach((jpg,i)=>{ if(i) pdf.addPage(); pdf.addImage("data:image/jpeg;base64,"+jpg,"JPEG",0,0,W,H,undefined,"FAST");
+  const lugares=[]; pdf.setFont("Urbanist","bold"); pdf.setFontSize(MV_CF.pt); for(let i=0;i<prods.length;i++) lugares.push(imgs[i]?await mvLugaresCodigo(imgs[i],pdf.getTextWidth(prods[i].codigo)/46,MV_CF.pt*.3528*.75/46,MV_CF.copias):[]); /* mvCF */
+  // 1) páginas fijas del catálogo de Marvea (portada, presentación, cómo comprar WhatsApp, cómo comprar web, envíos y resguardos, Business Club, lives, contacto, cuidados)
+  A.fixed.forEach((jpg,i)=>{ const src="data:image/jpeg;base64,"+jpg, q=pdf.getImageProperties(src); let h=W*q.height/q.width; if(Math.abs(h-H)<2) h=H; /* mvHC: una hoja que no es A4 sale con su propia medida, sin deformarse */ if(i) pdf.addPage([W,h],"p"); pdf.addImage(src,"JPEG",0,0,W,h,undefined,"FAST");
     // hipervínculos invisibles sobre la página "Stay connected" (zonas en píxeles de la imagen de 993x1404 → mm)
     (CAT_LINKS[i+1]||[]).forEach(l=>{ const k=W/993; l.z.forEach(([x1,y1,x2,y2])=>pdf.link(x1*k,y1*k,(x2-x1)*k,(y2-y1)*k,{url:l.url})); }); });
   // 2) páginas de productos con el formato "Catálogo Mayorista"
@@ -5990,7 +6028,7 @@ async function catalogoPdf(){
     const agotado=(Number(p.existencia)||0)<=0; const ultimas=!agotado&&(Number(p.existencia)||0)<=3; const unica=!agotado&&(Number(p.existencia)||0)<=1; /* mvPU */
     // tarjeta de foto
     pdf.setFillColor(255,255,255); pdf.roundedRect(x,y,cw,imgH,2,2,"F");
-    const img=imgs[imgIdx]; if(img){ try{ addImgFit(pdf,img,x+3,y+3,cw-6,imgH-6,false); }catch(e){} }
+    const img=imgs[imgIdx]; if(img){ try{ addImgFit(pdf,img,x+3,y+3,cw-6,imgH-6,false); mvPonerCodigo(pdf,img,p.codigo,lugares[imgIdx],x+3,y+3,cw-6,imgH-6); }catch(e){} }
     if(agotado){ pdf.setFillColor(242,241,238); pdf.setGState&&pdf.setGState(new pdf.GState({opacity:0.55})); pdf.roundedRect(x,y,cw,imgH,2,2,"F"); pdf.setGState&&pdf.setGState(new pdf.GState({opacity:1})); sticker(pdf,x-3,y-4,30,9,"AGOTADO",[219,74,102],[255,255,255],-8); }
     else if(unica) sticker(pdf,x-3,y-4,30,9,"PIEZA ÚNICA",[90,39,72],[250,224,86],-8);
     else if(ultimas) sticker(pdf,x-3,y-4,34,9,"ÚLTIMAS PIEZAS",[250,224,86],[60,40,40],-8);
@@ -6818,7 +6856,7 @@ async function boot(){
   state.db=db; state.assets=assets; state.downloads=downloads; state.booted=true;
   if(!db){ $("#dbNotice").hidden=false; renderLive(); return; }
   db.doc("config/envios").onSnapshot(s=>{ const d=s.exists?s.data():null; if(d&&Array.isArray(d.lista)&&d.lista.length){ state.ship=d.lista.filter(o=>o&&typeof o.nombre==="string").map(o=>({id:String(o.id||o.nombre),nombre:String(o.nombre),precio:Number(o.precio)||0})); if(state.view==="live") renderLive(); } },e=>console.warn("envios",e));
-  db.collection("clientas").onSnapshot(s=>{ const m=new Map(); for(const d of s.docs){ const x=d.data()||{}; m.set(d.id,{id:d.id,nombre:String(x.nombre||""),facebook:String(x.facebook||""),whatsapp:String(x.whatsapp||""),ciudad:String(x.ciudad||""),direccion:String(x.direccion||""),notas:String(x.notas||""),creado:x.creado||""}); } state.clientas=m; if(state.view==="cli") renderClientas(); if(state.view==="live") renderLive(); },e=>console.warn("clientas",e));
+  db.collection("clientas").onSnapshot(s=>{ const m=new Map(); for(const d of s.docs){ const x=d.data()||{}; m.set(d.id,{id:d.id,nombre:String(x.nombre||""),facebook:String(x.facebook||""),whatsapp:String(x.whatsapp||""),ciudad:String(x.ciudad||""),direccion:String(x.direccion||""),notas:String(x.notas||""),nueva:x.nueva===true,creado:x.creado||""}); } state.clientas=m; if(state.view==="cli") renderClientas(); if(state.view==="live") renderLive(); },e=>console.warn("clientas",e));
   db.collection("papelera").onSnapshot(s=>{ const m=new Map(); for(const d of s.docs){ const x=d.data()||{}; m.set(d.id,{id:d.id,tipo:String(x.tipo||""),nombre:String(x.nombre||""),codigo:String(x.codigo||""),data:x.data||null,carritos:Array.isArray(x.carritos)?x.carritos:[],liveNombre:String(x.liveNombre||""),devuelto:x.devuelto!==false,eliminado:x.eliminado||""}); } state.trash=m; const tc=$("#trashCount"); if(tc) tc.textContent=m.size; /* mvVX: ya no se borra sola */ const th=document.getElementById("trashDrawer"); if(th) openTrash(); },e=>console.warn("papelera",e));
   db.collection("lives").onSnapshot(s=>{
     state.lives=s.docs.map(d=>{ const x=d.data()||{}; return {id:d.id,nombre:String(x.nombre||""),estado:String(x.estado||"abierto"),creado:x.creado||"",cerrado:x.cerrado||"",inicial:(x.inicial&&typeof x.inicial==="object")?x.inicial:null,despachos:Array.isArray(x.despachos)?x.despachos:[],tipo:String(x.tipo||""),dia:String(x.dia||"")}; });
@@ -7441,7 +7479,7 @@ body:has(.mvwl-back) .toast{z-index:96}
   document.addEventListener("click",e=>{ const b=e.target&&e.target.closest&&e.target.closest("nav.tabs [data-view=web]"); if(b) setTimeout(()=>{ try{ setView("web"); }catch(x){} },0); },true);
 })();
 </script>
-<script id="catAssets" type="application/json">null</script><script id="mv-cat-js">/* mvLigero: los recursos del catálogo PDF se bajan aparte, en segundo plano */(function(){var V="7a17d5503c",p=null;function carga(){if(p)return p;p=fetch("cat-recursos.json?v="+V).then(function(r){if(!r.ok)throw new Error("HTTP "+r.status);return r.text()}).then(function(t){if(!t||t.charAt(0)!=="{"||t.length<1000)throw new Error("incompleto");document.getElementById("catAssets").textContent=t;return true}).catch(function(e){p=null;try{console.warn("recursos del catalogo",e)}catch(x){}return false});return p}window.mvCatRecursos=carga;function pronto(){setTimeout(carga,2500)}if(document.readyState==="complete")pronto();else window.addEventListener("load",pronto);/* si alguien pide el catálogo antes de que lleguen, se piden en ese momento */var k=0,t=setInterval(function(){if(typeof window.catAssets==="function"&&!window.catAssets.__mv){var o=window.catAssets;var n=function(){var r=o();if(!r){carga();try{if(typeof toast==="function")toast("Preparando los recursos del catálogo… vuelve a intentar en unos segundos",true)}catch(e){}}return r};n.__mv=true;window.catAssets=n;clearInterval(t)}else if(++k>200)clearInterval(t)},250)})();</script><script id="mv-ver-js">window.__mvVer="20261226f";</script>
+<script id="catAssets" type="application/json">null</script><script id="mv-cat-js">/* mvLigero: los recursos del catálogo PDF se bajan aparte, en segundo plano */(function(){var V="dfd6cada49",p=null;function carga(){if(p)return p;p=fetch("cat-recursos.json?v="+V).then(function(r){if(!r.ok)throw new Error("HTTP "+r.status);return r.text()}).then(function(t){if(!t||t.charAt(0)!=="{"||t.length<1000)throw new Error("incompleto");document.getElementById("catAssets").textContent=t;return true}).catch(function(e){p=null;try{console.warn("recursos del catalogo",e)}catch(x){}return false});return p}window.mvCatRecursos=carga;function pronto(){setTimeout(carga,2500)}if(document.readyState==="complete")pronto();else window.addEventListener("load",pronto);/* si alguien pide el catálogo antes de que lleguen, se piden en ese momento */var k=0,t=setInterval(function(){if(typeof window.catAssets==="function"&&!window.catAssets.__mv){var o=window.catAssets;var n=function(){var r=o();if(!r){carga();try{if(typeof toast==="function")toast("Preparando los recursos del catálogo… vuelve a intentar en unos segundos",true)}catch(e){}}return r};n.__mv=true;window.catAssets=n;clearInterval(t)}else if(++k>200)clearInterval(t)},250)})();</script><script id="mv-ver-js">window.__mvVer="20261226k";</script>
 <script src="jspdf.umd.min.js" defer></script>
 <script src="xlsx.full.min.js" defer></script>
 <style id="mv0711lista">
@@ -7878,7 +7916,7 @@ button.dg-f.mvr-a{cursor:pointer}
       const r=st.get(k.id)||{n:0,tot:0,ult:"",debe:0,carts:[]}; const wa=waLink(k.whatsapp); const multi=r.n>=2, abierta=multi&&state.cliAbierta===k.id;
       const menu=(e)=>{ e.preventDefault(); showMenu(e.clientX,e.clientY,k.nombre,[{label:"Ver ficha",run:()=>openClienta(k.id)},{label:"Abrir carrito en el live",run:()=>abrirCarritoDe(k)},"-",{label:"Eliminar clienta…",danger:true,confirm:`¿Eliminar a ${k.nombre}? Sus carritos anteriores se conservan.`,options:[{label:"Sí, eliminar",run:()=>deleteClienta(k)}]}]); };
       filas.push(h("div",{class:"mvl-fila"+(r.debe>0.005?" debe":"")+(multi?" multi":"")+(abierta?" abierta":""),oncontextmenu:menu},
-        h("button",{type:"button",class:"mvl-quien",onclick:()=>openClienta(k.id)},h("span",{class:"mvl-av"},(k.nombre||"?").trim().charAt(0).toUpperCase()),h("span",{class:"mvl-nom"},h("span",{class:"mvl-nl"},h("b",null,k.nombre),(k.origen==="web"||/^web-/.test(String(k.id)))?h("span",{class:"mvl-web",title:"Creó su cuenta en la página"},"Cuenta web"):null),k.facebook?h("small",null,"FB: "+k.facebook):(k.ciudad?h("small",{class:"solo-m"},k.ciudad):null))),
+        h("button",{type:"button",class:"mvl-quien",onclick:()=>openClienta(k.id)},h("span",{class:"mvl-av"},(k.nombre||"?").trim().charAt(0).toUpperCase()),h("span",{class:"mvl-nom"},h("span",{class:"mvl-nl"},h("b",null,k.nombre),k.nueva?h("span",{class:"mvcp-nueva"},"Nueva"):null,(k.origen==="web"||/^web-/.test(String(k.id)))?h("span",{class:"mvl-web",title:"Creó su cuenta en la página"},"Cuenta web"):null),k.facebook?h("small",null,"FB: "+k.facebook):(k.ciudad?h("small",{class:"solo-m"},k.ciudad):null))),
         wa?h("a",{class:"mvl-wa",href:wa,target:"_blank",rel:"noopener",title:"Abrir WhatsApp"},icon("wa"),telFmt(k.whatsapp)):h("span",{class:"mvl-wa vacio"},k.whatsapp?telFmt(k.whatsapp):"—"),
         h("span",{class:"mvl-ciudad"},k.ciudad||"—"),
         multi?h("button",{type:"button",class:"mvl-num mvl-ped2"+(abierta?" on":""),title:"Ver sus "+r.n+" pedidos","aria-expanded":abierta?"true":"false",onclick:()=>{ state.cliAbierta=abierta?null:k.id; window.renderClientas(); }},h("b",null,String(r.n)),h("span",null," pedidos"),icon("flecha","mvl-chev")):r.n===1?h("button",{type:"button",class:"mvl-num mvl-ped1",title:"Abrir su pedido",onclick:()=>verPedido(r.carts[0])},"1",h("small",null," pedido")):h("span",{class:"mvl-num"},"—"),
@@ -8599,7 +8637,7 @@ button.dg-f.mvr-a{cursor:pointer}
   /* al editar una ficha no se pierden su correo, negocio, otro WhatsApp ni el registro de fichas unidas */
   { const save0=window.saveClienta; if(typeof save0==="function"&&!save0.__mvu){ const w=async function(data,id){ if(!id||!state.db) return save0.apply(this,arguments);
       const antes=await docClienta(id); const r=await save0.apply(this,arguments);
-      if(r&&antes){ const keep={}; for(const f of ["correo","correo2","negocio","origen","whatsapp2","unidas"]) if(antes[f]!=null&&antes[f]!==""&&!(Array.isArray(antes[f])&&!antes[f].length)) keep[f]=antes[f]; if(Object.keys(keep).length){ try{ await state.db.doc("clientas/"+id).update(keep); }catch(e){} } }
+      if(r&&antes){ const keep={}; for(const f of ["correo","correo2","negocio","origen","whatsapp2","unidas","nueva"]) if(antes[f]!=null&&antes[f]!==""&&!(Array.isArray(antes[f])&&!antes[f].length)) keep[f]=antes[f]; if(Object.keys(keep).length){ try{ await state.db.doc("clientas/"+id).update(keep); }catch(e){} } }
       return r; }; w.__mvu=true; window.saveClienta=w; } }
 
   /* ---------- Clientas: aviso cuando dos fichas parecen la misma persona ---------- */
@@ -9936,6 +9974,20 @@ body.rol-vendedor #tab-cobro{display:none!important}
     fondo.append(h("div", { class: "vx-modal ct-modal", role: "dialog", "aria-modal": "true" }, h("h3", null, titulo), ...hijos));
     document.body.append(fondo); return cerrar;
   }
+  async function crearLink(c, m, tel) {
+    const falta = Math.round(cartSaldo(c) * 100) / 100;
+    let crudo = null; try { const d = await st().db.doc("carritos/" + c.id).get(); crudo = d && d.exists ? d.data() : null; } catch (e) {}
+    const r = await llamar(Object.assign({ accion: "crear", carrito: c.id, referencia: c.referencia || "", cliente: c.cliente || "", piezas: cartPieces(c), monto: m }, detalle(c)));
+    const l = { carrito: c.id, cliente: c.cliente || "", referencia: c.referencia || "", monto: r.monto, url: r.url, sesion: r.id, folio: r.folio, expira: r.expira, estado: "pendiente", creado: new Date().toISOString(), por: quienSoy(), telefono: tel, enviado: "", registrado: "", falta, huella: huellaDe(crudo) };
+    // si había otro link sin pagar para esta venta, se vence para que no paguen dos veces
+    for (const v of linksDe(c.id).filter(vigente)) { try { await llamar({ accion: "cancelar", id: v.sesion }); await st().db.doc(COL + "/" + v.id).set(Object.assign({}, limpio(v), { estado: "cancelado", cancelado: new Date().toISOString(), motivo: "Se generó un link nuevo" })); } catch (e) {} }
+    await st().db.doc(COL + "/" + r.id).set(l); l.id = r.id; cobros.set(r.id, l);
+    return l;
+  }
+  /* mvWA3·enlace: vigente por lo que debe; si ya hay uno igual se usa ese */
+  window.mvCobroLink = async (c0, tel) => { const c = fresca(c0), m = Math.round(cartSaldo(c) * 100) / 100; if (c.estado !== "final" || !(m >= 10)) return null;
+    const s = await st().db.collection(COL).where("carrito", "==", c.id).get(); for (const d of s.docs) cobros.set(d.id, Object.assign({ id: d.id }, d.data()));
+    return linksDe(c.id).find(l => l.estado === "pendiente" && vigente(l) && Math.abs(l.monto - m) < 0.01 && new Date(l.expira).getTime() - Date.now() > 8 * 3600e3) || crearLink(c, m, String(tel || "")); };
   function generar(c0) {
     const c = fresca(c0); const falta = Math.round(cartSaldo(c) * 100) / 100; const k = clientaDe(c);
     const monto = h("input", { type: "number", min: "10", step: "0.01", inputmode: "decimal", class: "vx-pg-in", value: String(falta), "aria-label": "Monto a cobrar" });
@@ -9949,12 +10001,7 @@ body.rol-vendedor #tab-cobro{display:none!important}
       if (m > falta + 0.005 && !confirm("Vas a cobrar " + dinero(m) + " y solo debe " + dinero(falta) + ". ¿Seguir así?")) return;
       crear.disabled = true; crear.textContent = "Creando link…"; err.textContent = "";
       try {
-        let crudo = null; try { const d = await st().db.doc("carritos/" + c.id).get(); crudo = d && d.exists ? d.data() : null; } catch (e) {}
-        const r = await llamar(Object.assign({ accion: "crear", carrito: c.id, referencia: c.referencia || "", cliente: c.cliente || "", piezas: cartPieces(c), monto: m }, detalle(c)));
-        const l = { carrito: c.id, cliente: c.cliente || "", referencia: c.referencia || "", monto: r.monto, url: r.url, sesion: r.id, folio: r.folio, expira: r.expira, estado: "pendiente", creado: new Date().toISOString(), por: quienSoy(), telefono: tel.value.trim(), enviado: "", registrado: "", falta, huella: huellaDe(crudo) };
-        // si había otro link sin pagar para esta venta, se vence para que no paguen dos veces
-        for (const v of linksDe(c.id).filter(vigente)) { try { await llamar({ accion: "cancelar", id: v.sesion }); await st().db.doc(COL + "/" + v.id).set(Object.assign({}, limpio(v), { estado: "cancelado", cancelado: new Date().toISOString(), motivo: "Se generó un link nuevo" })); } catch (e) {} }
-        await st().db.doc(COL + "/" + r.id).set(l); l.id = r.id; cobros.set(r.id, l);
+        const l = await crearLink(c, m, tel.value.trim());
         cerrar(); listo(c, l); pintarLista();
       } catch (e) { crear.disabled = false; crear.textContent = "Crear link de pago"; err.textContent = "No se pudo crear el link: " + (e.message || e); }
     };
@@ -16102,6 +16149,7 @@ nav.tabs button.mvmn-abierto:not([aria-selected="true"]){background:rgba(0,0,0,.
     live:["Lives (historial)","Lives anteriores y sus carritos",S('<circle cx="12" cy="12" r="2.5"/><path d="M7.8 7.8a6 6 0 0 0 0 8.4M16.2 7.8a6 6 0 0 1 0 8.4M4.9 4.9a10 10 0 0 0 0 14.2M19.1 4.9a10 10 0 0 1 0 14.2"/>')],
     venta:["Venta","Pedidos y carritos de las clientas",S('<path d="M6 7h12l-1 13H7L6 7z"/><path d="M9 7a3 3 0 0 1 6 0"/>')],
     logi:["Logística","Por empacar y por enviar",S('<path d="M3 7l9-4 9 4-9 4-9-4z"/><path d="M3 7v10l9 4 9-4V7M12 11v10"/>')],
+    pagos:["Pagos por confirmar","Comprobantes que llegaron por WhatsApp",S('<rect x="3" y="6" width="18" height="12" rx="2.5"/><path d="M8.5 12l2.5 2.5 4.5-5"/>')],
     envios:["Enviados","Paquetes que ya salieron",S('<path d="M2 7h11v9H2zM13 10h4l4 3v3h-8"/><circle cx="6" cy="18" r="1.8"/><circle cx="17" cy="18" r="1.8"/>')],
     inv:["Inventario","Productos a la venta",S('<path d="M3 7l9-4 9 4v10l-9 4-9-4V7z"/><path d="M3 7l9 4 9-4M12 11v10"/>')],
     scan:["Escanear","Lee el QR de una pieza o pedido",S('<path d="M4 8V5a1 1 0 0 1 1-1h3M16 4h3a1 1 0 0 1 1 1v3M20 16v3a1 1 0 0 1-1 1h-3M8 20H5a1 1 0 0 1-1-1v-3M7 12h10"/>')],
@@ -16875,7 +16923,36 @@ body:not(.vx-on) .mvl-chips{flex-wrap:wrap!important;overflow:visible!important}
     return PAGINA+t;
   }
   let abierta=null;
-  function abrir(c,l){
+  /* mvWA3 (27-dic-2026): el botón manda solo el ticket en PDF con la cuenta, desde la línea donde escribe la clienta. Si no se puede
+     (modo de prueba, sin número, vendedor o falla) se abre la ventana de siempre, para mandarlo a mano. */
+  const enviando=new Set();
+  function letrero(t){ let e=document.querySelector(".mvwa-va"); if(!t){ if(e) e.remove(); return; } if(!e){ e=h("div",{class:"mvwa-va",role:"status"}); e.style.cssText="position:fixed;left:50%;transform:translateX(-50%);bottom:calc(96px + env(safe-area-inset-bottom));z-index:9500;background:#2b2326;color:#fff;border-radius:999px;padding:11px 20px;font-weight:600;font-size:14px;box-shadow:0 8px 24px rgba(0,0,0,.25);white-space:nowrap"; e.style.setProperty("display","block","important"); document.body.append(e); } e.textContent=t; }
+  async function abrir(c,l){
+    if(!c||!(c.items||[]).length){ toast("Este pedido aún no tiene piezas",true); return; }
+    const k=clienteDe(c), t=tel(k&&k.whatsapp), sb=nube(), nom=c.cliente||"la clienta";
+    if(!sb||vendedor()||!t) return ventana(c,l);
+    if(enviando.has(c.id)) return; enviando.add(c.id);
+    const pide=async a=>{ const {data,error}=await conTiempo(sb.rpc("marvea_wa_ticket",{p_carrito:c.id,p_archivo:a,p_tel:t}),20000); if(error) throw error; return data||{}; };
+    try{
+      const p=await pide(null); if(!p.listo) return ventana(c,l);
+      if(c.estado==="abierto"&&!confirm("El pedido de "+nom+" sigue abierto. ¿Mandar su ticket así como está?")) return;
+      if(c.ticketEnviado&&!confirm("El ticket de "+nom+" ya se había enviado el "+new Date(c.ticketEnviado).toLocaleDateString("es-MX",{day:"numeric",month:"long"})+". ¿Mandarlo otra vez?")) return;
+      letrero("Preparando el ticket de "+nom+"…");
+      const blob=await ticketPdf(c,l||{nombre:lugarDe(c)}); await subir(c,blob);
+      /* su enlace de Stripe queda listo por si toca «Pagar con tarjeta»; si no se puede crear, el ticket sale igual y el sistema avisa cuando ella lo pida */
+      if(!pagado(c)&&window.mvCobroLink) try{ await window.mvCobroLink(c,k.whatsapp); }catch(e){ console.warn("mvWA3 enlace",e); }
+      letrero("Enviando el ticket a "+nom+"…");
+      const r=await pide("tickets/"+String(c.id).replace(/[^\w-]/g,"_")+".pdf");
+      if(r.no==="repetido"){ toast("Ese ticket se acaba de mandar"); return; } if(!r.id) return ventana(c,l);
+      for(let i=0;i<30;i++){ await new Promise(s=>setTimeout(s,i<8?1200:4000));
+        const {data,error}=await sb.rpc("marvea_wa_salida_estado",{p_id:r.id}); if(error||!data) continue;
+        if(data.estado==="enviado"){ if(window.mvTBSetTicket) await window.mvTBSetTicket(c,true); toast("Ticket enviado a "+nom+" por WhatsApp"); try{ if(state.view==="cli") window.renderClientas(); }catch(e){} return; }
+        if(data.estado==="error"||data.estado==="cancelado"){ console.warn("mvWA3",data.error); toast("No salió solo. Mándalo desde esta ventana.",true); return ventana(c,l); } }
+      toast("El ticket sigue en la fila. Revisa el chat de "+nom+" antes de repetirlo.",true);
+    }catch(e){ console.warn("mvWA3",e); ventana(c,l); }
+    finally{ enviando.delete(c.id); letrero(""); }
+  }
+  function ventana(c,l){
     if(abierta) abierta(); if(!c||!(c.items||[]).length){ toast("Este pedido aún no tiene piezas",true); return; }
     const k=clienteDe(c); let liga="", archivo=null, vivo=true;
     const inp=h("input",{type:"tel",inputmode:"tel",autocomplete:"off",placeholder:"10 dígitos",value:(k&&k.whatsapp)||""});
@@ -16973,7 +17050,9 @@ body:not(.vx-on) .mvl-chips{flex-wrap:wrap!important;overflow:visible!important}
 .mvcp-btn{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(18px + env(safe-area-inset-bottom));z-index:60;border:0;border-radius:999px;padding:12px 20px;background:#1f7a4d;color:#fff;font:600 15px/1.2 inherit;font-family:inherit;box-shadow:0 6px 20px rgba(0,0,0,.22);cursor:pointer;white-space:nowrap}
 .mvcp-f{position:fixed;inset:0;z-index:9000;background:rgba(30,20,22,.45);display:flex;align-items:center;justify-content:center;padding:16px}
 .mvcp-w{background:#fff;color:#2b2326;width:min(860px,100%);max-height:100%;overflow:auto;border-radius:18px;padding:20px;box-sizing:border-box}
-.mvcp-w header{display:flex;gap:12px;justify-content:space-between;align-items:flex-start}.mvcp-w h2{margin:0;font-size:21px}.mvcp-w header p{margin:4px 0 0;font-size:14px;color:#6b5d61}
+.mvcp-p{background:#fff;color:#2b2326;border:1px solid #efe6e6;border-radius:18px;padding:22px;max-width:980px;margin:0 auto;box-sizing:border-box}
+.mvcp-n{display:inline-block;min-width:20px;padding:0 6px;box-sizing:border-box;border-radius:999px;background:#1f7a4d;color:#fff;font-size:12px;font-weight:700;line-height:20px;text-align:center}
+:is(.mvcp-w,.mvcp-p) header{display:flex;gap:12px;justify-content:space-between;align-items:flex-start}:is(.mvcp-w,.mvcp-p) h2{margin:0;font-size:21px}:is(.mvcp-w,.mvcp-p) header p{margin:4px 0 0;font-size:14px;color:#6b5d61}
 .mvcp-x{border:0;background:#f3eeee;color:inherit;border-radius:50%;width:40px;height:40px;font-size:22px;line-height:1;cursor:pointer;flex:none}
 .mvcp-tabs{display:flex;gap:8px;margin:14px 0}.mvcp-tabs [aria-pressed=true]{background:#2b2326;color:#fff}
 .mvcp-t{display:grid;grid-template-columns:220px minmax(0,1fr);gap:18px;padding:18px 0;border-top:1px solid #e9e0e0}
@@ -16984,16 +17063,19 @@ body:not(.vx-on) .mvl-chips{flex-wrap:wrap!important;overflow:visible!important}
 .mvcp-venta{display:flex;align-items:center;gap:10px;padding:10px 0;border-bottom:1px solid #f0e9e9;cursor:pointer}.mvcp-venta input{width:20px;height:20px;flex:none}.mvcp-venta span{flex:1;min-width:0}.mvcp-venta b,.mvcp-venta small{display:block}.mvcp-venta small{color:#6b5d61}.mvcp-venta em{font-style:normal;font-weight:600;white-space:nowrap}
 .mvcp-d>input[type=search]{width:100%;margin-top:10px;padding:9px 12px;font-size:16px;border:1px solid #cfc3c5;border-radius:10px;box-sizing:border-box}
 .mvcp-busca{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}.mvcp-res{margin:12px 0;font-size:14px;font-weight:600}.mvcp-acc{display:flex;flex-wrap:wrap;gap:10px}
+.mvcp-aviso{display:flex;justify-content:space-between;align-items:center;gap:14px;padding:12px 14px;margin:0 0 10px;background:#eef6f1;border-radius:12px}.mvcp-aviso b,.mvcp-aviso span>span,.mvcp-aviso small{display:block}.mvcp-aviso small{color:#5c6b63;margin-top:2px}
+.mvcp-nueva{display:inline-block;background:#e3f3ea;color:#17603c;border-radius:999px;padding:2px 9px;font-size:12px;font-weight:700}
 .mvcp-desc{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:12px 0;border-top:1px solid #e9e0e0}.mvcp-v{padding:22px 0;color:#6b5d61}
 /* Marvea Vende esconde lo que no conoce con un selector de 10 ids; aquí se le gana */
 body.vx-on>.mvcp-btn:not(#_):not(#_):not(#_):not(#_):not(#_):not(#_):not(#_):not(#_):not(#_):not(#_):not(#_){display:block!important}body.vx-on>.mvcp-f:not(#_):not(#_):not(#_):not(#_):not(#_):not(#_):not(#_):not(#_):not(#_):not(#_):not(#_){display:flex!important}
-@media (max-width:720px){.mvcp-f{padding:0}.mvcp-w{width:100%;height:100%;border-radius:0;padding:calc(14px + env(safe-area-inset-top)) 14px 24px}.mvcp-t{grid-template-columns:1fr}.mvcp-foto img{max-height:300px}.mvcp-btn{bottom:calc(84px + env(safe-area-inset-bottom))}.mvcp-acc .btn{flex:1}}
+@media (max-width:720px){nav.tabs button .mvcp-n{position:absolute;top:2px;left:calc(50% + 5px);min-width:17px;padding:0 4px;font-size:10.5px;line-height:17px}.mvcp-p{padding:16px 14px}.mvcp-f{padding:0}.mvcp-w{width:100%;height:100%;border-radius:0;padding:calc(14px + env(safe-area-inset-top)) 14px 24px}.mvcp-t{grid-template-columns:1fr}.mvcp-foto img{max-height:300px}.mvcp-btn{bottom:calc(84px + env(safe-area-inset-bottom))}.mvcp-acc .btn{flex:1}}
 </style><script id="mv-cp-js">
 /* ===== mvCP · «Pagos por confirmar» (26-dic-2026) =====
    Los comprobantes que las clientas mandan por WhatsApp los lee la función «whatsapp» y quedan en la nube (marvea_wa_comprobantes).
    Aquí se ven junto a lo que debe la clienta y se confirma con un toque. NADA se marca pagado solo: el pago lo registra
    marvea_wa_confirmar cuando un administrador confirma (una sola vez, aunque se toque en dos equipos) y ahí mismo sale el aviso a la clienta.
-   Se abre desde el botón que aparece abajo cuando hay pendientes, y desde «Cobro con tarjeta». Solo administradores. */
+   En el sistema es una pantalla más del menú Venta (junto a Logística y Enviados), con el número de pendientes en la pestaña; también se llega
+   desde el botón de abajo y desde «Cobro con tarjeta». En Marvea Vende se abre desde el menú ☰ como ventana. Solo administradores. */
 (function(){
   if(window.mvCP) return;
   const N=()=>window.MarveaNube||null, sb=()=>{ const n=N(); return n&&n.sb||null; };
@@ -17003,23 +17085,30 @@ body.vx-on>.mvcp-btn:not(#_):not(#_):not(#_):not(#_):not(#_):not(#_):not(#_):not
   const sin=t=>String(t||"").normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase().trim();
   const cuando=f=>{ const d=new Date(f); return d.toLocaleDateString("es-MX",{day:"numeric",month:"short"})+" · "+d.toLocaleTimeString("es-MX",{hour:"numeric",minute:"2-digit"}); };
   const conTiempo=(p,ms)=>Promise.race([p,new Promise((_,no)=>setTimeout(()=>no(new Error("tardó demasiado")),ms))]);
-  let lista=[], previas=new Set(), vista="por_confirmar", ventana=null, cuerpo=null, boton=null, falta=false, cuentas=null, listos=new Set();
+  let lista=[], avisos=[], previas=new Set(), vista="por_confirmar", ventana=null, cuerpo=null, boton=null, falta=false, cuentas=null, listos=new Set();
 
   async function traer(estado){
-    const {data,error}=await conTiempo(sb().from("marvea_wa_comprobantes").select("mensaje_id,telefono,archivo,lectura,error,estado,creado").eq("estado",estado).order("creado",{ascending:true}).limit(100),20000);
+    const {data,error}=await conTiempo(sb().from("marvea_wa_comprobantes").select("mensaje_id,telefono,archivo,lectura,error,estado,creado,para").eq("estado",estado).order("creado",{ascending:true}).limit(100),20000);
     if(error){ if(/does not exist|schema cache|permission denied/i.test(error.message||"")) falta=true; throw error; }
     return (data||[]).filter(x=>x.estado===estado&&!listos.has(x.mensaje_id+estado));
   }
+  /* cosas que la plática automática deja para que las decida el administrador (marvea_wa_avisos) */
+  async function traerAvisos(){ try{ const {data,error}=await conTiempo(sb().from("marvea_wa_avisos").select("id,telefono,clienta,texto,creado").is("visto",null).order("creado",{ascending:true}).limit(100),20000); if(error) throw error; avisos=(data||[]).filter(a=>!listos.has("aviso"+a.id)); }catch(e){ console.warn("mvCP avisos",e); } }
   let ocupado=false;
   async function revisar(){
     if(falta||ocupado||!sb()||!admin()||!state.db) return; ocupado=true;
-    try{ const l=await traer("por_confirmar"), nuevos=l.filter(x=>!previas.has(x.mensaje_id)).length, cambio=nuevos||l.length!==lista.length; lista=l; previas=new Set(l.map(x=>x.mensaje_id)); pintaBoton(); if(ventana&&vista==="por_confirmar"&&cambio&&!cuerpo.contains(document.activeElement)) pinta(); }
+    try{ const na=avisos.length; await traerAvisos(); const l=await traer("por_confirmar"), nuevos=l.filter(x=>!previas.has(x.mensaje_id)).length, cambio=nuevos||l.length!==lista.length||avisos.length!==na; lista=l; previas=new Set(l.map(x=>x.mensaje_id)); pintaBoton(); if(ventana&&vista==="por_confirmar"&&cambio&&!cuerpo.contains(document.activeElement)) pinta(); }
     catch(e){ console.warn("mvCP",e); } finally{ ocupado=false; }
   }
+  const VISTA="pagos", TITULO="Pagos por confirmar";
+  const esVende=()=>!!window.__vende||document.body.classList.contains("vx-on");
+  const enVista=()=>{ const s=document.getElementById("view-"+VISTA); return !!s&&!s.hidden; };
+  const cuantos=()=>[lista.length?lista.length+(lista.length===1?" pago por confirmar":" pagos por confirmar"):"",avisos.length?avisos.length+(avisos.length===1?" aviso de WhatsApp":" avisos de WhatsApp"):""].filter(Boolean).join(" · ");
   function pintaBoton(){
-    if(!lista.length||!admin()){ if(boton) boton.remove(); boton=null; return; }
+    pintaMenu();
+    if(!(lista.length+avisos.length)||!admin()||enVista()){ if(boton) boton.remove(); boton=null; return; }
     if(!boton){ boton=h("button",{type:"button",class:"mvcp-btn",onclick:abrir}); document.body.append(boton); }
-    boton.textContent=lista.length===1?"1 pago por confirmar":lista.length+" pagos por confirmar";
+    boton.textContent=cuantos();
   }
 
   /* ventas que deben algo: cerradas y abiertas, con el saldo del sistema (cartSaldo) */
@@ -17047,58 +17136,92 @@ body.vx-on>.mvcp-btn:not(#_):not(#_):not(#_):not(#_):not(#_):not(#_):not(#_):not
 
   function tarjeta(x,ventas,ctas,rep){
     const l=x.lectura, k=[...state.clientas.values()].filter(c=>tel(c.whatsapp)===x.telefono), ids=new Set(k.map(c=>c.id)), suyas=ventas.filter(c=>ids.has(c.clienteId)), {sug,al}=cotejar(l,suyas,ctas);
+    /* los $200 de la primera vez: no van a una venta, quedan como bonificación para su próximo pedido */
+    const depo=h("input",{type:"checkbox"}); depo.checked=x.para==="deposito"&&!suyas.length;
+    if(depo.checked){ const i=al.findIndex(t=>t.startsWith("No encuentro ventas")); if(i>=0) al.splice(i,1); if(l&&l.monto!=null&&cent(l.monto)!==20000) al.push("El depósito es de $200 y mandó "+dinero(l.monto)); }
     if(l&&l.clave_rastreo&&(rep.get(l.clave_rastreo)||new Set()).size>1) al.unshift("Ese mismo comprobante llegó más de una vez: revisa que no esté ya registrado");
     const monto=h("input",{type:"number",min:"0",step:"0.01",inputmode:"decimal",value:l&&l.monto!=null?String(l.monto):"","aria-label":"Monto que pagó"});
     const elegidas=new Set(sug.map(c=>c.id)), marcos=h("div",{class:"mvcp-ventas"}), pie=h("div",{class:"mvcp-res",role:"status"}), ok=h("button",{type:"button",class:"btn primary"},"Confirmar pago"), extra=[];
     /* el monto se reparte de la venta más antigua a la más nueva; si sobra, se avisa y va a la última como saldo a favor */
     const reparto=()=>{ let r=cent(monto.value); const el=[...suyas,...extra].filter(c=>elegidas.has(c.id)), o=[]; el.forEach((c,i)=>{ const m=i===el.length-1?r:Math.min(r,cent(cartSaldo(c))); if(m>0) o.push({c,m}); r-=m; }); return o; };
-    const calcula=()=>{ const m=cent(monto.value), o=reparto(); ok.disabled=!m||!o.length||o.length<elegidas.size;
+    const calcula=()=>{ const m=cent(monto.value); if(depo.checked){ ok.disabled=!m; pie.textContent=m?"Se le guardan "+dinero(m/100)+" a favor y se descuentan solos de su próximo pedido.":"Escribe cuánto pagó."; return; } const o=reparto(); ok.disabled=!m||!o.length||o.length<elegidas.size;
       if(!elegidas.size){ pie.textContent="Elige a qué venta va este pago."; return; } if(!m){ pie.textContent="Escribe cuánto pagó."; return; }
       if(o.length<elegidas.size){ pie.textContent="El monto no alcanza para todas las ventas marcadas: quita una."; return; }
       const debe=o.reduce((t,y)=>t+cent(cartSaldo(y.c)),0); pie.textContent=m===debe?(o.length===1?"La venta queda pagada.":"Las "+o.length+" ventas quedan pagadas."):m<debe?"Queda como abono: faltarían "+dinero((debe-m)/100)+".":"Pagó "+dinero((m-debe)/100)+" de más: queda como saldo a favor."; };
-    const pintaVentas=()=>{ marcos.replaceChildren(...[...suyas,...extra].map(c=>{ const i=h("input",{type:"checkbox"}); i.checked=elegidas.has(c.id); i.addEventListener("change",()=>{ i.checked?elegidas.add(c.id):elegidas.delete(c.id); calcula(); });
+    const pintaVentas=()=>{ marcos.replaceChildren(...[...suyas,...extra].map(c=>{ const i=h("input",{type:"checkbox"}); i.checked=elegidas.has(c.id); i.addEventListener("change",()=>{ i.checked?elegidas.add(c.id):elegidas.delete(c.id); if(i.checked) depo.checked=false; calcula(); });
       return h("label",{class:"mvcp-venta"},i,h("span",null,h("b",null,(c.cliente||"Sin nombre")+(c.referencia?" · #"+c.referencia:"")),h("small",null,cartPieces(c)+(cartPieces(c)===1?" pieza · ":" piezas · ")+new Date(c.creado).toLocaleDateString("es-MX",{day:"numeric",month:"short"})+(c.estado==="abierto"?" · abierta":""))),h("em",null,"Debe "+dinero(cartSaldo(c)))); })); calcula(); };
     const busca=h("input",{type:"search",placeholder:"Buscar otra venta por nombre o número…","aria-label":"Buscar otra venta"}), res=h("div",{class:"mvcp-busca"});
-    busca.addEventListener("input",()=>{ const q=sin(busca.value); res.replaceChildren(...(q.length<2?[]:ventas.filter(c=>!suyas.includes(c)&&!extra.includes(c)&&(sin(c.cliente).includes(q)||String(c.referencia||"").includes(q))).slice(0,6)).map(c=>h("button",{type:"button",class:"btn sm",onclick:()=>{ extra.push(c); elegidas.add(c.id); busca.value=""; res.replaceChildren(); pintaVentas(); }},(c.cliente||"Sin nombre")+(c.referencia?" · #"+c.referencia:"")+" · debe "+dinero(cartSaldo(c))))); });
-    monto.addEventListener("input",calcula);
+    busca.addEventListener("input",()=>{ const q=sin(busca.value); res.replaceChildren(...(q.length<2?[]:ventas.filter(c=>!suyas.includes(c)&&!extra.includes(c)&&(sin(c.cliente).includes(q)||String(c.referencia||"").includes(q))).slice(0,6)).map(c=>h("button",{type:"button",class:"btn sm",onclick:()=>{ extra.push(c); elegidas.add(c.id); depo.checked=false; busca.value=""; res.replaceChildren(); pintaVentas(); }},(c.cliente||"Sin nombre")+(c.referencia?" · #"+c.referencia:"")+" · debe "+dinero(cartSaldo(c))))); });
+    monto.addEventListener("input",calcula); depo.addEventListener("change",()=>{ if(depo.checked){ elegidas.clear(); pintaVentas(); } else calcula(); });
+    const filaDepo=k.length?h("label",{class:"mvcp-venta mvcp-depo"},depo,h("span",null,h("b",null,"Es su depósito de clienta nueva"),h("small",null,"Queda como saldo a su favor, sin ligarlo a una venta"))):null;
     const foto=h("a",{class:"mvcp-foto",target:"_blank",rel:"noopener"},"Cargando comprobante…");
     conTiempo(sb().storage.from("marvea-fotos").createSignedUrl(x.archivo,3600),20000).then(r=>{ if(r.error) throw r.error; foto.href=r.data.signedUrl; const im=h("img",{alt:"Comprobante",src:r.data.signedUrl}); im.onerror=()=>foto.replaceChildren("Abrir comprobante (PDF)"); foto.replaceChildren(im); }).catch(()=>{ foto.textContent="No se pudo cargar el comprobante"; });
     const no=h("button",{type:"button",class:"btn ghost"},"No es un pago"), art=h("article",{class:"mvcp-t"});
     const quita=()=>{ listos.add(x.mensaje_id+"por_confirmar"); lista=lista.filter(y=>y.mensaje_id!==x.mensaje_id); pintaBoton(); pinta(); };
-    ok.addEventListener("click",async()=>{ const o=reparto(); if(!o.length) return; ok.disabled=no.disabled=true; ok.textContent="Registrando…";
-      try{ const {data,error}=await conTiempo(sb().rpc("marvea_wa_confirmar",{p_mensaje:x.mensaje_id,p_pagos:o.map(y=>({carrito:y.c.id,monto:y.m/100}))}),30000); if(error) throw error;
-        toast(data&&data.ya?"Ese comprobante ya se había revisado en otro equipo":"Pago de "+dinero(cent(monto.value)/100)+" registrado"+(data&&data.aviso?" · se le avisa por WhatsApp":"")); quita(); }
-      catch(e){ console.warn("mvCP",e); toast("No se registró: "+(e.message||e)+". Revisa la venta antes de repetir.",true); no.disabled=false; ok.textContent="Confirmar pago"; calcula(); } });
+    ok.addEventListener("click",async()=>{ const o=reparto(), esDepo=depo.checked; if(!esDepo&&!o.length) return; ok.disabled=no.disabled=depo.disabled=true; ok.textContent="Registrando…";
+      try{ const {data,error}=await conTiempo(esDepo?sb().rpc("marvea_wa_confirmar_deposito",{p_mensaje:x.mensaje_id,p_monto:cent(monto.value)/100}):sb().rpc("marvea_wa_confirmar",{p_mensaje:x.mensaje_id,p_pagos:o.map(y=>({carrito:y.c.id,monto:y.m/100}))}),30000); if(error) throw error;
+        toast(data&&data.ya?"Ese comprobante ya se había revisado en otro equipo":(esDepo?"Bonificación de "+dinero(cent(monto.value)/100)+" guardada":"Pago de "+dinero(cent(monto.value)/100)+" registrado")+(data&&data.aviso?" · se le avisa por WhatsApp":"")); quita(); }
+      catch(e){ console.warn("mvCP",e); toast("No se registró: "+(e.message||e)+". Revisa la venta antes de repetir.",true); no.disabled=depo.disabled=false; ok.textContent="Confirmar pago"; calcula(); } });
     no.addEventListener("click",async()=>{ no.disabled=ok.disabled=true; try{ const {error}=await conTiempo(sb().rpc("marvea_wa_descartar",{p_mensaje:x.mensaje_id}),20000); if(error) throw error; listos.delete(x.mensaje_id+"descartado"); quita(); toast("Descartado. Puedes regresarlo desde «Descartados»"); }catch(e){ toast("No se pudo descartar",true); no.disabled=false; calcula(); } });
     const dato=(a,b)=>b?h("span",null,a+" ",h("b",null,b)):null;
     art.append(foto,h("div",{class:"mvcp-d"},h("h3",null,k.length?k.map(c=>c.nombre).join(" / "):"Número sin ficha: "+x.telefono.slice(-10)),
       h("div",{class:"mvcp-m"},...[h("span",null,"Llegó "+cuando(x.creado)),dato("Banco",l&&l.banco_origen),dato("Fecha",l&&l.fecha),dato("Rastreo",l&&l.clave_rastreo)].filter(Boolean)),
-      al.length?h("ul",{class:"mvcp-al"},...al.map(t=>h("li",null,t))):null,h("label",{class:"mvcp-monto"},"Pagó",monto),marcos,busca,res,pie,h("div",{class:"mvcp-acc"},ok,no)));
+      al.length?h("ul",{class:"mvcp-al"},...al.map(t=>h("li",null,t))):null,h("label",{class:"mvcp-monto"},"Pagó",monto),filaDepo,marcos,busca,res,pie,h("div",{class:"mvcp-acc"},ok,no)));
     pintaVentas(); return art;
   }
+  function tarjetaAviso(a){ const f=[...state.clientas.values()].find(c=>tel(c.whatsapp)===a.telefono), b=h("button",{type:"button",class:"btn sm"},"Listo");
+    b.addEventListener("click",async()=>{ b.disabled=true; try{ const {error}=await conTiempo(sb().rpc("marvea_wa_aviso_visto",{p_id:a.id}),20000); if(error) throw error; listos.add("aviso"+a.id); avisos=avisos.filter(y=>y.id!==a.id); pintaBoton(); pinta(); }catch(e){ toast("No se pudo guardar",true); b.disabled=false; } });
+    return h("div",{class:"mvcp-aviso"},h("span",null,h("b",null,a.clienta||(f&&f.nombre)||a.telefono.slice(-10)),h("span",null,a.texto),h("small",null,cuando(a.creado)+" · "+a.telefono.slice(-10))),b); }
   let turno=0;
   async function pinta(){
     if(!cuerpo) return; const t=++turno; cuerpo.replaceChildren(h("p",{class:"mvcp-v"},"Cargando…"));
     try{
       if(vista==="descartado"){ const d=await traer("descartado"); if(t!==turno||!cuerpo) return; cuerpo.replaceChildren(...(d.length?d.map(x=>h("div",{class:"mvcp-desc"},h("span",null,cuando(x.creado)+" · "+x.telefono.slice(-10)+(x.lectura&&x.lectura.monto!=null?" · "+dinero(x.lectura.monto):"")),h("button",{type:"button",class:"btn sm",onclick:async ev=>{ ev.currentTarget.disabled=true; try{ const {error}=await sb().rpc("marvea_wa_descartar",{p_mensaje:x.mensaje_id,p_descartar:false}); if(error) throw error; listos.delete(x.mensaje_id+"por_confirmar"); listos.add(x.mensaje_id+"descartado"); await revisar(); pinta(); }catch(e){ toast("No se pudo regresar",true); pinta(); } }},"Regresar a la lista"))):[h("p",{class:"mvcp-v"},"No hay comprobantes descartados.")])); return; }
-      const l=await traer("por_confirmar"); lista=l; previas=new Set(l.map(x=>x.mensaje_id)); pintaBoton();
-      if(!l.length){ if(t===turno&&cuerpo) cuerpo.replaceChildren(h("p",{class:"mvcp-v"},"No hay pagos por confirmar. Cuando una clienta mande su comprobante por WhatsApp aparece aquí.")); return; }
-      const [v,c,r]=await Promise.all([ventasQueDeben(),misCuentas(),repetidas([...new Set(l.map(x=>x.lectura&&x.lectura.clave_rastreo).filter(Boolean))])]); if(t!==turno||!cuerpo) return; cuerpo.replaceChildren(...l.map(x=>tarjeta(x,v,c,r)));
+      const [l]=await Promise.all([traer("por_confirmar"),traerAvisos()]); lista=l; previas=new Set(l.map(x=>x.mensaje_id)); pintaBoton();
+      if(!l.length){ if(t===turno&&cuerpo) cuerpo.replaceChildren(...avisos.map(tarjetaAviso),h("p",{class:"mvcp-v"},"No hay pagos por confirmar. Cuando una clienta mande su comprobante por WhatsApp aparece aquí.")); return; }
+      const [v,c,r]=await Promise.all([ventasQueDeben(),misCuentas(),repetidas([...new Set(l.map(x=>x.lectura&&x.lectura.clave_rastreo).filter(Boolean))])]); if(t!==turno||!cuerpo) return; cuerpo.replaceChildren(...avisos.map(tarjetaAviso),...l.map(x=>tarjeta(x,v,c,r)));
     }catch(e){ console.warn("mvCP",e); if(t===turno&&cuerpo) cuerpo.replaceChildren(h("p",{class:"mvcp-v"},falta?"Los comprobantes de WhatsApp todavía no están conectados.":"No se pudieron cargar los comprobantes. Revisa tu internet."),h("button",{type:"button",class:"btn sm",onclick:()=>{ falta=false; pinta(); }},"Reintentar")); }
   }
-  function abrir(){
-    if(ventana) return; if(!admin()||!sb()){ toast("Solo un administrador puede ver los pagos por confirmar",true); return; }
+  /* encabezado, pestañas y lista: lo mismo en la pantalla del sistema y en la ventana de Marvea Vende */
+  function contenido(x){
     vista="por_confirmar"; cuerpo=h("div",{class:"mvcp-c"});
     const tab=(v,t)=>h("button",{type:"button",class:"btn sm","aria-pressed":String(v===vista),onclick:ev=>{ vista=v; ev.currentTarget.parentNode.querySelectorAll("button").forEach(b=>b.setAttribute("aria-pressed",String(b===ev.currentTarget))); pinta(); }},t);
+    return [h("header",null,h("div",null,h("h2",null,TITULO),h("p",null,"Comprobantes que llegaron por WhatsApp. Revisa que el dinero ya esté en tu cuenta antes de confirmar.")),x||null),h("div",{class:"mvcp-tabs"},tab("por_confirmar","Por confirmar"),tab("descartado","Descartados")),cuerpo];
+  }
+  function abrir(){
+    if(!admin()||!sb()){ toast("Solo un administrador puede ver los pagos por confirmar",true); return; }
+    if(!esVende()&&montar()){ window.setView(VISTA); window.scrollTo(0,0); return; }
+    if(ventana) return;
     const cerrar=()=>{ if(ventana) ventana.remove(); ventana=cuerpo=null; document.removeEventListener("keydown",esc,true); }, esc=e=>{ if(e.key==="Escape"){ e.stopPropagation(); cerrar(); } };
     const x=h("button",{type:"button",class:"mvcp-x","aria-label":"Cerrar",onclick:cerrar},"×");
-    ventana=h("div",{class:"mvcp-f"},h("div",{class:"mvcp-w",role:"dialog","aria-modal":"true","aria-label":"Pagos por confirmar"},h("header",null,h("div",null,h("h2",null,"Pagos por confirmar"),h("p",null,"Comprobantes que llegaron por WhatsApp. Revisa que el dinero ya esté en tu cuenta antes de confirmar.")),x),h("div",{class:"mvcp-tabs"},tab("por_confirmar","Por confirmar"),tab("descartado","Descartados")),cuerpo));
+    ventana=h("div",{class:"mvcp-f"},h("div",{class:"mvcp-w",role:"dialog","aria-modal":"true","aria-label":TITULO},...contenido(x)));
     ventana.addEventListener("click",e=>{ if(e.target===ventana) cerrar(); }); document.addEventListener("keydown",esc,true); document.body.append(ventana); x.focus(); pinta();
+  }
+  /* pantalla propia dentro del grupo Venta; se dibuja al entrar y se suelta al salir */
+  function montar(){
+    const g=(window.__mvGrupos||[]).find(y=>y.id==="venta"), vv=document.getElementById("view-venta"); if(!g||!vv||typeof window.setView!=="function") return false;
+    const i=g.sub.findIndex(y=>y[0]===VISTA); if(!admin()){ if(i>=0) g.sub.splice(i,1); return false; }
+    if(i<0) g.sub.splice(1,0,[VISTA,TITULO]);
+    if(!document.getElementById("view-"+VISTA)){
+      const s=h("section",{class:"view",id:"view-"+VISTA,hidden:true}); vv.parentNode.insertBefore(s,vv.nextSibling);
+      new MutationObserver(()=>{ if(s.hidden){ if(ventana===s){ ventana=cuerpo=null; s.replaceChildren(); } } else if(ventana!==s&&admin()&&sb()){ ventana=s; s.replaceChildren(h("div",{class:"mvcp-p"},...contenido())); pinta(); } pintaBoton(); }).observe(s,{attributes:true,attributeFilter:["hidden"]});
+      let v=""; try{ v=localStorage.getItem("marvea.view"); }catch(e){} if(v===VISTA) window.setView(v); /* al recargar se queda donde estaba */
+    }
+    return true;
+  }
+  /* número de pendientes en la pestaña Venta y en su opción */
+  function pintaMenu(){
+    if(esVende()) return; const g=(window.__mvGrupos||[]).find(y=>y.id==="venta"), it=g&&g.sub.find(y=>y[0]===VISTA), n=it&&admin()?lista.length+avisos.length:0;
+    if(it) it[1]=TITULO+(n?" ("+n+")":""); for(const b of document.querySelectorAll("#subtabs button")) if(it&&b.textContent.startsWith(TITULO)&&b.textContent!==it[1]) b.textContent=it[1];
+    const sub=[...document.querySelectorAll("#subtabs button")]; /* la barra ya estaba dibujada cuando se agregó la opción */
+    if(it&&sub.length&&sub[0].textContent==="Venta"&&!sub.some(b=>b.textContent.startsWith(TITULO))) sub[0].after(h("button",{type:"button",onclick:()=>window.setView(VISTA)},it[1]));
+    const t=document.getElementById("tab-venta"); if(!t) return; let e=t.querySelector(".mvcp-n"); if(!n){ if(e) e.remove(); return; }
+    if(!e){ e=h("span",{class:"mvcp-n","aria-hidden":"true"}); const c=t.querySelector(".mvmn-car"); c?c.before(e):t.append(e); } if(e.textContent!==String(n)){ e.textContent=n; e.title=cuantos(); }
   }
   /* acceso fijo en «Cobro con tarjeta» */
   function acceso(){ const f=document.querySelector("#cobroHost .vx-filtros"); if(f&&admin()&&!f.querySelector(".mvcp-ir")) f.append(h("button",{type:"button",class:"btn ghost sm mvcp-ir",onclick:abrir},"Pagos por confirmar")); }
-  window.mvCP={abrir,revisar};
-  let vez=0; setInterval(()=>{ try{ acceso(); if(!document.hidden&&(vez++%30)===3) revisar(); }catch(e){} },2000);
+  window.mvCP={abrir,revisar,pendientes:()=>admin()?lista.length+avisos.length:0};
+  let vez=0; setInterval(()=>{ try{ if(!esVende()&&state.db) montar(); pintaMenu(); acceso(); if(!document.hidden&&(vez++%30)===3) revisar(); }catch(e){} },2000);
 })();
 </script>
 </body></html>
