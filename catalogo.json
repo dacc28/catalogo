@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-27T17:00:05.013Z",
+ "actualizado": "2026-12-27T17:20:02.730Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -887,19 +887,6 @@
    "disponible": true
   },
   {
-   "codigo": "ARE-00127",
-   "nombre": "Arracadas brillosas pequeñas",
-   "categoria": "ARE",
-   "material": "Oro Laminado",
-   "precio": 40,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/b47b59f65b8c4d41b082c3f10a02b281.jpg",
-   "foto2": "fotos/ba4440fbe5f3cb9ec583009a1bde3edf.jpg",
-   "creado": "2026-11-24T21:07:06.712Z",
-   "disponible": true
-  },
-  {
    "codigo": "ARE-00142",
    "nombre": "Aretes Chunky Libelula",
    "categoria": "ARE",
@@ -971,18 +958,6 @@
    "notas": "",
    "foto": "fotos/a9ccd0b8d1a8d0fea181f9a857093185.jpg",
    "creado": "2026-12-02T00:19:00.701Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ARE-00163",
-   "nombre": "Arracadas Blanco Marmol",
-   "categoria": "ARE",
-   "material": "Acero Inoxidable",
-   "precio": 35,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/b0304ccda011c2bc631dd8fadf0ddc05.jpg",
-   "creado": "2026-12-02T00:21:17.657Z",
    "disponible": true
   },
   {
@@ -1293,19 +1268,6 @@
    "foto": "fotos/ba3103e8d0fbd4eb1cca187486e783a9.jpg",
    "foto2": "fotos/84190c5b7ac6cfa22c3a7febfdf14903.jpg",
    "creado": "2026-12-15T21:31:43.230Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ARE-00262",
-   "nombre": "Huggies Diamantes Colores",
-   "categoria": "ARE",
-   "material": "Oro Laminado",
-   "precio": 35,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/1c407e79f4d5ec7ba0c106e0c73d0125.jpg",
-   "foto2": "fotos/0ffe344836b49493876088e105b934c0.jpg",
-   "creado": "2026-12-15T22:41:56.915Z",
    "disponible": true
   },
   {
