@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-27T04:50:03.884Z",
+ "actualizado": "2026-12-27T06:15:04.823Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -1914,18 +1914,6 @@
    "notas": "",
    "foto": "fotos/08e27f249b39f543211f068bae6a8e10.jpg",
    "creado": "2026-10-21T22:43:28.806Z",
-   "disponible": true
-  },
-  {
-   "codigo": "COL-00063",
-   "nombre": "Collar colgante piedras pasteles",
-   "categoria": "COL",
-   "material": "Acero Inoxidable",
-   "precio": 100,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/031e0c1612b353c50877c2116a047278.jpg",
-   "creado": "2026-11-17T20:06:10.658Z",
    "disponible": true
   },
   {
