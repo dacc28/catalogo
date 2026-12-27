@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-27T14:30:03.484Z",
+ "actualizado": "2026-12-27T15:00:05.932Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -1011,6 +1011,18 @@
    "disponible": true
   },
   {
+   "codigo": "ARE-00187",
+   "nombre": "Mini arracadas doradas",
+   "categoria": "ARE",
+   "material": "Acero Inoxidable",
+   "precio": 30,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/8cfcd394e5427b5180eb308b01c7b5cb.jpg",
+   "creado": "2026-12-08T20:26:20.711Z",
+   "disponible": true
+  },
+  {
    "codigo": "ARE-00193",
    "nombre": "Huggies Estrella brillo",
    "categoria": "ARE",
@@ -1185,7 +1197,7 @@
    "categoria": "ARE",
    "material": "Oro Laminado",
    "precio": 35,
-   "etiqueta": "Últimas piezas",
+   "etiqueta": "",
    "notas": "",
    "foto": "fotos/26091d89542e1287dd1459006ddd11a4.jpg",
    "foto2": "fotos/1fb687df237acdc1466b64dc6ac1b25f.jpg",
