@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-27T17:20:02.730Z",
+ "actualizado": "2026-12-27T17:35:02.219Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -2086,18 +2086,6 @@
    "disponible": true
   },
   {
-   "codigo": "DIJ-00022",
-   "nombre": "Dije Cristo de Corazon",
-   "categoria": "DIJ",
-   "material": "Oro Laminado",
-   "precio": 30,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/cd377eb583601d9b8bb309da2c783f9c.jpg",
-   "creado": "2026-11-17T23:42:38.111Z",
-   "disponible": true
-  },
-  {
    "codigo": "DIJ-00023",
    "nombre": "Dije Virgencita facetado",
    "categoria": "DIJ",
@@ -2131,18 +2119,6 @@
    "notas": "",
    "foto": "fotos/8e83bb4c647cea5425bf0f78b9d34ecd.jpg",
    "creado": "2026-11-17T23:45:19.931Z",
-   "disponible": true
-  },
-  {
-   "codigo": "DIJ-00030",
-   "nombre": "Dije Gota con Halo Dorado",
-   "categoria": "DIJ",
-   "material": "Oro Laminado",
-   "precio": 45,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/1102c4d944397af54859683f710d4120.jpg",
-   "creado": "2026-12-01T22:21:58.537Z",
    "disponible": true
   },
   {
