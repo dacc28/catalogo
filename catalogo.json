@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-28T21:00:04.688Z",
+ "actualizado": "2026-12-28T21:15:03.520Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -686,7 +686,7 @@
    "categoria": "ANI",
    "material": "Oro Laminado",
    "precio": 25,
-   "etiqueta": "",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/9bad9358ab8ce177558ebe28d0ec54bb.jpg",
    "foto2": "fotos/e2587eb2e7626f804bd06654c20639f1.jpg",
@@ -699,7 +699,7 @@
    "categoria": "ANI",
    "material": "Baño de Rodio",
    "precio": 25,
-   "etiqueta": "",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/bab99ecf25a37ab8ffc298ed74394b30.jpg",
    "foto2": "fotos/b5f7a5b883a8df9607b6b835facd4953.jpg",
@@ -2420,18 +2420,6 @@
    "notas": "",
    "foto": "fotos/3a91de91f5e4ceaa333dcc2730731ee6.jpg",
    "creado": "2026-12-02T00:55:16.084Z",
-   "disponible": true
-  },
-  {
-   "codigo": "PUL-00116",
-   "nombre": "Pulsera Cristal Corazon Ajustable",
-   "categoria": "PUL",
-   "material": "Oro Laminado",
-   "precio": 50,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/2b1972dd118d7ffe8cf105b38ea829c8.jpg",
-   "creado": "2026-12-02T00:58:57.481Z",
    "disponible": true
   },
   {
