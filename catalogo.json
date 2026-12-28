@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-28T18:30:07.301Z",
+ "actualizado": "2026-12-28T18:45:05.413Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -2183,6 +2183,18 @@
    "notas": "",
    "foto": "fotos/2d1b2b87521d7753a6b835f85a73dbf4.jpg",
    "creado": "2026-12-05T21:02:22.000Z",
+   "disponible": true
+  },
+  {
+   "codigo": "COL-00108",
+   "nombre": "Collar herradura Rosa",
+   "categoria": "COL",
+   "material": "Oro Laminado",
+   "precio": 25.4,
+   "etiqueta": "",
+   "notas": "",
+   "foto": "fotos/0141e84f4ab0ab9f8453fe27affa1fca.jpg",
+   "creado": "2026-12-05T22:20:46.725Z",
    "disponible": true
   },
   {
