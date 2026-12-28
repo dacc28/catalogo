@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-28T23:30:04.082Z",
+ "actualizado": "2026-12-28T23:45:04.067Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -224,7 +224,7 @@
    "categoria": "ANI",
    "material": "Oro Laminado",
    "precio": 40,
-   "etiqueta": "",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/784439dc7a773c7890d8d9a28b8a6d67.jpg",
    "creado": "2026-11-27T21:17:57.100Z",
@@ -349,18 +349,6 @@
    "notas": "",
    "foto": "fotos/96c00487b658f540c7d002be938e9b60.jpg",
    "creado": "2026-12-05T22:36:15.592Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ANI-00104",
-   "nombre": "Churumbela Fina #7",
-   "categoria": "ANI",
-   "material": "Chapa De oro",
-   "precio": 30,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/7a1971b5dabf80436ace7e4f78d5073c.jpg",
-   "creado": "2026-12-05T23:34:54.150Z",
    "disponible": true
   },
   {
@@ -557,7 +545,7 @@
    "categoria": "ANI",
    "material": "Oro Laminado",
    "precio": 40,
-   "etiqueta": "",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/8d66cfe7a556e6019782c6008eaa710e.jpg",
    "foto2": "fotos/3a688f8a157b69511ef2ced6d2c9ccde.jpg",
@@ -614,19 +602,6 @@
    "foto": "fotos/aa9f00c7a94a25aed0538463c64aa82d.jpg",
    "foto2": "fotos/3d311f15b1f30850554ab767d58e9de8.jpg",
    "creado": "2026-12-19T22:59:10.229Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ANI-00173",
-   "nombre": "Anillo Marquesa Biselada Plata Ajustable",
-   "categoria": "ANI",
-   "material": "Baño de Rodio",
-   "precio": 35,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/db3e4503c83cb35aa261f045dd88b86f.jpg",
-   "foto2": "fotos/7bfc9e602293e6f0f22e1467f56cdc89.jpg",
-   "creado": "2026-12-19T23:03:50.881Z",
    "disponible": true
   },
   {
@@ -899,18 +874,6 @@
    "disponible": true
   },
   {
-   "codigo": "ARE-00088",
-   "nombre": "Aretes Mariposa",
-   "categoria": "ARE",
-   "material": "Acero Inoxidable",
-   "precio": 35,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/bda144d22cf6aeebbf9f6b910055564b.jpg",
-   "creado": "2026-11-07T21:24:15.224Z",
-   "disponible": true
-  },
-  {
    "codigo": "ARE-00095",
    "nombre": "Aretes Corazon Esmeralda",
    "categoria": "ARE",
@@ -983,19 +946,6 @@
    "disponible": true
   },
   {
-   "codigo": "ARE-00127",
-   "nombre": "Arracadas brillosas pequeñas",
-   "categoria": "ARE",
-   "material": "Oro Laminado",
-   "precio": 40,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/b47b59f65b8c4d41b082c3f10a02b281.jpg",
-   "foto2": "fotos/ba4440fbe5f3cb9ec583009a1bde3edf.jpg",
-   "creado": "2026-11-24T21:07:06.712Z",
-   "disponible": true
-  },
-  {
    "codigo": "ARE-00142",
    "nombre": "Aretes Chunky Libelula",
    "categoria": "ARE",
@@ -1019,18 +969,6 @@
    "foto": "fotos/79455f1b3b8289785de0e0cf458dfe09.jpg",
    "foto2": "fotos/73b71f521815f8e3707a5ddddbc30044.jpg",
    "creado": "2026-12-02T00:05:32.463Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ARE-00151",
-   "nombre": "Aretes fiesta Espacial",
-   "categoria": "ARE",
-   "material": "Acero Inoxidable",
-   "precio": 35,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/3b84d62d5b13f6a0a50ba46fea4178bf.jpg",
-   "creado": "2026-12-02T00:09:01.466Z",
    "disponible": true
   },
   {
@@ -1431,19 +1369,6 @@
    "disponible": true
   },
   {
-   "codigo": "ARE-00266",
-   "nombre": "Huggies Diamantes Blancas",
-   "categoria": "ARE",
-   "material": "Oro Laminado",
-   "precio": 35,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/99123fde8fb2a2af820242ed102d5eae.jpg",
-   "foto2": "fotos/910f74fbb4dfba96436cc9eb25942d58.jpg",
-   "creado": "2026-12-15T22:56:57.004Z",
-   "disponible": true
-  },
-  {
    "codigo": "ARE-00269",
    "nombre": "Paquete de Aretes VANC Oscuro",
    "categoria": "ARE",
@@ -1493,18 +1418,6 @@
    "foto": "fotos/042240721c258620d6eaf4df02476276.jpg",
    "foto2": "fotos/fa47c6b4708f36f99eb0360fb18b3573.jpg",
    "creado": "2026-12-16T20:25:53.998Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ARE-00296",
-   "nombre": "Par Broquel Fiesta",
-   "categoria": "ARE",
-   "material": "Oro Laminado",
-   "precio": 35,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/1d63dc131dc18c3dff9a8944800b1adf.jpg",
-   "creado": "2026-12-20T01:26:48.335Z",
    "disponible": true
   },
   {
@@ -1969,7 +1882,7 @@
    "categoria": "COL",
    "material": "Yakli",
    "precio": 45,
-   "etiqueta": "",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/e520723526255e45d383115a128c0a80.jpg",
    "creado": "2026-10-20T18:55:48.308Z",
@@ -2084,30 +1997,6 @@
    "notas": "",
    "foto": "fotos/96d4cc4158bdfd3b45aeed06a7a8b1c1.jpg",
    "creado": "2026-11-28T20:55:07.696Z",
-   "disponible": true
-  },
-  {
-   "codigo": "COL-00094",
-   "nombre": "Gargantilla Plateada con Dije",
-   "categoria": "COL",
-   "material": "Acero Inoxidable",
-   "precio": 50,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/60cb4d183eb55efea0cb308d43e617fc.jpg",
-   "creado": "2026-12-05T19:58:51.563Z",
-   "disponible": true
-  },
-  {
-   "codigo": "COL-00113",
-   "nombre": "Collar turquesa con diamante",
-   "categoria": "COL",
-   "material": "Yakli",
-   "precio": 75,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/7c027a197f7ccfc25aa460f1a49d9cea.jpg",
-   "creado": "2026-12-05T23:26:27.824Z",
    "disponible": true
   },
   {
