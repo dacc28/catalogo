@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-28T19:30:05.894Z",
+ "actualizado": "2026-12-28T19:45:03.371Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -1105,19 +1105,6 @@
    "foto": "fotos/a97d09ef65bc690a93bb6399623a7628.jpg",
    "foto2": "fotos/ab2dc244b18924ff9315a0dbe305bead.jpg",
    "creado": "2026-12-02T00:32:23.533Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ARE-00173",
-   "nombre": "Aretes HileyB Dorado",
-   "categoria": "ARE",
-   "material": "Chapa De Oro",
-   "precio": 40,
-   "etiqueta": "En Tendencia",
-   "notas": "",
-   "foto": "fotos/018ffaa1c1a8dba654943fe49de35f4f.jpg",
-   "foto2": "fotos/f2625db3f648e3f63fd608477c02599a.jpg",
-   "creado": "2026-12-05T20:14:05.153Z",
    "disponible": true
   },
   {
@@ -2341,18 +2328,6 @@
    "disponible": true
   },
   {
-   "codigo": "DIJ-00042",
-   "nombre": "Dije Nota Musical",
-   "categoria": "DIJ",
-   "material": "Oro Laminado",
-   "precio": 40,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/252c3fe6367684d0f505109256aed8a5.jpg",
-   "creado": "2026-12-01T22:48:26.163Z",
-   "disponible": true
-  },
-  {
    "codigo": "JUE-00019",
    "nombre": "Juego Mariposa Roja",
    "categoria": "JUE",
@@ -2596,18 +2571,6 @@
    "disponible": true
   },
   {
-   "codigo": "PUL-00128",
-   "nombre": "Pulsera Colores Yakli",
-   "categoria": "PUL",
-   "material": "Yakli",
-   "precio": 40,
-   "etiqueta": "En Tendencia",
-   "notas": "",
-   "foto": "fotos/e9bbb05e956094def8759a5ec0d0bc1d.jpg",
-   "creado": "2026-12-05T21:51:46.009Z",
-   "disponible": true
-  },
-  {
    "codigo": "PUL-00140",
    "nombre": "Pulsera Placa Perla",
    "categoria": "PUL",
@@ -2644,19 +2607,6 @@
    "foto": "fotos/10adaa6740aa7cc16ea0ca54d997b288.jpg",
    "foto2": "fotos/95ae34514c9921360ebbba2bfb00b13d.jpg",
    "creado": "2026-12-11T21:42:30.316Z",
-   "disponible": true
-  },
-  {
-   "codigo": "PUL-00150",
-   "nombre": "Pulsera Corazon y Flor",
-   "categoria": "TOB",
-   "material": "Acero Inoxidable",
-   "precio": 35,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/a82091a34ce087bc4e4634ceb9617a5d.jpg",
-   "foto2": "fotos/e5eb6b0834e81dbcce1d1ceb55df6fcc.jpg",
-   "creado": "2026-12-15T21:37:25.494Z",
    "disponible": true
   },
   {
