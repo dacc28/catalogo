@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-28T18:00:06.140Z",
+ "actualizado": "2026-12-28T18:15:05.102Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -62,6 +62,18 @@
    "disponible": true
   },
   {
+   "codigo": "ANI-00008",
+   "nombre": "Anillo Triple Dupe Talla 8",
+   "categoria": "ANI",
+   "material": "Acero Inoxidable",
+   "precio": 45,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/701ddae51aea00707ae22fae9814a8a4.jpg",
+   "creado": "2026-10-20T17:15:43.616Z",
+   "disponible": true
+  },
+  {
    "codigo": "ANI-00020",
    "nombre": "Anillo Cartier Talla 7",
    "categoria": "ANI",
@@ -110,6 +122,18 @@
    "disponible": true
   },
   {
+   "codigo": "ANI-00036",
+   "nombre": "Anillo Cartie Clavo Plata con brillo Talla7",
+   "categoria": "ANI",
+   "material": "Acero Inoxidable",
+   "precio": 35,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/97d7b50ad711d9f6474879b33faf7ed7.jpg",
+   "creado": "2026-11-17T23:31:35.723Z",
+   "disponible": true
+  },
+  {
    "codigo": "ANI-00037",
    "nombre": "Anillo Cartie Dorado Flor Talla7",
    "categoria": "ANI",
@@ -143,6 +167,18 @@
    "notas": "",
    "foto": "fotos/04ec6feb2cf2bfbfcf1f7abb5779cf92.jpg",
    "creado": "2026-11-18T20:57:07.772Z",
+   "disponible": true
+  },
+  {
+   "codigo": "ANI-00053",
+   "nombre": "Anillo Doble con Pera Ajustable",
+   "categoria": "ANI",
+   "material": "Oro Laminado",
+   "precio": 40,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/ef3a67ca92dbe969f5281a2194df3bdf.jpg",
+   "creado": "2026-11-21T22:10:23.355Z",
    "disponible": true
   },
   {
@@ -207,6 +243,55 @@
    "disponible": true
   },
   {
+   "codigo": "ANI-00084",
+   "nombre": "Anillo Ajustable Corazon Colores",
+   "categoria": "ANI",
+   "material": "Chapa De Oro",
+   "precio": 30,
+   "etiqueta": "",
+   "notas": "ESPECIFICAR COLOR",
+   "foto": "fotos/5a0080f12fa3256aa2eb99a744141a6f.jpg",
+   "foto2": "fotos/d5052da3d85178d1125c886c1c31d616.jpg",
+   "creado": "2026-12-01T23:46:32.809Z",
+   "disponible": true
+  },
+  {
+   "codigo": "ANI-00085",
+   "nombre": "Anillo CD plateado Ajustable",
+   "categoria": "ANI",
+   "material": "Chapa De Oro",
+   "precio": 30,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/e0d49c7393c2457fe3313b50d17c4833.jpg",
+   "creado": "2026-12-01T23:47:23.950Z",
+   "disponible": true
+  },
+  {
+   "codigo": "ANI-00086",
+   "nombre": "Anillo CD Dorado Ajustable",
+   "categoria": "ANI",
+   "material": "Chapa De Oro",
+   "precio": 30,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/a9f4e78d3ac697ceeaac4c4f9d0bd1d5.jpg",
+   "creado": "2026-12-01T23:48:11.851Z",
+   "disponible": true
+  },
+  {
+   "codigo": "ANI-00088",
+   "nombre": "Anillo Serpiente Ajustable",
+   "categoria": "ANI",
+   "material": "Chapa De Oro",
+   "precio": 30,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/46ca6536dcc70e9d0b3dbf833be0d9fb.jpg",
+   "creado": "2026-12-01T23:49:36.747Z",
+   "disponible": true
+  },
+  {
    "codigo": "ANI-00089",
    "nombre": "Anillos Piedras Rosas Ajustables",
    "categoria": "ANI",
@@ -224,10 +309,34 @@
    "categoria": "ANI",
    "material": "Chapa De Oro",
    "precio": 30,
-   "etiqueta": "Últimas piezas",
+   "etiqueta": "",
    "notas": "",
    "foto": "fotos/4807ec3ddf84958b7b3f37108de166e2.jpg",
    "creado": "2026-12-01T23:52:10.209Z",
+   "disponible": true
+  },
+  {
+   "codigo": "ANI-00091",
+   "nombre": "Anillos Plata con Colores Ajustables",
+   "categoria": "ANI",
+   "material": "Chapa De Oro",
+   "precio": 30,
+   "etiqueta": "",
+   "notas": "",
+   "foto": "fotos/cf657d6f1117b98e3559d850e6245b8c.jpg",
+   "creado": "2026-12-01T23:56:15.165Z",
+   "disponible": true
+  },
+  {
+   "codigo": "ANI-00092",
+   "nombre": "Anillo Aceituna Rosa Ajustable",
+   "categoria": "ANI",
+   "material": "Oro Laminado",
+   "precio": 40,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/52d901b97940a14b5c83e783f1251763.jpg",
+   "creado": "2026-12-05T19:54:59.913Z",
    "disponible": true
   },
   {
@@ -252,6 +361,30 @@
    "notas": "",
    "foto": "fotos/96c00487b658f540c7d002be938e9b60.jpg",
    "creado": "2026-12-05T22:36:15.592Z",
+   "disponible": true
+  },
+  {
+   "codigo": "ANI-00104",
+   "nombre": "Churumbela Fina #7",
+   "categoria": "ANI",
+   "material": "Chapa De oro",
+   "precio": 30,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/7a1971b5dabf80436ace7e4f78d5073c.jpg",
+   "creado": "2026-12-05T23:34:54.150Z",
+   "disponible": true
+  },
+  {
+   "codigo": "ANI-00117",
+   "nombre": "Anillo Cadena con Blanco",
+   "categoria": "ANI",
+   "material": "Acero Inoxidable",
+   "precio": 30,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/8550fbcdf96307bca0bd52963a82bc75.jpg",
+   "creado": "2026-12-06T00:09:16.748Z",
    "disponible": true
   },
   {
@@ -1008,6 +1141,19 @@
    "foto": "fotos/a97d09ef65bc690a93bb6399623a7628.jpg",
    "foto2": "fotos/ab2dc244b18924ff9315a0dbe305bead.jpg",
    "creado": "2026-12-02T00:32:23.533Z",
+   "disponible": true
+  },
+  {
+   "codigo": "ARE-00173",
+   "nombre": "Aretes HileyB Dorado",
+   "categoria": "ARE",
+   "material": "Chapa De Oro",
+   "precio": 40,
+   "etiqueta": "En Tendencia",
+   "notas": "",
+   "foto": "fotos/018ffaa1c1a8dba654943fe49de35f4f.jpg",
+   "foto2": "fotos/f2625db3f648e3f63fd608477c02599a.jpg",
+   "creado": "2026-12-05T20:14:05.153Z",
    "disponible": true
   },
   {
@@ -2016,6 +2162,42 @@
    "disponible": true
   },
   {
+   "codigo": "COL-00094",
+   "nombre": "Gargantilla Plateada con Dije",
+   "categoria": "COL",
+   "material": "Acero Inoxidable",
+   "precio": 50,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/60cb4d183eb55efea0cb308d43e617fc.jpg",
+   "creado": "2026-12-05T19:58:51.563Z",
+   "disponible": true
+  },
+  {
+   "codigo": "COL-00097",
+   "nombre": "Collar Gota Roja",
+   "categoria": "COL",
+   "material": "Baño de Rodio",
+   "precio": 35,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/2d1b2b87521d7753a6b835f85a73dbf4.jpg",
+   "creado": "2026-12-05T21:02:22.000Z",
+   "disponible": true
+  },
+  {
+   "codigo": "COL-00113",
+   "nombre": "Collar turquesa con diamante",
+   "categoria": "COL",
+   "material": "Yakli",
+   "precio": 75,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/7c027a197f7ccfc25aa460f1a49d9cea.jpg",
+   "creado": "2026-12-05T23:26:27.824Z",
+   "disponible": true
+  },
+  {
    "codigo": "COL-00130",
    "nombre": "Collar Largo Negro con Plata",
    "categoria": "COL",
@@ -2485,6 +2667,18 @@
    "notas": "",
    "foto": "fotos/40aca3dff7e9f80cba5dd746a42286e8.jpg",
    "creado": "2026-12-05T20:30:33.878Z",
+   "disponible": true
+  },
+  {
+   "codigo": "PUL-00128",
+   "nombre": "Pulsera Colores Yakli",
+   "categoria": "PUL",
+   "material": "Yakli",
+   "precio": 40,
+   "etiqueta": "En Tendencia",
+   "notas": "",
+   "foto": "fotos/e9bbb05e956094def8759a5ec0d0bc1d.jpg",
+   "creado": "2026-12-05T21:51:46.009Z",
    "disponible": true
   },
   {
