@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-28T19:15:05.271Z",
+ "actualizado": "2026-12-28T19:30:05.894Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -361,30 +361,6 @@
    "notas": "",
    "foto": "fotos/7a1971b5dabf80436ace7e4f78d5073c.jpg",
    "creado": "2026-12-05T23:34:54.150Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ANI-00109",
-   "nombre": "Anillo Peras Dorado Ajustable",
-   "categoria": "ANI",
-   "material": "Oro Laminado",
-   "precio": 45,
-   "etiqueta": "",
-   "notas": "",
-   "foto": "fotos/6b7b776ab1adca3cf60f5eaa4065ddc5.jpg",
-   "creado": "2026-12-05T23:47:01.947Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ANI-00110",
-   "nombre": "Anillo Peras Plata Ajustable",
-   "categoria": "ANI",
-   "material": "Baño de Rodio",
-   "precio": 45,
-   "etiqueta": "",
-   "notas": "",
-   "foto": "fotos/08e328b32035273f704901739cec053c.jpg",
-   "creado": "2026-12-05T23:47:50.253Z",
    "disponible": true
   },
   {
@@ -917,7 +893,7 @@
    "categoria": "ARE",
    "material": "Acero Inoxidable",
    "precio": 35,
-   "etiqueta": "",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/05e4d1d1317d07b601990cfa1aa362dd.jpg",
    "creado": "2026-11-07T21:14:48.951Z",
@@ -957,18 +933,6 @@
    "notas": "",
    "foto": "fotos/db00969dca4979a4371ccc2acc536be3.jpg",
    "creado": "2026-11-07T21:43:50.581Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ARE-00097",
-   "nombre": "Huggies Flor",
-   "categoria": "ARE",
-   "material": "Acero Inoxidable",
-   "precio": 35,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/253e4c20b464d45cd9b47a04e0af9693.jpg",
-   "creado": "2026-11-07T21:48:20.046Z",
    "disponible": true
   },
   {
@@ -1116,18 +1080,6 @@
    "notas": "",
    "foto": "fotos/a9ccd0b8d1a8d0fea181f9a857093185.jpg",
    "creado": "2026-12-02T00:19:00.701Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ARE-00163",
-   "nombre": "Arracadas Blanco Marmol",
-   "categoria": "ARE",
-   "material": "Acero Inoxidable",
-   "precio": 35,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/b0304ccda011c2bc631dd8fadf0ddc05.jpg",
-   "creado": "2026-12-02T00:21:17.657Z",
    "disponible": true
   },
   {
@@ -1386,19 +1338,6 @@
    "foto": "fotos/487cbda0f22dab33f5f2087688a696da.jpg",
    "foto2": "fotos/72593bfbf012ad2a6519c7d0224e18dd.jpg",
    "creado": "2026-12-11T23:20:43.558Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ARE-00247",
-   "nombre": "Arracadas Gota Brillosa",
-   "categoria": "ARE",
-   "material": "Oro Laminado",
-   "precio": 35,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/9f5f02d84551b10c9750f87d9081d4a7.jpg",
-   "foto2": "fotos/ab04d39f7c988a1181005ba4fb1a27c3.jpg",
-   "creado": "2026-12-15T20:03:10.362Z",
    "disponible": true
   },
   {
@@ -2183,30 +2122,6 @@
    "notas": "",
    "foto": "fotos/60cb4d183eb55efea0cb308d43e617fc.jpg",
    "creado": "2026-12-05T19:58:51.563Z",
-   "disponible": true
-  },
-  {
-   "codigo": "COL-00097",
-   "nombre": "Collar Gota Roja",
-   "categoria": "COL",
-   "material": "Baño de Rodio",
-   "precio": 35,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/2d1b2b87521d7753a6b835f85a73dbf4.jpg",
-   "creado": "2026-12-05T21:02:22.000Z",
-   "disponible": true
-  },
-  {
-   "codigo": "COL-00098",
-   "nombre": "Collar Figuras Plata",
-   "categoria": "COL",
-   "material": "Oro Laminado",
-   "precio": 40,
-   "etiqueta": "",
-   "notas": "",
-   "foto": "fotos/980abc88ef63572ba9cf0b9a098ca6b4.jpg",
-   "creado": "2026-12-05T21:05:22.034Z",
    "disponible": true
   },
   {
