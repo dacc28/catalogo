@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-28T20:00:06.763Z",
+ "actualizado": "2026-12-28T20:15:05.143Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -2400,18 +2400,6 @@
    "disponible": true
   },
   {
-   "codigo": "PUL-00079",
-   "nombre": "Esclava Caballero Padre Nuestra",
-   "categoria": "PUL",
-   "material": "Acero Inoxidable",
-   "precio": 30,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/9b2939695dbc33a58fc838a136297cf2.jpg",
-   "creado": "2026-11-21T23:18:36.853Z",
-   "disponible": true
-  },
-  {
    "codigo": "PUL-00096",
    "nombre": "Esclava CM",
    "categoria": "PUL",
@@ -2519,18 +2507,6 @@
    "notas": "",
    "foto": "fotos/2483a8c3e42262f3fc4517fafffed293.jpg",
    "creado": "2026-12-02T01:08:15.478Z",
-   "disponible": true
-  },
-  {
-   "codigo": "PUL-00125",
-   "nombre": "Pulsera Brillante Corazon",
-   "categoria": "PUL",
-   "material": "Oro Laminado",
-   "precio": 60,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/54257dcc0b00a21fa5c51cdd2f373158.jpg",
-   "creado": "2026-12-02T01:11:03.655Z",
    "disponible": true
   },
   {
