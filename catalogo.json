@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-28T19:00:06.753Z",
+ "actualizado": "2026-12-28T19:15:05.271Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -328,18 +328,6 @@
    "disponible": true
   },
   {
-   "codigo": "ANI-00092",
-   "nombre": "Anillo Aceituna Rosa Ajustable",
-   "categoria": "ANI",
-   "material": "Oro Laminado",
-   "precio": 40,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/52d901b97940a14b5c83e783f1251763.jpg",
-   "creado": "2026-12-05T19:54:59.913Z",
-   "disponible": true
-  },
-  {
    "codigo": "ANI-00099",
    "nombre": "Anillo Cartie con brillo #7",
    "categoria": "ANI",
@@ -658,7 +646,7 @@
    "categoria": "ANI",
    "material": "Oro Laminado",
    "precio": 35,
-   "etiqueta": "",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/41a8d6492e3215f9e0d4ef036e8aca41.jpg",
    "foto2": "fotos/06ac6fe80e47f85983ea8d922ba15375.jpg",
@@ -2207,6 +2195,18 @@
    "notas": "",
    "foto": "fotos/2d1b2b87521d7753a6b835f85a73dbf4.jpg",
    "creado": "2026-12-05T21:02:22.000Z",
+   "disponible": true
+  },
+  {
+   "codigo": "COL-00098",
+   "nombre": "Collar Figuras Plata",
+   "categoria": "COL",
+   "material": "Oro Laminado",
+   "precio": 40,
+   "etiqueta": "",
+   "notas": "",
+   "foto": "fotos/980abc88ef63572ba9cf0b9a098ca6b4.jpg",
+   "creado": "2026-12-05T21:05:22.034Z",
    "disponible": true
   },
   {
