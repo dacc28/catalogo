@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-28T21:40:03.877Z",
+ "actualizado": "2026-12-28T22:45:03.889Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -2084,18 +2084,6 @@
    "notas": "",
    "foto": "fotos/96d4cc4158bdfd3b45aeed06a7a8b1c1.jpg",
    "creado": "2026-11-28T20:55:07.696Z",
-   "disponible": true
-  },
-  {
-   "codigo": "COL-00094",
-   "nombre": "Gargantilla Plateada con Dije",
-   "categoria": "COL",
-   "material": "Acero Inoxidable",
-   "precio": 50,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/60cb4d183eb55efea0cb308d43e617fc.jpg",
-   "creado": "2026-12-05T19:58:51.563Z",
    "disponible": true
   },
   {
