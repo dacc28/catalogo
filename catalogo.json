@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-28T18:45:05.413Z",
+ "actualizado": "2026-12-28T19:00:06.753Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -373,6 +373,30 @@
    "notas": "",
    "foto": "fotos/7a1971b5dabf80436ace7e4f78d5073c.jpg",
    "creado": "2026-12-05T23:34:54.150Z",
+   "disponible": true
+  },
+  {
+   "codigo": "ANI-00109",
+   "nombre": "Anillo Peras Dorado Ajustable",
+   "categoria": "ANI",
+   "material": "Oro Laminado",
+   "precio": 45,
+   "etiqueta": "",
+   "notas": "",
+   "foto": "fotos/6b7b776ab1adca3cf60f5eaa4065ddc5.jpg",
+   "creado": "2026-12-05T23:47:01.947Z",
+   "disponible": true
+  },
+  {
+   "codigo": "ANI-00110",
+   "nombre": "Anillo Peras Plata Ajustable",
+   "categoria": "ANI",
+   "material": "Baño de Rodio",
+   "precio": 45,
+   "etiqueta": "",
+   "notas": "",
+   "foto": "fotos/08e328b32035273f704901739cec053c.jpg",
+   "creado": "2026-12-05T23:47:50.253Z",
    "disponible": true
   },
   {
@@ -2183,18 +2207,6 @@
    "notas": "",
    "foto": "fotos/2d1b2b87521d7753a6b835f85a73dbf4.jpg",
    "creado": "2026-12-05T21:02:22.000Z",
-   "disponible": true
-  },
-  {
-   "codigo": "COL-00108",
-   "nombre": "Collar herradura Rosa",
-   "categoria": "COL",
-   "material": "Oro Laminado",
-   "precio": 25.4,
-   "etiqueta": "",
-   "notas": "",
-   "foto": "fotos/0141e84f4ab0ab9f8453fe27affa1fca.jpg",
-   "creado": "2026-12-05T22:20:46.725Z",
    "disponible": true
   },
   {
