@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-28T23:15:05.275Z",
+ "actualizado": "2026-12-28T23:30:04.082Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -83,6 +83,18 @@
    "notas": "",
    "foto": "fotos/d035794c8f69081f8c1e3abc9759a9c8.jpg",
    "creado": "2026-10-27T00:54:27.042Z",
+   "disponible": true
+  },
+  {
+   "codigo": "ANI-00028",
+   "nombre": "Anillo Ajustable Churumbela Dorado",
+   "categoria": "ANI",
+   "material": "Chapa De Oro",
+   "precio": 40,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/88ad23468ff109625a124a376a311557.jpg",
+   "creado": "2026-10-27T01:11:58.964Z",
    "disponible": true
   },
   {
@@ -791,6 +803,18 @@
    "disponible": true
   },
   {
+   "codigo": "ARE-00052",
+   "nombre": "Aretes Xuping  Zebra con Dorado.",
+   "categoria": "ARE",
+   "material": "Acero Inoxidable",
+   "precio": 25,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/618a126f18dfc39531e088b44e04f4fb.jpg",
+   "creado": "2026-10-20T23:35:05.610Z",
+   "disponible": true
+  },
+  {
    "codigo": "ARE-00068",
    "nombre": "Arete D",
    "categoria": "ARE",
@@ -1071,6 +1095,18 @@
    "disponible": true
   },
   {
+   "codigo": "ARE-00187",
+   "nombre": "Mini arracadas doradas",
+   "categoria": "ARE",
+   "material": "Acero Inoxidable",
+   "precio": 30,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/8cfcd394e5427b5180eb308b01c7b5cb.jpg",
+   "creado": "2026-12-08T20:26:20.711Z",
+   "disponible": true
+  },
+  {
    "codigo": "ARE-00193",
    "nombre": "Huggies Estrella brillo",
    "categoria": "ARE",
@@ -1141,7 +1177,7 @@
    "categoria": "ARE",
    "material": "Acero Inoxidable",
    "precio": 35,
-   "etiqueta": "Últimas piezas",
+   "etiqueta": "",
    "notas": "",
    "foto": "fotos/e87f65bfb2c284456b91ee53f6638f33.jpg",
    "foto2": "fotos/2af134c2ca7799248dcf586cecfe0a59.jpg",
@@ -1172,6 +1208,19 @@
    "foto": "fotos/3ceb83bfba0ce55f70e7f2c9275e1b7c.jpg",
    "foto2": "fotos/75187369f6bb4cf67f1f6f82b5021370.jpg",
    "creado": "2026-12-11T21:56:40.538Z",
+   "disponible": true
+  },
+  {
+   "codigo": "ARE-00224",
+   "nombre": "Simuladores Perla",
+   "categoria": "SIM",
+   "material": "Acero Inoxidable",
+   "precio": 35,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/ceb5941130d3453cec2b907307a9e7b4.jpg",
+   "foto2": "fotos/bcc3ca8565fcf0d53c94fe8e59e933dc.jpg",
+   "creado": "2026-12-11T21:58:24.416Z",
    "disponible": true
   },
   {
