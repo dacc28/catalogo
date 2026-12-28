@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-28T20:45:04.278Z",
+ "actualizado": "2026-12-28T21:00:04.688Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -614,19 +614,6 @@
    "foto": "fotos/aa9f00c7a94a25aed0538463c64aa82d.jpg",
    "foto2": "fotos/3d311f15b1f30850554ab767d58e9de8.jpg",
    "creado": "2026-12-19T22:59:10.229Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ANI-00170",
-   "nombre": "Anillo Grande Ajustable",
-   "categoria": "ANI",
-   "material": "Oro Laminado",
-   "precio": 35,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/41a8d6492e3215f9e0d4ef036e8aca41.jpg",
-   "foto2": "fotos/06ac6fe80e47f85983ea8d922ba15375.jpg",
-   "creado": "2026-12-19T23:02:06.060Z",
    "disponible": true
   },
   {
@@ -2384,19 +2371,6 @@
    "notas": "",
    "foto": "fotos/e919260706470dc42a69ba837d4496db.jpg",
    "creado": "2026-11-17T20:19:27.054Z",
-   "disponible": true
-  },
-  {
-   "codigo": "PUL-00078",
-   "nombre": "pulsera Panza de Vibora Laminado CM",
-   "categoria": "PUL",
-   "material": "Oro LAMINADO",
-   "precio": 45,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/12d93eabf9382b265c125f32cc868cf4.jpg",
-   "foto2": "fotos/58b39934cf1da716a99c408cd2e91847.jpg",
-   "creado": "2026-11-21T23:17:30.011Z",
    "disponible": true
   },
   {
