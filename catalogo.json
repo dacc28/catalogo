@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-28T18:15:05.102Z",
+ "actualizado": "2026-12-28T18:30:07.301Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -2524,19 +2524,6 @@
    "disponible": true
   },
   {
-   "codigo": "PUL-00098",
-   "nombre": "Esclava cartier CM",
-   "categoria": "PUL",
-   "material": "Oro Laminado",
-   "precio": 35,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/efe39385001659dd4704ba3420d95d5d.jpg",
-   "foto2": "fotos/1c7789b1b60d86d12ad4a030a9420046.jpg",
-   "creado": "2026-11-24T19:43:00.846Z",
-   "disponible": true
-  },
-  {
    "codigo": "PUL-00102",
    "nombre": "Pulsera Ajustable Celeste",
    "categoria": "PUL",
@@ -2757,6 +2744,19 @@
    "foto": "fotos/2ad937fef78e8faddf2381b1a2db7ae4.jpg",
    "foto2": "fotos/fdea76db4e6a900daddc43702c6ceaf1.jpg",
    "creado": "2026-12-16T20:53:59.824Z",
+   "disponible": true
+  },
+  {
+   "codigo": "PUL-00157",
+   "nombre": "Pulsera Pedreria Clara",
+   "categoria": "PUL",
+   "material": "Acero Inoxidable",
+   "precio": 45,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/d1e29c6c922d4ae9c8aa7d86a82f696d.jpg",
+   "foto2": "fotos/7793046d3f6c85392fd4469d483429c8.jpg",
+   "creado": "2026-12-16T20:56:13.489Z",
    "disponible": true
   },
   {
