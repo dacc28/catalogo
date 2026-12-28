@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-28T19:45:03.371Z",
+ "actualizado": "2026-12-28T20:00:06.763Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -570,7 +570,7 @@
    "categoria": "ANI",
    "material": "Oro Laminado",
    "precio": 40,
-   "etiqueta": "",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/1ce0e5436372f45775ca2ad9bdf58f48.jpg",
    "foto2": "fotos/5161ec83b595b96ef85539907a9bd87a.jpg",
@@ -1493,19 +1493,6 @@
    "foto": "fotos/042240721c258620d6eaf4df02476276.jpg",
    "foto2": "fotos/fa47c6b4708f36f99eb0360fb18b3573.jpg",
    "creado": "2026-12-16T20:25:53.998Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ARE-00291",
-   "nombre": "Aretes Trenza Plata",
-   "categoria": "ARE",
-   "material": "Acero Inoxidable",
-   "precio": 35,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/8db012b1513869ed922964e28357c1d9.jpg",
-   "foto2": "fotos/5010d74d9ccc8fe3e50a5e01939e6172.jpg",
-   "creado": "2026-12-16T20:32:26.253Z",
    "disponible": true
   },
   {
@@ -2810,7 +2797,7 @@
    "categoria": "PUL",
    "material": "Acero Inoxidable",
    "precio": 45,
-   "etiqueta": "",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/926b3b2c2a4d4570fdefb3705a0aa534.jpg",
    "creado": "2026-12-20T17:54:24.982Z",
