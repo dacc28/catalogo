@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-29T04:20:02.853Z",
+ "actualizado": "2026-12-29T04:35:02.916Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -50,18 +50,6 @@
  "piezas": 1149,
  "productos": [
   {
-   "codigo": "ANI-00002",
-   "nombre": "Anillo Ajustable Chunky",
-   "categoria": "ANI",
-   "material": "Acero Inoxidable",
-   "precio": 35,
-   "etiqueta": "",
-   "notas": "",
-   "foto": "fotos/ff05cb89eee4acd1aa3cada802bbf177.jpg",
-   "creado": "2026-10-19T01:28:52.775Z",
-   "disponible": true
-  },
-  {
    "codigo": "ANI-00008",
    "nombre": "Anillo Triple Dupe Talla 8",
    "categoria": "ANI",
@@ -83,18 +71,6 @@
    "notas": "",
    "foto": "fotos/d035794c8f69081f8c1e3abc9759a9c8.jpg",
    "creado": "2026-10-27T00:54:27.042Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ANI-00028",
-   "nombre": "Anillo Ajustable Churumbela Dorado",
-   "categoria": "ANI",
-   "material": "Chapa De Oro",
-   "precio": 40,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/88ad23468ff109625a124a376a311557.jpg",
-   "creado": "2026-10-27T01:11:58.964Z",
    "disponible": true
   },
   {
@@ -224,7 +200,7 @@
    "categoria": "ANI",
    "material": "Oro Laminado",
    "precio": 40,
-   "etiqueta": "",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/784439dc7a773c7890d8d9a28b8a6d67.jpg",
    "creado": "2026-11-27T21:17:57.100Z",
@@ -327,30 +303,6 @@
    "disponible": true
   },
   {
-   "codigo": "ANI-00101",
-   "nombre": "Anillo Pinky con Marquesa Rosa #8",
-   "categoria": "ANI",
-   "material": "Acero Inoxidable",
-   "precio": 40,
-   "etiqueta": "",
-   "notas": "",
-   "foto": "fotos/96c00487b658f540c7d002be938e9b60.jpg",
-   "creado": "2026-12-05T22:36:15.592Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ANI-00104",
-   "nombre": "Churumbela Fina #7",
-   "categoria": "ANI",
-   "material": "Chapa De oro",
-   "precio": 30,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/7a1971b5dabf80436ace7e4f78d5073c.jpg",
-   "creado": "2026-12-05T23:34:54.150Z",
-   "disponible": true
-  },
-  {
    "codigo": "ANI-00117",
    "nombre": "Anillo Cadena con Blanco",
    "categoria": "ANI",
@@ -440,37 +392,11 @@
    "categoria": "ANI",
    "material": "Oro Laminado",
    "precio": 35,
-   "etiqueta": "",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/049a51bfe59caa2634aedabf034469a8.jpg",
    "foto2": "fotos/031f02afb20d6a83d0743fa3ab7284c3.jpg",
    "creado": "2026-12-08T23:17:50.623Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ANI-00144",
-   "nombre": "Anillo Estrella Grande",
-   "categoria": "ANI",
-   "material": "Oro Laminado",
-   "precio": 35,
-   "etiqueta": "",
-   "notas": "",
-   "foto": "fotos/2f200f263062825d6766059df8dd6f5a.jpg",
-   "foto2": "fotos/211cc599e9a5fb811d625f9031448fb2.jpg",
-   "creado": "2026-12-16T21:01:25.166Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ANI-00145",
-   "nombre": "Anillo Diamantes Pequeños",
-   "categoria": "ANI",
-   "material": "Oro Laminado",
-   "precio": 35,
-   "etiqueta": "",
-   "notas": "",
-   "foto": "fotos/1f30f6f4af1df21ce76efa925c4bd08b.jpg",
-   "foto2": "fotos/03c61dcac29400d9efe67339e713bf4d.jpg",
-   "creado": "2026-12-16T21:02:40.130Z",
    "disponible": true
   },
   {
@@ -539,38 +465,12 @@
    "disponible": true
   },
   {
-   "codigo": "ANI-00161",
-   "nombre": "Anillo 4 Diamantes Dorado",
-   "categoria": "ANI",
-   "material": "Oro Laminado",
-   "precio": 40,
-   "etiqueta": "",
-   "notas": "",
-   "foto": "fotos/8d66cfe7a556e6019782c6008eaa710e.jpg",
-   "foto2": "fotos/3a688f8a157b69511ef2ced6d2c9ccde.jpg",
-   "creado": "2026-12-16T21:22:04.449Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ANI-00165",
-   "nombre": "Anillo Triologia Dorado Ajustable",
-   "categoria": "ANI",
-   "material": "Oro Laminado",
-   "precio": 40,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/1ce0e5436372f45775ca2ad9bdf58f48.jpg",
-   "foto2": "fotos/5161ec83b595b96ef85539907a9bd87a.jpg",
-   "creado": "2026-12-19T22:54:42.075Z",
-   "disponible": true
-  },
-  {
    "codigo": "ANI-00166",
    "nombre": "Anillo Hilos Ajustable",
    "categoria": "ANI",
    "material": "Oro Laminado",
    "precio": 35,
-   "etiqueta": "",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/e10f990b8dac4437f0c575b8f08c9d1a.jpg",
    "foto2": "fotos/96fe8f3b863864e01e9d4613767f748f.jpg",
@@ -601,19 +501,6 @@
    "foto": "fotos/aa9f00c7a94a25aed0538463c64aa82d.jpg",
    "foto2": "fotos/3d311f15b1f30850554ab767d58e9de8.jpg",
    "creado": "2026-12-19T22:59:10.229Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ANI-00173",
-   "nombre": "Anillo Marquesa Biselada Plata Ajustable",
-   "categoria": "ANI",
-   "material": "Baño de Rodio",
-   "precio": 35,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/db3e4503c83cb35aa261f045dd88b86f.jpg",
-   "foto2": "fotos/7bfc9e602293e6f0f22e1467f56cdc89.jpg",
-   "creado": "2026-12-19T23:03:50.881Z",
    "disponible": true
   },
   {
@@ -652,19 +539,6 @@
    "foto": "fotos/17408e8738e6ad00aeebd185b4e845ab.jpg",
    "foto2": "fotos/a56c3672830ce8986852adb9623d20bc.jpg",
    "creado": "2026-12-19T23:51:23.703Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ANI-00191",
-   "nombre": "Anillo Triangulo Dorado Ajustable",
-   "categoria": "ANI",
-   "material": "Oro Laminado",
-   "precio": 25,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/9bad9358ab8ce177558ebe28d0ec54bb.jpg",
-   "foto2": "fotos/e2587eb2e7626f804bd06654c20639f1.jpg",
-   "creado": "2026-12-19T23:54:50.398Z",
    "disponible": true
   },
   {
