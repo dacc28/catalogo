@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-29T04:55:02.720Z",
+ "actualizado": "2026-12-29T16:56:09.079Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -47,7 +47,7 @@
    "p": "ROS"
   }
  ],
- "piezas": 1149,
+ "piezas": 859,
  "productos": [
   {
    "codigo": "ANI-00008",
@@ -612,7 +612,7 @@
    "precio": 55,
    "etiqueta": "",
    "notas": "",
-   "foto": "fotos/d2632bc981ac40230a03ee5aca32dfce.jpg",
+   "foto": "fotos/343c563b0161e4a1650319529c4e62bc.jpg",
    "creado": "2026-12-20T00:22:26.629Z",
    "disponible": true
   },
