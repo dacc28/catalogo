@@ -6711,12 +6711,12 @@ function renderVenta(keepFocus){
     lista=h("div",{class:"vd-vacio"},esHoy?(c?"Escanea o escribe la primera pieza.":"Primero escribe la clienta; luego escanea sus piezas."):"Elige una venta de la lista para verla o reimprimir su ticket.");
   } else {
     lista=h("div",{class:"vd-items"},empResumen(c),...((f=>window.mvCE?window.mvCE.agrupar(c,f):c.items.map(f))(it=>{ /* mvCE */ const p=state.products.get(it.codigo); return h("div",{class:"vd-it"+(empOk(it)?" emp-on":""),oncontextmenu:e=>ventaItemMenu(e,c,it),title:"Clic derecho: más opciones"},conCheck(c,it,thumb(p||{nombre:it.nombre})),
-      h("div",{class:"vd-itinfo"},h("div",{class:"tn",title:it.nombre},it.nombre),h("div",{class:"ts"},palDe(it)?[h("b",{style:"color:var(--accent)"},palDe(it))," · "]:null,"$"+fmtMoney(it.precio)+" c/u"),(state.products.get(it.codigo)||{}).material?h("div",{class:"it-mat"},state.products.get(it.codigo).material):null,liveTag(it),bfTag(c,it),window.mvUN?window.mvUN.tag(c,it):null),
+      h("div",{class:"vd-itinfo"},h("div",{class:"tn",title:it.nombre},it.nombre),h("div",{class:"ts"},palDe(it)?[h("b",{style:"color:var(--accent)"},palDe(it))," · "]:null,"$"+fmtMoney(it.precio)+" c/u"),(state.products.get(it.codigo)||{}).material?h("div",{class:"it-mat"},state.products.get(it.codigo).material):null,liveTag(it),bfTag(c,it),window.mvUN?window.mvUN.tag(c,it):null,window.mvAW?window.mvAW.tag(c,it):null),
       h("div",{class:"qc"},editable?h("button",{class:"btn",type:"button",onclick:()=>changeItem(c,it.codigo,-1),title:"Quitar una","aria-label":"Quitar una"},"−"):null,h("span",{class:"q"},it.cant),editable?h("button",{class:"btn",type:"button",onclick:()=>changeItem(c,it.codigo,1),title:"Agregar una","aria-label":"Agregar una"},"+"):null),
       h("b",{class:"vd-sub"},"$"+fmtMoney(it.precio*it.cant)),
       editable?h("button",{class:"vd-x",type:"button",onclick:()=>changeItem(c,it.codigo,-it.cant),title:"Quitar del todo","aria-label":"Quitar del todo"},"×"):h("span")); })));
   }
-  const paso2=paso(2,"Piezas",c&&c.items.length?h("span",{class:"vd-count"},cartPieces(c)+" pza"+(cartPieces(c)===1?"":"s")):null,addrow,lista);
+  const paso2=paso(2,"Piezas",c&&c.items.length?h("span",{class:"vd-count"},cartPieces(c)+" pza"+(cartPieces(c)===1?"":"s")):null,addrow,window.mvPW&&c?window.mvPW.dudas(c):null,lista);
 
   /* ---- 3) cobro ---- */
   let paso3=null; const delBox=h("div");
@@ -6786,7 +6786,7 @@ function renderVenta(keepFocus){
   const medTxt=Object.entries(R.medios).map(([m,v])=>m+" $"+fmtMoney(v)).join(" · ");
   const fila=x=>{ const del=state.ventaDel===x.id;
     return h("div",{class:"vrowc"+(x.id===state.ventaCartId?" active":"")+(x.estado==="final"?(cartSaldo(x)>0.005?" h-debe":" h-pagado"):""),oncontextmenu:e=>ventaMenu(e,x)},
-      h("button",{type:"button",class:"cartrow"+(x.id===state.ventaCartId?" active":""),title:"Clic: ver · Clic derecho: opciones",onclick:()=>abrir(x)},h("span",{class:"cn"},(x.estado==="abierto"?"":"#"+cartNumber(x)+" · ")+nombreDe(x)),h("span",{class:"ct"},"$"+fmtMoney(cartGrand(x))),h("span",{class:"cm"},h("span",{class:"cmt"},(x.estado==="abierto"?fechaCorta(x):"")+new Date(x.finalizado||x.creado).toLocaleTimeString("es-MX",{hour:"2-digit",minute:"2-digit"})+" · "+cartPieces(x)+" pzas"),x.promo==="4x3"?h("span",{class:"chip bf-chip"},"4x3"):null,x.resguardo?h("span",{class:"chip vd-chipres"},"Resguardo"):null,(cartAnticipos(x)&&!(x.estado==="final"&&x.pago))?h("span",{class:"chip "+(cartSaldo(x)<0?"vd-chipfavor":"unpaid")},cartSaldo(x)<0?"A favor $"+fmtMoney(-cartSaldo(x)):"Resta $"+fmtMoney(cartSaldo(x))):null,x.estado==="abierto"?null:ventaEstadoChip(x))),
+      h("button",{type:"button",class:"cartrow"+(x.id===state.ventaCartId?" active":""),title:"Clic: ver · Clic derecho: opciones",onclick:()=>abrir(x)},h("span",{class:"cn"},(x.estado==="abierto"?"":"#"+cartNumber(x)+" · ")+nombreDe(x)),h("span",{class:"ct"},"$"+fmtMoney(cartGrand(x))),h("span",{class:"cm"},h("span",{class:"cmt"},(x.estado==="abierto"?fechaCorta(x):"")+new Date(x.finalizado||x.creado).toLocaleTimeString("es-MX",{hour:"2-digit",minute:"2-digit"})+" · "+cartPieces(x)+" pzas"),window.mvAW?window.mvAW.chip(x):null,x.promo==="4x3"?h("span",{class:"chip bf-chip"},"4x3"):null,x.resguardo?h("span",{class:"chip vd-chipres"},"Resguardo"):null,(cartAnticipos(x)&&!(x.estado==="final"&&x.pago))?h("span",{class:"chip "+(cartSaldo(x)<0?"vd-chipfavor":"unpaid")},cartSaldo(x)<0?"A favor $"+fmtMoney(-cartSaldo(x)):"Resta $"+fmtMoney(cartSaldo(x))):null,x.estado==="abierto"?null:ventaEstadoChip(x))),
       del?h("div",{class:"confirm",style:"margin:4px 0 0;font-size:12px"},"¿Eliminar?"+(x.items.length&&x.estado!=="cancelado"?" Regresan "+cartPieces(x)+" pzas.":""),h("button",{class:"btn sm danger",type:"button",onclick:()=>{ state.ventaDel=null; eliminarVenta(x); }},"Sí"),h("button",{class:"btn sm ghost",type:"button",onclick:()=>{ state.ventaDel=null; renderVenta(); }},"No")):h("button",{type:"button",class:"vdel",title:"Eliminar esta venta",onclick:()=>{ state.ventaDel=x.id; renderVenta(); }},"×")); };
   const idsVenta=new Set(ventaLives().map(l=>l.id)), diaDe=new Map(ventaLives().map(l=>[l.id,l.dia]));
   const abMap=new Map(); for(const x of (state.ventaAbiertas||new Map()).values()) if(idsVenta.has(x.liveId)) abMap.set(x.id,x);
@@ -7480,7 +7480,7 @@ body:has(.mvwl-back) .toast{z-index:96}
   document.addEventListener("click",e=>{ const b=e.target&&e.target.closest&&e.target.closest("nav.tabs [data-view=web]"); if(b) setTimeout(()=>{ try{ setView("web"); }catch(x){} },0); },true);
 })();
 </script>
-<script id="catAssets" type="application/json">null</script><script id="mv-cat-js">/* mvLigero: los recursos del catálogo PDF se bajan aparte, en segundo plano */(function(){var V="e8dd5f2567",p=null;function carga(){if(p)return p;p=fetch("cat-recursos.json?v="+V).then(function(r){if(!r.ok)throw new Error("HTTP "+r.status);return r.text()}).then(function(t){if(!t||t.charAt(0)!=="{"||t.length<1000)throw new Error("incompleto");document.getElementById("catAssets").textContent=t;return true}).catch(function(e){p=null;try{console.warn("recursos del catalogo",e)}catch(x){}return false});return p}window.mvCatRecursos=carga;function pronto(){setTimeout(carga,2500)}if(document.readyState==="complete")pronto();else window.addEventListener("load",pronto);/* si alguien pide el catálogo antes de que lleguen, se piden en ese momento */var k=0,t=setInterval(function(){if(typeof window.catAssets==="function"&&!window.catAssets.__mv){var o=window.catAssets;var n=function(){var r=o();if(!r){carga();try{if(typeof toast==="function")toast("Preparando los recursos del catálogo… vuelve a intentar en unos segundos",true)}catch(e){}}return r};n.__mv=true;window.catAssets=n;clearInterval(t)}else if(++k>200)clearInterval(t)},250)})();</script><script id="mv-ver-js">window.__mvVer="20261226r";</script>
+<script id="catAssets" type="application/json">null</script><script id="mv-cat-js">/* mvLigero: los recursos del catálogo PDF se bajan aparte, en segundo plano */(function(){var V="e8dd5f2567",p=null;function carga(){if(p)return p;p=fetch("cat-recursos.json?v="+V).then(function(r){if(!r.ok)throw new Error("HTTP "+r.status);return r.text()}).then(function(t){if(!t||t.charAt(0)!=="{"||t.length<1000)throw new Error("incompleto");document.getElementById("catAssets").textContent=t;return true}).catch(function(e){p=null;try{console.warn("recursos del catalogo",e)}catch(x){}return false});return p}window.mvCatRecursos=carga;function pronto(){setTimeout(carga,2500)}if(document.readyState==="complete")pronto();else window.addEventListener("load",pronto);/* si alguien pide el catálogo antes de que lleguen, se piden en ese momento */var k=0,t=setInterval(function(){if(typeof window.catAssets==="function"&&!window.catAssets.__mv){var o=window.catAssets;var n=function(){var r=o();if(!r){carga();try{if(typeof toast==="function")toast("Preparando los recursos del catálogo… vuelve a intentar en unos segundos",true)}catch(e){}}return r};n.__mv=true;window.catAssets=n;clearInterval(t)}else if(++k>200)clearInterval(t)},250)})();</script><script id="mv-ver-js">window.__mvVer="20261226s";</script>
 <script src="jspdf.umd.min.js" defer></script>
 <script src="xlsx.full.min.js" defer></script>
 <style id="mv0711lista">
@@ -9308,7 +9308,7 @@ try{ window.__marveaApi={ get state(){ return state; }, get addToCart(){ return 
 
   /* ---------- etiquetas pequeñas (promo, resguardo, entrega, página) ---------- */
   function etiquetas(x) {
-    return [x.promo === "4x3" ? h("span", { class: "vx-tag t4x3" }, "Buen Fin 4x3") : null,
+    return [window.mvAW ? window.mvAW.chip(x) : null, x.promo === "4x3" ? h("span", { class: "vx-tag t4x3" }, "Buen Fin 4x3") : null,
             x.resguardo ? h("span", { class: "vx-tag tres" }, "Resguardo") : null,
             x.entregaMty ? h("span", { class: "vx-tag" }, "Recoge en Monterrey") : (x.envio ? h("span", { class: "vx-tag" }, x.envio.nombre) : null),
             x.origen === "web" ? h("span", { class: "vx-tag tweb" }, "Pedido de la página") : null].filter(Boolean);
@@ -9577,7 +9577,7 @@ try{ window.__marveaApi={ get state(){ return state; }, get addToCart(){ return 
           h("span", { class: "vx-cli" },
             h("b", null, nombreDe(x)),
             h("small", null, "Venta #" + numero(x) + (x.referencia ? " · Ref. " + x.referencia : "") + (varios ? " · " : ""), varios ? h("em", null, abiertosPor.get(k) + " carritos abiertos") : null),
-            (() => { const t = etiquetas(x).filter(z => /4x3|página/i.test(z.textContent)); if (!x.items.length && etapa(x) === "armando") t.push(h("span", { class: "vx-tag" }, "Sin piezas")); return t.length ? h("span", { class: "vx-tags" }, ...t) : null; })()),
+            (() => { const t = etiquetas(x).filter(z => /4x3|página|whatsapp/i.test(z.textContent)); if (!x.items.length && etapa(x) === "armando") t.push(h("span", { class: "vx-tag" }, "Sin piezas")); return t.length ? h("span", { class: "vx-tags" }, ...t) : null; })()),
           (() => { const n = e === "cancel" || !x.items.length ? 0 : numPed(x); return h("span", { class: "vx-ped", "data-l": "Pedido" }, n ? h("button", { type: "button", class: "vx-pedb", title: "Pedido " + n + " de " + nombreDe(x) + " · abrir la ficha del pedido (piezas, pago, envío y etiqueta)", onclick: ev => { ev.stopPropagation(); if (window.mvTBAbrirPedido) window.mvTBAbrirPedido(fresca(x)); else o.abrir(x); } }, "Pedido " + n) : h("span", { class: "vx-num cero" }, "—")); })(),
           h("span", { class: "vx-fecha", "data-l": "Fecha" }, fechaLarga(fechaDe(x)), h("small", null, hora(fechaDe(x)))),
           h("span", { class: "vx-num", "data-l": "Piezas" }, String(cartPieces(x))),
@@ -17436,7 +17436,7 @@ body.mvip-tec #drawerHost .drawer{top:calc(var(--mvip-t) + var(--mvip-h) / 2)!im
     firma(String(d.archivo||"")).then(u=>{ if(u){ url=u; im.src=u; } }); return caja;
   }
   let ocupado=false;
-  async function quitar(c,i){ c.dudas=c.dudas.filter((_,k)=>k!==i); await saveCart(c); try{ window.renderWeb(); }catch(e){} }
+  async function quitar(c,i){ c.dudas=c.dudas.filter((_,k)=>k!==i); await saveCart(c); try{ window.renderWeb(); }catch(e){} try{ if(state.view==="venta") renderVenta(); }catch(e){} }
   async function poner(c,i,cod,cant){
     if(ocupado) return; const p=state.products.get(cod); if(!p){ toast("No hay un producto con el código "+cod,true); return; }
     if(c.estado!=="abierto"){ toast("Este pedido ya está cerrado. Ábrelo en Venta, reábrelo y agrega la pieza ahí.",true); return; }
@@ -17624,6 +17624,34 @@ body.mvip-tec #drawerHost .drawer{top:calc(var(--mvip-t) + var(--mvip-h) / 2)!im
   }
   window.mvCU={revisar};
   let vez=0; setInterval(()=>{ try{ if(!esVende()&&state.db){ montar(); if((++vez%15)===0) revisar(); } }catch(e){} },2000);
+})();
+
+</script>
+<style id="mv-aw-css">
+.vx-tag.twa,.mvaw-it{background:#DDF5E6;color:#0F6B35;border:1px solid #A9DDBE;font-weight:750;letter-spacing:.02em}
+.mvaw-it{display:inline-flex;align-items:center;margin-top:3px;border-radius:999px;padding:1px 8px;font-size:11px;white-space:nowrap}
+
+</style><script id="mv-aw-js">
+/* mvAW (29-dic-2026) · «AÑADIDO WHATSAPP»: lo que la clienta confirmó por WhatsApp y se añadió solo a su carrito. Sale de marvea_wa_anadidos, no del carrito: así no se borra al editarlo. */
+(function(){
+  const nube=()=>(window.MarveaNube&&window.MarveaNube.sb&&window.MarveaNube.sb.from)?window.MarveaNube.sb:null;
+  let de=new Map(), huella="", pidiendo=false, falta=false;
+  const H=(...a)=>window.h?window.h(...a):h(...a);
+  async function cargar(){
+    const sb=nube(); if(!sb||pidiendo||document.hidden) return; pidiendo=true;
+    try{
+      const {data,error}=await sb.from("marvea_wa_anadidos").select("carrito,items").gte("creado",new Date(Date.now()-60*864e5).toISOString()).order("creado",{ascending:false}).limit(1000);
+      if(error||!Array.isArray(data)) return; const n=JSON.stringify(data); if(n===huella) return; huella=n;
+      const m=new Map(); for(const r of data){ const x=m.get(r.carrito)||new Map(); for(const i of r.items||[]) x.set(i.codigo,(x.get(i.codigo)||0)+(Number(i.cant)||0)); m.set(r.carrito,x); }
+      de=m; falta=true; pinta();
+    }catch(e){ console.warn("mvAW",e); } finally{ pidiendo=false; }
+  }
+  /* no se repinta mientras alguien escribe; se intenta otra vez al rato */
+  function pinta(){ if(!falta) return; const e=document.activeElement; if(e&&/^(INPUT|TEXTAREA|SELECT)$/.test(e.tagName)&&e.value) return; falta=false; if(state.view==="venta") renderVenta(); }
+  window.mvAW={ cargar,
+    chip(c){ return c&&de.has(c.id)?H("span",{class:"vx-tag twa",title:"Lo confirmó por WhatsApp y se añadió solo"},"AÑADIDO WHATSAPP"):null; },
+    tag(c,it){ const n=c&&de.has(c.id)?de.get(c.id).get(it.codigo):0; return n?H("span",{class:"mvaw-it",title:"Lo confirmó por WhatsApp y se añadió solo"},"AÑADIDO WHATSAPP"+(n<it.cant?" · "+n:"")):null; } };
+  setInterval(cargar,30000); setInterval(pinta,3000); document.addEventListener("visibilitychange",cargar); let k=0; const t=setInterval(()=>{ if(huella||++k>30) return clearInterval(t); cargar(); },1500);
 })();
 
 </script>
@@ -18966,7 +18994,7 @@ body.vx-on #vxCamWrap{display:block!important}
 
 
   /* ===== mvMN · menú ☰, Reservas, Página y catálogo, deslizar para actualizar (20-nov-2026) ===== */
-  const VX_VER = "20261226r";
+  const VX_VER = "20261226s";
   const nPend = () => { try { return esAdmin() && window.mvNotas ? window.mvNotas.pendientes() : 0; } catch (e) { return 0; } };
   if (window.mvNotas) window.mvNotas.alCambiar(() => render());
   const nCamb = () => { try { return esAdmin() && window.mvCambio ? window.mvCambio.pendientes() : 0; } catch (e) { return 0; } }; /* mvCambio */
