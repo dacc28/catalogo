@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-29T20:10:13.825Z",
+ "actualizado": "2026-12-29T20:25:02.271Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -212,7 +212,7 @@
    "categoria": "ANI",
    "material": "Oro Laminado",
    "precio": 40,
-   "etiqueta": "",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/784439dc7a773c7890d8d9a28b8a6d67.jpg",
    "creado": "2026-11-27T21:17:57.100Z",
@@ -1988,19 +1988,6 @@
    "notas": "",
    "foto": "fotos/c7f6812106e672d19438eb399fe1d13e.jpg",
    "creado": "2026-12-20T18:23:32.587Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ARE-00340",
-   "nombre": "Arete de fiesta olivo con turquesa",
-   "categoria": "ARE",
-   "material": "Chapa De Oro",
-   "precio": 35,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/95298e2f0b63c44a20fef3d8303da2f8.jpg",
-   "foto2": "fotos/80a83a5951429ff133a20cdf3e445d8f.jpg",
-   "creado": "2026-12-20T18:26:11.300Z",
    "disponible": true
   },
   {
