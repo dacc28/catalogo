@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-29T03:35:02.921Z",
+ "actualizado": "2026-12-29T03:50:02.995Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -438,6 +438,19 @@
    "disponible": true
   },
   {
+   "codigo": "ANI-00151",
+   "nombre": "Anillo Brilloso Circular",
+   "categoria": "ANI",
+   "material": "Oro Laminado",
+   "precio": 35,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/8ce0cc3d418ef4d234af699366836dac.jpg",
+   "foto2": "fotos/8f62961845b1b918f170f026aec0a2c4.jpg",
+   "creado": "2026-12-16T21:10:46.841Z",
+   "disponible": true
+  },
+  {
    "codigo": "ANI-00152",
    "nombre": "Anillo Ojo Diamantes",
    "categoria": "ANI",
@@ -668,18 +681,6 @@
    "disponible": true
   },
   {
-   "codigo": "ARE-00052",
-   "nombre": "Aretes Xuping  Zebra con Dorado.",
-   "categoria": "ARE",
-   "material": "Acero Inoxidable",
-   "precio": 25,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/618a126f18dfc39531e088b44e04f4fb.jpg",
-   "creado": "2026-10-20T23:35:05.610Z",
-   "disponible": true
-  },
-  {
    "codigo": "ARE-00068",
    "nombre": "Arete D",
    "categoria": "ARE",
@@ -749,6 +750,18 @@
    "notas": "",
    "foto": "fotos/05e4d1d1317d07b601990cfa1aa362dd.jpg",
    "creado": "2026-11-07T21:14:48.951Z",
+   "disponible": true
+  },
+  {
+   "codigo": "ARE-00087",
+   "nombre": "Arracadas plata con rosa",
+   "categoria": "ARE",
+   "material": "Acero Inoxidable",
+   "precio": 35,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/dc5b9637b2a393f35f6f44c166c4faea.jpg",
+   "creado": "2026-11-07T21:22:26.865Z",
    "disponible": true
   },
   {
@@ -837,6 +850,19 @@
    "disponible": true
   },
   {
+   "codigo": "ARE-00142",
+   "nombre": "Aretes Chunky Libelula",
+   "categoria": "ARE",
+   "material": "Acero Inoxidable",
+   "precio": 35,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/49b348d9364129aba56a524ea1094dcc.jpg",
+   "foto2": "fotos/c95ed99aa16eeffdfcea7f2bf53477a5.jpg",
+   "creado": "2026-11-28T22:14:59.205Z",
+   "disponible": true
+  },
+  {
    "codigo": "ARE-00149",
    "nombre": "Arracadas Canasta con Pedreria",
    "categoria": "ARE",
@@ -859,6 +885,18 @@
    "notas": "",
    "foto": "fotos/4ac3fcd0fd24462f17e9b2399556fbbd.jpg",
    "creado": "2026-12-02T00:09:59.425Z",
+   "disponible": true
+  },
+  {
+   "codigo": "ARE-00159",
+   "nombre": "Huggies Corazon Blanco",
+   "categoria": "ARE",
+   "material": "Acero Inoxidable",
+   "precio": 35,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/b46194ad1b4aa9058037ce45816a6728.jpg",
+   "creado": "2026-12-02T00:18:26.310Z",
    "disponible": true
   },
   {
@@ -1003,6 +1041,19 @@
    "disponible": true
   },
   {
+   "codigo": "ARE-00236",
+   "nombre": "Broquel Ferrag.",
+   "categoria": "ARE",
+   "material": "Oro Laminado",
+   "precio": 35,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/7afa0f8ddadcee423d210cadf173dac1.jpg",
+   "foto2": "fotos/70abaa2461d64c15c21d070a641f5a29.jpg",
+   "creado": "2026-12-11T23:14:40.611Z",
+   "disponible": true
+  },
+  {
    "codigo": "ARE-00239",
    "nombre": "Broquel Florecita",
    "categoria": "ARE",
@@ -1133,6 +1184,31 @@
    "disponible": true
   },
   {
+   "codigo": "ARE-00265",
+   "nombre": "Arracadas Filas Blancos",
+   "categoria": "ARE",
+   "material": "Oro Laminado",
+   "precio": 35,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/f3cf957ce1725f848607481be2608fc4.jpg",
+   "creado": "2026-12-15T22:49:51.646Z",
+   "disponible": true
+  },
+  {
+   "codigo": "ARE-00266",
+   "nombre": "Huggies Diamantes Blancas",
+   "categoria": "ARE",
+   "material": "Oro Laminado",
+   "precio": 35,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/99123fde8fb2a2af820242ed102d5eae.jpg",
+   "foto2": "fotos/910f74fbb4dfba96436cc9eb25942d58.jpg",
+   "creado": "2026-12-15T22:56:57.004Z",
+   "disponible": true
+  },
+  {
    "codigo": "ARE-00269",
    "nombre": "Paquete de Aretes VANC Oscuro",
    "categoria": "ARE",
@@ -1182,6 +1258,18 @@
    "foto": "fotos/042240721c258620d6eaf4df02476276.jpg",
    "foto2": "fotos/fa47c6b4708f36f99eb0360fb18b3573.jpg",
    "creado": "2026-12-16T20:25:53.998Z",
+   "disponible": true
+  },
+  {
+   "codigo": "ARE-00296",
+   "nombre": "Par Broquel Fiesta",
+   "categoria": "ARE",
+   "material": "Oro Laminado",
+   "precio": 35,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/1d63dc131dc18c3dff9a8944800b1adf.jpg",
+   "creado": "2026-12-20T01:26:48.335Z",
    "disponible": true
   },
   {
@@ -1383,16 +1471,15 @@
    "disponible": true
   },
   {
-   "codigo": "ARE-00341",
-   "nombre": "Arete tonos neutrales",
+   "codigo": "ARE-00338",
+   "nombre": "Arete Dorado con turquesa",
    "categoria": "ARE",
-   "material": "Chapa De Oro",
+   "material": "Chapa de Oro",
    "precio": 35,
-   "etiqueta": "",
+   "etiqueta": "Últimas piezas",
    "notas": "",
-   "foto": "fotos/11efefa0823b114193fe57b707b1feba.jpg",
-   "foto2": "fotos/8509b7d1402249d207391ef516a6e6bd.jpg",
-   "creado": "2026-12-20T18:26:54.932Z",
+   "foto": "fotos/c7f6812106e672d19438eb399fe1d13e.jpg",
+   "creado": "2026-12-20T18:23:32.587Z",
    "disponible": true
   },
   {
@@ -1540,18 +1627,6 @@
    "notas": "",
    "foto": "fotos/e7f4a3d0c9f695d514d196c0f2568e1e.jpg",
    "creado": "2026-11-28T20:45:34.253Z",
-   "disponible": true
-  },
-  {
-   "codigo": "COL-00091",
-   "nombre": "Omega Bitono",
-   "categoria": "COL",
-   "material": "Acero Inoxidable",
-   "precio": 65,
-   "etiqueta": "",
-   "notas": "",
-   "foto": "fotos/820b34e452f1286bbf2894a73d94b97c.jpg",
-   "creado": "2026-11-28T20:48:35.907Z",
    "disponible": true
   },
   {
@@ -1843,6 +1918,18 @@
    "disponible": true
   },
   {
+   "codigo": "PUL-00055",
+   "nombre": "Pulsera 3 oros elefante",
+   "categoria": "PUL",
+   "material": "oro laminado",
+   "precio": 60,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/e919260706470dc42a69ba837d4496db.jpg",
+   "creado": "2026-11-17T20:19:27.054Z",
+   "disponible": true
+  },
+  {
    "codigo": "PUL-00096",
    "nombre": "Esclava CM",
    "categoria": "PUL",
@@ -1929,18 +2016,6 @@
    "disponible": true
   },
   {
-   "codigo": "PUL-00121",
-   "nombre": "Brazalete Colores Dijes Surtidos",
-   "categoria": "PUL",
-   "material": "Oro Laminado",
-   "precio": 55,
-   "etiqueta": "",
-   "notas": "",
-   "foto": "fotos/2483a8c3e42262f3fc4517fafffed293.jpg",
-   "creado": "2026-12-02T01:08:15.478Z",
-   "disponible": true
-  },
-  {
    "codigo": "PUL-00126",
    "nombre": "Pulsera Verde Marmoleada",
    "categoria": "PUL",
@@ -2004,15 +2079,16 @@
    "disponible": true
   },
   {
-   "codigo": "PUL-00162",
-   "nombre": "Brazalete Lunas",
+   "codigo": "PUL-00157",
+   "nombre": "Pulsera Pedreria Clara",
    "categoria": "PUL",
-   "material": "Oro Laminado",
-   "precio": 55,
-   "etiqueta": "",
+   "material": "Acero Inoxidable",
+   "precio": 45,
+   "etiqueta": "Últimas piezas",
    "notas": "",
-   "foto": "fotos/38f6271077a87844aba0c51ecaf94b1c.jpg",
-   "creado": "2026-12-20T00:53:40.587Z",
+   "foto": "fotos/d1e29c6c922d4ae9c8aa7d86a82f696d.jpg",
+   "foto2": "fotos/7793046d3f6c85392fd4469d483429c8.jpg",
+   "creado": "2026-12-16T20:56:13.489Z",
    "disponible": true
   },
   {
@@ -2183,19 +2259,6 @@
    "foto": "fotos/bfcb37d43369de4c4b46e000e579cbc7.jpg",
    "foto2": "fotos/4ff44b08151758952d531f49e78dda25.jpg",
    "creado": "2026-11-27T21:23:00.880Z",
-   "disponible": true
-  },
-  {
-   "codigo": "SIM-00001",
-   "nombre": "Simuladores Craqueleados",
-   "categoria": "SIM",
-   "material": "Acero Inoxidable",
-   "precio": 35,
-   "etiqueta": "",
-   "notas": "",
-   "foto": "fotos/bfca465b8842b4ce05e987ceaa56cf64.jpg",
-   "foto2": "fotos/e6ae4c4914250564dbde2c11aea5cfd0.jpg",
-   "creado": "2026-11-07T20:58:53.976Z",
    "disponible": true
   },
   {
