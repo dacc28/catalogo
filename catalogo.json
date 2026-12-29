@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-29T23:20:05.087Z",
+ "actualizado": "2026-12-29T23:35:04.209Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -2495,18 +2495,6 @@
    "notas": "",
    "foto": "fotos/121e1865c279e4dbe3a343eb22e0f25f.jpg",
    "creado": "2026-11-17T19:16:11.934Z",
-   "disponible": true
-  },
-  {
-   "codigo": "DIJ-00009",
-   "nombre": "Relicario piedra esmeralda",
-   "categoria": "DIJ",
-   "material": "Chapa de oro",
-   "precio": 35,
-   "etiqueta": "",
-   "notas": "",
-   "foto": "fotos/72e1d37213ea81fbf7e417ea53e654c7.jpg",
-   "creado": "2026-11-17T19:16:49.068Z",
    "disponible": true
   },
   {
