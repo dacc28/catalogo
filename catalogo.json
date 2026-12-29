@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-29T03:05:03.003Z",
+ "actualizado": "2026-12-29T03:20:03.295Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -801,18 +801,6 @@
    "disponible": true
   },
   {
-   "codigo": "ARE-00087",
-   "nombre": "Arracadas plata con rosa",
-   "categoria": "ARE",
-   "material": "Acero Inoxidable",
-   "precio": 35,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/dc5b9637b2a393f35f6f44c166c4faea.jpg",
-   "creado": "2026-11-07T21:22:26.865Z",
-   "disponible": true
-  },
-  {
    "codigo": "ARE-00088",
    "nombre": "Aretes Mariposa",
    "categoria": "ARE",
@@ -1244,18 +1232,6 @@
    "disponible": true
   },
   {
-   "codigo": "ARE-00265",
-   "nombre": "Arracadas Filas Blancos",
-   "categoria": "ARE",
-   "material": "Oro Laminado",
-   "precio": 35,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/f3cf957ce1725f848607481be2608fc4.jpg",
-   "creado": "2026-12-15T22:49:51.646Z",
-   "disponible": true
-  },
-  {
    "codigo": "ARE-00266",
    "nombre": "Huggies Diamantes Blancas",
    "categoria": "ARE",
@@ -1543,31 +1519,6 @@
    "disponible": true
   },
   {
-   "codigo": "ARE-00338",
-   "nombre": "Arete Dorado con turquesa",
-   "categoria": "ARE",
-   "material": "Chapa de Oro",
-   "precio": 35,
-   "etiqueta": "",
-   "notas": "",
-   "foto": "fotos/c7f6812106e672d19438eb399fe1d13e.jpg",
-   "creado": "2026-12-20T18:23:32.587Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ARE-00339",
-   "nombre": "Aretes vino con marmol",
-   "categoria": "ARE",
-   "material": "Chapa de Oro",
-   "precio": 35,
-   "etiqueta": "",
-   "notas": "",
-   "foto": "fotos/21d2605ba647e019d98b7c67b39c281c.jpg",
-   "foto2": "fotos/deb172cc20f860488cef4b11b1b26710.jpg",
-   "creado": "2026-12-20T18:24:53.568Z",
-   "disponible": true
-  },
-  {
    "codigo": "ARE-00341",
    "nombre": "Arete tonos neutrales",
    "categoria": "ARE",
@@ -1725,18 +1676,6 @@
    "foto": "fotos/43fed7c5a4fae633b16219b479b412ee.jpg",
    "foto2": "fotos/e71c48e42a1961628f5fd9ab4aa5d615.jpg",
    "creado": "2026-11-21T23:30:21.652Z",
-   "disponible": true
-  },
-  {
-   "codigo": "COL-00081",
-   "nombre": "Corbatin de nudo",
-   "categoria": "COL",
-   "material": "Acero Inoxidable",
-   "precio": 45,
-   "etiqueta": "",
-   "notas": "",
-   "foto": "fotos/fb76d2ec49779f5f7af7f861d3a17c88.jpg",
-   "creado": "2026-11-25T19:05:00.007Z",
    "disponible": true
   },
   {
@@ -2028,18 +1967,6 @@
    "disponible": true
   },
   {
-   "codigo": "PUL-00002",
-   "nombre": "Pulsera Colorida",
-   "categoria": "PUL",
-   "material": "Chapa de Oro",
-   "precio": 35,
-   "etiqueta": "",
-   "notas": "",
-   "foto": "fotos/c756c6cd13f9bba825c903a5fb31585a.jpg",
-   "creado": "2026-10-19T01:47:59.602Z",
-   "disponible": true
-  },
-  {
    "codigo": "PUL-00053",
    "nombre": "Pulsera 3 oros Dije Libelula",
    "categoria": "PUL",
@@ -2199,19 +2126,6 @@
    "disponible": true
   },
   {
-   "codigo": "PUL-00145",
-   "nombre": "Pulsera GG",
-   "categoria": "PUL",
-   "material": "Acero Inoxidable",
-   "precio": 45,
-   "etiqueta": "Dupe Alert",
-   "notas": "",
-   "foto": "fotos/abeb85180dc5986304ccd94b9940ace3.jpg",
-   "foto2": "fotos/e3b8b6f7e59f2493e2d45d47579c5362.jpg",
-   "creado": "2026-12-11T21:42:03.362Z",
-   "disponible": true
-  },
-  {
    "codigo": "PUL-00146",
    "nombre": "Pulsera Jade",
    "categoria": "PUL",
@@ -2222,19 +2136,6 @@
    "foto": "fotos/10adaa6740aa7cc16ea0ca54d997b288.jpg",
    "foto2": "fotos/95ae34514c9921360ebbba2bfb00b13d.jpg",
    "creado": "2026-12-11T21:42:30.316Z",
-   "disponible": true
-  },
-  {
-   "codigo": "PUL-00154",
-   "nombre": "Pulsera Estrella Brillosa Roja",
-   "categoria": "PUL",
-   "material": "Acero Inoxidable",
-   "precio": 45,
-   "etiqueta": "",
-   "notas": "",
-   "foto": "fotos/d075da8d3ece44f7966184afcbeca291.jpg",
-   "foto2": "fotos/a43646579e00dabeaa4a232904722621.jpg",
-   "creado": "2026-12-16T20:50:25.890Z",
    "disponible": true
   },
   {
@@ -2438,7 +2339,7 @@
    "categoria": "ROS",
    "material": "Oro Laminado",
    "precio": 90,
-   "etiqueta": "",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/bfcb37d43369de4c4b46e000e579cbc7.jpg",
    "foto2": "fotos/4ff44b08151758952d531f49e78dda25.jpg",
