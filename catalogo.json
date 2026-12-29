@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-29T04:05:03.048Z",
+ "actualizado": "2026-12-29T04:20:02.853Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -655,19 +655,6 @@
    "disponible": true
   },
   {
-   "codigo": "ANI-00190",
-   "nombre": "Anillo Cuadrado Plata Ajustable",
-   "categoria": "ANI",
-   "material": "Baño de Rodio",
-   "precio": 25,
-   "etiqueta": "",
-   "notas": "",
-   "foto": "fotos/0c2ca68ac726fcb21c9b25724924cc37.jpg",
-   "foto2": "fotos/aa12d0218100a8f6d7c53b782d7f632c.jpg",
-   "creado": "2026-12-19T23:54:15.300Z",
-   "disponible": true
-  },
-  {
    "codigo": "ANI-00191",
    "nombre": "Anillo Triangulo Dorado Ajustable",
    "categoria": "ANI",
@@ -1021,19 +1008,6 @@
    "foto": "fotos/95bb8f6af31620248ae7fe0cb1e5f05d.jpg",
    "foto2": "fotos/a1a3430f532f1efb81eb62da8cf22c4d.jpg",
    "creado": "2026-12-08T22:10:18.332Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ARE-00203",
-   "nombre": "Aretes Fiesta Largos",
-   "categoria": "ARE",
-   "material": "Chapa De Oro",
-   "precio": 35,
-   "etiqueta": "",
-   "notas": "",
-   "foto": "fotos/5b1159273086b3a4fa8b53cceb4bfbf8.jpg",
-   "foto2": "fotos/5189ccac525a20984b2aded3146fbb58.jpg",
-   "creado": "2026-12-11T20:11:30.271Z",
    "disponible": true
   },
   {
@@ -1967,42 +1941,6 @@
    "disponible": true
   },
   {
-   "codigo": "PUL-00102",
-   "nombre": "Pulsera Ajustable Celeste",
-   "categoria": "PUL",
-   "material": "Oro Laminado",
-   "precio": 45,
-   "etiqueta": "",
-   "notas": "",
-   "foto": "fotos/f7d12353099b9fa6b87816bfce40723b.jpg",
-   "creado": "2026-11-27T21:27:40.957Z",
-   "disponible": true
-  },
-  {
-   "codigo": "PUL-00103",
-   "nombre": "Pulsera Ajustable Verde Aqua",
-   "categoria": "PUL",
-   "material": "Oro Laminado",
-   "precio": 45,
-   "etiqueta": "",
-   "notas": "",
-   "foto": "fotos/74d38bfcc82b762c37cdfb272996bcf3.jpg",
-   "creado": "2026-11-27T21:28:22.705Z",
-   "disponible": true
-  },
-  {
-   "codigo": "PUL-00113",
-   "nombre": "Brazalete Ferr.",
-   "categoria": "PUL",
-   "material": "Oro Laminado",
-   "precio": 50,
-   "etiqueta": "",
-   "notas": "",
-   "foto": "fotos/3a91de91f5e4ceaa333dcc2730731ee6.jpg",
-   "creado": "2026-12-02T00:55:16.084Z",
-   "disponible": true
-  },
-  {
    "codigo": "PUL-00118",
    "nombre": "Brazalete Gucc",
    "categoria": "PUL",
@@ -2089,19 +2027,6 @@
    "disponible": true
   },
   {
-   "codigo": "PUL-00146",
-   "nombre": "Pulsera Jade",
-   "categoria": "PUL",
-   "material": "Acero Inoxidable",
-   "precio": 45,
-   "etiqueta": "",
-   "notas": "",
-   "foto": "fotos/10adaa6740aa7cc16ea0ca54d997b288.jpg",
-   "foto2": "fotos/95ae34514c9921360ebbba2bfb00b13d.jpg",
-   "creado": "2026-12-11T21:42:30.316Z",
-   "disponible": true
-  },
-  {
    "codigo": "PUL-00156",
    "nombre": "Pulsera Diamante Oscura",
    "categoria": "PUL",
@@ -2125,18 +2050,6 @@
    "foto": "fotos/d1e29c6c922d4ae9c8aa7d86a82f696d.jpg",
    "foto2": "fotos/7793046d3f6c85392fd4469d483429c8.jpg",
    "creado": "2026-12-16T20:56:13.489Z",
-   "disponible": true
-  },
-  {
-   "codigo": "PUL-00163",
-   "nombre": "Pulsera Hojas",
-   "categoria": "PUL",
-   "material": "Oro Laminado",
-   "precio": 45,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/65ca43e229b8e5bf393097c3b57aff8e.jpg",
-   "creado": "2026-12-20T00:56:24.729Z",
    "disponible": true
   },
   {
