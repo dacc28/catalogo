@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-29T23:35:04.209Z",
+ "actualizado": "2026-12-29T23:50:04.134Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -1662,7 +1662,7 @@
    "categoria": "ARE",
    "material": "Acero Inoxidable",
    "precio": 35,
-   "etiqueta": "",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/042240721c258620d6eaf4df02476276.jpg",
    "foto2": "fotos/fa47c6b4708f36f99eb0360fb18b3573.jpg",
@@ -2119,19 +2119,6 @@
    "disponible": true
   },
   {
-   "codigo": "ARE-00378",
-   "nombre": "Huggies Cuadrado",
-   "categoria": "ARE",
-   "material": "Oro Laminado",
-   "precio": 35,
-   "etiqueta": "",
-   "notas": "",
-   "foto": "fotos/2eb06fe0cef19cecf804d1dd90725b41.jpg",
-   "foto2": "fotos/984d0809d55c10d44e829bf5fb0f230a.jpg",
-   "creado": "2026-12-28T23:13:15.365Z",
-   "disponible": true
-  },
-  {
    "codigo": "ARE-00399",
    "nombre": "Huggies Corazon Colgante",
    "categoria": "ARE",
@@ -2283,7 +2270,7 @@
    "categoria": "CAD",
    "material": "Oro Laminado",
    "precio": 35,
-   "etiqueta": "",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "",
    "creado": "2026-12-28T22:47:33.956Z",
