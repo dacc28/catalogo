@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-29T20:25:02.271Z",
+ "actualizado": "2026-12-29T20:55:02.801Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -349,6 +349,18 @@
    "notas": "",
    "foto": "fotos/7a1971b5dabf80436ace7e4f78d5073c.jpg",
    "creado": "2026-12-05T23:34:54.150Z",
+   "disponible": true
+  },
+  {
+   "codigo": "ANI-00115",
+   "nombre": "Anillo Chunky Ajustable",
+   "categoria": "ANI",
+   "material": "Acero Inoxidable",
+   "precio": 30,
+   "etiqueta": "",
+   "notas": "",
+   "foto": "fotos/89efa71d2ca82eaee43b31c206aeb7b1.jpg",
+   "creado": "2026-12-06T00:00:37.021Z",
    "disponible": true
   },
   {
@@ -1067,6 +1079,18 @@
    "notas": "",
    "foto": "fotos/547a82e007eb0eaf106b03d98029b02c.jpg",
    "creado": "2026-11-27T21:42:31.627Z",
+   "disponible": true
+  },
+  {
+   "codigo": "ARE-00136",
+   "nombre": "Arete Tou Dorado",
+   "categoria": "ARE",
+   "material": "Acero Inoxidable",
+   "precio": 40,
+   "etiqueta": "",
+   "notas": "",
+   "foto": "fotos/4db7997fca77a3e1739ff373cca23482.jpg",
+   "creado": "2026-11-27T22:33:49.297Z",
    "disponible": true
   },
   {
@@ -2204,6 +2228,18 @@
    "foto": "fotos/9745a9abbf5426b98b8c323d69da8ce8.jpg",
    "foto2": "fotos/aeab99af349e9695c700dd9da8f72d27.jpg",
    "creado": "2026-11-21T19:55:16.699Z",
+   "disponible": true
+  },
+  {
+   "codigo": "CAD-00028",
+   "nombre": "Arete Tou Plateado",
+   "categoria": "ARE",
+   "material": "Acero Inoxidable",
+   "precio": 50,
+   "etiqueta": "",
+   "notas": "",
+   "foto": "fotos/f9d2900ccd389d6dc1302621700e98e8.jpg",
+   "creado": "2026-11-27T22:34:47.277Z",
    "disponible": true
   },
   {
