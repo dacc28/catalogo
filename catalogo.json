@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-29T03:50:02.995Z",
+ "actualizado": "2026-12-29T04:05:03.048Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -83,6 +83,42 @@
    "notas": "",
    "foto": "fotos/d035794c8f69081f8c1e3abc9759a9c8.jpg",
    "creado": "2026-10-27T00:54:27.042Z",
+   "disponible": true
+  },
+  {
+   "codigo": "ANI-00028",
+   "nombre": "Anillo Ajustable Churumbela Dorado",
+   "categoria": "ANI",
+   "material": "Chapa De Oro",
+   "precio": 40,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/88ad23468ff109625a124a376a311557.jpg",
+   "creado": "2026-10-27T01:11:58.964Z",
+   "disponible": true
+  },
+  {
+   "codigo": "ANI-00034",
+   "nombre": "Anillo Cartie Dorado con brillo Talla7",
+   "categoria": "ANI",
+   "material": "Acero Inoxidable",
+   "precio": 35,
+   "etiqueta": "Dupe Alert",
+   "notas": "",
+   "foto": "fotos/0cea7a46c4415de7defb1685bc8f6a51.jpg",
+   "creado": "2026-11-17T23:29:26.247Z",
+   "disponible": true
+  },
+  {
+   "codigo": "ANI-00035",
+   "nombre": "Anillo Cartie plata con flor Talla7",
+   "categoria": "ANI",
+   "material": "Acero Inoxidable",
+   "precio": 35,
+   "etiqueta": "Dupe Alert",
+   "notas": "",
+   "foto": "fotos/054c849f89290f08ab19afcad22ddc0b.jpg",
+   "creado": "2026-11-17T23:30:17.572Z",
    "disponible": true
   },
   {
@@ -417,7 +453,7 @@
    "categoria": "ANI",
    "material": "Oro Laminado",
    "precio": 35,
-   "etiqueta": "Últimas piezas",
+   "etiqueta": "",
    "notas": "",
    "foto": "fotos/2f200f263062825d6766059df8dd6f5a.jpg",
    "foto2": "fotos/211cc599e9a5fb811d625f9031448fb2.jpg",
@@ -508,7 +544,7 @@
    "categoria": "ANI",
    "material": "Oro Laminado",
    "precio": 40,
-   "etiqueta": "Últimas piezas",
+   "etiqueta": "",
    "notas": "",
    "foto": "fotos/8d66cfe7a556e6019782c6008eaa710e.jpg",
    "foto2": "fotos/3a688f8a157b69511ef2ced6d2c9ccde.jpg",
@@ -565,6 +601,19 @@
    "foto": "fotos/aa9f00c7a94a25aed0538463c64aa82d.jpg",
    "foto2": "fotos/3d311f15b1f30850554ab767d58e9de8.jpg",
    "creado": "2026-12-19T22:59:10.229Z",
+   "disponible": true
+  },
+  {
+   "codigo": "ANI-00173",
+   "nombre": "Anillo Marquesa Biselada Plata Ajustable",
+   "categoria": "ANI",
+   "material": "Baño de Rodio",
+   "precio": 35,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/db3e4503c83cb35aa261f045dd88b86f.jpg",
+   "foto2": "fotos/7bfc9e602293e6f0f22e1467f56cdc89.jpg",
+   "creado": "2026-12-19T23:03:50.881Z",
    "disponible": true
   },
   {
@@ -690,18 +739,6 @@
    "notas": "",
    "foto": "fotos/aa12c681bfc9f643b6d69614b3d7bdea.jpg",
    "creado": "2026-11-07T20:55:14.182Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ARE-00070",
-   "nombre": "Arracadas brillantes",
-   "categoria": "ARE",
-   "material": "Acero Inoxidable",
-   "precio": 35,
-   "etiqueta": "",
-   "notas": "",
-   "foto": "fotos/732b679b0200947c01030234fde3fe2e.jpg",
-   "creado": "2026-11-07T21:02:03.417Z",
    "disponible": true
   },
   {
@@ -876,6 +913,18 @@
    "disponible": true
   },
   {
+   "codigo": "ARE-00151",
+   "nombre": "Aretes fiesta Espacial",
+   "categoria": "ARE",
+   "material": "Acero Inoxidable",
+   "precio": 35,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/3b84d62d5b13f6a0a50ba46fea4178bf.jpg",
+   "creado": "2026-12-02T00:09:01.466Z",
+   "disponible": true
+  },
+  {
    "codigo": "ARE-00152",
    "nombre": "Aretes colgante turquesa",
    "categoria": "ARE",
@@ -897,6 +946,18 @@
    "notas": "",
    "foto": "fotos/b46194ad1b4aa9058037ce45816a6728.jpg",
    "creado": "2026-12-02T00:18:26.310Z",
+   "disponible": true
+  },
+  {
+   "codigo": "ARE-00160",
+   "nombre": "Aretes Gota Plata Colores",
+   "categoria": "ARE",
+   "material": "Acero Inoxidable",
+   "precio": 35,
+   "etiqueta": "Dupe Alert",
+   "notas": "",
+   "foto": "fotos/a9ccd0b8d1a8d0fea181f9a857093185.jpg",
+   "creado": "2026-12-02T00:19:00.701Z",
    "disponible": true
   },
   {
@@ -1323,18 +1384,6 @@
    "disponible": true
   },
   {
-   "codigo": "ARE-00321",
-   "nombre": "Paquete 3 pares Tornasol",
-   "categoria": "ARE",
-   "material": "Oro Laminado",
-   "precio": 35,
-   "etiqueta": "",
-   "notas": "",
-   "foto": "fotos/73fee0170d432908f930526bf993324c.jpg",
-   "creado": "2026-12-20T18:03:26.211Z",
-   "disponible": true
-  },
-  {
    "codigo": "ARE-00323",
    "nombre": "Arete de fiesta rectangulo rosa",
    "categoria": "ARE",
@@ -1421,19 +1470,6 @@
    "disponible": true
   },
   {
-   "codigo": "ARE-00331",
-   "nombre": "Arete de fiesta Rectangulo Rojo",
-   "categoria": "ARE",
-   "material": "Chapa de Oro",
-   "precio": 35,
-   "etiqueta": "",
-   "notas": "",
-   "foto": "fotos/df780e9d0eda69f7a42336eeb33bef49.jpg",
-   "foto2": "fotos/8cef24e44afd90bbfdd06fe104727370.jpg",
-   "creado": "2026-12-20T18:13:03.411Z",
-   "disponible": true
-  },
-  {
    "codigo": "ARE-00333",
    "nombre": "Arete de fiesta Blanco",
    "categoria": "ARE",
@@ -1495,18 +1531,6 @@
    "disponible": true
   },
   {
-   "codigo": "CAD-00015",
-   "nombre": "Cadena Diseño 45cm",
-   "categoria": "CAD",
-   "material": "Oro Laminado",
-   "precio": 45,
-   "etiqueta": "",
-   "notas": "",
-   "foto": "fotos/cbb13247c0a53f341d38b6b0d4cec126.jpg",
-   "creado": "2026-11-07T20:27:31.336Z",
-   "disponible": true
-  },
-  {
    "codigo": "CAD-00016",
    "nombre": "Cadena Barbada 45cm",
    "categoria": "CAD",
@@ -1528,6 +1552,18 @@
    "notas": "",
    "foto": "fotos/50dc915677dcbf20c8caa2f75850477e.jpg",
    "creado": "2026-11-20T03:08:56.379Z",
+   "disponible": true
+  },
+  {
+   "codigo": "CAD-00029",
+   "nombre": "Cadena Huesitos Xuping 40cm",
+   "categoria": "CAD",
+   "material": "Oro Laminado",
+   "precio": 40,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/158a0eaf0fc2e1c0da4dc33b0cbf8852.jpg",
+   "creado": "2026-12-20T00:20:25.260Z",
    "disponible": true
   },
   {
@@ -1695,7 +1731,7 @@
    "categoria": "DIJ",
    "material": "Chapa de oro",
    "precio": 35,
-   "etiqueta": "Últimas piezas",
+   "etiqueta": "",
    "notas": "",
    "foto": "fotos/72e1d37213ea81fbf7e417ea53e654c7.jpg",
    "creado": "2026-11-17T19:16:49.068Z",
@@ -1735,18 +1771,6 @@
    "notas": "",
    "foto": "fotos/be87e1b2a91c3309451cc8ccf114619f.jpg",
    "creado": "2026-11-17T23:37:53.898Z",
-   "disponible": true
-  },
-  {
-   "codigo": "DIJ-00019",
-   "nombre": "Dije Virgen Ovalado",
-   "categoria": "DIJ",
-   "material": "Oro Laminado",
-   "precio": 30,
-   "etiqueta": "",
-   "notas": "",
-   "foto": "fotos/da842551580bcd052ea237a0ad2dceca.jpg",
-   "creado": "2026-11-17T23:39:03.293Z",
    "disponible": true
   },
   {
@@ -2016,6 +2040,18 @@
    "disponible": true
   },
   {
+   "codigo": "PUL-00121",
+   "nombre": "Brazalete Colores Dijes Surtidos",
+   "categoria": "PUL",
+   "material": "Oro Laminado",
+   "precio": 55,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/2483a8c3e42262f3fc4517fafffed293.jpg",
+   "creado": "2026-12-02T01:08:15.478Z",
+   "disponible": true
+  },
+  {
    "codigo": "PUL-00126",
    "nombre": "Pulsera Verde Marmoleada",
    "categoria": "PUL",
@@ -2045,7 +2081,7 @@
    "categoria": "PUL",
    "material": "Acero Inoxidable",
    "precio": 45,
-   "etiqueta": "Últimas piezas",
+   "etiqueta": "",
    "notas": "",
    "foto": "fotos/65638de562708f8b0c87a4457fd1a79b.jpg",
    "foto2": "fotos/1060fc03ef04ab2f9cb7a3b288916e74.jpg",
