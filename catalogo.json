@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-29T02:20:03.826Z",
+ "actualizado": "2026-12-29T02:35:03.168Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -718,18 +718,6 @@
    "disponible": true
   },
   {
-   "codigo": "ARE-00026",
-   "nombre": "Aretes Xuping  Corazón Negro",
-   "categoria": "ARE",
-   "material": "Acero Inoxidable",
-   "precio": 35,
-   "etiqueta": "",
-   "notas": "",
-   "foto": "fotos/2efc4e38768544719976c06b59927940.jpg",
-   "creado": "2026-10-20T23:08:48.845Z",
-   "disponible": true
-  },
-  {
    "codigo": "ARE-00030",
    "nombre": "Aretes Xuping  Figura Rosa",
    "categoria": "ARE",
@@ -739,42 +727,6 @@
    "notas": "",
    "foto": "fotos/94d3d63f4edd45d5ab77226af5667dc1.jpg",
    "creado": "2026-10-20T23:11:59.577Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ARE-00036",
-   "nombre": "Aretes Xuping  Colgante Aqua",
-   "categoria": "ARE",
-   "material": "Acero Inoxidable",
-   "precio": 35,
-   "etiqueta": "",
-   "notas": "",
-   "foto": "fotos/3c090beb932e26d6e3e3da6d7587f74a.jpg",
-   "creado": "2026-10-20T23:19:58.813Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ARE-00042",
-   "nombre": "Aretes Xuping  Espiga Ambar",
-   "categoria": "ARE",
-   "material": "Acero Inoxidable",
-   "precio": 35,
-   "etiqueta": "",
-   "notas": "",
-   "foto": "fotos/226b326b9a21cb3f7d1ddc83439d3d46.jpg",
-   "creado": "2026-10-20T23:28:18.658Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ARE-00050",
-   "nombre": "Aretes Xuping  Verde Manzana",
-   "categoria": "ARE",
-   "material": "Acero Inoxidable",
-   "precio": 25,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/3381139ec490a66319471e67b736bc37.jpg",
-   "creado": "2026-10-20T23:34:00.795Z",
    "disponible": true
   },
   {
@@ -1135,19 +1087,6 @@
    "disponible": true
   },
   {
-   "codigo": "ARE-00216",
-   "nombre": "Aretes Rectangulo Bitono",
-   "categoria": "ARE",
-   "material": "Acero Inoxidable",
-   "precio": 35,
-   "etiqueta": "",
-   "notas": "",
-   "foto": "fotos/e87f65bfb2c284456b91ee53f6638f33.jpg",
-   "foto2": "fotos/2af134c2ca7799248dcf586cecfe0a59.jpg",
-   "creado": "2026-12-11T21:44:02.277Z",
-   "disponible": true
-  },
-  {
    "codigo": "ARE-00218",
    "nombre": "Aretes Tendencia Flor",
    "categoria": "ARE",
@@ -1200,19 +1139,6 @@
    "disponible": true
   },
   {
-   "codigo": "ARE-00229",
-   "nombre": "Broqueles Rosas",
-   "categoria": "ARE",
-   "material": "Oro Laminado",
-   "precio": 35,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/ae29658cdc13d2cf08c72b6e173010d1.jpg",
-   "foto2": "fotos/7c91d5d7bb26a15acd4c8851d32fe11d.jpg",
-   "creado": "2026-12-11T23:07:24.942Z",
-   "disponible": true
-  },
-  {
    "codigo": "ARE-00234",
    "nombre": "Broqueles Moño",
    "categoria": "ARE",
@@ -1239,19 +1165,6 @@
    "disponible": true
   },
   {
-   "codigo": "ARE-00237",
-   "nombre": "Broqueles Rosa",
-   "categoria": "ARE",
-   "material": "Oro Laminado",
-   "precio": 35,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/1c40e6ecdeda5871b6292c01c7f72ada.jpg",
-   "foto2": "fotos/4b5f6a5745fb8167d67863a78216bfd6.jpg",
-   "creado": "2026-12-11T23:15:41.952Z",
-   "disponible": true
-  },
-  {
    "codigo": "ARE-00239",
    "nombre": "Broquel Florecita",
    "categoria": "ARE",
@@ -1270,7 +1183,7 @@
    "categoria": "ARE",
    "material": "Oro Laminado",
    "precio": 35,
-   "etiqueta": "",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/3dd56db438c38fbe1da27d2154759a9e.jpg",
    "foto2": "fotos/0594f0bfa04f6766b88d3f06672bb0d2.jpg",
@@ -1707,19 +1620,6 @@
    "disponible": true
   },
   {
-   "codigo": "ARE-00336",
-   "nombre": "Arete de fiesta Gris",
-   "categoria": "ARE",
-   "material": "Chapa de Oro",
-   "precio": 35,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/462c76046b8a4869c03a0f76f528d7a4.jpg",
-   "foto2": "fotos/762e8b70c4660abcbe284fc322e75eb7.jpg",
-   "creado": "2026-12-20T18:21:04.537Z",
-   "disponible": true
-  },
-  {
    "codigo": "ARE-00338",
    "nombre": "Arete Dorado con turquesa",
    "categoria": "ARE",
@@ -1839,54 +1739,6 @@
    "notas": "",
    "foto": "fotos/8474d4ecad940a3560158b7eeb595828.jpg",
    "creado": "2026-12-20T00:23:24.997Z",
-   "disponible": true
-  },
-  {
-   "codigo": "COL-00005",
-   "nombre": "Collar Yakli Azul",
-   "categoria": "COL",
-   "material": "Yakli con Acero Inoxidable",
-   "precio": 45,
-   "etiqueta": "En Tendencia",
-   "notas": "",
-   "foto": "fotos/5d9c078db8e30f32ea9249cc76180c63.jpg",
-   "creado": "2026-10-19T01:04:03.209Z",
-   "disponible": true
-  },
-  {
-   "codigo": "COL-00043",
-   "nombre": "Collar de Chicle Azul",
-   "categoria": "COL",
-   "material": "Yakli",
-   "precio": 60,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/18177cbdd1e1807fde3e8028d590f257.jpg",
-   "creado": "2026-10-20T16:31:38.009Z",
-   "disponible": true
-  },
-  {
-   "codigo": "COL-00044",
-   "nombre": "Collar de Chicle Crema",
-   "categoria": "COL",
-   "material": "Yakli",
-   "precio": 60,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/d6c6ef9c82544a016fe6528c23088aa6.jpg",
-   "creado": "2026-10-20T16:33:21.277Z",
-   "disponible": true
-  },
-  {
-   "codigo": "COL-00045",
-   "nombre": "Collar de Chicle Amarillo",
-   "categoria": "COL",
-   "material": "Yakli",
-   "precio": 60,
-   "etiqueta": "Más Vendido",
-   "notas": "",
-   "foto": "fotos/67e9cfb8071fcbdab64cd4180946deb6.jpg",
-   "creado": "2026-10-20T16:33:54.094Z",
    "disponible": true
   },
   {
