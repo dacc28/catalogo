@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-29T16:56:09.079Z",
+ "actualizado": "2026-12-29T17:01:55.358Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -47,7 +47,7 @@
    "p": "ROS"
   }
  ],
- "piezas": 859,
+ "piezas": 975,
  "productos": [
   {
    "codigo": "ANI-00008",
@@ -626,6 +626,45 @@
    "notas": "",
    "foto": "fotos/32997a73fb9ed308d110789bd9d0c925.jpg",
    "creado": "2026-12-22T17:56:09.982Z",
+   "disponible": true
+  },
+  {
+   "codigo": "ANI-00200",
+   "nombre": "Anillo Clavo Dorado Ajustable",
+   "categoria": "ANI",
+   "material": "Oro Laminado",
+   "precio": 30,
+   "etiqueta": "",
+   "notas": "",
+   "foto": "fotos/9f439b35c28db9e63313d180548a59e5.jpg",
+   "foto2": "fotos/a54b37ad1d8ea5060c0b4fee2377bd9c.jpg",
+   "creado": "2026-12-28T21:00:15.652Z",
+   "disponible": true
+  },
+  {
+   "codigo": "ANI-00206",
+   "nombre": "Anillo Compromiso Dorado Ajustable",
+   "categoria": "ANI",
+   "material": "Oro Laminado",
+   "precio": 30,
+   "etiqueta": "",
+   "notas": "",
+   "foto": "fotos/20c288a1d4fb98ba3fd5664f2628fda7.jpg",
+   "foto2": "fotos/78618d3cb46b3cef8b89f6308856019d.jpg",
+   "creado": "2026-12-28T21:14:35.731Z",
+   "disponible": true
+  },
+  {
+   "codigo": "ANI-00208",
+   "nombre": "Anillo compromiso chico dorado ajustable",
+   "categoria": "ANI",
+   "material": "Oro Laminado",
+   "precio": 30,
+   "etiqueta": "",
+   "notas": "",
+   "foto": "fotos/f22307ae85706612038513135086bb22.jpg",
+   "foto2": "fotos/ce86fe57959efe87d8f11678b6c466ad.jpg",
+   "creado": "2026-12-28T21:17:21.117Z",
    "disponible": true
   },
   {
@@ -1417,6 +1456,136 @@
    "disponible": true
   },
   {
+   "codigo": "ARE-00344",
+   "nombre": "Huggies Corazon",
+   "categoria": "ARE",
+   "material": "Oro Laminado",
+   "precio": 35,
+   "etiqueta": "",
+   "notas": "",
+   "foto": "fotos/2df0860e87376a12314a0df0c0feb604.jpg",
+   "foto2": "fotos/c033a05503a4c159a737f94035e7d966.jpg",
+   "creado": "2026-12-28T21:42:51.135Z",
+   "disponible": true
+  },
+  {
+   "codigo": "ARE-00345",
+   "nombre": "Broquel Niña",
+   "categoria": "ARE",
+   "material": "Oro Laminado",
+   "precio": 35,
+   "etiqueta": "",
+   "notas": "",
+   "foto": "fotos/a7ba3d7a3e690f312c9dcb94ce0a85eb.jpg",
+   "foto2": "fotos/a21ed751f14d2320ee2f9301d5e4a33e.jpg",
+   "creado": "2026-12-28T21:48:02.260Z",
+   "disponible": true
+  },
+  {
+   "codigo": "ARE-00360",
+   "nombre": "Huggies Corazon chico",
+   "categoria": "ARE",
+   "material": "Oro Laminado",
+   "precio": 30,
+   "etiqueta": "",
+   "notas": "",
+   "foto": "fotos/ef5566c55241504f531b0ea23b48e3ce.jpg",
+   "foto2": "fotos/519c4fbcb7a45d5b34913e71dad62cc6.jpg",
+   "creado": "2026-12-28T22:57:28.977Z",
+   "disponible": true
+  },
+  {
+   "codigo": "ARE-00362",
+   "nombre": "Huggies figuras oro rosa",
+   "categoria": "ARE",
+   "material": "Oro laminado",
+   "precio": 35,
+   "etiqueta": "",
+   "notas": "",
+   "foto": "fotos/67466e7b99df46894729c44e2668af21.jpg",
+   "foto2": "fotos/9742bb8eaa5e5bb77102c0a51271cece.jpg",
+   "creado": "2026-12-28T22:59:24.945Z",
+   "disponible": true
+  },
+  {
+   "codigo": "ARE-00367",
+   "nombre": "Huggies Nube",
+   "categoria": "ARE",
+   "material": "Oro Laminado",
+   "precio": 35,
+   "etiqueta": "",
+   "notas": "",
+   "foto": "fotos/98f7f513e1b1bdeeb343bad6fb2d5f94.jpg",
+   "foto2": "fotos/44f45467e66aeed5aa025f3e382c0bcb.jpg",
+   "creado": "2026-12-28T23:03:51.104Z",
+   "disponible": true
+  },
+  {
+   "codigo": "ARE-00368",
+   "nombre": "Huggies Marquesas",
+   "categoria": "ARE",
+   "material": "Oro Laminado1",
+   "precio": 35,
+   "etiqueta": "",
+   "notas": "",
+   "foto": "fotos/dc37644611606544ba86877d951c67a4.jpg",
+   "foto2": "fotos/f6b3128c20f75c82c129f7ed713aa9ac.jpg",
+   "creado": "2026-12-28T23:04:35.009Z",
+   "disponible": true
+  },
+  {
+   "codigo": "ARE-00369",
+   "nombre": "Huggies Moño",
+   "categoria": "ARE",
+   "material": "Oro Laminado",
+   "precio": 35,
+   "etiqueta": "",
+   "notas": "",
+   "foto": "fotos/12f9726d3b0c0b1d1877ab4060cd4a88.jpg",
+   "foto2": "fotos/72badee9c9fda7338e87023ce2afaf3d.jpg",
+   "creado": "2026-12-28T23:05:29.787Z",
+   "disponible": true
+  },
+  {
+   "codigo": "ARE-00376",
+   "nombre": "Broquel Peineta",
+   "categoria": "ARE",
+   "material": "Oro Laminado",
+   "precio": 35,
+   "etiqueta": "",
+   "notas": "",
+   "foto": "fotos/a318b14408092e20e957fc78b90653c4.jpg",
+   "foto2": "fotos/dca6387bec2d1a4fae08f3214dd6b992.jpg",
+   "creado": "2026-12-28T23:12:20.954Z",
+   "disponible": true
+  },
+  {
+   "codigo": "ARE-00378",
+   "nombre": "Huggies Cuadrado",
+   "categoria": "ARE",
+   "material": "Oro Laminado",
+   "precio": 35,
+   "etiqueta": "",
+   "notas": "",
+   "foto": "fotos/2eb06fe0cef19cecf804d1dd90725b41.jpg",
+   "foto2": "fotos/984d0809d55c10d44e829bf5fb0f230a.jpg",
+   "creado": "2026-12-28T23:13:15.365Z",
+   "disponible": true
+  },
+  {
+   "codigo": "ARE-00399",
+   "nombre": "Huggies Corazon Colgante",
+   "categoria": "ARE",
+   "material": "Oro Laminado",
+   "precio": 35,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/18d3247e252c35cc5b141e9ac9bf9058.jpg",
+   "foto2": "fotos/57fa229931e7a8b67cfe7db28ecec7ea.jpg",
+   "creado": "2026-12-28T23:37:26.906Z",
+   "disponible": true
+  },
+  {
    "codigo": "CAD-00004",
    "nombre": "Cadena Eslabon 45cm",
    "categoria": "CAD",
@@ -1486,6 +1655,18 @@
    "notas": "",
    "foto": "fotos/8474d4ecad940a3560158b7eeb595828.jpg",
    "creado": "2026-12-20T00:23:24.997Z",
+   "disponible": true
+  },
+  {
+   "codigo": "COL-00038",
+   "nombre": "Collar Dupe 3 puntos",
+   "categoria": "COL",
+   "material": "Acero Inoxidable",
+   "precio": 55,
+   "etiqueta": "Dupe Alert",
+   "notas": "Dupe Messika",
+   "foto": "fotos/1cb0d53eb9b93eda7cea6f6a786683a9.jpg",
+   "creado": "2026-10-20T16:09:00.792Z",
    "disponible": true
   },
   {
@@ -1609,6 +1790,18 @@
    "notas": "",
    "foto": "fotos/260046788f9ed634935f0a606e6cad4e.jpg",
    "creado": "2026-12-08T21:36:32.346Z",
+   "disponible": true
+  },
+  {
+   "codigo": "COL-00146",
+   "nombre": "Collar Tendencia con Diamante Rosa",
+   "categoria": "COL",
+   "material": "Oro Laminado",
+   "precio": 60,
+   "etiqueta": "",
+   "notas": "",
+   "foto": "fotos/92f0bd0ac33393e03a8299b1b49c385e.jpg",
+   "creado": "2026-12-28T19:03:00.902Z",
    "disponible": true
   },
   {
