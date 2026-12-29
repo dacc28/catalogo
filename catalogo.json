@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-29T00:05:03.355Z",
+ "actualizado": "2026-12-29T01:50:03.465Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -887,30 +887,6 @@
    "disponible": true
   },
   {
-   "codigo": "ARE-00087",
-   "nombre": "Arracadas plata con rosa",
-   "categoria": "ARE",
-   "material": "Acero Inoxidable",
-   "precio": 35,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/dc5b9637b2a393f35f6f44c166c4faea.jpg",
-   "creado": "2026-11-07T21:22:26.865Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ARE-00088",
-   "nombre": "Aretes Mariposa",
-   "categoria": "ARE",
-   "material": "Acero Inoxidable",
-   "precio": 35,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/bda144d22cf6aeebbf9f6b910055564b.jpg",
-   "creado": "2026-11-07T21:24:15.224Z",
-   "disponible": true
-  },
-  {
    "codigo": "ARE-00095",
    "nombre": "Aretes Corazon Esmeralda",
    "categoria": "ARE",
@@ -1006,19 +982,6 @@
    "foto": "fotos/49b348d9364129aba56a524ea1094dcc.jpg",
    "foto2": "fotos/c95ed99aa16eeffdfcea7f2bf53477a5.jpg",
    "creado": "2026-11-28T22:14:59.205Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ARE-00149",
-   "nombre": "Arracadas Canasta con Pedreria",
-   "categoria": "ARE",
-   "material": "Acero Inoxidable",
-   "precio": 35,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/79455f1b3b8289785de0e0cf458dfe09.jpg",
-   "foto2": "fotos/73b71f521815f8e3707a5ddddbc30044.jpg",
-   "creado": "2026-12-02T00:05:32.463Z",
    "disponible": true
   },
   {
@@ -1263,19 +1226,6 @@
    "disponible": true
   },
   {
-   "codigo": "ARE-00236",
-   "nombre": "Broquel Ferrag.",
-   "categoria": "ARE",
-   "material": "Oro Laminado",
-   "precio": 35,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/7afa0f8ddadcee423d210cadf173dac1.jpg",
-   "foto2": "fotos/70abaa2461d64c15c21d070a641f5a29.jpg",
-   "creado": "2026-12-11T23:14:40.611Z",
-   "disponible": true
-  },
-  {
    "codigo": "ARE-00237",
    "nombre": "Broqueles Rosa",
    "categoria": "ARE",
@@ -1419,31 +1369,6 @@
    "disponible": true
   },
   {
-   "codigo": "ARE-00265",
-   "nombre": "Arracadas Filas Blancos",
-   "categoria": "ARE",
-   "material": "Oro Laminado",
-   "precio": 35,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/f3cf957ce1725f848607481be2608fc4.jpg",
-   "creado": "2026-12-15T22:49:51.646Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ARE-00266",
-   "nombre": "Huggies Diamantes Blancas",
-   "categoria": "ARE",
-   "material": "Oro Laminado",
-   "precio": 35,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/99123fde8fb2a2af820242ed102d5eae.jpg",
-   "foto2": "fotos/910f74fbb4dfba96436cc9eb25942d58.jpg",
-   "creado": "2026-12-15T22:56:57.004Z",
-   "disponible": true
-  },
-  {
    "codigo": "ARE-00269",
    "nombre": "Paquete de Aretes VANC Oscuro",
    "categoria": "ARE",
@@ -1496,18 +1421,6 @@
    "disponible": true
   },
   {
-   "codigo": "ARE-00296",
-   "nombre": "Par Broquel Fiesta",
-   "categoria": "ARE",
-   "material": "Oro Laminado",
-   "precio": 35,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/1d63dc131dc18c3dff9a8944800b1adf.jpg",
-   "creado": "2026-12-20T01:26:48.335Z",
-   "disponible": true
-  },
-  {
    "codigo": "ARE-00303",
    "nombre": "Huggies Elefante",
    "categoria": "ARE",
@@ -1543,18 +1456,6 @@
    "foto": "fotos/234048f7d3eac1ca2c47158c1308aada.jpg",
    "foto2": "fotos/f1d3528f4f22f92a7c90daa5c9b17890.jpg",
    "creado": "2026-12-20T17:51:48.700Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ARE-00313",
-   "nombre": "Pulsera Doble Flor",
-   "categoria": "PUL",
-   "material": "Acero Inoxidable",
-   "precio": 45,
-   "etiqueta": "",
-   "notas": "",
-   "foto": "fotos/13668ea1bc9ef65adb89f821796cc957.jpg",
-   "creado": "2026-12-20T17:52:29.964Z",
    "disponible": true
   },
   {
