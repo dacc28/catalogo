@@ -7480,7 +7480,7 @@ body:has(.mvwl-back) .toast{z-index:96}
   document.addEventListener("click",e=>{ const b=e.target&&e.target.closest&&e.target.closest("nav.tabs [data-view=web]"); if(b) setTimeout(()=>{ try{ setView("web"); }catch(x){} },0); },true);
 })();
 </script>
-<script id="catAssets" type="application/json">null</script><script id="mv-cat-js">/* mvLigero: los recursos del catálogo PDF se bajan aparte, en segundo plano */(function(){var V="e8dd5f2567",p=null;function carga(){if(p)return p;p=fetch("cat-recursos.json?v="+V).then(function(r){if(!r.ok)throw new Error("HTTP "+r.status);return r.text()}).then(function(t){if(!t||t.charAt(0)!=="{"||t.length<1000)throw new Error("incompleto");document.getElementById("catAssets").textContent=t;return true}).catch(function(e){p=null;try{console.warn("recursos del catalogo",e)}catch(x){}return false});return p}window.mvCatRecursos=carga;function pronto(){setTimeout(carga,2500)}if(document.readyState==="complete")pronto();else window.addEventListener("load",pronto);/* si alguien pide el catálogo antes de que lleguen, se piden en ese momento */var k=0,t=setInterval(function(){if(typeof window.catAssets==="function"&&!window.catAssets.__mv){var o=window.catAssets;var n=function(){var r=o();if(!r){carga();try{if(typeof toast==="function")toast("Preparando los recursos del catálogo… vuelve a intentar en unos segundos",true)}catch(e){}}return r};n.__mv=true;window.catAssets=n;clearInterval(t)}else if(++k>200)clearInterval(t)},250)})();</script><script id="mv-ver-js">window.__mvVer="20261226p";</script>
+<script id="catAssets" type="application/json">null</script><script id="mv-cat-js">/* mvLigero: los recursos del catálogo PDF se bajan aparte, en segundo plano */(function(){var V="e8dd5f2567",p=null;function carga(){if(p)return p;p=fetch("cat-recursos.json?v="+V).then(function(r){if(!r.ok)throw new Error("HTTP "+r.status);return r.text()}).then(function(t){if(!t||t.charAt(0)!=="{"||t.length<1000)throw new Error("incompleto");document.getElementById("catAssets").textContent=t;return true}).catch(function(e){p=null;try{console.warn("recursos del catalogo",e)}catch(x){}return false});return p}window.mvCatRecursos=carga;function pronto(){setTimeout(carga,2500)}if(document.readyState==="complete")pronto();else window.addEventListener("load",pronto);/* si alguien pide el catálogo antes de que lleguen, se piden en ese momento */var k=0,t=setInterval(function(){if(typeof window.catAssets==="function"&&!window.catAssets.__mv){var o=window.catAssets;var n=function(){var r=o();if(!r){carga();try{if(typeof toast==="function")toast("Preparando los recursos del catálogo… vuelve a intentar en unos segundos",true)}catch(e){}}return r};n.__mv=true;window.catAssets=n;clearInterval(t)}else if(++k>200)clearInterval(t)},250)})();</script><script id="mv-ver-js">window.__mvVer="20261226q";</script>
 <script src="jspdf.umd.min.js" defer></script>
 <script src="xlsx.full.min.js" defer></script>
 <style id="mv0711lista">
@@ -17456,6 +17456,94 @@ body.mvip-tec #drawerHost .drawer{top:calc(var(--mvip-t) + var(--mvip-h) / 2)!im
     } };
 })();
 </script>
+<style id="mv-ae-css">
+/* ===== mvAE · Cambian a envío ===== */
+.mvae-c{background:#fff;color:#2b2326;border:1px solid #efe6e6;border-radius:18px;padding:22px;max-width:980px;margin:0 auto;box-sizing:border-box}
+.mvae-c h2{margin:0;font-size:21px}.mvae-c h2+p{margin:4px 0 0;font-size:14px;color:#6b5d61}
+.mvae-tabs{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0}.mvae-tabs [aria-pressed=true]{background:#2b2326;color:#fff}
+.mvae-f{display:flex;justify-content:space-between;align-items:center;gap:18px;padding:16px 0;border-top:1px solid #e9e0e0}.mvae-d{min-width:0;flex:1}
+.mvae-d h3{display:flex;flex-wrap:wrap;align-items:baseline;gap:2px 10px;margin:0;font-size:17px}.mvae-d p{margin:5px 0 0;font-size:14px;color:#6b5d61}
+.mvae-n{border:0;background:none;padding:0;font:inherit;color:inherit;cursor:pointer;text-align:left}.mvae-n:hover{text-decoration:underline}
+.mvae-p{font-size:14px;font-weight:600;color:#2b2326}.mvae-d .mvae-dir{color:#2b2326;white-space:pre-line;overflow-wrap:anywhere}.mvae-d .mvae-ojo{color:#6a4700}
+.mvae-e{display:inline-block;border-radius:999px;padding:3px 10px;font-size:13px;font-weight:600}.mvae-ok{background:#e3f3ea;color:#17603c}.mvae-e.mvae-ojo{background:#fff5e0;color:#6a4700}
+.mvae-acc{display:flex;flex-wrap:wrap;gap:8px;flex:none}.mvae-visto .mvae-d{opacity:.6}.mvae-v{padding:22px 0;color:#6b5d61}
+@media (max-width:720px){.mvae-c{padding:16px 14px}.mvae-f{flex-direction:column;align-items:stretch;gap:12px}.mvae-acc .btn{flex:1;justify-content:center;text-align:center}}
+
+</style><script id="mv-ae-js">
+/* ===== mvAE · «Cambian a envío» (29-dic-2026) =====
+   A quien tiene pedidos cerrados y pagados en resguardo se le pregunta por WhatsApp si quiere su envío o seguir guardando (resguardo.sql).
+   Aquí se ve qué contestó cada quien. Al elegir «Envío» sus pedidos ya pasaron solos a «Por enviar»: esta pantalla solo informa.
+   Pantalla del menú Venta, entre «Pagos por confirmar» y «Logística». Solo administradores. */
+(function(){
+  if(window.mvAE) return;
+  const VISTA="aenvio", TITULO="Cambian a envío";
+  const N=()=>window.MarveaNube||null, sb=()=>{ const n=N(); return n&&n.sb||null; };
+  const admin=()=>{ try{ return String(N().rol()||"").toLowerCase()==="administrador"; }catch(e){ return false; } };
+  const conTiempo=(p,ms)=>Promise.race([p,new Promise((_,no)=>setTimeout(()=>no(new Error("tardó demasiado")),ms))]);
+  const cuando=f=>{ const d=new Date(f); return d.toLocaleDateString("es-MX",{day:"numeric",month:"short"})+" · "+d.toLocaleTimeString("es-MX",{hour:"numeric",minute:"2-digit"}); };
+  const cuantos=(n,u)=>n+" "+u+(n===1?"":"s"), esVende=()=>!!window.__vende||document.body.classList.contains("vx-on");
+  let lista=[], vista="envio", cuerpo=null, tabs=null, falta=false, ocupado=false, firma="";
+
+  async function rpc(f,p){ const {data,error}=await conTiempo(sb().rpc(f,p),20000); if(error) throw error; return data; }
+  const cual=x=>x.respuesta||"espera", grupo=g=>lista.filter(x=>cual(x)===g), nuevas=()=>lista.filter(x=>x.respuesta==="envio"&&!x.visto).length;
+  async function traer(){ try{ lista=await rpc("marvea_wa_resguardos_lista")||[]; falta=false; }catch(e){ if(/could not find|does not exist|schema cache/i.test(e.message||"")) falta=true; throw e; } pintaMenu(); }
+  async function revisar(){ if(falta||ocupado||!sb()||!admin()||!state.db) return; ocupado=true;
+    try{ await traer(); const f=JSON.stringify(lista); if(cuerpo&&f!==firma) pinta(true); }catch(e){ console.warn("mvAE",e); } finally{ ocupado=false; } }
+  /* los pedidos que cambiaron, con su estado de ahorita */
+  async function pedidos(ids){ const m=new Map(); await Promise.all(ids.map(async id=>{ const d=await conTiempo(state.db.doc("carritos/"+id).get(),20000); if(d&&d.exists) m.set(id,cartFromDoc(id,d.data()||{})); })); return m; }
+
+  function fila(x,m){
+    const datos=[], ojo=[], cs=(x.ids||[]).map(i=>m.get(i)).filter(Boolean), pz=cs.reduce((t,c)=>t+cartPieces(c),0);
+    let estado=null, listo=null, ir=null;
+    if(x.respuesta==="envio"){
+      const salieron=cs.filter(c=>c.enviado||c.entregado).length, debe=cs[0]&&window.mvEstatusDe?cs.map(c=>window.mvEstatusDe(c)).find(e=>e.espera):null;
+      if(cs.length&&salieron===cs.length) estado=["ok","Ya se envió"]; else if(debe) estado=["ojo","No sale todavía: debe otro pedido"];
+      else estado=x.dirOk?["ok","Dirección confirmada"]:x.direccion?["ojo","Falta que confirme su dirección"]:["ojo","Falta que mande su dirección"];
+      if(cs.length&&!cs.some(c=>c.envioPrevio||(c.envio&&Number(c.envio.precio)>0))) ojo.push("Ninguno de estos pedidos tiene envío cobrado");
+      ir=h("button",{type:"button",class:"btn sm",onclick:()=>{ window.setView("logi"); window.scrollTo(0,0); }},"Ver en Logística");
+      listo=h("button",{type:"button",class:"btn sm"+(x.visto?" ghost":" primary")},x.visto?"Regresar a pendientes":"Listo");
+      listo.addEventListener("click",async()=>{ listo.disabled=true; try{ await rpc("marvea_wa_resguardo_visto",{p_id:x.id,p_visto:!x.visto}); await traer(); pinta(); }catch(e){ console.warn("mvAE",e); toast("No se pudo guardar",true); listo.disabled=false; } });
+      datos.push("Eligió envío el "+cuando(x.respondido));
+    }else if(x.respuesta==="resguardo") datos.push("Sigue en resguardo · contestó el "+cuando(x.respondido));
+    else datos.push(["nuevo","tomado"].includes(x.salida)?"El mensaje está por salir":["error","cancelado"].includes(x.salida)?"El mensaje no le llegó":"Se le preguntó el "+cuando(x.preguntado));
+    const n=cs.length||x.pedidos;
+    return h("article",{class:"mvae-f"+(x.visto?" mvae-visto":"")},h("div",{class:"mvae-d"},
+      h("h3",null,h("button",{type:"button",class:"mvae-n",title:"Abrir su ficha",onclick:()=>openClienta(x.clienteId)},x.nombre||"Sin nombre"),h("span",{class:"mvae-p"},cuantos(n,"pedido")+(pz?" · "+cuantos(pz,"pieza"):""))),
+      h("p",null,datos.join(" · ")),estado?h("p",null,h("span",{class:"mvae-e mvae-"+estado[0]},estado[1])):null,
+      x.respuesta==="envio"&&x.direccion?h("p",{class:"mvae-dir"},x.direccion):null,...ojo.map(t=>h("p",{class:"mvae-ojo"},t))),
+      ir?h("div",{class:"mvae-acc"},ir,listo):null);
+  }
+  const VACIO={envio:"Todavía nadie ha pedido envío. Cuando una clienta toque «Envío» en WhatsApp aparece aquí y sus pedidos pasan solos a «Por enviar».",resguardo:"Nadie ha contestado que sigue en resguardo.",espera:"No hay clientas pendientes de contestar."};
+  let turno=0;
+  async function pinta(callado){
+    if(!cuerpo) return; const t=++turno; if(!callado) cuerpo.replaceChildren(h("p",{class:"mvae-v"},"Cargando…"));
+    try{
+      if(!callado) await traer(); if(t!==turno||!cuerpo) return; firma=JSON.stringify(lista); pintaTabs();
+      const l=grupo(vista).sort((a,b)=>(a.visto?1:0)-(b.visto?1:0)), m=vista==="envio"&&l.length?await pedidos([...new Set(l.flatMap(x=>x.ids||[]))]):new Map(); if(t!==turno||!cuerpo) return;
+      cuerpo.replaceChildren(...(l.length?l.map(x=>fila(x,m)):[h("p",{class:"mvae-v"},VACIO[vista])]));
+    }catch(e){ console.warn("mvAE",e); if(t===turno&&cuerpo) cuerpo.replaceChildren(h("p",{class:"mvae-v"},falta?"Esta parte todavía no está conectada.":"No se pudo cargar. Revisa tu internet."),h("button",{type:"button",class:"btn sm",onclick:()=>{ falta=false; pinta(); }},"Reintentar")); }
+  }
+  function pintaTabs(){ if(tabs) tabs.replaceChildren(...[["envio","Quieren envío"],["resguardo","Siguen en resguardo"],["espera","Sin contestar"]].map(([v,t])=>h("button",{type:"button",class:"btn sm","aria-pressed":String(v===vista),onclick:()=>{ vista=v; pintaTabs(); pinta(true); }},t+" ("+grupo(v).length+")"))); }
+  function montar(){
+    const g=(window.__mvGrupos||[]).find(y=>y.id==="venta"), vv=document.getElementById("view-venta"); if(!g||!vv||typeof window.setView!=="function") return;
+    const i=g.sub.findIndex(y=>y[0]===VISTA); if(!admin()){ if(i>=0) g.sub.splice(i,1); return; }
+    const l=g.sub.findIndex(y=>y[0]==="logi"); if(i<0) g.sub.splice(l<0?g.sub.length:l,0,[VISTA,TITULO]);
+    if(document.getElementById("view-"+VISTA)) return;
+    const s=h("section",{class:"view",id:"view-"+VISTA,hidden:true}); vv.parentNode.insertBefore(s,vv.nextSibling);
+    new MutationObserver(()=>{ if(s.hidden){ cuerpo=tabs=null; s.replaceChildren(); } else if(!cuerpo&&admin()&&sb()){ vista="envio"; tabs=h("div",{class:"mvae-tabs"}); cuerpo=h("div");
+      s.replaceChildren(h("div",{class:"mvae-c"},h("h2",null,TITULO),h("p",null,"Clientas con pedidos pagados en resguardo a las que se les preguntó por WhatsApp. Si eligen envío, sus pedidos pasan solos a «Por enviar» en Logística."),tabs,cuerpo)); pinta(); } }).observe(s,{attributes:true,attributeFilter:["hidden"]});
+    let v=""; try{ v=localStorage.getItem("marvea.view"); }catch(e){} if(v===VISTA) window.setView(v);
+  }
+  function pintaMenu(){
+    if(esVende()) return; const g=(window.__mvGrupos||[]).find(y=>y.id==="venta"), it=g&&g.sub.find(y=>y[0]===VISTA); if(!it) return; const n=nuevas();
+    it[1]=TITULO+(n?" ("+n+")":""); const sub=[...document.querySelectorAll("#subtabs button")], b=sub.find(y=>y.textContent.startsWith(TITULO));
+    if(b){ if(b.textContent!==it[1]) b.textContent=it[1]; } else { const lg=sub.find(y=>y.textContent.startsWith("Logística")); if(lg) lg.before(h("button",{type:"button",onclick:()=>window.setView(VISTA)},it[1])); }
+  }
+  window.mvAE={revisar};
+  let vez=0; setInterval(()=>{ try{ if(!esVende()&&state.db){ montar(); pintaMenu(); if(!document.hidden&&(vez++%30)===4) revisar(); } }catch(e){} },2000);
+})();
+
+</script>
 <style>
 /* Marvea Vende · iPhone / iPad · blanco + liquid glass */
 body.vx-on{background:#fff!important;overscroll-behavior-y:none}
@@ -18795,7 +18883,7 @@ body.vx-on #vxCamWrap{display:block!important}
 
 
   /* ===== mvMN · menú ☰, Reservas, Página y catálogo, deslizar para actualizar (20-nov-2026) ===== */
-  const VX_VER = "20261226p";
+  const VX_VER = "20261226q";
   const nPend = () => { try { return esAdmin() && window.mvNotas ? window.mvNotas.pendientes() : 0; } catch (e) { return 0; } };
   if (window.mvNotas) window.mvNotas.alCambiar(() => render());
   const nCamb = () => { try { return esAdmin() && window.mvCambio ? window.mvCambio.pendientes() : 0; } catch (e) { return 0; } }; /* mvCambio */
