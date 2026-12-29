@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-29T18:25:04.853Z",
+ "actualizado": "2026-12-29T19:56:59.559Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -47,7 +47,7 @@
    "p": "ROS"
   }
  ],
- "piezas": 975,
+ "piezas": 983,
  "productos": [
   {
    "codigo": "ANI-00008",
@@ -1658,6 +1658,18 @@
    "disponible": true
   },
   {
+   "codigo": "CAD-00034",
+   "nombre": "Cadena Cola de Raton",
+   "categoria": "CAD",
+   "material": "Oro Laminado",
+   "precio": 35,
+   "etiqueta": "",
+   "notas": "",
+   "foto": "",
+   "creado": "2026-12-28T22:47:33.956Z",
+   "disponible": true
+  },
+  {
    "codigo": "COL-00038",
    "nombre": "Collar Dupe 3 puntos",
    "categoria": "COL",
@@ -2299,6 +2311,18 @@
    "foto": "fotos/5c3f76b561de6372c627a8e938cfbbdb.jpg",
    "foto2": "fotos/cddb25707301b6ec73f4339318a7c494.jpg",
    "creado": "2026-12-20T18:05:33.508Z",
+   "disponible": true
+  },
+  {
+   "codigo": "PUL-00189",
+   "nombre": "Pulsera Flor",
+   "categoria": "PUL",
+   "material": "Oro laminado",
+   "precio": 45,
+   "etiqueta": "",
+   "notas": "",
+   "foto": "",
+   "creado": "2026-12-28T21:48:48.631Z",
    "disponible": true
   },
   {
