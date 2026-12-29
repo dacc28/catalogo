@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-29T20:55:02.801Z",
+ "actualizado": "2026-12-29T23:20:05.087Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -562,19 +562,6 @@
    "foto": "fotos/1ce0e5436372f45775ca2ad9bdf58f48.jpg",
    "foto2": "fotos/5161ec83b595b96ef85539907a9bd87a.jpg",
    "creado": "2026-12-19T22:54:42.075Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ANI-00166",
-   "nombre": "Anillo Hilos Ajustable",
-   "categoria": "ANI",
-   "material": "Oro Laminado",
-   "precio": 35,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/e10f990b8dac4437f0c575b8f08c9d1a.jpg",
-   "foto2": "fotos/96fe8f3b863864e01e9d4613767f748f.jpg",
-   "creado": "2026-12-19T22:55:25.500Z",
    "disponible": true
   },
   {
