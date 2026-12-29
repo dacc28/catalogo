@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-29T02:35:03.168Z",
+ "actualizado": "2026-12-29T02:50:03.244Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -1742,30 +1742,6 @@
    "disponible": true
   },
   {
-   "codigo": "COL-00048",
-   "nombre": "Collar de Chicle Bicolor Verde",
-   "categoria": "COL",
-   "material": "Yakli",
-   "precio": 45,
-   "etiqueta": "",
-   "notas": "",
-   "foto": "fotos/e621b2c4dfcc2e386ed18fe6423408f6.jpg",
-   "creado": "2026-10-20T18:53:46.055Z",
-   "disponible": true
-  },
-  {
-   "codigo": "COL-00050",
-   "nombre": "Collar de Chicle Bicolor Rosa y Rojo",
-   "categoria": "COL",
-   "material": "Yakli",
-   "precio": 45,
-   "etiqueta": "",
-   "notas": "",
-   "foto": "fotos/e520723526255e45d383115a128c0a80.jpg",
-   "creado": "2026-10-20T18:55:48.308Z",
-   "disponible": true
-  },
-  {
    "codigo": "COL-00054",
    "nombre": "Collar de Caracol Turbo",
    "categoria": "COL",
@@ -2134,7 +2110,7 @@
    "categoria": "JUE",
    "material": "Oro Laminado",
    "precio": 40,
-   "etiqueta": "Últimas piezas",
+   "etiqueta": "",
    "notas": "",
    "foto": "fotos/d194bad18e80041f946abc40933b66ee.jpg",
    "creado": "2026-12-20T00:37:46.391Z",
@@ -2374,18 +2350,6 @@
    "foto": "fotos/d1e29c6c922d4ae9c8aa7d86a82f696d.jpg",
    "foto2": "fotos/7793046d3f6c85392fd4469d483429c8.jpg",
    "creado": "2026-12-16T20:56:13.489Z",
-   "disponible": true
-  },
-  {
-   "codigo": "PUL-00159",
-   "nombre": "Pulsera Uva",
-   "categoria": "PUL",
-   "material": "Oro Laminado",
-   "precio": 80,
-   "etiqueta": "",
-   "notas": "",
-   "foto": "fotos/fa4638626ac83eeb79e62c2f3d306f75.jpg",
-   "creado": "2026-12-20T00:29:49.491Z",
    "disponible": true
   },
   {
