@@ -37,6 +37,10 @@
     $("#app").classList.add("on"); ir(p || "inicio", true);
     if (window.MV_S && window.MV_S._recuperar) { window.MV_S._recuperar = false; setTimeout(() => { ir("perfil", true); $("#n1").focus(); toast("Escribe tu contraseña nueva y guárdala."); }, 300); }
   }
+  /* ---------- en línea (mvCU): mientras tiene abierto su club y lo está usando, avisa cada minuto; el sistema enseña quién está y hace cuánto estuvo ---------- */
+  let latUso = Date.now(), latUlt = 0; ["pointerdown", "keydown", "scroll", "touchstart"].forEach(e => window.addEventListener(e, () => { latUso = Date.now(); }, { passive: true, capture: true }));
+  async function latido() { const a = Date.now(); if (!cargado || !S.yo || document.hidden || !window.MV_S || window.MV_S.vista !== "cuenta" || a - latUso > 300000 || a - latUlt < 55000) return; latUlt = a; try { await sb.rpc("marvea_club_latido"); } catch (x) {} }
+  setInterval(latido, 10000); document.addEventListener("visibilitychange", () => { if (!document.hidden) { latUso = Date.now(); latido(); } });
   function cerrar() { cargado = false; cargando = null; S.yo = null; $("#app").classList.remove("on"); }
   async function recargar() { cargado = false; cargando = null; if (window.MV_S && window.MV_S.vista === "cuenta") await abrir(actual); }
 

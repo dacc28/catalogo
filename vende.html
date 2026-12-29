@@ -7480,7 +7480,7 @@ body:has(.mvwl-back) .toast{z-index:96}
   document.addEventListener("click",e=>{ const b=e.target&&e.target.closest&&e.target.closest("nav.tabs [data-view=web]"); if(b) setTimeout(()=>{ try{ setView("web"); }catch(x){} },0); },true);
 })();
 </script>
-<script id="catAssets" type="application/json">null</script><script id="mv-cat-js">/* mvLigero: los recursos del catálogo PDF se bajan aparte, en segundo plano */(function(){var V="e8dd5f2567",p=null;function carga(){if(p)return p;p=fetch("cat-recursos.json?v="+V).then(function(r){if(!r.ok)throw new Error("HTTP "+r.status);return r.text()}).then(function(t){if(!t||t.charAt(0)!=="{"||t.length<1000)throw new Error("incompleto");document.getElementById("catAssets").textContent=t;return true}).catch(function(e){p=null;try{console.warn("recursos del catalogo",e)}catch(x){}return false});return p}window.mvCatRecursos=carga;function pronto(){setTimeout(carga,2500)}if(document.readyState==="complete")pronto();else window.addEventListener("load",pronto);/* si alguien pide el catálogo antes de que lleguen, se piden en ese momento */var k=0,t=setInterval(function(){if(typeof window.catAssets==="function"&&!window.catAssets.__mv){var o=window.catAssets;var n=function(){var r=o();if(!r){carga();try{if(typeof toast==="function")toast("Preparando los recursos del catálogo… vuelve a intentar en unos segundos",true)}catch(e){}}return r};n.__mv=true;window.catAssets=n;clearInterval(t)}else if(++k>200)clearInterval(t)},250)})();</script><script id="mv-ver-js">window.__mvVer="20261226q";</script>
+<script id="catAssets" type="application/json">null</script><script id="mv-cat-js">/* mvLigero: los recursos del catálogo PDF se bajan aparte, en segundo plano */(function(){var V="e8dd5f2567",p=null;function carga(){if(p)return p;p=fetch("cat-recursos.json?v="+V).then(function(r){if(!r.ok)throw new Error("HTTP "+r.status);return r.text()}).then(function(t){if(!t||t.charAt(0)!=="{"||t.length<1000)throw new Error("incompleto");document.getElementById("catAssets").textContent=t;return true}).catch(function(e){p=null;try{console.warn("recursos del catalogo",e)}catch(x){}return false});return p}window.mvCatRecursos=carga;function pronto(){setTimeout(carga,2500)}if(document.readyState==="complete")pronto();else window.addEventListener("load",pronto);/* si alguien pide el catálogo antes de que lleguen, se piden en ese momento */var k=0,t=setInterval(function(){if(typeof window.catAssets==="function"&&!window.catAssets.__mv){var o=window.catAssets;var n=function(){var r=o();if(!r){carga();try{if(typeof toast==="function")toast("Preparando los recursos del catálogo… vuelve a intentar en unos segundos",true)}catch(e){}}return r};n.__mv=true;window.catAssets=n;clearInterval(t)}else if(++k>200)clearInterval(t)},250)})();</script><script id="mv-ver-js">window.__mvVer="20261226r";</script>
 <script src="jspdf.umd.min.js" defer></script>
 <script src="xlsx.full.min.js" defer></script>
 <style id="mv0711lista">
@@ -17544,6 +17544,89 @@ body.mvip-tec #drawerHost .drawer{top:calc(var(--mvip-t) + var(--mvip-h) / 2)!im
 })();
 
 </script>
+<style id="mv-cu-css">
+/* ===== mvCU · Business Club ===== */
+.mvcu-c{background:#fff;color:#2b2326;border:1px solid #efe6e6;border-radius:18px;padding:22px;max-width:980px;margin:0 auto;box-sizing:border-box}
+.mvcu-c h2{margin:0;font-size:21px}.mvcu-c h2+p{margin:4px 0 0;font-size:14px;color:#6b5d61}
+.mvcu-r{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin:18px 0 4px}.mvcu-c1 b{display:block;font-size:30px;line-height:1.1}.mvcu-c1 span{font-size:14px;color:#6b5d61}
+.mvcu-c .mvcu-vivo{display:flex;align-items:center;gap:8px;margin:18px 0 0;font-size:15px;font-weight:600}.mvcu-p{width:10px;height:10px;border-radius:50%;background:#c9bfc2}.mvcu-on{background:#2f9e62}
+.mvcu-tabs{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0}.mvcu-tabs [aria-pressed=true]{background:#2b2326;color:#fff}
+.mvcu-f{padding:14px 0;border-top:1px solid #e9e0e0}.mvcu-f h3{margin:0;font-size:17px}.mvcu-f p{margin:4px 0 0;font-size:14px;color:#6b5d61}
+.mvcu-n{border:0;background:none;padding:0;font:inherit;color:inherit;cursor:pointer;text-align:left}.mvcu-n:hover{text-decoration:underline}
+.mvcu-es{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}.mvcu-e{border-radius:999px;padding:3px 10px;font-size:13px;font-weight:600}
+.mvcu-ok{background:#e3f3ea;color:#17603c}.mvcu-uso{background:#f1e6ee;color:#55294a}.mvcu-gris{background:#f1eeee;color:#5c5054}.mvcu-ojo{background:#fff5e0;color:#6a4700}.mvcu-v{padding:22px 0;color:#6b5d61}
+@media (max-width:720px){.mvcu-c{padding:16px 14px}.mvcu-r{grid-template-columns:1fr 1fr;gap:14px}}
+
+</style><script id="mv-cu-js">
+/* ===== mvCU · «Business Club» en el menú Venta (29-dic-2026) =====
+   Para saber si sirven los mensajes de WhatsApp: a quién le llegó la invitación, quién pidió su acceso, quién entró y quién lo usa (club_uso.sql).
+   Solo informa; nunca trae usuarios ni contraseñas. Pantalla después de «Cambian a envío». Solo administradores. */
+(function(){
+  if(window.mvCU) return;
+  const VISTA="clubuso", TITULO="Business Club";
+  const N=()=>window.MarveaNube||null, sb=()=>{ const n=N(); return n&&n.sb||null; };
+  const admin=()=>{ try{ return String(N().rol()||"").toLowerCase()==="administrador"; }catch(e){ return false; } };
+  const conTiempo=(p,ms)=>Promise.race([p,new Promise((_,no)=>setTimeout(()=>no(new Error("tardó demasiado")),ms))]);
+  const dia=f=>new Date(f).toLocaleDateString("es-MX",{day:"numeric",month:"short"}), cuando=f=>dia(f)+" · "+new Date(f).toLocaleTimeString("es-MX",{hour:"numeric",minute:"2-digit"});
+  const cuantos=(n,u)=>n+" "+u+(n===1?"":"s"), esVende=()=>!!window.__vende||document.body.classList.contains("vx-on");
+  const enLinea=x=>x.seg!=null&&x.seg<150;
+  const hace=s=>{ const m=Math.max(1,Math.round(s/60)); if(m<60) return "hace "+m+" min"; const u=Math.round(m/60); if(u<24) return "hace "+cuantos(u,"hora"); return "hace "+cuantos(Math.round(u/24),"día"); };
+  /* con aviso de la página = exacto; antes de eso solo queda la sesión, que es aproximada */
+  const visto=x=>x.seg!=null?Date.now()-x.seg*1000:t(x.uso||x.entro);
+  const entro=x=>!!x.entro, usa=x=>entro(x)&&(x.catalogo||x.precios>0||x.ventas>0), salio=x=>x.salida==="enviado";
+  /* solo cuenta como resultado del mensaje lo que pasó después de mandarlo */
+  const tras=x=>salio(x)&&entro(x)&&new Date(x.entro)>=new Date(x.invitada);
+  const GRUPOS={inv:["Invitadas",x=>!!x.invito&&x.salida!=="cancelado"],si:["En línea y última vez",entro],no:["No han entrado",x=>!entro(x)]};
+  let lista=[], vista="inv", cuerpo=null, tabs=null, resumen=null, vivo=null, firma="", turno=0, ocupado=false;
+
+  async function traer(){ const {data,error}=await conTiempo(sb().rpc("marvea_club_uso"),20000); if(error) throw error; lista=data||[]; }
+  const grupo=g=>lista.filter(GRUPOS[g][1]), t=f=>f?+new Date(f):0;
+  const paso=x=>usa(x)&&tras(x)?3:tras(x)?2:x.pidio?1:0;
+  function fila(x){
+    const et=[], linea=[], e=(c,s)=>et.push(h("span",{class:"mvcu-e mvcu-"+c},s));
+    if(vista==="inv"){
+      linea.push(salio(x)?(x.invito==="bienvenida"?"Bienvenida":"Invitación")+" enviada el "+cuando(x.invitada):x.salida==="error"?"El mensaje no salió":"El mensaje está por salir");
+      if(x.pidio) x.pidioMal?e("ojo","Pidió su acceso y no le llegó"):e("ok","Pidió su acceso");
+      if(tras(x)) e("ok","Entró el "+cuando(x.entro)); else if(entro(x)) e("ok","Ya había entrado"); else if(x.pidio) e("gris","No ha entrado"); else if(salio(x)) e("gris","Todavía no toca el botón");
+    }else if(entro(x)) { if(enLinea(x)) e("ok","En línea ahora"); else linea.push(x.seg!=null?"Estuvo en línea "+hace(x.seg)+" · "+cuando(visto(x)):"Última sesión, aproximada: "+hace((Date.now()-visto(x))/1000)+" · "+cuando(visto(x))); } else linea.push(x.invito&&salio(x)?"Invitada el "+dia(x.invitada):"Sin invitación por WhatsApp");
+    if(x.catalogo) e("uso","Hizo su catálogo"); if(x.precios>0) e("uso","Puso "+cuantos(x.precios,"precio")); if(x.ventas>0) e("uso","Anotó "+cuantos(x.ventas,"venta"));
+    if(vista==="si"&&!usa(x)) e("gris","Solo ha entrado"); if(vista==="inv"&&enLinea(x)) e("ok","En línea ahora");
+    return h("article",{class:"mvcu-f"},h("h3",null,h("button",{type:"button",class:"mvcu-n",title:"Abrir su ficha",onclick:()=>openClienta(x.clienteId)},x.nombre||"Sin nombre")),h("p",null,linea.join(" · ")),et.length?h("div",{class:"mvcu-es"},...et):null);
+  }
+  const VACIO={inv:"Todavía no se ha mandado ninguna invitación.",si:"Todavía nadie ha entrado.",no:"Todas ya entraron."};
+  function dibuja(){
+    if(!cuerpo) return; firma=JSON.stringify(lista);
+    const i=grupo("inv").filter(salio), c=(n,s)=>h("div",{class:"mvcu-c1"},h("b",null,String(n)),h("span",null,s));
+    resumen.replaceChildren(c(i.length,"mensajes enviados"),c(i.filter(x=>x.pidio).length,"pidieron su acceso"),c(i.filter(tras).length,"entraron al club"),c(i.filter(x=>tras(x)&&usa(x)).length,"ya lo usan"));
+    const on=lista.filter(enLinea).length; vivo.replaceChildren(h("span",{class:"mvcu-p"+(on?" mvcu-on":"")}),on?cuantos(on,"clienta")+" en línea ahora":"Nadie en línea ahora");
+    tabs.replaceChildren(...Object.keys(GRUPOS).map(g=>h("button",{type:"button",class:"btn sm","aria-pressed":String(g===vista),onclick:()=>{ vista=g; dibuja(); }},GRUPOS[g][0]+" ("+grupo(g).length+")")));
+    const l=grupo(vista).sort(vista==="inv"?(a,b)=>paso(b)-paso(a)||t(b.pidio)-t(a.pidio)||a.nombre.localeCompare(b.nombre,"es"):vista==="si"?(a,b)=>enLinea(b)-enLinea(a)||visto(b)-visto(a):(a,b)=>a.nombre.localeCompare(b.nombre,"es"));
+    cuerpo.replaceChildren(...(l.length?l.map(fila):[h("p",{class:"mvcu-v"},VACIO[vista])]));
+  }
+  async function pinta(){
+    const n=++turno; cuerpo.replaceChildren(h("p",{class:"mvcu-v"},"Cargando…"));
+    try{ await traer(); if(n===turno&&cuerpo) dibuja(); }
+    catch(e){ console.warn("mvCU",e); if(n!==turno||!cuerpo) return; const sin=/could not find|does not exist|schema cache/i.test(e.message||"");
+      cuerpo.replaceChildren(h("p",{class:"mvcu-v"},sin?"Esta pestaña todavía no está conectada con la nube.":"No se pudo cargar. Revisa tu internet y vuelve a intentar."),sin?null:h("button",{type:"button",class:"btn sm",onclick:pinta},"Volver a intentar")); }
+  }
+  async function revisar(){ if(!cuerpo||ocupado||!sb()||document.hidden) return; ocupado=true; const n=turno; try{ await traer(); if(cuerpo&&n===turno&&JSON.stringify(lista)!==firma) dibuja(); }catch(e){ console.warn("mvCU",e); } finally{ ocupado=false; } }
+  function montar(){
+    const g=(window.__mvGrupos||[]).find(y=>y.id==="venta"), vv=document.getElementById("view-venta"); if(!g||!vv||typeof window.setView!=="function") return;
+    const i=g.sub.findIndex(y=>y[0]===VISTA); if(!admin()){ if(i>=0) g.sub.splice(i,1); return; }
+    if(i<0){ const l=g.sub.findIndex(y=>y[0]==="logi"); g.sub.splice(l<0?g.sub.length:l,0,[VISTA,TITULO]); }
+    const sub=[...document.querySelectorAll("#subtabs button")], lg=sub.find(y=>y.textContent.startsWith("Logística"));
+    if(lg&&!sub.some(y=>y.textContent===TITULO)) lg.before(h("button",{type:"button",onclick:()=>window.setView(VISTA)},TITULO));
+    if(document.getElementById("view-"+VISTA)) return;
+    const s=h("section",{class:"view",id:"view-"+VISTA,hidden:true}); vv.parentNode.insertBefore(s,vv.nextSibling);
+    new MutationObserver(()=>{ if(s.hidden){ turno++; cuerpo=tabs=resumen=vivo=null; s.replaceChildren(); } else if(!cuerpo&&admin()&&sb()){ vista="inv"; tabs=h("div",{class:"mvcu-tabs"}); cuerpo=h("div"); resumen=h("div",{class:"mvcu-r"}); vivo=h("p",{class:"mvcu-vivo",role:"status"});
+      s.replaceChildren(h("div",{class:"mvcu-c"},h("h2",null,"Marvea Business Club"),h("p",null,"Qué han hecho las clientas a las que les llegó el mensaje de WhatsApp, y quiénes usan el club."),resumen,vivo,tabs,cuerpo)); pinta(); } }).observe(s,{attributes:true,attributeFilter:["hidden"]});
+    let v=""; try{ v=localStorage.getItem("marvea.view"); }catch(e){} if(v===VISTA) window.setView(v);
+  }
+  window.mvCU={revisar};
+  let vez=0; setInterval(()=>{ try{ if(!esVende()&&state.db){ montar(); if((++vez%15)===0) revisar(); } }catch(e){} },2000);
+})();
+
+</script>
 <style>
 /* Marvea Vende · iPhone / iPad · blanco + liquid glass */
 body.vx-on{background:#fff!important;overscroll-behavior-y:none}
@@ -18883,7 +18966,7 @@ body.vx-on #vxCamWrap{display:block!important}
 
 
   /* ===== mvMN · menú ☰, Reservas, Página y catálogo, deslizar para actualizar (20-nov-2026) ===== */
-  const VX_VER = "20261226q";
+  const VX_VER = "20261226r";
   const nPend = () => { try { return esAdmin() && window.mvNotas ? window.mvNotas.pendientes() : 0; } catch (e) { return 0; } };
   if (window.mvNotas) window.mvNotas.alCambiar(() => render());
   const nCamb = () => { try { return esAdmin() && window.mvCambio ? window.mvCambio.pendientes() : 0; } catch (e) { return 0; } }; /* mvCambio */
