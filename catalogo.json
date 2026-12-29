@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-29T01:50:03.465Z",
+ "actualizado": "2026-12-29T02:05:04.088Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -224,7 +224,7 @@
    "categoria": "ANI",
    "material": "Oro Laminado",
    "precio": 40,
-   "etiqueta": "",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/784439dc7a773c7890d8d9a28b8a6d67.jpg",
    "creado": "2026-11-27T21:17:57.100Z",
@@ -240,19 +240,6 @@
    "notas": "ESPECIFICAR EL COLOR DESEADO",
    "foto": "fotos/8342bb484480ed42dbde66cbd5e79a8c.jpg",
    "creado": "2026-11-28T22:09:53.939Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ANI-00084",
-   "nombre": "Anillo Ajustable Corazon Colores",
-   "categoria": "ANI",
-   "material": "Chapa De Oro",
-   "precio": 30,
-   "etiqueta": "",
-   "notas": "ESPECIFICAR COLOR",
-   "foto": "fotos/5a0080f12fa3256aa2eb99a744141a6f.jpg",
-   "foto2": "fotos/d5052da3d85178d1125c886c1c31d616.jpg",
-   "creado": "2026-12-01T23:46:32.809Z",
    "disponible": true
   },
   {
@@ -466,7 +453,7 @@
    "categoria": "ANI",
    "material": "Oro Laminado",
    "precio": 35,
-   "etiqueta": "",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/2f200f263062825d6766059df8dd6f5a.jpg",
    "foto2": "fotos/211cc599e9a5fb811d625f9031448fb2.jpg",
@@ -484,19 +471,6 @@
    "foto": "fotos/1f30f6f4af1df21ce76efa925c4bd08b.jpg",
    "foto2": "fotos/03c61dcac29400d9efe67339e713bf4d.jpg",
    "creado": "2026-12-16T21:02:40.130Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ANI-00151",
-   "nombre": "Anillo Brilloso Circular",
-   "categoria": "ANI",
-   "material": "Oro Laminado",
-   "precio": 35,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/8ce0cc3d418ef4d234af699366836dac.jpg",
-   "foto2": "fotos/8f62961845b1b918f170f026aec0a2c4.jpg",
-   "creado": "2026-12-16T21:10:46.841Z",
    "disponible": true
   },
   {
@@ -557,7 +531,7 @@
    "categoria": "ANI",
    "material": "Oro Laminado",
    "precio": 40,
-   "etiqueta": "",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/8d66cfe7a556e6019782c6008eaa710e.jpg",
    "foto2": "fotos/3a688f8a157b69511ef2ced6d2c9ccde.jpg",
@@ -614,19 +588,6 @@
    "foto": "fotos/aa9f00c7a94a25aed0538463c64aa82d.jpg",
    "foto2": "fotos/3d311f15b1f30850554ab767d58e9de8.jpg",
    "creado": "2026-12-19T22:59:10.229Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ANI-00173",
-   "nombre": "Anillo Marquesa Biselada Plata Ajustable",
-   "categoria": "ANI",
-   "material": "Baño de Rodio",
-   "precio": 35,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/db3e4503c83cb35aa261f045dd88b86f.jpg",
-   "foto2": "fotos/7bfc9e602293e6f0f22e1467f56cdc89.jpg",
-   "creado": "2026-12-19T23:03:50.881Z",
    "disponible": true
   },
   {
@@ -875,18 +836,6 @@
    "disponible": true
   },
   {
-   "codigo": "ARE-00082",
-   "nombre": "Arracadas Elegantes",
-   "categoria": "ARE",
-   "material": "Acero Inoxidable",
-   "precio": 35,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/05e4d1d1317d07b601990cfa1aa362dd.jpg",
-   "creado": "2026-11-07T21:14:48.951Z",
-   "disponible": true
-  },
-  {
    "codigo": "ARE-00095",
    "nombre": "Aretes Corazon Esmeralda",
    "categoria": "ARE",
@@ -956,44 +905,6 @@
    "notas": "",
    "foto": "fotos/e113e137f6bf9f18064935350f27cae6.jpg",
    "creado": "2026-11-21T21:52:16.467Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ARE-00127",
-   "nombre": "Arracadas brillosas pequeñas",
-   "categoria": "ARE",
-   "material": "Oro Laminado",
-   "precio": 40,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/b47b59f65b8c4d41b082c3f10a02b281.jpg",
-   "foto2": "fotos/ba4440fbe5f3cb9ec583009a1bde3edf.jpg",
-   "creado": "2026-11-24T21:07:06.712Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ARE-00142",
-   "nombre": "Aretes Chunky Libelula",
-   "categoria": "ARE",
-   "material": "Acero Inoxidable",
-   "precio": 35,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/49b348d9364129aba56a524ea1094dcc.jpg",
-   "foto2": "fotos/c95ed99aa16eeffdfcea7f2bf53477a5.jpg",
-   "creado": "2026-11-28T22:14:59.205Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ARE-00151",
-   "nombre": "Aretes fiesta Espacial",
-   "categoria": "ARE",
-   "material": "Acero Inoxidable",
-   "precio": 35,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/3b84d62d5b13f6a0a50ba46fea4178bf.jpg",
-   "creado": "2026-12-02T00:09:01.466Z",
    "disponible": true
   },
   {
@@ -1140,7 +1051,7 @@
    "categoria": "ARE",
    "material": "Acero Inoxidable",
    "precio": 35,
-   "etiqueta": "",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/e87f65bfb2c284456b91ee53f6638f33.jpg",
    "foto2": "fotos/2af134c2ca7799248dcf586cecfe0a59.jpg",
@@ -1171,19 +1082,6 @@
    "foto": "fotos/3ceb83bfba0ce55f70e7f2c9275e1b7c.jpg",
    "foto2": "fotos/75187369f6bb4cf67f1f6f82b5021370.jpg",
    "creado": "2026-12-11T21:56:40.538Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ARE-00224",
-   "nombre": "Simuladores Perla",
-   "categoria": "SIM",
-   "material": "Acero Inoxidable",
-   "precio": 35,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/ceb5941130d3453cec2b907307a9e7b4.jpg",
-   "foto2": "fotos/bcc3ca8565fcf0d53c94fe8e59e933dc.jpg",
-   "creado": "2026-12-11T21:58:24.416Z",
    "disponible": true
   },
   {
@@ -1633,19 +1531,6 @@
    "disponible": true
   },
   {
-   "codigo": "ARE-00333",
-   "nombre": "Arete de fiesta Blanco",
-   "categoria": "ARE",
-   "material": "Chapa De Oro",
-   "precio": 35,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/1fa3c5b749fc1a7e91ae8a45ea9d43f9.jpg",
-   "foto2": "fotos/3f839abbfbe97e0dd3a84309d3c32e19.jpg",
-   "creado": "2026-12-20T18:16:12.806Z",
-   "disponible": true
-  },
-  {
    "codigo": "ARE-00334",
    "nombre": "Arete de fiesta celeste",
    "categoria": "ARE",
@@ -1914,19 +1799,6 @@
    "disponible": true
   },
   {
-   "codigo": "COL-00070",
-   "nombre": "Rosario Dorado",
-   "categoria": "ROS",
-   "material": "Acero Inoxidable",
-   "precio": 45,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/c4a290e9ae5594ca436a16a0f9105421.jpg",
-   "foto2": "fotos/76af80239c2b054f97fb87810ecfec4f.jpg",
-   "creado": "2026-11-21T22:58:25.747Z",
-   "disponible": true
-  },
-  {
    "codigo": "COL-00073",
    "nombre": "Collar 2 aros con brillos",
    "categoria": "COL",
@@ -1997,18 +1869,6 @@
    "notas": "",
    "foto": "fotos/60cb4d183eb55efea0cb308d43e617fc.jpg",
    "creado": "2026-12-05T19:58:51.563Z",
-   "disponible": true
-  },
-  {
-   "codigo": "COL-00113",
-   "nombre": "Collar turquesa con diamante",
-   "categoria": "COL",
-   "material": "Yakli",
-   "precio": 75,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/7c027a197f7ccfc25aa460f1a49d9cea.jpg",
-   "creado": "2026-12-05T23:26:27.824Z",
    "disponible": true
   },
   {
@@ -2454,7 +2314,7 @@
    "categoria": "PUL",
    "material": "Acero Inoxidable",
    "precio": 45,
-   "etiqueta": "",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/d075da8d3ece44f7966184afcbeca291.jpg",
    "foto2": "fotos/a43646579e00dabeaa4a232904722621.jpg",
@@ -2472,19 +2332,6 @@
    "foto": "fotos/2ad937fef78e8faddf2381b1a2db7ae4.jpg",
    "foto2": "fotos/fdea76db4e6a900daddc43702c6ceaf1.jpg",
    "creado": "2026-12-16T20:53:59.824Z",
-   "disponible": true
-  },
-  {
-   "codigo": "PUL-00157",
-   "nombre": "Pulsera Pedreria Clara",
-   "categoria": "PUL",
-   "material": "Acero Inoxidable",
-   "precio": 45,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/d1e29c6c922d4ae9c8aa7d86a82f696d.jpg",
-   "foto2": "fotos/7793046d3f6c85392fd4469d483429c8.jpg",
-   "creado": "2026-12-16T20:56:13.489Z",
    "disponible": true
   },
   {
@@ -2674,7 +2521,7 @@
    "categoria": "ROS",
    "material": "Oro Laminado",
    "precio": 90,
-   "etiqueta": "",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/d3f8597096021f857d78d2f0a1e3576b.jpg",
    "foto2": "fotos/122a6ad7e55952e94fc773819a5a19ab.jpg",
