@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-30T04:13:13.368Z",
+ "actualizado": "2026-12-30T04:27:27.417Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -47,20 +47,8 @@
    "p": "ROS"
   }
  ],
- "piezas": 1465,
+ "piezas": 1253,
  "productos": [
-  {
-   "codigo": "ANI-00008",
-   "nombre": "Anillo Triple Dupe Talla 8",
-   "categoria": "ANI",
-   "material": "Acero Inoxidable",
-   "precio": 45,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/701ddae51aea00707ae22fae9814a8a4.jpg",
-   "creado": "2026-10-20T17:15:43.616Z",
-   "disponible": true
-  },
   {
    "codigo": "ANI-00034",
    "nombre": "Anillo Cartie Dorado con brillo Talla7",
@@ -122,90 +110,6 @@
    "disponible": true
   },
   {
-   "codigo": "ANI-00078",
-   "nombre": "Anillo Doble Dorado Ajustable",
-   "categoria": "ANI",
-   "material": "Oro Laminado",
-   "precio": 40,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/784439dc7a773c7890d8d9a28b8a6d67.jpg",
-   "creado": "2026-11-27T21:17:57.100Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ANI-00085",
-   "nombre": "Anillo CD plateado Ajustable",
-   "categoria": "ANI",
-   "material": "Chapa De Oro",
-   "precio": 30,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/e0d49c7393c2457fe3313b50d17c4833.jpg",
-   "creado": "2026-12-01T23:47:23.950Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ANI-00086",
-   "nombre": "Anillo CD Dorado Ajustable",
-   "categoria": "ANI",
-   "material": "Chapa De Oro",
-   "precio": 30,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/a9f4e78d3ac697ceeaac4c4f9d0bd1d5.jpg",
-   "creado": "2026-12-01T23:48:11.851Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ANI-00088",
-   "nombre": "Anillo Serpiente Ajustable",
-   "categoria": "ANI",
-   "material": "Chapa De Oro",
-   "precio": 30,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/46ca6536dcc70e9d0b3dbf833be0d9fb.jpg",
-   "creado": "2026-12-01T23:49:36.747Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ANI-00089",
-   "nombre": "Anillos Piedras Rosas Ajustables",
-   "categoria": "ANI",
-   "material": "Chapa De Oro",
-   "precio": 30,
-   "etiqueta": "",
-   "notas": "ESPECIFICAR MODELO",
-   "foto": "fotos/e060a0d42fe664c97cf0fc37b93b92f2.jpg",
-   "creado": "2026-12-01T23:50:58.158Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ANI-00090",
-   "nombre": "Anillo Corte EsmeraldaAjustable",
-   "categoria": "ANI",
-   "material": "Chapa De Oro",
-   "precio": 30,
-   "etiqueta": "",
-   "notas": "",
-   "foto": "fotos/4807ec3ddf84958b7b3f37108de166e2.jpg",
-   "creado": "2026-12-01T23:52:10.209Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ANI-00091",
-   "nombre": "Anillos Plata con Colores Ajustables",
-   "categoria": "ANI",
-   "material": "Chapa De Oro",
-   "precio": 30,
-   "etiqueta": "",
-   "notas": "",
-   "foto": "fotos/cf657d6f1117b98e3559d850e6245b8c.jpg",
-   "creado": "2026-12-01T23:56:15.165Z",
-   "disponible": true
-  },
-  {
    "codigo": "ANI-00099",
    "nombre": "Anillo Cartie con brillo #7",
    "categoria": "ANI",
@@ -239,30 +143,6 @@
    "notas": "",
    "foto": "fotos/08e328b32035273f704901739cec053c.jpg",
    "creado": "2026-12-05T23:47:50.253Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ANI-00115",
-   "nombre": "Anillo Chunky Ajustable",
-   "categoria": "ANI",
-   "material": "Acero Inoxidable",
-   "precio": 30,
-   "etiqueta": "",
-   "notas": "",
-   "foto": "fotos/89efa71d2ca82eaee43b31c206aeb7b1.jpg",
-   "creado": "2026-12-06T00:00:37.021Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ANI-00119",
-   "nombre": "Anillo Hojas Ajustable",
-   "categoria": "ANI",
-   "material": "Acero Inoxidable",
-   "precio": 30,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/1a27fd04f9737eafb6bec93c8941a2d7.jpg",
-   "creado": "2026-12-06T00:15:50.831Z",
    "disponible": true
   },
   {
@@ -391,19 +271,6 @@
    "disponible": true
   },
   {
-   "codigo": "ANI-00169",
-   "nombre": "Anillo Chunky Blanco",
-   "categoria": "ANI",
-   "material": "Oro Laminado",
-   "precio": 35,
-   "etiqueta": "",
-   "notas": "",
-   "foto": "fotos/aa9f00c7a94a25aed0538463c64aa82d.jpg",
-   "foto2": "fotos/3d311f15b1f30850554ab767d58e9de8.jpg",
-   "creado": "2026-12-19T22:59:10.229Z",
-   "disponible": true
-  },
-  {
    "codigo": "ANI-00182",
    "nombre": "Anillo Nudo Plata Ajustable",
    "categoria": "ANI",
@@ -427,19 +294,6 @@
    "foto": "fotos/17408e8738e6ad00aeebd185b4e845ab.jpg",
    "foto2": "fotos/a56c3672830ce8986852adb9623d20bc.jpg",
    "creado": "2026-12-19T23:51:23.703Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ANI-00190",
-   "nombre": "Anillo Cuadrado Plata Ajustable",
-   "categoria": "ANI",
-   "material": "Baño de Rodio",
-   "precio": 25,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/0c2ca68ac726fcb21c9b25724924cc37.jpg",
-   "foto2": "fotos/aa12d0218100a8f6d7c53b782d7f632c.jpg",
-   "creado": "2026-12-19T23:54:15.300Z",
    "disponible": true
   },
   {
@@ -478,19 +332,6 @@
    "foto": "fotos/0f5738588e17733e0c092f21b10a90e6.jpg",
    "foto2": "fotos/e08b68c7343916b017fabbf89908a250.jpg",
    "creado": "2026-12-28T20:56:56.331Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ANI-00205",
-   "nombre": "Anillo Flor Dorada Ajustable",
-   "categoria": "ANI",
-   "material": "Oro Laminado",
-   "precio": 30,
-   "etiqueta": "",
-   "notas": "",
-   "foto": "fotos/0f2847f520033f9272b6fd05b23a067a.jpg",
-   "foto2": "fotos/56e0814a846b7657c20999ae1e293807.jpg",
-   "creado": "2026-12-28T21:11:55.380Z",
    "disponible": true
   },
   {
@@ -581,18 +422,6 @@
    "disponible": true
   },
   {
-   "codigo": "ARE-00103",
-   "nombre": "Huggies Rubi Rosa",
-   "categoria": "ARE",
-   "material": "Oro Laminado",
-   "precio": 45,
-   "etiqueta": "",
-   "notas": "",
-   "foto": "fotos/35065a14862e3f4660766b7848589edc.jpg",
-   "creado": "2026-11-21T21:50:02.839Z",
-   "disponible": true
-  },
-  {
    "codigo": "ARE-00104",
    "nombre": "Huggies Diamante blanco",
    "categoria": "ARE",
@@ -614,30 +443,6 @@
    "notas": "",
    "foto": "fotos/2483831455be7fc586e112d82d522954.jpg",
    "creado": "2026-11-21T21:51:45.810Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ARE-00136",
-   "nombre": "Arete Tou Dorado",
-   "categoria": "ARE",
-   "material": "Acero Inoxidable",
-   "precio": 40,
-   "etiqueta": "",
-   "notas": "",
-   "foto": "fotos/4db7997fca77a3e1739ff373cca23482.jpg",
-   "creado": "2026-11-27T22:33:49.297Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ARE-00160",
-   "nombre": "Aretes Gota Plata Colores",
-   "categoria": "ARE",
-   "material": "Acero Inoxidable",
-   "precio": 35,
-   "etiqueta": "Dupe Alert",
-   "notas": "",
-   "foto": "fotos/a9ccd0b8d1a8d0fea181f9a857093185.jpg",
-   "creado": "2026-12-02T00:19:00.701Z",
    "disponible": true
   },
   {
@@ -663,42 +468,6 @@
    "foto": "fotos/a97d09ef65bc690a93bb6399623a7628.jpg",
    "foto2": "fotos/ab2dc244b18924ff9315a0dbe305bead.jpg",
    "creado": "2026-12-02T00:32:23.533Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ARE-00179",
-   "nombre": "Aretes Oval con Halo Rojo",
-   "categoria": "ARE",
-   "material": "Acero Inoxidable",
-   "precio": 35,
-   "etiqueta": "",
-   "notas": "",
-   "foto": "fotos/e2d782fb840ad11fbbc9dfebd49bcae3.jpg",
-   "creado": "2026-12-05T22:39:27.112Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ARE-00180",
-   "nombre": "Aretes Oval con Halo Azul",
-   "categoria": "ARE",
-   "material": "Acero Inoxidable",
-   "precio": 35,
-   "etiqueta": "",
-   "notas": "",
-   "foto": "fotos/3aa27d4f8a774048dbf8dc7743845809.jpg",
-   "creado": "2026-12-05T22:40:32.717Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ARE-00182",
-   "nombre": "Aretes CD",
-   "categoria": "ARE",
-   "material": "Acero Inoxidable",
-   "precio": 35,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/a28ed9e67d9526e9d9c5750b1e684fc9.jpg",
-   "creado": "2026-12-05T22:50:27.115Z",
    "disponible": true
   },
   {
@@ -845,19 +614,6 @@
    "disponible": true
   },
   {
-   "codigo": "ARE-00253",
-   "nombre": "Arracadas Cuadradas Diamantinos",
-   "categoria": "ARE",
-   "material": "Oro Laminado",
-   "precio": 35,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/b0c75e627fa3af933c5cc695b00e66e6.jpg",
-   "foto2": "fotos/7108773927d235a7690d7bccdb2a57ad.jpg",
-   "creado": "2026-12-15T20:23:06.283Z",
-   "disponible": true
-  },
-  {
    "codigo": "ARE-00255",
    "nombre": "Arracadas Diamante Pera Diseños",
    "categoria": "ARE",
@@ -971,18 +727,6 @@
    "foto": "fotos/234048f7d3eac1ca2c47158c1308aada.jpg",
    "foto2": "fotos/f1d3528f4f22f92a7c90daa5c9b17890.jpg",
    "creado": "2026-12-20T17:51:48.700Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ARE-00318",
-   "nombre": "Paquete 3 pares Blanco",
-   "categoria": "ARE",
-   "material": "Oro Laminado",
-   "precio": 35,
-   "etiqueta": "",
-   "notas": "",
-   "foto": "fotos/786009ba721d8e4ea918e4fd3f101e8b.jpg",
-   "creado": "2026-12-20T18:01:20.949Z",
    "disponible": true
   },
   {
@@ -1630,18 +1374,6 @@
    "disponible": true
   },
   {
-   "codigo": "CAD-00028",
-   "nombre": "Arete Tou Plateado",
-   "categoria": "ARE",
-   "material": "Acero Inoxidable",
-   "precio": 50,
-   "etiqueta": "",
-   "notas": "",
-   "foto": "fotos/f9d2900ccd389d6dc1302621700e98e8.jpg",
-   "creado": "2026-11-27T22:34:47.277Z",
-   "disponible": true
-  },
-  {
    "codigo": "CAD-00030",
    "nombre": "Cadena Cola de Raton Xuping 45cm",
    "categoria": "CAD",
@@ -1666,43 +1398,6 @@
    "disponible": true
   },
   {
-   "codigo": "COL-00038",
-   "nombre": "Collar Dupe 3 puntos",
-   "categoria": "COL",
-   "material": "Acero Inoxidable",
-   "precio": 55,
-   "etiqueta": "Dupe Alert",
-   "notas": "Dupe Messika",
-   "foto": "fotos/1cb0d53eb9b93eda7cea6f6a786683a9.jpg",
-   "creado": "2026-10-20T16:09:00.792Z",
-   "disponible": true
-  },
-  {
-   "codigo": "COL-00063",
-   "nombre": "Collar colgante piedras pasteles",
-   "categoria": "COL",
-   "material": "Acero Inoxidable",
-   "precio": 100,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/031e0c1612b353c50877c2116a047278.jpg",
-   "creado": "2026-11-17T20:06:10.658Z",
-   "disponible": true
-  },
-  {
-   "codigo": "COL-00069",
-   "nombre": "Rosario Plateado",
-   "categoria": "ROS",
-   "material": "Acero Inoxidable",
-   "precio": 45,
-   "etiqueta": "",
-   "notas": "",
-   "foto": "fotos/1f472151b682ec3e04577ec1d0ef909b.jpg",
-   "foto2": "fotos/af5a49d42cd6108b7e4c5d9e4fb386bc.jpg",
-   "creado": "2026-11-21T22:56:55.223Z",
-   "disponible": true
-  },
-  {
    "codigo": "COL-00090",
    "nombre": "Omega Rigida",
    "categoria": "COL",
@@ -1712,66 +1407,6 @@
    "notas": "",
    "foto": "fotos/e7f4a3d0c9f695d514d196c0f2568e1e.jpg",
    "creado": "2026-11-28T20:45:34.253Z",
-   "disponible": true
-  },
-  {
-   "codigo": "COL-00092",
-   "nombre": "Omega Dorada Lineas tendencia",
-   "categoria": "COL",
-   "material": "Acero Inoxidable",
-   "precio": 55,
-   "etiqueta": "",
-   "notas": "",
-   "foto": "fotos/96d4cc4158bdfd3b45aeed06a7a8b1c1.jpg",
-   "creado": "2026-11-28T20:55:07.696Z",
-   "disponible": true
-  },
-  {
-   "codigo": "COL-00094",
-   "nombre": "Gargantilla Plateada con Dije",
-   "categoria": "COL",
-   "material": "Acero Inoxidable",
-   "precio": 50,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/60cb4d183eb55efea0cb308d43e617fc.jpg",
-   "creado": "2026-12-05T19:58:51.563Z",
-   "disponible": true
-  },
-  {
-   "codigo": "COL-00108",
-   "nombre": "Collar herradura Rosa",
-   "categoria": "COL",
-   "material": "Oro Laminado",
-   "precio": 25,
-   "etiqueta": "",
-   "notas": "",
-   "foto": "fotos/0141e84f4ab0ab9f8453fe27affa1fca.jpg",
-   "creado": "2026-12-05T22:20:46.725Z",
-   "disponible": true
-  },
-  {
-   "codigo": "COL-00110",
-   "nombre": "Collar Esmeralda mini",
-   "categoria": "COL",
-   "material": "Acero Inoxidable",
-   "precio": 40,
-   "etiqueta": "",
-   "notas": "",
-   "foto": "fotos/79eeafb55907ea2b4344764e64badc6e.jpg",
-   "creado": "2026-12-05T22:26:00.827Z",
-   "disponible": true
-  },
-  {
-   "codigo": "COL-00130",
-   "nombre": "Collar Largo Negro con Plata",
-   "categoria": "COL",
-   "material": "Cuero con acero",
-   "precio": 50,
-   "etiqueta": "",
-   "notas": "",
-   "foto": "fotos/260046788f9ed634935f0a606e6cad4e.jpg",
-   "creado": "2026-12-08T21:36:32.346Z",
    "disponible": true
   },
   {
@@ -2160,18 +1795,6 @@
    "notas": "",
    "foto": "fotos/ddfbe33d6047fa490047e9ce5a2caeba.jpg",
    "creado": "2026-12-20T17:53:06.453Z",
-   "disponible": true
-  },
-  {
-   "codigo": "PUL-00178",
-   "nombre": "Pulsera Chan",
-   "categoria": "PUL",
-   "material": "Acero Inoxidable",
-   "precio": 45,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/926b3b2c2a4d4570fdefb3705a0aa534.jpg",
-   "creado": "2026-12-20T17:54:24.982Z",
    "disponible": true
   },
   {
