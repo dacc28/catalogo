@@ -6233,6 +6233,7 @@ async function setCartState(c,estado){
       for(const it of c.items){ const p=state.products.get(it.codigo); const avail=p?Math.max(0,Number(p.existencia)||0):0; const take=Math.min(it.cant,avail); it.cant=p?Math.max(0,-(await setStock(it.codigo,avail-take))):take; }
       c.items=c.items.filter(i=>i.cant>0);
     }
+    if(c.estado==="abierto"&&estado!=="abierto") c.ticketEnviado=""; /* mvEF */
     c.estado=estado; await saveCart(c); renderAll(); renderLive();
     toast(estado==="cerrado"?"Carrito cerrado (momentáneo)":estado==="final"?"Cuenta final cerrada":estado==="cancelado"?"Carrito cancelado · piezas devueltas al inventario":"Carrito reabierto");
     if(estado==="final"){ downloadTicket(c,viewedLive()); if(c.pago) setTimeout(()=>notaPagada(c,viewedLive()),1200); }
@@ -6518,7 +6519,7 @@ async function cerrarVenta(c,pagado,medio,monto,cuenta,imprimir){
   try{
     const now=new Date().toISOString();
     c.pago=pagado?{monto:pagoSinDoble(c,monto),medio:medio||"Transferencia",cuenta:(cuenta||"").trim(),fecha:now}:null;
-    c.estado="final"; c.finalizado=now; await saveCart(c);
+    c.estado="final"; c.finalizado=now; c.ticketEnviado=""; /* mvEF */ await saveCart(c);
     if(state.mvQueda!==c.id) state.mvQueda=null; const queda=!!state.mvQueda; if(queda) state.ventaPagoForm=false; /* mvCQ */ renderAll(); state.ventaCartId=queda?c.id:null; state.ventaUltima=c.id; renderVenta(); if(queda) setTimeout(()=>window.scrollTo({top:0}),30);
     toast(pagado?`Venta cerrada y pagada · $${fmtMoney(c.pago.monto)} ${c.pago.medio}`:"Venta cerrada · pendiente de pago");
     if(imprimir){ const l={nombre:"Venta directa"}; if(NATIVE()&&NATIVE().printPdf) printTicket(c,l); else downloadTicket(c,l); }
@@ -7497,7 +7498,7 @@ body:has(.mvwl-back) .toast{z-index:96}
   document.addEventListener("click",e=>{ const b=e.target&&e.target.closest&&e.target.closest("nav.tabs [data-view=web]"); if(b) setTimeout(()=>{ try{ setView("web"); }catch(x){} },0); },true);
 })();
 </script>
-<script id="catAssets" type="application/json">null</script><script id="mv-cat-js">/* mvLigero: los recursos del catálogo PDF se bajan aparte, en segundo plano */(function(){var V="e8dd5f2567",p=null;function carga(){if(p)return p;p=fetch("cat-recursos.json?v="+V).then(function(r){if(!r.ok)throw new Error("HTTP "+r.status);return r.text()}).then(function(t){if(!t||t.charAt(0)!=="{"||t.length<1000)throw new Error("incompleto");document.getElementById("catAssets").textContent=t;return true}).catch(function(e){p=null;try{console.warn("recursos del catalogo",e)}catch(x){}return false});return p}window.mvCatRecursos=carga;function pronto(){setTimeout(carga,2500)}if(document.readyState==="complete")pronto();else window.addEventListener("load",pronto);/* si alguien pide el catálogo antes de que lleguen, se piden en ese momento */var k=0,t=setInterval(function(){if(typeof window.catAssets==="function"&&!window.catAssets.__mv){var o=window.catAssets;var n=function(){var r=o();if(!r){carga();try{if(typeof toast==="function")toast("Preparando los recursos del catálogo… vuelve a intentar en unos segundos",true)}catch(e){}}return r};n.__mv=true;window.catAssets=n;clearInterval(t)}else if(++k>200)clearInterval(t)},250)})();</script><script id="mv-ver-js">window.__mvVer="20261230c";</script>
+<script id="catAssets" type="application/json">null</script><script id="mv-cat-js">/* mvLigero: los recursos del catálogo PDF se bajan aparte, en segundo plano */(function(){var V="e8dd5f2567",p=null;function carga(){if(p)return p;p=fetch("cat-recursos.json?v="+V).then(function(r){if(!r.ok)throw new Error("HTTP "+r.status);return r.text()}).then(function(t){if(!t||t.charAt(0)!=="{"||t.length<1000)throw new Error("incompleto");document.getElementById("catAssets").textContent=t;return true}).catch(function(e){p=null;try{console.warn("recursos del catalogo",e)}catch(x){}return false});return p}window.mvCatRecursos=carga;function pronto(){setTimeout(carga,2500)}if(document.readyState==="complete")pronto();else window.addEventListener("load",pronto);/* si alguien pide el catálogo antes de que lleguen, se piden en ese momento */var k=0,t=setInterval(function(){if(typeof window.catAssets==="function"&&!window.catAssets.__mv){var o=window.catAssets;var n=function(){var r=o();if(!r){carga();try{if(typeof toast==="function")toast("Preparando los recursos del catálogo… vuelve a intentar en unos segundos",true)}catch(e){}}return r};n.__mv=true;window.catAssets=n;clearInterval(t)}else if(++k>200)clearInterval(t)},250)})();</script><script id="mv-ver-js">window.__mvVer="20261230d";</script>
 <script src="jspdf.umd.min.js" defer></script>
 <script src="xlsx.full.min.js" defer></script>
 <style id="mv0711lista">
@@ -16956,6 +16957,7 @@ body:not(.vx-on) .mvl-chips{flex-wrap:wrap!important;overflow:visible!important}
   /* mvWA3 (27-dic-2026): el botón manda solo el ticket en PDF con la cuenta, desde la línea donde escribe la clienta. Si no se puede
      (modo de prueba, sin número, vendedor o falla) se abre la ventana de siempre, para mandarlo a mano. */
   const enviando=new Set();
+  const repinta=()=>{ try{ if(state.view==="cli") window.renderClientas(); else if(state.view==="venta") renderVenta(); }catch(e){} }; /* mvEF */
   function letrero(t){ let e=document.querySelector(".mvwa-va"); if(!t){ if(e) e.remove(); return; } if(!e){ e=h("div",{class:"mvwa-va",role:"status"}); e.style.cssText="position:fixed;left:50%;transform:translateX(-50%);bottom:calc(96px + env(safe-area-inset-bottom));z-index:9500;background:#2b2326;color:#fff;border-radius:999px;padding:11px 20px;font-weight:600;font-size:14px;box-shadow:0 8px 24px rgba(0,0,0,.25);white-space:nowrap"; e.style.setProperty("display","block","important"); document.body.append(e); } e.textContent=t; }
   async function abrir(c,l){
     if(!c||!(c.items||[]).length){ toast("Este pedido aún no tiene piezas",true); return; }
@@ -16967,6 +16969,7 @@ body:not(.vx-on) .mvl-chips{flex-wrap:wrap!important;overflow:visible!important}
       const p=await pide(null); if(!p.listo) return ventana(c,l);
       if(c.estado==="abierto"&&!confirm("El pedido de "+nom+" sigue abierto. ¿Mandar su ticket así como está?")) return;
       if(c.ticketEnviado&&!confirm("El ticket de "+nom+" ya se había enviado el "+new Date(c.ticketEnviado).toLocaleDateString("es-MX",{day:"numeric",month:"long"})+". ¿Mandarlo otra vez?")) return;
+      const cerrada=c.estado!=="abierto"; /* mvEF: solo la venta cerrada se marca «Enviado» */
       letrero("Preparando el ticket de "+nom+"…");
       const blob=await ticketPdf(c,l||{nombre:lugarDe(c)}); await subir(c,blob);
       /* su enlace de Stripe queda listo por si toca «Pagar con tarjeta»; si no se puede crear, el ticket sale igual y el sistema avisa cuando ella lo pida */
@@ -16976,7 +16979,7 @@ body:not(.vx-on) .mvl-chips{flex-wrap:wrap!important;overflow:visible!important}
       if(r.no==="repetido"){ toast("Ese ticket se acaba de mandar"); return; } if(!r.id) return ventana(c,l);
       for(let i=0;i<30;i++){ await new Promise(s=>setTimeout(s,i<8?1200:4000));
         const {data,error}=await sb.rpc("marvea_wa_salida_estado",{p_id:r.id}); if(error||!data) continue;
-        if(data.estado==="enviado"){ if(window.mvTBSetTicket) await window.mvTBSetTicket(c,true); toast("Ticket enviado a "+nom+" por WhatsApp"); try{ if(state.view==="cli") window.renderClientas(); }catch(e){} return; }
+        if(data.estado==="enviado"){ if(cerrada&&window.mvTBSetTicket) await window.mvTBSetTicket(c,true); toast("Ticket enviado a "+nom+" por WhatsApp"+(cerrada?"":". Se marcará «Enviado» cuando mandes el de la venta cerrada")); repinta(); return; }
         if(data.estado==="error"||data.estado==="cancelado"){ console.warn("mvWA3",data.error); toast("No salió solo. Mándalo desde esta ventana.",true); return ventana(c,l); } }
       toast("El ticket sigue en la fila. Revisa el chat de "+nom+" antes de repetirlo.",true);
     }catch(e){ console.warn("mvWA3",e); ventana(c,l); }
@@ -17001,7 +17004,7 @@ body:not(.vx-on) .mvl-chips{flex-wrap:wrap!important;overflow:visible!important}
     const pista=h("small",{class:"mvwa-pista"}); let listo=false; const revisa=()=>{ const v=inp.value.trim(); ir.disabled=!listo||(!!v&&!tel(v));
       pista.textContent=!v?"Sin número: WhatsApp te deja elegir a la clienta de tus contactos.":!tel(v)?"Revisa el número: deben ser 10 dígitos.":""; };
     const b=(t,fn)=>h("button",{type:"button",class:"btn sm",onclick:fn},t);
-    const marca=async()=>{ if(window.mvTBSetTicket&&await window.mvTBSetTicket(c,true)){ toast("Marcado como «Ticket enviado»"); try{ if(state.view==="cli") window.renderClientas(); }catch(e){} } };
+    const marca=async()=>{ if(c.estado==="abierto") return; if(window.mvTBSetTicket&&await window.mvTBSetTicket(c,true)){ toast("Marcado como «Ticket enviado»"); repinta(); } };
     const pintaMas=()=>{ mas.replaceChildren(...[
       archivo&&navigator.canShare&&navigator.canShare({files:[archivo]})?b("Compartir PDF",async()=>{ try{ await navigator.share({files:[archivo]}); marca(); }catch(e){ if(!(e&&e.name==="AbortError")) toast("No se pudo compartir",true); } }):null,
       liga?b("Copiar mensaje",async()=>{ try{ await navigator.clipboard.writeText(cuerpo()); toast("Mensaje copiado"); }catch(e){ toast("No se pudo copiar",true); } }):null,
