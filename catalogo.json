@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-29T23:50:04.134Z",
+ "actualizado": "2026-12-30T00:05:03.808Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -818,7 +818,7 @@
    "categoria": "ANI",
    "material": "Oro Laminado",
    "precio": 30,
-   "etiqueta": "",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/9f439b35c28db9e63313d180548a59e5.jpg",
    "foto2": "fotos/a54b37ad1d8ea5060c0b4fee2377bd9c.jpg",
@@ -881,7 +881,7 @@
    "categoria": "ARE",
    "material": "Acero Inoxidable",
    "precio": 35,
-   "etiqueta": "Dupe Alert",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/aa12c681bfc9f643b6d69614b3d7bdea.jpg",
    "creado": "2026-11-07T20:55:14.182Z",
@@ -933,18 +933,6 @@
    "notas": "",
    "foto": "fotos/c18dff5fbd2048f35e297f54337cb8c7.jpg",
    "creado": "2026-11-07T21:11:38.121Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ARE-00082",
-   "nombre": "Arracadas Elegantes",
-   "categoria": "ARE",
-   "material": "Acero Inoxidable",
-   "precio": 35,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/05e4d1d1317d07b601990cfa1aa362dd.jpg",
-   "creado": "2026-11-07T21:14:48.951Z",
    "disponible": true
   },
   {
@@ -2865,22 +2853,10 @@
    "categoria": "PUL",
    "material": "Yakli",
    "precio": 35,
-   "etiqueta": "En Tendencia",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/a2e8367d3a16137e443e2971791dad56.jpg",
    "creado": "2026-12-05T20:29:55.129Z",
-   "disponible": true
-  },
-  {
-   "codigo": "PUL-00127",
-   "nombre": "Pulsera Blanca Marmoleada",
-   "categoria": "PUL",
-   "material": "Yakli",
-   "precio": 35,
-   "etiqueta": "En Tendencia",
-   "notas": "",
-   "foto": "fotos/40aca3dff7e9f80cba5dd746a42286e8.jpg",
-   "creado": "2026-12-05T20:30:33.878Z",
    "disponible": true
   },
   {
