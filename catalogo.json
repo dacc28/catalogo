@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-30T04:40:04.313Z",
+ "actualizado": "2026-12-30T15:25:03.868Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -409,30 +409,6 @@
    "disponible": true
   },
   {
-   "codigo": "ARE-00104",
-   "nombre": "Huggies Diamante blanco",
-   "categoria": "ARE",
-   "material": "Oro Laminado",
-   "precio": 45,
-   "etiqueta": "",
-   "notas": "",
-   "foto": "fotos/0bd00a0abbf880b01d3ad3ede940df27.jpg",
-   "creado": "2026-11-21T21:50:47.883Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ARE-00105",
-   "nombre": "Huggies Diamante Negro",
-   "categoria": "ARE",
-   "material": "Oro Laminado",
-   "precio": 45,
-   "etiqueta": "",
-   "notas": "",
-   "foto": "fotos/2483831455be7fc586e112d82d522954.jpg",
-   "creado": "2026-11-21T21:51:45.810Z",
-   "disponible": true
-  },
-  {
    "codigo": "ARE-00166",
    "nombre": "Paquete 6 Violadores Chanel",
    "categoria": "ARE",
@@ -533,19 +509,6 @@
    "foto": "fotos/21e8424ef95adb9b65c54350bdb901d2.jpg",
    "foto2": "fotos/50e18db55f4c0c824b685e07244f3975.jpg",
    "creado": "2026-12-11T23:01:35.579Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ARE-00234",
-   "nombre": "Broqueles Moño",
-   "categoria": "ARE",
-   "material": "Oro Laminado",
-   "precio": 35,
-   "etiqueta": "",
-   "notas": "",
-   "foto": "fotos/23bb522529fb6b80924f480a06b57120.jpg",
-   "foto2": "fotos/26c339fbea729bd95885961bcc1b99c0.jpg",
-   "creado": "2026-12-11T23:12:43.691Z",
    "disponible": true
   },
   {
@@ -919,19 +882,6 @@
    "disponible": true
   },
   {
-   "codigo": "ARE-00354",
-   "nombre": "Huggies Tortuga",
-   "categoria": "ARE",
-   "material": "Oro Laminado",
-   "precio": 45,
-   "etiqueta": "",
-   "notas": "",
-   "foto": "fotos/6746cdf6e78b2d237f73be456609a889.jpg",
-   "foto2": "fotos/e55fbcb1435d243a79b92a5374b5124a.jpg",
-   "creado": "2026-12-28T22:53:19.732Z",
-   "disponible": true
-  },
-  {
    "codigo": "ARE-00356",
    "nombre": "Huggies Elefante con brillo",
    "categoria": "ARE",
@@ -1124,19 +1074,6 @@
    "foto": "fotos/2b5867d4b052d9f8b72a3911e1c7d0af.jpg",
    "foto2": "fotos/38113daf124e2b7e58ed607b54bea71a.jpg",
    "creado": "2026-12-28T23:07:48.637Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ARE-00373",
-   "nombre": "Aretes Broche",
-   "categoria": "ARE",
-   "material": "Oro Laminado",
-   "precio": 45,
-   "etiqueta": "",
-   "notas": "",
-   "foto": "fotos/a6ca3d1c2fec031e1f3e5ce6a69bf374.jpg",
-   "foto2": "fotos/95cd48d70f56e214ea5043593f3040c6.jpg",
-   "creado": "2026-12-28T23:09:43.738Z",
    "disponible": true
   },
   {
@@ -1397,30 +1334,6 @@
    "disponible": true
   },
   {
-   "codigo": "COL-00145",
-   "nombre": "Collar Tendencia con Esmeralda",
-   "categoria": "COL",
-   "material": "Oro Laminado",
-   "precio": 60,
-   "etiqueta": "",
-   "notas": "",
-   "foto": "fotos/035ec65d32bd744f0dd3e8f8664018c3.jpg",
-   "creado": "2026-12-28T19:01:49.847Z",
-   "disponible": true
-  },
-  {
-   "codigo": "COL-00146",
-   "nombre": "Collar Tendencia con Diamante Rosa",
-   "categoria": "COL",
-   "material": "Oro Laminado",
-   "precio": 60,
-   "etiqueta": "",
-   "notas": "",
-   "foto": "fotos/92f0bd0ac33393e03a8299b1b49c385e.jpg",
-   "creado": "2026-12-28T19:03:00.902Z",
-   "disponible": true
-  },
-  {
    "codigo": "DIJ-00008",
    "nombre": "Relicario Rosa",
    "categoria": "DIJ",
@@ -1565,43 +1478,6 @@
    "disponible": true
   },
   {
-   "codigo": "JUE-00019",
-   "nombre": "Juego Mariposa Roja",
-   "categoria": "JUE",
-   "material": "Oro Laminado",
-   "precio": 40,
-   "etiqueta": "",
-   "notas": "",
-   "foto": "fotos/98400ca8bb332d030a339a35034a14c9.jpg",
-   "creado": "2026-12-20T00:36:34.202Z",
-   "disponible": true
-  },
-  {
-   "codigo": "JUE-00020",
-   "nombre": "Juego Mariposa Noche",
-   "categoria": "JUE",
-   "material": "Oro Laminado",
-   "precio": 40,
-   "etiqueta": "",
-   "notas": "",
-   "foto": "fotos/74e1e18daee02e241878aec75f1ea1a3.jpg",
-   "creado": "2026-12-20T00:37:12.336Z",
-   "disponible": true
-  },
-  {
-   "codigo": "PUL-00096",
-   "nombre": "Esclava CM",
-   "categoria": "PUL",
-   "material": "Oro Laminado",
-   "precio": 45,
-   "etiqueta": "",
-   "notas": "",
-   "foto": "fotos/14e274f77e92ae313a73746a622e1eef.jpg",
-   "foto2": "fotos/6ba79e0327a7394188808807095da0bc.jpg",
-   "creado": "2026-11-24T19:40:52.984Z",
-   "disponible": true
-  },
-  {
    "codigo": "PUL-00118",
    "nombre": "Brazalete Gucc",
    "categoria": "PUL",
@@ -1674,18 +1550,6 @@
    "notas": "",
    "foto": "fotos/fe396b94190c23bec96198e9ed9330fe.jpg",
    "creado": "2026-12-20T01:00:27.504Z",
-   "disponible": true
-  },
-  {
-   "codigo": "PUL-00165",
-   "nombre": "Pulsera Corazon facetado",
-   "categoria": "PUL",
-   "material": "Oro Laminado",
-   "precio": 45,
-   "etiqueta": "",
-   "notas": "",
-   "foto": "fotos/5024b54fdd07bfadb0e838c1a822fcf6.jpg",
-   "creado": "2026-12-20T01:01:53.667Z",
    "disponible": true
   },
   {
