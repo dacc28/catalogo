@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-30T04:27:27.417Z",
+ "actualizado": "2026-12-30T04:40:04.313Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -332,19 +332,6 @@
    "foto": "fotos/0f5738588e17733e0c092f21b10a90e6.jpg",
    "foto2": "fotos/e08b68c7343916b017fabbf89908a250.jpg",
    "creado": "2026-12-28T20:56:56.331Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ANI-00206",
-   "nombre": "Anillo Compromiso Dorado Ajustable",
-   "categoria": "ANI",
-   "material": "Oro Laminado",
-   "precio": 30,
-   "etiqueta": "",
-   "notas": "",
-   "foto": "fotos/20c288a1d4fb98ba3fd5664f2628fda7.jpg",
-   "foto2": "fotos/256f7c0ae6ff871a33b1cb9918ee903d.jpg",
-   "creado": "2026-12-28T21:14:35.731Z",
    "disponible": true
   },
   {
