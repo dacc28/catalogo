@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-30T00:20:04.136Z",
+ "actualizado": "2026-12-30T00:35:02.477Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -848,18 +848,6 @@
    "notas": "",
    "foto": "fotos/a5debac664f188ea1a64b42f06beb857.jpg",
    "creado": "2026-10-19T01:50:35.213Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ARE-00030",
-   "nombre": "Aretes Xuping  Figura Rosa",
-   "categoria": "ARE",
-   "material": "Acero Inoxidable",
-   "precio": 35,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/94d3d63f4edd45d5ab77226af5667dc1.jpg",
-   "creado": "2026-10-20T23:11:59.577Z",
    "disponible": true
   },
   {
@@ -2026,19 +2014,6 @@
    "foto": "fotos/ef5566c55241504f531b0ea23b48e3ce.jpg",
    "foto2": "fotos/519c4fbcb7a45d5b34913e71dad62cc6.jpg",
    "creado": "2026-12-28T22:57:28.977Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ARE-00362",
-   "nombre": "Huggies figuras oro rosa",
-   "categoria": "ARE",
-   "material": "Oro laminado",
-   "precio": 35,
-   "etiqueta": "",
-   "notas": "",
-   "foto": "fotos/67466e7b99df46894729c44e2668af21.jpg",
-   "foto2": "fotos/9742bb8eaa5e5bb77102c0a51271cece.jpg",
-   "creado": "2026-12-28T22:59:24.945Z",
    "disponible": true
   },
   {
