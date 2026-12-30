@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-30T20:05:02.783Z",
+ "actualizado": "2026-12-30T22:05:02.778Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -1418,6 +1418,18 @@
    "notas": "",
    "foto": "fotos/e7f4a3d0c9f695d514d196c0f2568e1e.jpg",
    "creado": "2026-11-28T20:45:34.253Z",
+   "disponible": true
+  },
+  {
+   "codigo": "COL-00101",
+   "nombre": "Collar Brillos",
+   "categoria": "COL",
+   "material": "Acero Inoxidable",
+   "precio": 40,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/6c8cd5bf717839d64c5fe46bf86ad738.jpg",
+   "creado": "2026-12-05T21:45:24.837Z",
    "disponible": true
   },
   {
