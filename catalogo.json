@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-30T01:30:06.939Z",
+ "actualizado": "2026-12-30T03:35:02.422Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -1675,18 +1675,6 @@
    "notas": "",
    "foto": "fotos/60cb4d183eb55efea0cb308d43e617fc.jpg",
    "creado": "2026-12-05T19:58:51.563Z",
-   "disponible": true
-  },
-  {
-   "codigo": "COL-00113",
-   "nombre": "Collar turquesa con diamante",
-   "categoria": "COL",
-   "material": "Yakli",
-   "precio": 75,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/7c027a197f7ccfc25aa460f1a49d9cea.jpg",
-   "creado": "2026-12-05T23:26:27.824Z",
    "disponible": true
   },
   {
