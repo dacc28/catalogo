@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-30T22:45:03.403Z",
+ "actualizado": "2026-12-30T23:35:02.882Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -1514,18 +1514,6 @@
    "notas": "",
    "foto": "fotos/5e4f080c9f6f98d9f417d0e67ef9b702.jpg",
    "creado": "2026-11-17T23:41:21.402Z",
-   "disponible": true
-  },
-  {
-   "codigo": "DIJ-00023",
-   "nombre": "Dije Virgencita facetado",
-   "categoria": "DIJ",
-   "material": "Oro Laminado",
-   "precio": 30,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/e50cc66688a58fd56a3f996597a924d5.jpg",
-   "creado": "2026-11-17T23:43:17.151Z",
    "disponible": true
   },
   {
