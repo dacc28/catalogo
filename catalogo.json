@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-30T00:05:03.808Z",
+ "actualizado": "2026-12-30T00:20:04.136Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -813,19 +813,6 @@
    "disponible": true
   },
   {
-   "codigo": "ANI-00200",
-   "nombre": "Anillo Clavo Dorado Ajustable",
-   "categoria": "ANI",
-   "material": "Oro Laminado",
-   "precio": 30,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/9f439b35c28db9e63313d180548a59e5.jpg",
-   "foto2": "fotos/a54b37ad1d8ea5060c0b4fee2377bd9c.jpg",
-   "creado": "2026-12-28T21:00:15.652Z",
-   "disponible": true
-  },
-  {
    "codigo": "ANI-00206",
    "nombre": "Anillo Compromiso Dorado Ajustable",
    "categoria": "ANI",
@@ -844,7 +831,7 @@
    "categoria": "ANI",
    "material": "Oro Laminado",
    "precio": 30,
-   "etiqueta": "",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/f22307ae85706612038513135086bb22.jpg",
    "foto2": "fotos/ce86fe57959efe87d8f11678b6c466ad.jpg",
