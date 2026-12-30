@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-30T15:55:04.332Z",
+ "actualizado": "2026-12-30T18:05:03.349Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -50,30 +50,6 @@
  "piezas": 1253,
  "productos": [
   {
-   "codigo": "ANI-00034",
-   "nombre": "Anillo Cartie Dorado con brillo Talla7",
-   "categoria": "ANI",
-   "material": "Acero Inoxidable",
-   "precio": 35,
-   "etiqueta": "Dupe Alert",
-   "notas": "",
-   "foto": "fotos/0cea7a46c4415de7defb1685bc8f6a51.jpg",
-   "creado": "2026-11-17T23:29:26.247Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ANI-00035",
-   "nombre": "Anillo Cartie plata con flor Talla7",
-   "categoria": "ANI",
-   "material": "Acero Inoxidable",
-   "precio": 35,
-   "etiqueta": "Dupe Alert",
-   "notas": "",
-   "foto": "fotos/054c849f89290f08ab19afcad22ddc0b.jpg",
-   "creado": "2026-11-17T23:30:17.572Z",
-   "disponible": true
-  },
-  {
    "codigo": "ANI-00037",
    "nombre": "Anillo Cartie Dorado Flor Talla7",
    "categoria": "ANI",
@@ -95,18 +71,6 @@
    "notas": "",
    "foto": "fotos/31f00bd079c0a549924c95b73fb729f2.jpg",
    "creado": "2026-11-17T23:34:16.878Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ANI-00040",
-   "nombre": "Anillo Cart 7 Cm Liso",
-   "categoria": "ANI",
-   "material": "",
-   "precio": 35,
-   "etiqueta": "Dupe Alert",
-   "notas": "",
-   "foto": "fotos/04ec6feb2cf2bfbfcf1f7abb5779cf92.jpg",
-   "creado": "2026-11-18T20:57:07.772Z",
    "disponible": true
   },
   {
@@ -402,22 +366,10 @@
    "categoria": "ANI",
    "material": "Acero Inoxidable",
    "precio": 35,
-   "etiqueta": "Dupe Alert",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/7df8c5096941f7c301ccd8c06260d3b7.jpg",
    "creado": "2026-11-17T23:26:20.300Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ARE-00104",
-   "nombre": "Huggies Diamante blanco",
-   "categoria": "ARE",
-   "material": "Oro Laminado",
-   "precio": 45,
-   "etiqueta": "",
-   "notas": "",
-   "foto": "fotos/0bd00a0abbf880b01d3ad3ede940df27.jpg",
-   "creado": "2026-11-21T21:50:47.883Z",
    "disponible": true
   },
   {
@@ -1623,19 +1575,6 @@
    "notas": "",
    "foto": "fotos/68addff43ec9987068a27b5a3345b631.jpg",
    "creado": "2026-12-02T01:05:42.335Z",
-   "disponible": true
-  },
-  {
-   "codigo": "PUL-00120",
-   "nombre": "Brazalete Medusa Blanco/Rojo/Negroa",
-   "categoria": "PUL",
-   "material": "Acero Inoxidable",
-   "precio": 55,
-   "etiqueta": "Dupe Alert",
-   "notas": "ESPECIFICAR COLOR",
-   "foto": "fotos/49736df01b0734fc2bf5326a5853af41.jpg",
-   "foto2": "fotos/5b3b74fe4881c80aac771f77a925d290.jpg",
-   "creado": "2026-12-02T01:07:08.812Z",
    "disponible": true
   },
   {
