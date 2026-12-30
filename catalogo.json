@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-30T03:50:03.646Z",
+ "actualizado": "2026-12-30T04:05:03.199Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -441,18 +441,6 @@
    "notas": "",
    "foto": "fotos/343c563b0161e4a1650319529c4e62bc.jpg",
    "creado": "2026-12-20T00:22:26.629Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ANI-00196",
-   "nombre": "Anillo Pedreria Plata Ajustable",
-   "categoria": "ANI",
-   "material": "Baño de Rodio",
-   "precio": 25,
-   "etiqueta": "",
-   "notas": "",
-   "foto": "fotos/32997a73fb9ed308d110789bd9d0c925.jpg",
-   "creado": "2026-12-22T17:56:09.982Z",
    "disponible": true
   },
   {
@@ -1097,19 +1085,6 @@
    "foto": "fotos/a318b14408092e20e957fc78b90653c4.jpg",
    "foto2": "fotos/dca6387bec2d1a4fae08f3214dd6b992.jpg",
    "creado": "2026-12-28T23:12:20.954Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ARE-00399",
-   "nombre": "Huggies Corazon Colgante",
-   "categoria": "ARE",
-   "material": "Oro Laminado",
-   "precio": 35,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/18d3247e252c35cc5b141e9ac9bf9058.jpg",
-   "foto2": "fotos/57fa229931e7a8b67cfe7db28ecec7ea.jpg",
-   "creado": "2026-12-28T23:37:26.906Z",
    "disponible": true
   },
   {
