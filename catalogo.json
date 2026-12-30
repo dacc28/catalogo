@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-30T03:35:02.422Z",
+ "actualizado": "2026-12-30T03:50:03.646Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -62,30 +62,6 @@
    "disponible": true
   },
   {
-   "codigo": "ANI-00020",
-   "nombre": "Anillo Cartier Talla 7",
-   "categoria": "ANI",
-   "material": "Chapa De Oro",
-   "precio": 33,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/d035794c8f69081f8c1e3abc9759a9c8.jpg",
-   "creado": "2026-10-27T00:54:27.042Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ANI-00028",
-   "nombre": "Anillo Ajustable Churumbela Dorado",
-   "categoria": "ANI",
-   "material": "Chapa De Oro",
-   "precio": 40,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/88ad23468ff109625a124a376a311557.jpg",
-   "creado": "2026-10-27T01:11:58.964Z",
-   "disponible": true
-  },
-  {
    "codigo": "ANI-00034",
    "nombre": "Anillo Cartie Dorado con brillo Talla7",
    "categoria": "ANI",
@@ -107,18 +83,6 @@
    "notas": "",
    "foto": "fotos/054c849f89290f08ab19afcad22ddc0b.jpg",
    "creado": "2026-11-17T23:30:17.572Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ANI-00036",
-   "nombre": "Anillo Cartie Clavo Plata con brillo Talla7",
-   "categoria": "ANI",
-   "material": "Acero Inoxidable",
-   "precio": 35,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/97d7b50ad711d9f6474879b33faf7ed7.jpg",
-   "creado": "2026-11-17T23:31:35.723Z",
    "disponible": true
   },
   {
@@ -158,55 +122,6 @@
    "disponible": true
   },
   {
-   "codigo": "ANI-00053",
-   "nombre": "Anillo Doble con Pera Ajustable",
-   "categoria": "ANI",
-   "material": "Oro Laminado",
-   "precio": 40,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/ef3a67ca92dbe969f5281a2194df3bdf.jpg",
-   "creado": "2026-11-21T22:10:23.355Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ANI-00059",
-   "nombre": "Anillo Giratorio Mariposa Ajustable",
-   "categoria": "ANI",
-   "material": "Chapa De Oro",
-   "precio": 40,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/31b31474a0fdd6fc666548889db0b56d.jpg",
-   "creado": "2026-11-24T19:01:09.644Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ANI-00060",
-   "nombre": "Anillo Giratorio Esmeralda Ajustable",
-   "categoria": "ANI",
-   "material": "Chapa De Oro",
-   "precio": 45,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/e68ae9647065dd673dc0890273004393.jpg",
-   "foto2": "fotos/9b369609a3fb9e812b4749dd1f219378.jpg",
-   "creado": "2026-11-24T19:01:59.058Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ANI-00064",
-   "nombre": "Anillo Media Churmbela  con Pera Ajustable",
-   "categoria": "ANI",
-   "material": "Oro Laminado",
-   "precio": 40,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/c60b96b0db6db13d2a691e8db131c013.jpg",
-   "creado": "2026-11-27T21:02:48.257Z",
-   "disponible": true
-  },
-  {
    "codigo": "ANI-00078",
    "nombre": "Anillo Doble Dorado Ajustable",
    "categoria": "ANI",
@@ -216,18 +131,6 @@
    "notas": "",
    "foto": "fotos/784439dc7a773c7890d8d9a28b8a6d67.jpg",
    "creado": "2026-11-27T21:17:57.100Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ANI-00083",
-   "nombre": "Anillos Corazon de colores Ajustables",
-   "categoria": "ANI",
-   "material": "Chapa De Oro",
-   "precio": 30,
-   "etiqueta": "Últimas piezas",
-   "notas": "ESPECIFICAR EL COLOR DESEADO",
-   "foto": "fotos/8342bb484480ed42dbde66cbd5e79a8c.jpg",
-   "creado": "2026-11-28T22:09:53.939Z",
    "disponible": true
   },
   {
@@ -315,18 +218,6 @@
    "disponible": true
   },
   {
-   "codigo": "ANI-00104",
-   "nombre": "Churumbela Fina #7",
-   "categoria": "ANI",
-   "material": "Chapa De oro",
-   "precio": 30,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/7a1971b5dabf80436ace7e4f78d5073c.jpg",
-   "creado": "2026-12-05T23:34:54.150Z",
-   "disponible": true
-  },
-  {
    "codigo": "ANI-00115",
    "nombre": "Anillo Chunky Ajustable",
    "categoria": "ANI",
@@ -336,18 +227,6 @@
    "notas": "",
    "foto": "fotos/89efa71d2ca82eaee43b31c206aeb7b1.jpg",
    "creado": "2026-12-06T00:00:37.021Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ANI-00117",
-   "nombre": "Anillo Cadena con Blanco",
-   "categoria": "ANI",
-   "material": "Acero Inoxidable",
-   "precio": 30,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/8550fbcdf96307bca0bd52963a82bc75.jpg",
-   "creado": "2026-12-06T00:09:16.748Z",
    "disponible": true
   },
   {
@@ -436,32 +315,6 @@
    "disponible": true
   },
   {
-   "codigo": "ANI-00145",
-   "nombre": "Anillo Diamantes Pequeños",
-   "categoria": "ANI",
-   "material": "Oro Laminado",
-   "precio": 35,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/1f30f6f4af1df21ce76efa925c4bd08b.jpg",
-   "foto2": "fotos/03c61dcac29400d9efe67339e713bf4d.jpg",
-   "creado": "2026-12-16T21:02:40.130Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ANI-00151",
-   "nombre": "Anillo Brilloso Circular",
-   "categoria": "ANI",
-   "material": "Oro Laminado",
-   "precio": 35,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/8ce0cc3d418ef4d234af699366836dac.jpg",
-   "foto2": "fotos/8f62961845b1b918f170f026aec0a2c4.jpg",
-   "creado": "2026-12-16T21:10:46.841Z",
-   "disponible": true
-  },
-  {
    "codigo": "ANI-00152",
    "nombre": "Anillo Ojo Diamantes",
    "categoria": "ANI",
@@ -527,19 +380,6 @@
    "disponible": true
   },
   {
-   "codigo": "ANI-00173",
-   "nombre": "Anillo Marquesa Biselada Plata Ajustable",
-   "categoria": "ANI",
-   "material": "Baño de Rodio",
-   "precio": 35,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/db3e4503c83cb35aa261f045dd88b86f.jpg",
-   "foto2": "fotos/7bfc9e602293e6f0f22e1467f56cdc89.jpg",
-   "creado": "2026-12-19T23:03:50.881Z",
-   "disponible": true
-  },
-  {
    "codigo": "ANI-00182",
    "nombre": "Anillo Nudo Plata Ajustable",
    "categoria": "ANI",
@@ -563,6 +403,19 @@
    "foto": "fotos/17408e8738e6ad00aeebd185b4e845ab.jpg",
    "foto2": "fotos/a56c3672830ce8986852adb9623d20bc.jpg",
    "creado": "2026-12-19T23:51:23.703Z",
+   "disponible": true
+  },
+  {
+   "codigo": "ANI-00190",
+   "nombre": "Anillo Cuadrado Plata Ajustable",
+   "categoria": "ANI",
+   "material": "Baño de Rodio",
+   "precio": 25,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/0c2ca68ac726fcb21c9b25724924cc37.jpg",
+   "foto2": "fotos/aa12d0218100a8f6d7c53b782d7f632c.jpg",
+   "creado": "2026-12-19T23:54:15.300Z",
    "disponible": true
   },
   {
@@ -629,18 +482,6 @@
    "disponible": true
   },
   {
-   "codigo": "ARE-00068",
-   "nombre": "Arete D",
-   "categoria": "ARE",
-   "material": "Acero Inoxidable",
-   "precio": 35,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/aa12c681bfc9f643b6d69614b3d7bdea.jpg",
-   "creado": "2026-11-07T20:55:14.182Z",
-   "disponible": true
-  },
-  {
    "codigo": "ARE-00071",
    "nombre": "Aretes Chunky",
    "categoria": "ARE",
@@ -674,30 +515,6 @@
    "notas": "",
    "foto": "fotos/34fde1cb58d2aa0a1ea552ec4a3b2b5c.jpg",
    "creado": "2026-11-07T21:10:55.202Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ARE-00087",
-   "nombre": "Arracadas plata con rosa",
-   "categoria": "ARE",
-   "material": "Acero Inoxidable",
-   "precio": 35,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/dc5b9637b2a393f35f6f44c166c4faea.jpg",
-   "creado": "2026-11-07T21:22:26.865Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ARE-00088",
-   "nombre": "Aretes Mariposa",
-   "categoria": "ARE",
-   "material": "Acero Inoxidable",
-   "precio": 35,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/bda144d22cf6aeebbf9f6b910055564b.jpg",
-   "creado": "2026-11-07T21:24:15.224Z",
    "disponible": true
   },
   {
@@ -749,31 +566,6 @@
    "disponible": true
   },
   {
-   "codigo": "ARE-00106",
-   "nombre": "Huggies Esmeralda",
-   "categoria": "ARE",
-   "material": "Oro Laminado",
-   "precio": 45,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/e113e137f6bf9f18064935350f27cae6.jpg",
-   "creado": "2026-11-21T21:52:16.467Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ARE-00127",
-   "nombre": "Arracadas brillosas pequeñas",
-   "categoria": "ARE",
-   "material": "Oro Laminado",
-   "precio": 40,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/b47b59f65b8c4d41b082c3f10a02b281.jpg",
-   "foto2": "fotos/ba4440fbe5f3cb9ec583009a1bde3edf.jpg",
-   "creado": "2026-11-24T21:07:06.712Z",
-   "disponible": true
-  },
-  {
    "codigo": "ARE-00136",
    "nombre": "Arete Tou Dorado",
    "categoria": "ARE",
@@ -783,56 +575,6 @@
    "notas": "",
    "foto": "fotos/4db7997fca77a3e1739ff373cca23482.jpg",
    "creado": "2026-11-27T22:33:49.297Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ARE-00142",
-   "nombre": "Aretes Chunky Libelula",
-   "categoria": "ARE",
-   "material": "Acero Inoxidable",
-   "precio": 35,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/49b348d9364129aba56a524ea1094dcc.jpg",
-   "foto2": "fotos/c95ed99aa16eeffdfcea7f2bf53477a5.jpg",
-   "creado": "2026-11-28T22:14:59.205Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ARE-00149",
-   "nombre": "Arracadas Canasta con Pedreria",
-   "categoria": "ARE",
-   "material": "Acero Inoxidable",
-   "precio": 35,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/79455f1b3b8289785de0e0cf458dfe09.jpg",
-   "foto2": "fotos/73b71f521815f8e3707a5ddddbc30044.jpg",
-   "creado": "2026-12-02T00:05:32.463Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ARE-00151",
-   "nombre": "Aretes fiesta Espacial",
-   "categoria": "ARE",
-   "material": "Acero Inoxidable",
-   "precio": 35,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/3b84d62d5b13f6a0a50ba46fea4178bf.jpg",
-   "creado": "2026-12-02T00:09:01.466Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ARE-00152",
-   "nombre": "Aretes colgante turquesa",
-   "categoria": "ARE",
-   "material": "Acero Inoxidable",
-   "precio": 35,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/4ac3fcd0fd24462f17e9b2399556fbbd.jpg",
-   "creado": "2026-12-02T00:09:59.425Z",
    "disponible": true
   },
   {
@@ -873,15 +615,15 @@
    "disponible": true
   },
   {
-   "codigo": "ARE-00187",
-   "nombre": "Mini arracadas doradas",
+   "codigo": "ARE-00182",
+   "nombre": "Aretes CD",
    "categoria": "ARE",
    "material": "Acero Inoxidable",
-   "precio": 30,
+   "precio": 35,
    "etiqueta": "Últimas piezas",
    "notas": "",
-   "foto": "fotos/8cfcd394e5427b5180eb308b01c7b5cb.jpg",
-   "creado": "2026-12-08T20:26:20.711Z",
+   "foto": "fotos/a28ed9e67d9526e9d9c5750b1e684fc9.jpg",
+   "creado": "2026-12-05T22:50:27.115Z",
    "disponible": true
   },
   {
@@ -911,6 +653,19 @@
    "disponible": true
   },
   {
+   "codigo": "ARE-00207",
+   "nombre": "Aretes Mariposa con Pedreria",
+   "categoria": "ARE",
+   "material": "Chapa De Oro",
+   "precio": 35,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/0fa810922e578c6e5c2965a40896e8f6.jpg",
+   "foto2": "fotos/064208fbb45f9cbf8457368c94ab18f3.jpg",
+   "creado": "2026-12-11T20:14:41.364Z",
+   "disponible": true
+  },
+  {
    "codigo": "ARE-00215",
    "nombre": "Arracadas Barbadas",
    "categoria": "ARE",
@@ -937,19 +692,6 @@
    "disponible": true
   },
   {
-   "codigo": "ARE-00224",
-   "nombre": "Simuladores Perla",
-   "categoria": "SIM",
-   "material": "Acero Inoxidable",
-   "precio": 35,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/ceb5941130d3453cec2b907307a9e7b4.jpg",
-   "foto2": "fotos/bcc3ca8565fcf0d53c94fe8e59e933dc.jpg",
-   "creado": "2026-12-11T21:58:24.416Z",
-   "disponible": true
-  },
-  {
    "codigo": "ARE-00226",
    "nombre": "Broqueles Flores de color",
    "categoria": "ARE",
@@ -973,19 +715,6 @@
    "foto": "fotos/23bb522529fb6b80924f480a06b57120.jpg",
    "foto2": "fotos/26c339fbea729bd95885961bcc1b99c0.jpg",
    "creado": "2026-12-11T23:12:43.691Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ARE-00236",
-   "nombre": "Broquel Ferrag.",
-   "categoria": "ARE",
-   "material": "Oro Laminado",
-   "precio": 35,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/7afa0f8ddadcee423d210cadf173dac1.jpg",
-   "foto2": "fotos/70abaa2461d64c15c21d070a641f5a29.jpg",
-   "creado": "2026-12-11T23:14:40.611Z",
    "disponible": true
   },
   {
@@ -1080,19 +809,6 @@
    "disponible": true
   },
   {
-   "codigo": "ARE-00262",
-   "nombre": "Huggies Diamantes Colores",
-   "categoria": "ARE",
-   "material": "Oro Laminado",
-   "precio": 35,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/1c407e79f4d5ec7ba0c106e0c73d0125.jpg",
-   "foto2": "fotos/0ffe344836b49493876088e105b934c0.jpg",
-   "creado": "2026-12-15T22:41:56.915Z",
-   "disponible": true
-  },
-  {
    "codigo": "ARE-00264",
    "nombre": "Arracadas Filas Colores",
    "categoria": "ARE",
@@ -1103,31 +819,6 @@
    "foto": "fotos/0fba4f77ea94645727d491ac881b56ce.jpg",
    "foto2": "fotos/2d8623e4b5e4f2c0512a34e785118b6c.jpg",
    "creado": "2026-12-15T22:49:36.013Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ARE-00265",
-   "nombre": "Arracadas Filas Blancos",
-   "categoria": "ARE",
-   "material": "Oro Laminado",
-   "precio": 35,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/f3cf957ce1725f848607481be2608fc4.jpg",
-   "creado": "2026-12-15T22:49:51.646Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ARE-00266",
-   "nombre": "Huggies Diamantes Blancas",
-   "categoria": "ARE",
-   "material": "Oro Laminado",
-   "precio": 35,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/99123fde8fb2a2af820242ed102d5eae.jpg",
-   "foto2": "fotos/910f74fbb4dfba96436cc9eb25942d58.jpg",
-   "creado": "2026-12-15T22:56:57.004Z",
    "disponible": true
   },
   {
@@ -1183,18 +874,6 @@
    "disponible": true
   },
   {
-   "codigo": "ARE-00296",
-   "nombre": "Par Broquel Fiesta",
-   "categoria": "ARE",
-   "material": "Oro Laminado",
-   "precio": 35,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/1d63dc131dc18c3dff9a8944800b1adf.jpg",
-   "creado": "2026-12-20T01:26:48.335Z",
-   "disponible": true
-  },
-  {
    "codigo": "ARE-00303",
    "nombre": "Huggies Elefante",
    "categoria": "ARE",
@@ -1204,19 +883,6 @@
    "notas": "",
    "foto": "fotos/60883a22b470cb4473acc204e7c51cd3.jpg",
    "creado": "2026-12-20T01:37:18.520Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ARE-00309",
-   "nombre": "Aretes Tou",
-   "categoria": "ARE",
-   "material": "Acero Inoxidable",
-   "precio": 35,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/7439e636902366e30bcf3e1fa453e0ac.jpg",
-   "foto2": "fotos/8d27b75c1de1c885ee8522f9500b8da0.jpg",
-   "creado": "2026-12-20T17:47:54.145Z",
    "disponible": true
   },
   {
@@ -1331,31 +997,6 @@
    "disponible": true
   },
   {
-   "codigo": "ARE-00333",
-   "nombre": "Arete de fiesta Blanco",
-   "categoria": "ARE",
-   "material": "Chapa De Oro",
-   "precio": 35,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/1fa3c5b749fc1a7e91ae8a45ea9d43f9.jpg",
-   "foto2": "fotos/3f839abbfbe97e0dd3a84309d3c32e19.jpg",
-   "creado": "2026-12-20T18:16:12.806Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ARE-00334",
-   "nombre": "Arete de fiesta celeste",
-   "categoria": "ARE",
-   "material": "Chapa de Oro",
-   "precio": 35,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/0bbfe18daedaf04ac9de5cc0ee4a3588.jpg",
-   "creado": "2026-12-20T18:16:53.195Z",
-   "disponible": true
-  },
-  {
    "codigo": "ARE-00335",
    "nombre": "Aretes de fiesta rectangulo Fucsia",
    "categoria": "ARE",
@@ -1365,18 +1006,6 @@
    "notas": "",
    "foto": "fotos/5b34c3ae7203aa9027d01b7094fc68f6.jpg",
    "creado": "2026-12-20T18:18:36.042Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ARE-00338",
-   "nombre": "Arete Dorado con turquesa",
-   "categoria": "ARE",
-   "material": "Chapa de Oro",
-   "precio": 35,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/c7f6812106e672d19438eb399fe1d13e.jpg",
-   "creado": "2026-12-20T18:23:32.587Z",
    "disponible": true
   },
   {
@@ -1484,42 +1113,6 @@
    "disponible": true
   },
   {
-   "codigo": "CAD-00004",
-   "nombre": "Cadena Eslabon 45cm",
-   "categoria": "CAD",
-   "material": "Oro Laminado",
-   "precio": 35,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/fb96bcac6bb1baaabfd06ba2b19364fd.jpg",
-   "creado": "2026-11-07T20:04:16.939Z",
-   "disponible": true
-  },
-  {
-   "codigo": "CAD-00016",
-   "nombre": "Cadena Barbada 45cm",
-   "categoria": "CAD",
-   "material": "Oro Laminado",
-   "precio": 45,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/d7717972eca12dfd873984ba82b99014.jpg",
-   "creado": "2026-11-07T20:28:26.089Z",
-   "disponible": true
-  },
-  {
-   "codigo": "CAD-00023",
-   "nombre": "Cadena cartier pequeña",
-   "categoria": "CAD",
-   "material": "Acero Inoxidable",
-   "precio": 35,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/50dc915677dcbf20c8caa2f75850477e.jpg",
-   "creado": "2026-11-20T03:08:56.379Z",
-   "disponible": true
-  },
-  {
    "codigo": "CAD-00028",
    "nombre": "Arete Tou Plateado",
    "categoria": "ARE",
@@ -1529,18 +1122,6 @@
    "notas": "",
    "foto": "fotos/f9d2900ccd389d6dc1302621700e98e8.jpg",
    "creado": "2026-11-27T22:34:47.277Z",
-   "disponible": true
-  },
-  {
-   "codigo": "CAD-00029",
-   "nombre": "Cadena Huesitos Xuping 40cm",
-   "categoria": "CAD",
-   "material": "Oro Laminado",
-   "precio": 40,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/158a0eaf0fc2e1c0da4dc33b0cbf8852.jpg",
-   "creado": "2026-12-20T00:20:25.260Z",
    "disponible": true
   },
   {
@@ -1592,18 +1173,6 @@
    "disponible": true
   },
   {
-   "codigo": "COL-00054",
-   "nombre": "Collar de Caracol Turbo",
-   "categoria": "COL",
-   "material": "Chapa de Oro",
-   "precio": 55,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/08e27f249b39f543211f068bae6a8e10.jpg",
-   "creado": "2026-10-21T22:43:28.806Z",
-   "disponible": true
-  },
-  {
    "codigo": "COL-00063",
    "nombre": "Collar colgante piedras pasteles",
    "categoria": "COL",
@@ -1626,19 +1195,6 @@
    "foto": "fotos/1f472151b682ec3e04577ec1d0ef909b.jpg",
    "foto2": "fotos/af5a49d42cd6108b7e4c5d9e4fb386bc.jpg",
    "creado": "2026-11-21T22:56:55.223Z",
-   "disponible": true
-  },
-  {
-   "codigo": "COL-00073",
-   "nombre": "Collar 2 aros con brillos",
-   "categoria": "COL",
-   "material": "Acero Inoxidable",
-   "precio": 55,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/43fed7c5a4fae633b16219b479b412ee.jpg",
-   "foto2": "fotos/e71c48e42a1961628f5fd9ab4aa5d615.jpg",
-   "creado": "2026-11-21T23:30:21.652Z",
    "disponible": true
   },
   {
@@ -1774,18 +1330,6 @@
    "disponible": true
   },
   {
-   "codigo": "DIJ-00022",
-   "nombre": "Dije Cristo de Corazon",
-   "categoria": "DIJ",
-   "material": "Oro Laminado",
-   "precio": 30,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/cd377eb583601d9b8bb309da2c783f9c.jpg",
-   "creado": "2026-11-17T23:42:38.111Z",
-   "disponible": true
-  },
-  {
    "codigo": "DIJ-00023",
    "nombre": "Dije Virgencita facetado",
    "categoria": "DIJ",
@@ -1819,18 +1363,6 @@
    "notas": "",
    "foto": "fotos/8e83bb4c647cea5425bf0f78b9d34ecd.jpg",
    "creado": "2026-11-17T23:45:19.931Z",
-   "disponible": true
-  },
-  {
-   "codigo": "DIJ-00030",
-   "nombre": "Dije Gota con Halo Dorado",
-   "categoria": "DIJ",
-   "material": "Oro Laminado",
-   "precio": 45,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/1102c4d944397af54859683f710d4120.jpg",
-   "creado": "2026-12-01T22:21:58.537Z",
    "disponible": true
   },
   {
@@ -1894,30 +1426,6 @@
    "disponible": true
   },
   {
-   "codigo": "PUL-00053",
-   "nombre": "Pulsera 3 oros Dije Libelula",
-   "categoria": "PUL",
-   "material": "Oro Laminado",
-   "precio": 60,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/d259f8b025d95107639261e7cad6d986.jpg",
-   "creado": "2026-11-17T20:16:49.028Z",
-   "disponible": true
-  },
-  {
-   "codigo": "PUL-00055",
-   "nombre": "Pulsera 3 oros elefante",
-   "categoria": "PUL",
-   "material": "oro laminado",
-   "precio": 60,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/e919260706470dc42a69ba837d4496db.jpg",
-   "creado": "2026-11-17T20:19:27.054Z",
-   "disponible": true
-  },
-  {
    "codigo": "PUL-00096",
    "nombre": "Esclava CM",
    "categoria": "PUL",
@@ -1968,18 +1476,6 @@
    "disponible": true
   },
   {
-   "codigo": "PUL-00121",
-   "nombre": "Brazalete Colores Dijes Surtidos",
-   "categoria": "PUL",
-   "material": "Oro Laminado",
-   "precio": 55,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/2483a8c3e42262f3fc4517fafffed293.jpg",
-   "creado": "2026-12-02T01:08:15.478Z",
-   "disponible": true
-  },
-  {
    "codigo": "PUL-00140",
    "nombre": "Pulsera Placa Perla",
    "categoria": "PUL",
@@ -2003,19 +1499,6 @@
    "foto": "fotos/2ad937fef78e8faddf2381b1a2db7ae4.jpg",
    "foto2": "fotos/fdea76db4e6a900daddc43702c6ceaf1.jpg",
    "creado": "2026-12-16T20:53:59.824Z",
-   "disponible": true
-  },
-  {
-   "codigo": "PUL-00157",
-   "nombre": "Pulsera Pedreria Clara",
-   "categoria": "PUL",
-   "material": "Acero Inoxidable",
-   "precio": 45,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/d1e29c6c922d4ae9c8aa7d86a82f696d.jpg",
-   "foto2": "fotos/7793046d3f6c85392fd4469d483429c8.jpg",
-   "creado": "2026-12-16T20:56:13.489Z",
    "disponible": true
   },
   {
@@ -2173,19 +1656,6 @@
    "notas": "",
    "foto": "",
    "creado": "2026-12-28T21:48:48.631Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ROS-00002",
-   "nombre": "Rosario San Judas 3 oros",
-   "categoria": "ROS",
-   "material": "Oro Laminado",
-   "precio": 90,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/bfcb37d43369de4c4b46e000e579cbc7.jpg",
-   "foto2": "fotos/4ff44b08151758952d531f49e78dda25.jpg",
-   "creado": "2026-11-27T21:23:00.880Z",
    "disponible": true
   },
   {
