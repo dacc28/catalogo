@@ -7497,7 +7497,7 @@ body:has(.mvwl-back) .toast{z-index:96}
   document.addEventListener("click",e=>{ const b=e.target&&e.target.closest&&e.target.closest("nav.tabs [data-view=web]"); if(b) setTimeout(()=>{ try{ setView("web"); }catch(x){} },0); },true);
 })();
 </script>
-<script id="catAssets" type="application/json">null</script><script id="mv-cat-js">/* mvLigero: los recursos del catálogo PDF se bajan aparte, en segundo plano */(function(){var V="e8dd5f2567",p=null;function carga(){if(p)return p;p=fetch("cat-recursos.json?v="+V).then(function(r){if(!r.ok)throw new Error("HTTP "+r.status);return r.text()}).then(function(t){if(!t||t.charAt(0)!=="{"||t.length<1000)throw new Error("incompleto");document.getElementById("catAssets").textContent=t;return true}).catch(function(e){p=null;try{console.warn("recursos del catalogo",e)}catch(x){}return false});return p}window.mvCatRecursos=carga;function pronto(){setTimeout(carga,2500)}if(document.readyState==="complete")pronto();else window.addEventListener("load",pronto);/* si alguien pide el catálogo antes de que lleguen, se piden en ese momento */var k=0,t=setInterval(function(){if(typeof window.catAssets==="function"&&!window.catAssets.__mv){var o=window.catAssets;var n=function(){var r=o();if(!r){carga();try{if(typeof toast==="function")toast("Preparando los recursos del catálogo… vuelve a intentar en unos segundos",true)}catch(e){}}return r};n.__mv=true;window.catAssets=n;clearInterval(t)}else if(++k>200)clearInterval(t)},250)})();</script><script id="mv-ver-js">window.__mvVer="20261230b";</script>
+<script id="catAssets" type="application/json">null</script><script id="mv-cat-js">/* mvLigero: los recursos del catálogo PDF se bajan aparte, en segundo plano */(function(){var V="e8dd5f2567",p=null;function carga(){if(p)return p;p=fetch("cat-recursos.json?v="+V).then(function(r){if(!r.ok)throw new Error("HTTP "+r.status);return r.text()}).then(function(t){if(!t||t.charAt(0)!=="{"||t.length<1000)throw new Error("incompleto");document.getElementById("catAssets").textContent=t;return true}).catch(function(e){p=null;try{console.warn("recursos del catalogo",e)}catch(x){}return false});return p}window.mvCatRecursos=carga;function pronto(){setTimeout(carga,2500)}if(document.readyState==="complete")pronto();else window.addEventListener("load",pronto);/* si alguien pide el catálogo antes de que lleguen, se piden en ese momento */var k=0,t=setInterval(function(){if(typeof window.catAssets==="function"&&!window.catAssets.__mv){var o=window.catAssets;var n=function(){var r=o();if(!r){carga();try{if(typeof toast==="function")toast("Preparando los recursos del catálogo… vuelve a intentar en unos segundos",true)}catch(e){}}return r};n.__mv=true;window.catAssets=n;clearInterval(t)}else if(++k>200)clearInterval(t)},250)})();</script><script id="mv-ver-js">window.__mvVer="20261230c";</script>
 <script src="jspdf.umd.min.js" defer></script>
 <script src="xlsx.full.min.js" defer></script>
 <style id="mv0711lista">
@@ -17117,7 +17117,7 @@ body:not(.vx-on) .mvl-chips{flex-wrap:wrap!important;overflow:visible!important}
 .mvcp-n{display:inline-block;min-width:20px;padding:0 6px;box-sizing:border-box;border-radius:999px;background:#1f7a4d;color:#fff;font-size:12px;font-weight:700;line-height:20px;text-align:center}
 :is(.mvcp-w,.mvcp-p) header{display:flex;gap:12px;justify-content:space-between;align-items:flex-start}:is(.mvcp-w,.mvcp-p) h2{margin:0;font-size:21px}:is(.mvcp-w,.mvcp-p) header p{margin:4px 0 0;font-size:14px;color:#6b5d61}
 .mvcp-x{border:0;background:#f3eeee;color:inherit;border-radius:50%;width:40px;height:40px;font-size:22px;line-height:1;cursor:pointer;flex:none}
-.mvcp-tabs{display:flex;gap:8px;margin:14px 0}.mvcp-tabs [aria-pressed=true]{background:#2b2326;color:#fff}
+.mvcp-tabs{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0}.mvcp-tabs [aria-pressed=true]{background:#2b2326;color:#fff}
 .mvcp-t{display:grid;grid-template-columns:220px minmax(0,1fr);gap:18px;padding:18px 0;border-top:1px solid #e9e0e0}
 .mvcp-foto{display:flex;align-items:center;justify-content:center;text-align:center;min-height:160px;background:#f7f3f3;border-radius:12px;overflow:hidden;color:#6b5d61;font-size:14px;align-self:start}.mvcp-foto img{width:100%;max-height:360px;object-fit:contain;display:block}
 .mvcp-d h3{margin:0 0 6px;font-size:18px}.mvcp-m{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:13px;color:#6b5d61}.mvcp-m b{color:#2b2326;overflow-wrap:anywhere}
@@ -17154,10 +17154,13 @@ body.vx-on>.mvcp-btn:not(#_):not(#_):not(#_):not(#_):not(#_):not(#_):not(#_):not
   const conTiempo=(p,ms)=>Promise.race([p,new Promise((_,no)=>setTimeout(()=>no(new Error("tardó demasiado")),ms))]);
   let lista=[], avisos=[], previas=new Set(), vista="por_confirmar", ventana=null, cuerpo=null, boton=null, falta=false, cuentas=null, listos=new Set();
 
-  async function traer(estado){
-    const {data,error}=await conTiempo(sb().from("marvea_wa_comprobantes").select("mensaje_id,telefono,archivo,lectura,error,estado,creado,para").eq("estado",estado).order("creado",{ascending:true}).limit(100),20000);
+  /* mvYR (30-dic-2026) «Ya lo registré»: quedan como confirmados con la marca pagos=[{manual:true}]; no suman dinero ni avisan a la clienta */
+  const REG="registrado";
+  async function traer(vis){
+    const estado=vis===REG?"confirmado":vis; let c=sb().from("marvea_wa_comprobantes").select("mensaje_id,telefono,archivo,lectura,error,estado,creado,para").eq("estado",estado); if(vis===REG) c=c.eq("pagos->0->>manual","true");
+    const {data,error}=await conTiempo(c.order("creado",{ascending:vis==="por_confirmar"}).limit(100),20000);
     if(error){ if(/does not exist|schema cache|permission denied/i.test(error.message||"")) falta=true; throw error; }
-    return (data||[]).filter(x=>x.estado===estado&&!listos.has(x.mensaje_id+estado));
+    return (data||[]).filter(x=>x.estado===estado&&!listos.has(x.mensaje_id+vis));
   }
   /* cosas que la plática automática deja para que las decida el administrador (marvea_wa_avisos) */
   async function traerAvisos(){ try{ const {data,error}=await conTiempo(sb().from("marvea_wa_avisos").select("id,telefono,clienta,texto,creado,datos").is("visto",null).order("creado",{ascending:true}).limit(100),20000); if(error) throw error; avisos=(data||[]).filter(a=>!listos.has("aviso"+a.id)); }catch(e){ console.warn("mvCP avisos",e); } }
@@ -17193,7 +17196,7 @@ body.vx-on>.mvcp-btn:not(#_):not(#_):not(#_):not(#_):not(#_):not(#_):not(#_):not
     if(ctas.size&&l.destino_ultimos4&&!ctas.has(String(l.destino_ultimos4))) al.push("La cuenta de destino termina en "+l.destino_ultimos4+" y no es la de tu mensaje de ticket"); else if(!l.destino_ultimos4) al.push("No se ve a qué cuenta se depositó");
     if(!l.clave_rastreo) al.push("No trae clave de rastreo"); if(l.notas) al.push(l.notas);
     if(l.monto==null){ al.push("No se alcanza a leer el monto"); return {sug:[],al}; }
-    if(!ventas.length){ al.push("No encuentro ventas por cobrar de esta clienta: búscala abajo"); return {sug:[],al}; }
+    if(!ventas.length){ al.push("No encuentro ventas por cobrar de esta clienta: búscala abajo. Si ya lo registraste tú, toca «Ya lo registré»"); return {sug:[],al}; }
     const ex=ventas.filter(c=>cent(cartSaldo(c))===cent(l.monto)); if(ex.length===1) return {sug:ex,al};
     if(ex.length>1){ al.push("Varias ventas deben ese mismo monto: elige cuál"); return {sug:[],al}; }
     const total=ventas.reduce((t,c)=>t+cent(cartSaldo(c)),0); if(total===cent(l.monto)) return {sug:ventas,al};
@@ -17261,17 +17264,20 @@ body.vx-on>.mvcp-btn:not(#_):not(#_):not(#_):not(#_):not(#_):not(#_):not(#_):not
     const filaDepo=k.length?h("label",{class:"mvcp-venta mvcp-depo"},depo,h("span",null,h("b",null,"Es su depósito de clienta nueva"),h("small",null,"Queda como saldo a su favor, sin ligarlo a una venta"))):alta(x);
     const foto=h("a",{class:"mvcp-foto",target:"_blank",rel:"noopener"},"Cargando comprobante…");
     conTiempo(sb().storage.from("marvea-fotos").createSignedUrl(x.archivo,3600),20000).then(r=>{ if(r.error) throw r.error; foto.href=r.data.signedUrl; const im=h("img",{alt:"Comprobante",src:r.data.signedUrl}); im.onerror=()=>foto.replaceChildren("Abrir comprobante (PDF)"); foto.replaceChildren(im); }).catch(()=>{ foto.textContent="No se pudo cargar el comprobante"; });
-    const no=h("button",{type:"button",class:"btn ghost"},"No es un pago"), art=h("article",{class:"mvcp-t"}); art.__tel=x.telefono; art.__rehaz=()=>tarjeta(x,ventas,ctas,rep);
+    const no=h("button",{type:"button",class:"btn ghost"},"No es un pago"), ya=h("button",{type:"button",class:"btn ghost",title:"Quitarlo de la lista sin volver a sumar el dinero"},"Ya lo registré"), art=h("article",{class:"mvcp-t"}); art.__tel=x.telefono; art.__rehaz=()=>tarjeta(x,ventas,ctas,rep);
     const quita=()=>{ borr.delete(x.mensaje_id); listos.add(x.mensaje_id+"por_confirmar"); lista=lista.filter(y=>y.mensaje_id!==x.mensaje_id); pintaBoton(); pinta(); };
-    ok.addEventListener("click",async()=>{ const o=reparto(), esDepo=depo.checked; if(!esDepo&&!o.length) return; ok.disabled=no.disabled=depo.disabled=true; ok.textContent="Registrando…";
+    ok.addEventListener("click",async()=>{ const o=reparto(), esDepo=depo.checked; if(!esDepo&&!o.length) return; ok.disabled=no.disabled=ya.disabled=depo.disabled=true; ok.textContent="Registrando…";
       try{ const {data,error}=await conTiempo(esDepo?sb().rpc("marvea_wa_confirmar_deposito",{p_mensaje:x.mensaje_id,p_monto:cent(monto.value)/100}):sb().rpc("marvea_wa_confirmar",{p_mensaje:x.mensaje_id,p_pagos:o.map(y=>({carrito:y.c.id,monto:y.m/100}))}),30000); if(error) throw error;
         toast(data&&data.ya?"Ese comprobante ya se había revisado en otro equipo":(esDepo?"Bonificación de "+dinero(cent(monto.value)/100)+" guardada":"Pago de "+dinero(cent(monto.value)/100)+" registrado")+(data&&data.aviso?" · se le avisa por WhatsApp":"")); quita(); }
-      catch(e){ console.warn("mvCP",e); toast("No se registró: "+(e.message||e)+". Revisa la venta antes de repetir.",true); no.disabled=depo.disabled=false; ok.textContent="Confirmar pago"; calcula(); } });
-    no.addEventListener("click",async()=>{ no.disabled=ok.disabled=true; try{ const {error}=await conTiempo(sb().rpc("marvea_wa_descartar",{p_mensaje:x.mensaje_id}),20000); if(error) throw error; listos.delete(x.mensaje_id+"descartado"); quita(); toast("Descartado. Puedes regresarlo desde «Descartados»"); }catch(e){ toast("No se pudo descartar",true); no.disabled=false; calcula(); } });
+      catch(e){ console.warn("mvCP",e); toast("No se registró: "+(e.message||e)+". Revisa la venta antes de repetir.",true); no.disabled=ya.disabled=depo.disabled=false; ok.textContent="Confirmar pago"; calcula(); } });
+    no.addEventListener("click",async()=>{ no.disabled=ya.disabled=ok.disabled=true; try{ const {error}=await conTiempo(sb().rpc("marvea_wa_descartar",{p_mensaje:x.mensaje_id}),20000); if(error) throw error; listos.delete(x.mensaje_id+"descartado"); quita(); toast("Descartado. Puedes regresarlo desde «Descartados»"); }catch(e){ toast("No se pudo descartar",true); no.disabled=ya.disabled=false; calcula(); } });
+    ya.addEventListener("click",async()=>{ ya.disabled=no.disabled=ok.disabled=true; ya.textContent="Quitando…";
+      try{ const {data,error}=await conTiempo(sb().rpc("marvea_wa_ya_registrado",{p_mensaje:x.mensaje_id}),20000); if(error) throw error; listos.delete(x.mensaje_id+REG); quita(); toast(data==="ok"?"Listo, salió de la lista. No se sumó ningún pago; lo encuentras en «Ya registrados»":"Ese comprobante ya se había revisado en otro equipo"); }
+      catch(e){ console.warn("mvYR",e); toast("No se pudo quitar: "+(e.message||e),true); ya.disabled=no.disabled=false; ya.textContent="Ya lo registré"; calcula(); } });
     const dato=(a,b)=>b?h("span",null,a+" ",h("b",null,b)):null;
     art.append(foto,h("div",{class:"mvcp-d"},h("h3",null,k.length?k.map(c=>c.nombre).join(" / "):"Número sin ficha: "+x.telefono.slice(-10),k.some(c=>c.nueva)?h("span",{class:"mvcp-nueva"},"Nueva"):null),
       h("div",{class:"mvcp-m"},...[h("span",null,"Llegó "+cuando(x.creado)),dato("Banco",l&&l.banco_origen),dato("Fecha",l&&l.fecha),dato("Rastreo",l&&l.clave_rastreo)].filter(Boolean)),
-      al.length?h("ul",{class:"mvcp-al"},...al.map(t=>h("li",null,t))):null,h("label",{class:"mvcp-monto"},"Pagó",monto),filaDepo,marcos,busca,res,pie,h("div",{class:"mvcp-acc"},ok,no)));
+      al.length?h("ul",{class:"mvcp-al"},...al.map(t=>h("li",null,t))):null,h("label",{class:"mvcp-monto"},"Pagó",monto),filaDepo,marcos,busca,res,pie,h("div",{class:"mvcp-acc"},ok,ya,no)));
     pintaVentas(); return art;
   }
   function botones(a){ const f=[...state.clientas.values()].find(c=>tel(c.whatsapp)===a.telefono), b=h("button",{type:"button",class:"btn sm"},/^Mandó capturas/.test(a.texto||"")?"Rechazar":"Listo");
@@ -17294,7 +17300,7 @@ body.vx-on>.mvcp-btn:not(#_):not(#_):not(#_):not(#_):not(#_):not(#_):not(#_):not
   async function pinta(){
     if(!cuerpo) return; const t=++turno; cuerpo.replaceChildren(h("p",{class:"mvcp-v"},"Cargando…"));
     try{
-      if(vista==="descartado"){ const d=await traer("descartado"); if(t!==turno||!cuerpo) return; cuerpo.replaceChildren(...(d.length?d.map(x=>h("div",{class:"mvcp-desc"},h("span",null,cuando(x.creado)+" · "+x.telefono.slice(-10)+(x.lectura&&x.lectura.monto!=null?" · "+dinero(x.lectura.monto):"")),h("button",{type:"button",class:"btn sm",onclick:async ev=>{ ev.currentTarget.disabled=true; try{ const {error}=await sb().rpc("marvea_wa_descartar",{p_mensaje:x.mensaje_id,p_descartar:false}); if(error) throw error; listos.delete(x.mensaje_id+"por_confirmar"); listos.add(x.mensaje_id+"descartado"); await revisar(); pinta(); }catch(e){ toast("No se pudo regresar",true); pinta(); } }},"Regresar a la lista"))):[h("p",{class:"mvcp-v"},"No hay comprobantes descartados.")])); return; }
+      if(vista!=="por_confirmar"){ const vis=vista, reg=vis===REG, nom=t=>fichaDe(t,state.clientas.values()).map(k=>k.nombre).join(" / ")||t.slice(-10), d=await traer(vis); if(t!==turno||!cuerpo) return; cuerpo.replaceChildren(...(d.length?d.map(x=>h("div",{class:"mvcp-desc"},h("span",null,cuando(x.creado)+" · "+nom(x.telefono)+(x.lectura&&x.lectura.monto!=null?" · "+dinero(x.lectura.monto):"")),h("button",{type:"button",class:"btn sm",onclick:async ev=>{ ev.currentTarget.disabled=true; try{ const {error}=await conTiempo(reg?sb().rpc("marvea_wa_ya_registrado",{p_mensaje:x.mensaje_id,p_deshacer:true}):sb().rpc("marvea_wa_descartar",{p_mensaje:x.mensaje_id,p_descartar:false}),20000); if(error) throw error; listos.delete(x.mensaje_id+"por_confirmar"); listos.add(x.mensaje_id+vis); await revisar(); pinta(); }catch(e){ toast("No se pudo regresar",true); pinta(); } }},"Regresar a la lista"))):[h("p",{class:"mvcp-v"},reg?"Aquí quedan los comprobantes que marques con «Ya lo registré».":"No hay comprobantes descartados.")])); return; }
       const [l]=await Promise.all([traer("por_confirmar"),traerAvisos()]); lista=l; previas=new Set(l.map(x=>x.mensaje_id)); pintaBoton();
       if(!l.length){ if(t===turno&&cuerpo) cuerpo.replaceChildren(...tarjetas(),h("p",{class:"mvcp-v"},"No hay pagos por confirmar. Cuando una clienta mande su comprobante por WhatsApp aparece aquí.")); return; }
       const [v,c,r]=await Promise.all([ventasQueDeben(),misCuentas(),repetidas([...new Set(l.map(x=>x.lectura&&x.lectura.clave_rastreo).filter(Boolean))])]); if(t!==turno||!cuerpo) return; cuerpo.replaceChildren(...tarjetas(),...l.map(x=>tarjeta(x,v,c,r)));
@@ -17304,7 +17310,7 @@ body.vx-on>.mvcp-btn:not(#_):not(#_):not(#_):not(#_):not(#_):not(#_):not(#_):not
   function contenido(x){
     vista="por_confirmar"; cuerpo=h("div",{class:"mvcp-c"});
     const tab=(v,t)=>h("button",{type:"button",class:"btn sm","aria-pressed":String(v===vista),onclick:ev=>{ vista=v; ev.currentTarget.parentNode.querySelectorAll("button").forEach(b=>b.setAttribute("aria-pressed",String(b===ev.currentTarget))); pinta(); }},t);
-    return [h("header",null,h("div",null,h("h2",null,TITULO),h("p",null,"Comprobantes que llegaron por WhatsApp. Revisa que el dinero ya esté en tu cuenta antes de confirmar.")),x||null),h("div",{class:"mvcp-tabs"},tab("por_confirmar","Por confirmar"),tab("descartado","Descartados")),cuerpo];
+    return [h("header",null,h("div",null,h("h2",null,TITULO),h("p",null,"Comprobantes que llegaron por WhatsApp. Revisa que el dinero ya esté en tu cuenta antes de confirmar.")),x||null),h("div",{class:"mvcp-tabs"},tab("por_confirmar","Por confirmar"),tab(REG,"Ya registrados"),tab("descartado","Descartados")),cuerpo];
   }
   function abrir(){
     if(!admin()||!sb()){ toast("Solo un administrador puede ver los pagos por confirmar",true); return; }
