@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-30T00:35:02.477Z",
+ "actualizado": "2026-12-30T00:50:03.840Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -565,19 +565,6 @@
    "disponible": true
   },
   {
-   "codigo": "ANI-00167",
-   "nombre": "Anillo Chunky Rosa Ajustable",
-   "categoria": "ANI",
-   "material": "Oro Laminado",
-   "precio": 35,
-   "etiqueta": "",
-   "notas": "",
-   "foto": "fotos/64af082ed0375e01401b56f4869519ab.jpg",
-   "foto2": "fotos/80a6fc7121f18e08a4a0b4838b33e88a.jpg",
-   "creado": "2026-12-19T22:56:17.192Z",
-   "disponible": true
-  },
-  {
    "codigo": "ANI-00168",
    "nombre": "Anillo Chunky Verde Ajustable",
    "categoria": "ANI",
@@ -714,18 +701,6 @@
    "disponible": true
   },
   {
-   "codigo": "ANI-00185",
-   "nombre": "Anillo Pedreria Dorado Ajustable",
-   "categoria": "ANI",
-   "material": "Oro Laminado",
-   "precio": 25,
-   "etiqueta": "",
-   "notas": "",
-   "foto": "fotos/8a6f9a6b650a3991aad60a8cec0a26c6.jpg",
-   "creado": "2026-12-19T23:48:30.042Z",
-   "disponible": true
-  },
-  {
    "codigo": "ANI-00186",
    "nombre": "Anillo Vino Plata Ajustable",
    "categoria": "ANI",
@@ -823,19 +798,6 @@
    "foto": "fotos/20c288a1d4fb98ba3fd5664f2628fda7.jpg",
    "foto2": "fotos/78618d3cb46b3cef8b89f6308856019d.jpg",
    "creado": "2026-12-28T21:14:35.731Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ANI-00208",
-   "nombre": "Anillo compromiso chico dorado ajustable",
-   "categoria": "ANI",
-   "material": "Oro Laminado",
-   "precio": 30,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/f22307ae85706612038513135086bb22.jpg",
-   "foto2": "fotos/ce86fe57959efe87d8f11678b6c466ad.jpg",
-   "creado": "2026-12-28T21:17:21.117Z",
    "disponible": true
   },
   {
@@ -1091,18 +1053,6 @@
    "notas": "",
    "foto": "fotos/4ac3fcd0fd24462f17e9b2399556fbbd.jpg",
    "creado": "2026-12-02T00:09:59.425Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ARE-00159",
-   "nombre": "Huggies Corazon Blanco",
-   "categoria": "ARE",
-   "material": "Acero Inoxidable",
-   "precio": 35,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/b46194ad1b4aa9058037ce45816a6728.jpg",
-   "creado": "2026-12-02T00:18:26.310Z",
    "disponible": true
   },
   {
@@ -1501,19 +1451,6 @@
    "foto": "fotos/1c407e79f4d5ec7ba0c106e0c73d0125.jpg",
    "foto2": "fotos/0ffe344836b49493876088e105b934c0.jpg",
    "creado": "2026-12-15T22:41:56.915Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ARE-00263",
-   "nombre": "Huggies Corazon 3 diamantes",
-   "categoria": "ARE",
-   "material": "Oro Laminado",
-   "precio": 35,
-   "etiqueta": "",
-   "notas": "",
-   "foto": "fotos/24af23c685ca2d980662a42d503af733.jpg",
-   "foto2": "fotos/a571d2f67165e51d67290d11ae458f93.jpg",
-   "creado": "2026-12-15T22:45:55.466Z",
    "disponible": true
   },
   {
@@ -2649,18 +2586,6 @@
    "notas": "",
    "foto": "fotos/74e1e18daee02e241878aec75f1ea1a3.jpg",
    "creado": "2026-12-20T00:37:12.336Z",
-   "disponible": true
-  },
-  {
-   "codigo": "JUE-00021",
-   "nombre": "Juego Mariposa Rosa",
-   "categoria": "JUE",
-   "material": "Oro Laminado",
-   "precio": 40,
-   "etiqueta": "",
-   "notas": "",
-   "foto": "fotos/d194bad18e80041f946abc40933b66ee.jpg",
-   "creado": "2026-12-20T00:37:46.391Z",
    "disponible": true
   },
   {
