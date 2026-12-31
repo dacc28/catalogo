@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-31T18:50:04.771Z",
+ "actualizado": "2026-12-31T21:25:02.962Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -611,19 +611,6 @@
    "foto": "fotos/6d12f1994a29fe2c7f19192ee8de028f.jpg",
    "foto2": "fotos/c170d1af7d10db6d4c78001bcd6c31ed.jpg",
    "creado": "2026-12-15T20:23:54.823Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ARE-00260",
-   "nombre": "Huggies Diamante Gota",
-   "categoria": "ARE",
-   "material": "Oro Laminado",
-   "precio": 35,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/ba3103e8d0fbd4eb1cca187486e783a9.jpg",
-   "foto2": "fotos/84190c5b7ac6cfa22c3a7febfdf14903.jpg",
-   "creado": "2026-12-15T21:31:43.230Z",
    "disponible": true
   },
   {
