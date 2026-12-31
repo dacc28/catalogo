@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-31T17:05:04.499Z",
+ "actualizado": "2026-12-31T17:30:06.726Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -1007,19 +1007,6 @@
    "foto": "fotos/28be964d1d16276d89718597b5f251fe.jpg",
    "foto2": "fotos/06416f7cc8642aadff5bfc3f238ee42f.jpg",
    "creado": "2026-12-28T22:58:27.144Z",
-   "disponible": true
-  },
-  {
-   "codigo": "ARE-00363",
-   "nombre": "Huggies Bolitas",
-   "categoria": "ARE",
-   "material": "Oro Laminado",
-   "precio": 35,
-   "etiqueta": "",
-   "notas": "",
-   "foto": "fotos/fb1142cfa9e68a6503067079e91b3cbd.jpg",
-   "foto2": "fotos/9a9bf42f4bd7a7c4e34caf822c64d95e.jpg",
-   "creado": "2026-12-28T22:59:50.661Z",
    "disponible": true
   },
   {
