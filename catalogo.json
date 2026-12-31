@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-30T23:35:02.882Z",
+ "actualizado": "2026-12-31T02:55:04.711Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -1577,18 +1577,6 @@
    "disponible": true
   },
   {
-   "codigo": "JUE-00017",
-   "nombre": "Juego Corazon Blanco Acero",
-   "categoria": "JUE",
-   "material": "Acero Inoxidable",
-   "precio": 30,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/250e8626d8090dd51d1a2c3eff6427d0.jpg",
-   "creado": "2026-12-20T00:33:55.708Z",
-   "disponible": true
-  },
-  {
    "codigo": "JUE-00019",
    "nombre": "Juego Mariposa Roja",
    "categoria": "JUE",
@@ -1610,18 +1598,6 @@
    "notas": "",
    "foto": "fotos/74e1e18daee02e241878aec75f1ea1a3.jpg",
    "creado": "2026-12-20T00:37:12.336Z",
-   "disponible": true
-  },
-  {
-   "codigo": "JUE-00023",
-   "nombre": "Juego Corazon Noche",
-   "categoria": "JUE",
-   "material": "Acero Inoxidable",
-   "precio": 30,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/faff6628f525a8d452f2b67ac6960f39.jpg",
-   "creado": "2026-12-20T00:54:51.939Z",
    "disponible": true
   },
   {
