@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-31T03:25:04.077Z",
+ "actualizado": "2026-12-31T17:05:04.499Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -1831,6 +1831,19 @@
    "foto": "fotos/5c3f76b561de6372c627a8e938cfbbdb.jpg",
    "foto2": "fotos/cddb25707301b6ec73f4339318a7c494.jpg",
    "creado": "2026-12-20T18:05:33.508Z",
+   "disponible": true
+  },
+  {
+   "codigo": "ROS-00001",
+   "nombre": "Rosario Virgencita 3 oros",
+   "categoria": "ROS",
+   "material": "Oro Laminado",
+   "precio": 90,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/d3f8597096021f857d78d2f0a1e3576b.jpg",
+   "foto2": "fotos/122a6ad7e55952e94fc773819a5a19ab.jpg",
+   "creado": "2026-11-21T22:59:49.156Z",
    "disponible": true
   },
   {
