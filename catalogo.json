@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-31T21:25:02.962Z",
+ "actualizado": "2026-12-31T21:40:04.167Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -1425,7 +1425,7 @@
    "categoria": "COL",
    "material": "Oro Laminado",
    "precio": 60,
-   "etiqueta": "",
+   "etiqueta": "Últimas piezas",
    "notas": "",
    "foto": "fotos/92f0bd0ac33393e03a8299b1b49c385e.jpg",
    "creado": "2026-12-28T19:03:00.902Z",
