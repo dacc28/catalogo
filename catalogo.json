@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2026-12-31T17:30:06.726Z",
+ "actualizado": "2026-12-31T18:15:03.035Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -1010,6 +1010,19 @@
    "disponible": true
   },
   {
+   "codigo": "ARE-00363",
+   "nombre": "Huggies Bolitas",
+   "categoria": "ARE",
+   "material": "Oro Laminado",
+   "precio": 35,
+   "etiqueta": "",
+   "notas": "",
+   "foto": "fotos/fb1142cfa9e68a6503067079e91b3cbd.jpg",
+   "foto2": "fotos/9a9bf42f4bd7a7c4e34caf822c64d95e.jpg",
+   "creado": "2026-12-28T22:59:50.661Z",
+   "disponible": true
+  },
+  {
    "codigo": "ARE-00364",
    "nombre": "Huggies media churumbela",
    "categoria": "ARE",
@@ -1489,18 +1502,6 @@
    "notas": "",
    "foto": "fotos/cf68fe9bb3d55697c658d235e6dddaf1.jpg",
    "creado": "2026-11-17T23:40:24.976Z",
-   "disponible": true
-  },
-  {
-   "codigo": "DIJ-00021",
-   "nombre": "Dije Cristo Ovalado",
-   "categoria": "DIJ",
-   "material": "Oro Laminado",
-   "precio": 30,
-   "etiqueta": "Últimas piezas",
-   "notas": "",
-   "foto": "fotos/5e4f080c9f6f98d9f417d0e67ef9b702.jpg",
-   "creado": "2026-11-17T23:41:21.402Z",
    "disponible": true
   },
   {
