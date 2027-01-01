@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2027-01-01T14:00:03.059Z",
+ "actualizado": "2027-01-01T14:15:02.930Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -1432,6 +1432,18 @@
    "disponible": true
   },
   {
+   "codigo": "DIJ-00008",
+   "nombre": "Relicario Rosa",
+   "categoria": "DIJ",
+   "material": "Chapa de oro",
+   "precio": 35,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/121e1865c279e4dbe3a343eb22e0f25f.jpg",
+   "creado": "2026-11-17T19:16:11.934Z",
+   "disponible": true
+  },
+  {
    "codigo": "DIJ-00015",
    "nombre": "Dije Virgencita",
    "categoria": "DIJ",
@@ -1485,7 +1497,7 @@
    "categoria": "DIJ",
    "material": "Oro Laminado",
    "precio": 30,
-   "etiqueta": "Últimas piezas",
+   "etiqueta": "",
    "notas": "",
    "foto": "fotos/43669f40e1de795953bc2216e382b040.jpg",
    "creado": "2026-11-17T23:44:20.213Z",
@@ -1540,6 +1552,18 @@
    "disponible": true
   },
   {
+   "codigo": "JUE-00017",
+   "nombre": "Juego Corazon Blanco Acero",
+   "categoria": "JUE",
+   "material": "Acero Inoxidable",
+   "precio": 30,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/250e8626d8090dd51d1a2c3eff6427d0.jpg",
+   "creado": "2026-12-20T00:33:55.708Z",
+   "disponible": true
+  },
+  {
    "codigo": "JUE-00019",
    "nombre": "Juego Mariposa Roja",
    "categoria": "JUE",
@@ -1561,6 +1585,18 @@
    "notas": "",
    "foto": "fotos/74e1e18daee02e241878aec75f1ea1a3.jpg",
    "creado": "2026-12-20T00:37:12.336Z",
+   "disponible": true
+  },
+  {
+   "codigo": "JUE-00023",
+   "nombre": "Juego Corazon Noche",
+   "categoria": "JUE",
+   "material": "Acero Inoxidable",
+   "precio": 30,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/faff6628f525a8d452f2b67ac6960f39.jpg",
+   "creado": "2026-12-20T00:54:51.939Z",
    "disponible": true
   },
   {
@@ -1770,6 +1806,19 @@
    "foto": "fotos/5c3f76b561de6372c627a8e938cfbbdb.jpg",
    "foto2": "fotos/cddb25707301b6ec73f4339318a7c494.jpg",
    "creado": "2026-12-20T18:05:33.508Z",
+   "disponible": true
+  },
+  {
+   "codigo": "ROS-00001",
+   "nombre": "Rosario Virgencita 3 oros",
+   "categoria": "ROS",
+   "material": "Oro Laminado",
+   "precio": 90,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/d3f8597096021f857d78d2f0a1e3576b.jpg",
+   "foto2": "fotos/122a6ad7e55952e94fc773819a5a19ab.jpg",
+   "creado": "2026-11-21T22:59:49.156Z",
    "disponible": true
   },
   {
