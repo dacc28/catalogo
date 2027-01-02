@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2027-01-02T03:35:03.728Z",
+ "actualizado": "2027-01-02T04:05:05.610Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -1549,6 +1549,18 @@
    "notas": "",
    "foto": "fotos/21e05ae14ded17741bdc6e855a7a4a16.jpg",
    "creado": "2026-12-01T22:47:41.417Z",
+   "disponible": true
+  },
+  {
+   "codigo": "JUE-00017",
+   "nombre": "Juego Corazon Blanco Acero",
+   "categoria": "JUE",
+   "material": "Acero Inoxidable",
+   "precio": 30,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/250e8626d8090dd51d1a2c3eff6427d0.jpg",
+   "creado": "2026-12-20T00:33:55.708Z",
    "disponible": true
   },
   {
