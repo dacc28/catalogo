@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2027-01-02T06:05:04.021Z",
+ "actualizado": "2027-01-02T06:35:03.679Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -1381,6 +1381,18 @@
    "notas": "",
    "foto": "fotos/1b64aa612442fcca56d89b8b027ecbe2.jpg",
    "creado": "2026-10-20T18:55:11.991Z",
+   "disponible": true
+  },
+  {
+   "codigo": "COL-00051",
+   "nombre": "Collar de Chicle Negro Doble",
+   "categoria": "COL",
+   "material": "Yakli",
+   "precio": 80,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/68b89202ce19c55bfaabb1695fd4ca7c.jpg",
+   "creado": "2026-10-20T18:57:03.088Z",
    "disponible": true
   },
   {
