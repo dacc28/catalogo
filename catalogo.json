@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2027-01-02T12:55:02.190Z",
+ "actualizado": "2027-01-02T13:10:03.278Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -494,6 +494,19 @@
    "foto": "fotos/0fa810922e578c6e5c2965a40896e8f6.jpg",
    "foto2": "fotos/064208fbb45f9cbf8457368c94ab18f3.jpg",
    "creado": "2026-12-11T20:14:41.364Z",
+   "disponible": true
+  },
+  {
+   "codigo": "ARE-00215",
+   "nombre": "Arracadas Barbadas",
+   "categoria": "ARE",
+   "material": "",
+   "precio": 35,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/ad9531883d088aa86440968d12ecb59f.jpg",
+   "foto2": "fotos/e316b405fa7112d9022a56d01b6cca78.jpg",
+   "creado": "2026-12-11T21:06:22.692Z",
    "disponible": true
   },
   {
@@ -1520,7 +1533,7 @@
    "categoria": "DIJ",
    "material": "Oro Laminado",
    "precio": 45,
-   "etiqueta": "Últimas piezas",
+   "etiqueta": "",
    "notas": "",
    "foto": "fotos/ae83f1be03d9cca30297547a3bd793e1.jpg",
    "creado": "2026-12-01T22:41:05.540Z",
