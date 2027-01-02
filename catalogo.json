@@ -1,6 +1,6 @@
 {
  "marca": "Marvea",
- "actualizado": "2027-01-02T07:25:03.639Z",
+ "actualizado": "2027-01-02T07:55:04.390Z",
  "categorias": [
   {
    "n": "Anillos",
@@ -554,7 +554,7 @@
    "categoria": "ARE",
    "material": "Oro Laminado",
    "precio": 35,
-   "etiqueta": "Últimas piezas",
+   "etiqueta": "",
    "notas": "",
    "foto": "fotos/26091d89542e1287dd1459006ddd11a4.jpg",
    "foto2": "fotos/1fb687df237acdc1466b64dc6ac1b25f.jpg",
@@ -775,6 +775,18 @@
    "foto": "fotos/b41406ad47e51873b9257635954bdc35.jpg",
    "foto2": "fotos/e2b0d9cc83d5b10b3506591826edf506.jpg",
    "creado": "2026-12-20T18:10:23.608Z",
+   "disponible": true
+  },
+  {
+   "codigo": "ARE-00329",
+   "nombre": "Arete de fiesta Figuras Noche",
+   "categoria": "ARE",
+   "material": "Chapa de Oro",
+   "precio": 35,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/55ae18ccc3f9d61ea915e20f6d5ed7b5.jpg",
+   "creado": "2026-12-20T18:11:48.762Z",
    "disponible": true
   },
   {
@@ -1180,6 +1192,19 @@
    "disponible": true
   },
   {
+   "codigo": "ARE-00383",
+   "nombre": "Huggies Rombo Colores",
+   "categoria": "ARE",
+   "material": "Oro Laminado",
+   "precio": 30,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/7d5781cf848e10c1d7c289c110cb8cb3.jpg",
+   "foto2": "fotos/20fc12cfc0077cda4b9e3d9ec459f445.jpg",
+   "creado": "2026-12-28T23:23:23.134Z",
+   "disponible": true
+  },
+  {
    "codigo": "ARE-00384",
    "nombre": "Huggies Brillante",
    "categoria": "ARE",
@@ -1527,6 +1552,18 @@
    "disponible": true
   },
   {
+   "codigo": "JUE-00017",
+   "nombre": "Juego Corazon Blanco Acero",
+   "categoria": "JUE",
+   "material": "Acero Inoxidable",
+   "precio": 30,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/250e8626d8090dd51d1a2c3eff6427d0.jpg",
+   "creado": "2026-12-20T00:33:55.708Z",
+   "disponible": true
+  },
+  {
    "codigo": "JUE-00019",
    "nombre": "Juego Mariposa Roja",
    "categoria": "JUE",
@@ -1548,6 +1585,18 @@
    "notas": "",
    "foto": "fotos/74e1e18daee02e241878aec75f1ea1a3.jpg",
    "creado": "2026-12-20T00:37:12.336Z",
+   "disponible": true
+  },
+  {
+   "codigo": "JUE-00023",
+   "nombre": "Juego Corazon Noche",
+   "categoria": "JUE",
+   "material": "Acero Inoxidable",
+   "precio": 30,
+   "etiqueta": "Últimas piezas",
+   "notas": "",
+   "foto": "fotos/faff6628f525a8d452f2b67ac6960f39.jpg",
+   "creado": "2026-12-20T00:54:51.939Z",
    "disponible": true
   },
   {
